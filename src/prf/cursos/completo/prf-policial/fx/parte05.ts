@@ -3,6 +3,246 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_05: QuestaoCurso[] = [
  {
+  "id": "fx-penal-especial-04-12",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Retratação",
+  "subassunto": "Marco temporal, difamação e meios de comunicação",
+  "dificuldade": 5,
+  "raciocinio": "Checar o prazo limite da retratação, se ela vale para difamação e de quem depende o uso do mesmo meio de comunicação.",
+  "enunciado": "O querelado que, antes da sentença, retratar-se cabalmente de difamação cometida por meio de comunicação fica isento de pena, devendo a retratação ocorrer pelos mesmos meios empregados na ofensa se assim desejar o ofendido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "De acordo com o art. 143, caput, do Código Penal, o querelado que se retrata de forma completa antes da sentença nos crimes de calúnia ou difamação fica isento de pena. Quando a ofensa tiver sido praticada por meios de comunicação, o parágrafo único do mesmo artigo prevê que a retratação será feita pelos mesmos meios, desde que assim deseje o ofendido.",
+  "pegadinha": "Misturar três detalhes que costumam confundir: cabimento na difamação, limite antes da sentença e a condição de ser opção do ofendido exigir o mesmo meio.",
+  "conhecimento": "A retratação cabal antes da sentença isenta de pena na calúnia e na difamação, e nos meios de comunicação segue o mesmo meio se o ofendido desejar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-01",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Constrangimento ilegal",
+  "subassunto": "Majorantes do art. 146, § 1º, e emprego de simulacro",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o número de agentes ultrapassa três e se o simulacro de arma autoriza o aumento de pena do art. 146, § 1º.",
+  "enunciado": "Caso três agentes, utilizando simulacro de arma de fogo, obriguem um motorista a alterar seu trajeto habitual e este acate a ordem por temor, configura-se constrangimento ilegal consumado, com aplicação cumulativa e em dobro das penas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No art. 146 do Código Penal, o constrangimento ilegal é crime material e se consuma quando a vítima faz o que a lei não manda, bastando o simulacro de arma para intimidá-la. Contudo, a causa de aumento do § 1º não se aplica nessa situação por dois motivos. Primeiro, a lei exige a reunião de mais de três pessoas, ou seja, quatro ou mais agentes. Segundo, o entendimento dominante afasta a majorante do emprego de arma quando se utiliza apenas simulacro ou arma de brinquedo.",
+  "pegadinha": "Misturar a configuração válida do crime com simulacro com a exigência mais rígida da majorante de mais de três pessoas e arma verdadeira.",
+  "conhecimento": "A majorante do art. 146, § 1º, exige quatro ou mais agentes ou emprego de arma de verdade, não alcançando o simulacro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-02",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Sequestro e cárcere privado",
+  "subassunto": "Natureza permanente, Súmula 711 do STF e qualificadora temporal",
+  "dificuldade": 5,
+  "raciocinio": "Verificar qual é o prazo exato previsto no art. 148, § 1º, III, do Código Penal para qualificar o cárcere privado.",
+  "enunciado": "O cárcere privado, espécie de sequestro marcada pelo enclausuramento, constitui delito permanente sujeito à lei penal mais grave que entrar em vigor antes de cessar a permanência e qualifica-se quando a privação de liberdade ultrapassa vinte e quatro horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O cárcere privado é de fato uma espécie de sequestro caracterizada pelo enclausuramento da vítima e tem natureza de crime permanente, aplicando-se a Súmula 711 do STF quando surge lei mais grave antes de a vítima ser libertada. O erro está no tempo necessário para qualificar o crime. Pelo art. 148, § 1º, III, do Código Penal, a pena só sobe para a forma qualificada quando a privação da liberdade dura mais de quinze dias, e não vinte e quatro horas.",
+  "pegadinha": "Trocar o prazo legal de mais de quinze dias do art. 148, § 1º, III, pelo prazo de vinte e quatro horas de outro delito.",
+  "conhecimento": "No sequestro e cárcere privado, a qualificadora ligada à duração da privação de liberdade exige prazo superior a quinze dias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-03",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Intimidação sistemática",
+  "subassunto": "Subsidiariedade, habitualidade, ação penal e penas do art. 146-A",
+  "dificuldade": 5,
+  "raciocinio": "Checar o caráter subsidiário, a impossibilidade de tentativa, a ação penal incondicionada e as penas do caput e do parágrafo único do art. 146-A.",
+  "enunciado": "O delito de intimidação sistemática possui natureza subsidiária, não admite tentativa e submete-se a ação penal pública incondicionada, sendo a modalidade simples punida exclusivamente com multa e a forma qualificada virtual com reclusão e multa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 146-A do Código Penal traz subsidiariedade expressa, pois só se aplica se a conduta não constituir crime mais grave. Por exigir atos repetitivos e constantes, tem característica de crime habitual e não admite tentativa, sendo a ação penal pública incondicionada. Na forma simples do caput, a pena é apenas de multa, enquanto na forma qualificada virtual do parágrafo único a pena é de reclusão de dois a quatro anos e multa.",
+  "pegadinha": "Desconfiar do termo exclusivamente ao ver pena só de multa no caput ou achar que o delito depende de representação da vítima.",
+  "conhecimento": "A intimidação sistemática do art. 146-A é crime habitual, subsidiário e de ação pública incondicionada, com multa no caput e reclusão e multa no parágrafo único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-04",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Violação de domicílio",
+  "subassunto": "Sujeito ativo e conceito penal de casa no art. 150",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quem pode ser sujeito ativo e quais locais integram ou ficam fora do conceito penal de casa nos §§ 4º e 5º do art. 150.",
+  "enunciado": "O proprietário de imóvel locado pode figurar como sujeito ativo do crime de violação de domicílio, delito de mera conduta cujo conceito de casa abrange a boleia de caminhão usada como moradia, mas exclui a hospedaria enquanto aberta, ressalvado o aposento ocupado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A violação de domicílio do art. 150 do Código Penal é crime comum e de mera conduta, podendo ser praticada até pelo proprietário quando o imóvel está alugado, pois a lei protege o morador. O conceito de casa inclui a boleia de caminhão utilizada como moradia pelo motorista. Além disso, conforme o art. 150, § 5º, I, combinado com o § 4º, II, a hospedaria enquanto aberta não é considerada casa, mas o aposento ocupado dentro dela é protegido.",
+  "pegadinha": "Achar que o dono do imóvel não pode cometer violação de domicílio ou que a boleia de caminhão fica fora do conceito penal de casa.",
+  "conhecimento": "No art. 150 do Código Penal, protege-se o morador contra qualquer invasor, inclusive o locador, abrangendo a boleia de caminhão habitada e o quarto ocupado de hospedaria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-05",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Perseguição",
+  "subassunto": "Majorante contra mulher e ação penal no art. 147-A",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir a regra de ação penal da perseguição no art. 147-A, § 3º, da exceção criada para o crime de ameaça.",
+  "enunciado": "Praticado reiteradamente contra mulher por razões da condição de sexo feminino, o crime de perseguição tem sua pena aumentada de metade, afasta o procedimento dos juizados especiais criminais e passa a proceder-se mediante ação penal pública incondicionada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No art. 147-A, § 1º, II, do Código Penal, a perseguição contra mulher por razões da condição de sexo feminino realmente aumenta a pena de metade e afasta o rito dos juizados especiais criminais. Porém, ao contrário do crime de ameaça, a lei não criou exceção quanto à ação penal. Pelo § 3º do art. 147-A, a perseguição procede-se mediante representação em todos os casos, inclusive quando a vítima é mulher nessa condição.",
+  "pegadinha": "Importar para o crime de perseguição a exceção de ação penal pública incondicionada prevista apenas no art. 147, § 2º, para a ameaça.",
+  "conhecimento": "O crime de perseguição do art. 147-A é de ação penal pública condicionada à representação em todas as hipóteses, sem exceção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-06",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Violência psicológica contra a mulher",
+  "subassunto": "Classificação, âmbito de incidência, sujeitos e ação penal do art. 147-B",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o art. 147-B limita-se ao ambiente doméstico, quem pode praticá-lo e qual a sua classificação e ação penal.",
+  "enunciado": "O crime de violência psicológica contra a mulher, de natureza material e subsidiária, alcança condutas praticadas fora do âmbito doméstico e familiar, admite qualquer pessoa como sujeito ativo e processa-se mediante ação penal pública incondicionada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 147-B do Código Penal descreve crime material, pois exige efetiva comprovação de dano emocional à vítima, e subsidiário, já que só incide se o fato não configurar crime mais grave. Embora a vítima tenha de ser mulher, qualquer pessoa pode ser o autor do delito, que abrange também violências ocorridas fora do ambiente doméstico ou familiar, como no âmbito comunitário ou estatal. A ação penal é pública incondicionada.",
+  "pegadinha": "Restringir o art. 147-B ao contexto da Lei Maria da Penha ou supor que apenas homens podem praticá-lo.",
+  "conhecimento": "A violência psicológica do art. 147-B é crime material, subsidiário, comum quanto ao autor, de ação pública incondicionada e aplicável mesmo fora do lar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-07",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Tráfico de pessoas",
+  "subassunto": "Competência, minorante do art. 149-A, § 2º, e acordo de não persecução penal",
+  "dificuldade": 5,
+  "raciocinio": "Checar a regra de competência, os requisitos cumulativos do § 2º do art. 149-A e o cabimento de acordo de não persecução penal na forma privilegiada.",
+  "enunciado": "No tráfico de pessoas, cuja competência de julgamento pertence em regra à Justiça Estadual, a causa de diminuição de pena de um a dois terços exige que o agente seja primário e não integre organização criminosa, sendo vedado o acordo de não persecução penal mesmo nessa forma privilegiada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A competência para julgar o tráfico de pessoas do art. 149-A do Código Penal é, em regra, da Justiça Estadual, passando à Justiça Federal quando há transposição de fronteiras. Também está correto que a redução de pena de um a dois terços do § 2º exige agente primário que não integre organização criminosa. O erro está na parte final, pois justamente nessa forma privilegiada é cabível o acordo de não persecução penal do art. 28-A do CPP, desde que o crime não envolva violência ou grave ameaça.",
+  "pegadinha": "Estender a vedação prática do acordo de não persecução penal da forma simples (pena mínima de quatro anos) para a modalidade privilegiada.",
+  "conhecimento": "No tráfico de pessoas privilegiado do art. 149-A, § 2º, admite-se acordo de não persecução penal quando não houver violência ou grave ameaça.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-08",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Redução a condição análoga à de escravo",
+  "subassunto": "Figura equiparada do art. 149, § 1º, II, permanência e consumação",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a equiparação legal pela retenção de documentos com fim específico e se a consumação exige prova de sofrimento da vítima.",
+  "enunciado": "Incorre nas mesmas penas da redução a condição análoga à de escravo quem se apodera de documentos pessoais do trabalhador com o fim específico de retê-lo no local de trabalho, crime permanente cuja consumação prescinde de efetivo sofrimento da vítima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 149, § 1º, II, do Código Penal, aplica-se a mesma pena do caput a quem se apodera de documentos ou objetos pessoais do trabalhador com o objetivo específico de retê-lo no local de trabalho. Trata-se de crime permanente, permitindo prisão em flagrante enquanto durar a situação. Para a consumação, basta a efetiva subjugação mediante uma das condutas descritas na lei, não sendo necessário comprovar efetivo sofrimento da vítima.",
+  "pegadinha": "Supor que a retenção de documentos sem violência física não se equipara ao caput ou exigir demonstração de sofrimento efetivo do trabalhador.",
+  "conhecimento": "O apoderamento de documentos com o fim de reter o trabalhador equipara-se ao caput do art. 149, sendo delito permanente que dispensa sofrimento efetivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-09",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Correspondência comercial",
+  "subassunto": "Sujeitos, tentativa, ação penal e Lei nº 9.099/1995 no art. 152",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os sujeitos ativo e passivo, a admissibilidade de tentativa, a ação penal e a pena máxima do art. 152 do Código Penal.",
+  "enunciado": "O crime de correspondência comercial tem como sujeito passivo o estabelecimento comercial ou industrial, exige como sujeito ativo sócio ou empregado, admite tentativa e procede-se somente mediante representação, sujeitando-se aos institutos da Lei nº 9.099/1995.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 152 do Código Penal tipifica crime próprio, que só pode ser praticado por sócio ou empregado que abusa dessa condição, tendo como vítima o estabelecimento comercial ou industrial. A conduta admite tentativa e, conforme o parágrafo único, a ação penal é pública condicionada à representação. Como a pena é de detenção de três meses a dois anos, trata-se de infração de menor potencial ofensivo sujeita aos benefícios da Lei nº 9.099/1995.",
+  "pegadinha": "Desconfiar do termo somente ou duvidar que o crime comporte tentativa e os benefícios dos juizados especiais criminais.",
+  "conhecimento": "A violação de correspondência comercial do art. 152 é crime próprio de sócio ou empregado, de ação condicionada à representação e de menor potencial ofensivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-10",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Violação de correspondência",
+  "subassunto": "Vigência do art. 151, § 1º, II, e ação penal na forma qualificada do § 3º",
+  "dificuldade": 5,
+  "raciocinio": "Checar se a Lei nº 9.296/1996 revogou o art. 151, § 1º, II, e qual é a ação penal na forma qualificada do art. 151, § 3º.",
+  "enunciado": "A conduta de divulgar indevidamente conversação telefônica entre terceiros, não revogada pela lei de interceptações telefônicas, submete-se à ação penal pública condicionada à representação, inclusive quando praticada com abuso de função em serviço telefônico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A divulgação indevida de conversação telefônica entre terceiros, prevista no art. 151, § 1º, II, do Código Penal, realmente não foi revogada pela Lei nº 9.296/1996, pois tutelam condutas distintas. Em regra, esse crime depende de representação da vítima. Entretanto, o § 4º do art. 151 excepciona expressamente a forma qualificada do § 3º, de modo que, havendo abuso de função em serviço postal, telegráfico, radioelétrico ou telefônico, a ação penal é pública incondicionada.",
+  "pegadinha": "Ignorar a ressalva expressa do art. 151, § 4º, que torna pública incondicionada a ação penal quando há abuso de função do § 3º.",
+  "conhecimento": "No art. 151 do Código Penal, a ação penal é condicionada à representação como regra, mas torna-se pública incondicionada na forma qualificada pelo abuso de função.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-05-11",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Divulgação de segredo",
+  "subassunto": "Qualificadora do art. 153, § 1º-A, ação penal e dispensa de potencialidade lesiva",
+  "dificuldade": 5,
+  "raciocinio": "Confrontar os requisitos do caput e do § 1º-A do art. 153 quanto à potencialidade de causar dano e à ação penal do § 2º.",
+  "enunciado": "Na modalidade qualificada de divulgação de segredo relativa a informações sigilosas ou reservadas, contidas ou não em bancos de dados da Administração Pública, a ação penal é incondicionada se resultar prejuízo ao poder público, exigindo o tipo a potencialidade de causar dano a outrem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 153, § 1º-A, do Código Penal, pune-se de forma qualificada a divulgação sem justa causa de informações sigilosas ou reservadas, estejam ou não em sistemas ou bancos de dados da Administração Pública, sendo a ação penal incondicionada se resultar prejuízo ao ente estatal, nos termos do § 2º. O erro está na exigência final, pois a potencialidade de produzir dano a outrem só é elemento do caput. Na qualificadora do § 1º-A, basta a mera revelação indevida.",
+  "pegadinha": "Transpor para a qualificadora do § 1º-A a exigência de potencialidade de causar dano que existe apenas no caput do art. 153.",
+  "conhecimento": "A qualificadora do art. 153, § 1º-A, dispensa a potencialidade de dano a outrem e tem ação penal incondicionada quando resulta prejuízo à Administração Pública.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-penal-especial-05-12",
   "materia": "penal",
   "aula": "penal-06",
@@ -5760,246 +6000,6 @@ export const FX_05: QuestaoCurso[] = [
   "explicacao": "O direito ao silêncio não autoriza mentir sobre quem a pessoa é. A Súmula 522 do STJ diz que atribuir-se falsa identidade perante a autoridade policial é fato típico, mesmo em situação de alegada autodefesa. Apenas se recusar a informar os próprios dados, quando a autoridade pede com justificativa, é a contravenção do art. 68 da Lei das Contravenções Penais. Mentir pesa mais do que calar.",
   "pegadinha": "Aceitar a autodefesa como justificativa para usar nome falso.",
   "conhecimento": "Súmula 522 do STJ; art. 307 do CP; art. 68 do Decreto-Lei 3.688/1941.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-08-01",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Reprodução simulada",
-  "subassunto": "Participação do investigado",
-  "dificuldade": 5,
-  "raciocinio": "Se a prova depende de o investigado agir, ele pode recusar. A polícia usa os outros meios.",
-  "enunciado": "A autoridade policial poderá proceder à reprodução simulada dos fatos, desde que esta não contrarie a moralidade ou a ordem pública, sendo-lhe permitido conduzir coercitivamente o indiciado que se recuse a participar da diligência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A reconstituição é permitida, com os limites da moralidade e da ordem pública (CPP, art. 7º). O problema está na condução forçada. Ninguém é obrigado a produzir prova contra si, e participar da reprodução é um comportamento ativo do investigado. Por isso ele pode se recusar, e a diligência segue sem a sua participação.",
-  "pegadinha": "Somar à regra verdadeira do art. 7º um poder de coação que não existe.",
-  "conhecimento": "CPP, art. 7º, e direito de não se autoincriminar (CF, art. 5º, LXIII).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-08-02",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Prazo do inquérito",
-  "subassunto": "Lei de Drogas",
-  "dificuldade": 5,
-  "raciocinio": "Drogas: 30 preso, 90 solto, e os dois podem dobrar.",
-  "enunciado": "Na apuração de tráfico de drogas, o inquérito será concluído em trinta dias, se preso o indiciado, e em noventa dias, se solto, prazos que o juiz poderá duplicar, ouvido o Ministério Público, mediante pedido justificado da autoridade policial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Lei de Drogas tem prazos próprios, maiores que os do CPP. São 30 dias para o indiciado preso e 90 dias para o solto (Lei 11.343/2006, art. 51). O parágrafo único permite que o juiz duplique os dois prazos. Para isso, é preciso pedido justificado da polícia judiciária e manifestação do Ministério Público.",
-  "pegadinha": "Aplicar a regra geral do CPP, de 10 dias preso e 30 dias solto.",
-  "conhecimento": "Art. 51 e parágrafo único da Lei 11.343/2006.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-08-03",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Prazo do inquérito",
-  "subassunto": "Justiça Federal",
-  "dificuldade": 5,
-  "raciocinio": "Com investigado preso, quem controla o tempo é o juiz. Desconfie de prorrogação decidida pela polícia.",
-  "enunciado": "Nos crimes de competência da Justiça Federal, o inquérito policial com indiciado preso será concluído em quinze dias, prazo prorrogável por mais quinze por decisão fundamentada da própria autoridade policial, comunicada ao juiz competente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo e o tempo da prorrogação estão certos: quinze dias, com mais quinze. O erro é atribuir a prorrogação ao delegado. A lei fala em pedido fundamentado da autoridade policial, deferido pelo juiz (Lei 5.010/1966, art. 66). Ao pedir a prorrogação, a autoridade deve apresentar o preso ao juiz.",
-  "pegadinha": "Transformar o pedido do delegado em decisão do delegado.",
-  "conhecimento": "Art. 66 da Lei 5.010/1966: 15 + 15 dias, por decisão do juiz.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-08-04",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Prazo do inquérito",
-  "subassunto": "Juiz das garantias e preso",
-  "dificuldade": 5,
-  "raciocinio": "O item começa com “Segundo o STF”. Responda com a decisão do tribunal, não só com a letra da lei.",
-  "enunciado": "Segundo o STF, o prazo de prorrogação do inquérito com investigado preso, previsto nas regras do juiz das garantias, admite novas prorrogações por decisão fundamentada, e o seu descumprimento não acarreta a revogação automática da prisão preventiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O texto da lei permitia uma única prorrogação, de até quinze dias, e mandava relaxar a prisão se a investigação não terminasse (CPP, art. 3º-B, § 2º). O STF deu interpretação diferente nas ações sobre o juiz das garantias (ADI 6.298 e outras). O juiz pode prorrogar mais de uma vez, com decisão fundamentada. E o atraso leva o juiz a reavaliar os motivos da prisão, sem soltura automática.",
-  "pegadinha": "Marcar pelo texto seco da lei e esquecer a interpretação dada pelo STF.",
-  "conhecimento": "CPP, art. 3º-B, § 2º, com a interpretação do STF na ADI 6.298.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-08-05",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Indiciamento",
-  "subassunto": "Quem pode indiciar",
-  "dificuldade": 5,
-  "raciocinio": "“Privativo” quer dizer que ninguém pode praticar nem mandar praticar no lugar dele.",
-  "enunciado": "O indiciamento é ato fundamentado do delegado de polícia, feito mediante análise técnico-jurídica do fato, com indicação de autoria, materialidade e circunstâncias, podendo o juiz requisitá-lo à autoridade policial quando já houver recebido a denúncia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte reproduz a lei: o indiciamento é privativo do delegado e exige fundamentação (Lei 12.830/2013, art. 2º, § 6º). Como é ato privativo, o juiz e o Ministério Público não podem requisitá-lo. Além disso, depois de recebida a denúncia, o indiciamento perde a finalidade, porque a pessoa já é réu. Os tribunais superiores rejeitam essa requisição.",
-  "pegadinha": "Aceitar a ordem do juiz porque ele preside o processo.",
-  "conhecimento": "Art. 2º, § 6º, da Lei 12.830/2013: ato privativo do delegado.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-08-06",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Indiciamento",
-  "subassunto": "Momento do ato",
-  "dificuldade": 5,
-  "raciocinio": "Coloque os atos em ordem: investigação, indiciamento, denúncia, processo. Ato fora da ordem é suspeito.",
-  "enunciado": "O indiciamento formal realizado depois do recebimento da denúncia constitui constrangimento ilegal, sanável por habeas corpus, uma vez que se trata de ato próprio da fase investigatória, já superada com a instauração da ação penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O indiciamento aponta alguém como provável autor do crime durante a investigação. Recebida a denúncia, essa etapa acabou e a pessoa já responde como ré. Indiciar depois disso não ajuda em nada e só traz prejuízo a ela. O STJ considera o ato constrangimento ilegal, que pode ser corrigido por habeas corpus.",
-  "pegadinha": "Pensar que indiciar depois seria mera formalidade sem efeito.",
-  "conhecimento": "Jurisprudência do STJ: indiciamento após o recebimento da denúncia é ilegal.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-08-07",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Indiciamento",
-  "subassunto": "Servidor público indiciado",
-  "dificuldade": 5,
-  "raciocinio": "Perda ou afastamento “automático” antes do julgamento costuma esbarrar na presunção de inocência.",
-  "enunciado": "Indiciado por crime de lavagem de dinheiro, o servidor público será afastado do cargo por efeito automático do próprio ato de indiciamento, sem prejuízo da remuneração, até que o juiz autorize, em decisão fundamentada, o seu retorno.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O item copia a ideia do art. 17-D da Lei 9.613/1998. O STF declarou essa regra inconstitucional na ADI 4.911. O afastamento automático, decidido só pelo indiciamento, fere a presunção de inocência e o devido processo legal. Para afastar o servidor, é preciso decisão do juiz no caso concreto, com a medida cautelar do art. 319, VI, do CPP.",
-  "pegadinha": "O texto ainda aparece na lei, e isso leva a marcar como se valesse.",
-  "conhecimento": "Art. 17-D da Lei 9.613/1998, inconstitucional (STF, ADI 4.911).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-08-08",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Indiciamento",
-  "subassunto": "Investigado membro do Ministério Público",
-  "dificuldade": 5,
-  "raciocinio": "Para juiz e promotor, a polícia para e remete. Quem segue é o chefe ou o tribunal da carreira.",
-  "enunciado": "Se, no curso da investigação, surgir indício de prática de infração penal por membro do Ministério Público estadual, a autoridade policial deverá remeter imediatamente os autos ao procurador-geral de justiça, sem proceder ao indiciamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Promotores e procuradores de justiça têm a prerrogativa de não ser indiciados em inquérito policial (Lei 8.625/1993, art. 41, II). Havendo indício contra eles, o delegado envia os autos na hora ao procurador-geral de justiça, que dá continuidade à apuração (art. 41, parágrafo único). Regra parecida protege os magistrados, com remessa ao tribunal competente.",
-  "pegadinha": "Concluir que o delegado só não pode prender, mas pode indiciar.",
-  "conhecimento": "Art. 41, II e parágrafo único, da Lei 8.625/1993.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-08-09",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Sigilo do inquérito",
-  "subassunto": "Atestado de antecedentes",
-  "dificuldade": 5,
-  "raciocinio": "Quando a frase terminar com “salvo”, confirme se a exceção ainda existe na lei atual.",
-  "enunciado": "Nos atestados de antecedentes que lhe forem solicitados, a autoridade policial não poderá mencionar anotações referentes à instauração de inquérito contra o requerente, salvo no caso de existir condenação anterior.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A proibição de mencionar o inquérito está no art. 20, parágrafo único, do CPP. A ressalva da condenação anterior existia na redação antiga e foi retirada pela Lei 12.681/2012. Hoje a vedação não tem essa exceção. O inquérito ainda em apuração não pode aparecer no atestado, mesmo que a pessoa já tenha sido condenada por outro fato.",
-  "pegadinha": "Reconhecer o texto antigo do CPP e achar que ele ainda vale.",
-  "conhecimento": "CPP, art. 20, parágrafo único, com a redação da Lei 12.681/2012.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-08-10",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Relatório final",
-  "subassunto": "Conteúdo e efeitos",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte quem é o dono da ação penal pública: o Ministério Público. Então ele não fica preso ao relatório.",
-  "enunciado": "No relatório do inquérito, a autoridade policial poderá indicar testemunhas que não tiverem sido inquiridas, mencionando o lugar onde possam ser encontradas, e a classificação do crime nele feita não vincula o Ministério Público.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ao terminar o inquérito, o delegado faz um relatório minucioso e envia os autos ao juiz (CPP, art. 10, § 1º). Ali pode indicar testemunhas que ainda não foram ouvidas e onde encontrá-las (§ 2º). A classificação do crime no relatório é a visão da polícia. O Ministério Público forma a própria opinião e pode denunciar por crime diferente.",
-  "pegadinha": "Achar que a tipificação do delegado obriga o promotor.",
-  "conhecimento": "CPP, art. 10, §§ 1º e 2º; titularidade da ação penal (CF, art. 129, I).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-08-11",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Diligências iniciais",
-  "subassunto": "Filhos da pessoa presa",
-  "dificuldade": 5,
-  "raciocinio": "Os incisos do art. 6º são deveres já no começo da apuração. Confira se a providência protege alguém vulnerável.",
-  "enunciado": "Entre as providências que a autoridade policial deve adotar ao tomar conhecimento da infração penal está a de colher informações sobre a existência de filhos da pessoa presa, suas idades e eventual deficiência, com o contato do responsável por seus cuidados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Marco Legal da Primeira Infância (Lei 13.257/2016) incluiu essa obrigação no CPP, art. 6º, X. O delegado deve perguntar sobre filhos, idades e deficiência, e registrar o nome e o contato de quem cuida deles, indicado pela pessoa presa. A informação ajuda o juiz a decidir, por exemplo, sobre prisão domiciliar. A regra vale para homens e mulheres.",
-  "pegadinha": "Supor que a medida só se aplica à mulher presa ou só em audiência de custódia.",
-  "conhecimento": "CPP, art. 6º, X, incluído pela Lei 13.257/2016.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-08-12",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Controle externo",
-  "subassunto": "Requisições do Ministério Público",
-  "dificuldade": 5,
-  "raciocinio": "Três partes certas e uma justificativa errada no fim. Leia o “decorre de” com atenção.",
-  "enunciado": "O Ministério Público exerce o controle externo da atividade policial e pode requisitar diligências investigatórias e a instauração de inquérito, o que decorre da posição de superioridade hierárquica que ocupa em relação à autoridade policial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O controle externo e o poder de requisitar estão na Constituição (CF, art. 129, VII e VIII), e o delegado deve atender às requisições (CPP, art. 13, II). Mas isso não torna o Ministério Público chefe da polícia. A requisição é cumprida porque a lei manda, e não por hierarquia. A polícia civil é subordinada ao governador, e a Polícia Federal integra o Poder Executivo federal.",
-  "pegadinha": "Explicar a requisição pela hierarquia, que não existe entre os dois órgãos.",
-  "conhecimento": "CF, arts. 129, VII e VIII, e 144; CPP, art. 13, II.",
   "origem": "inedita"
  }
 ];

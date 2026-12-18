@@ -326,4 +326,56 @@ export const PROVAS_POLICIAS: ProvaAnterior[] = [
         ),
       ),
   },
+  {
+    id: "depen21",
+    titulo: "Polícia Penal Federal 2021",
+    subtitulo: "Agente Federal de Execução Penal · prova de 27/6/2021",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Conhecimentos básicos", "total": 27}, {"nome": "Conhecimentos específicos", "total": 47}, {"nome": "Conhecimentos complementares", "total": 39}],
+    nomes: NOMES,
+    linguas: false,
+    anulados: "A banca anulou 5 itens, que ficaram fora: 6, 34, 52, 54 e 100. Os itens 25 e 26 dependem de figura e também ficaram fora. Depois dos recursos, a banca mudou o gabarito: 109 (de Errado para Certo).",
+    pagina: "https://www.cebraspe.org.br/concursos/DEPEN_20",
+    carregar: () =>
+      import("./depen21").then((m) =>
+        montarItens(
+          {
+            prefixo: "pol-prova-depen21",
+            prova: "Polícia Penal Federal 2021 — Agente Federal de Execução Penal",
+            banca: "Cebraspe",
+            aplicadaEm: "27/06/2021",
+            fonte: "Cebraspe — 2021 — Polícia Penal Federal — Agente Federal de Execução Penal — prova de 27/6/2021",
+            cadernos: { comum: "DEPEN_20" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
+  {
+    id: "pcdf21",
+    titulo: "PC-DF 2021",
+    subtitulo: "Agente de Polícia · prova de 22/8/2021",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Conhecimentos básicos", "total": 47}, {"nome": "Conhecimentos específicos", "total": 60}],
+    nomes: NOMES,
+    linguas: false,
+    anulados: "A banca anulou 13 itens, que ficaram fora: 23, 27, 30, 59, 71, 80, 88, 98, 100, 101, 104, 105 e 113. Depois dos recursos, a banca mudou o gabarito: 44 (de Errado para Certo).",
+    pagina: "https://www.cebraspe.org.br/concursos/PC_DF_20_AGENTE",
+    carregar: () =>
+      import("./pcdf21").then((m) =>
+        montarItens(
+          {
+            prefixo: "pol-prova-pcdf21",
+            prova: "PC-DF 2021 — Agente de Polícia",
+            banca: "Cebraspe",
+            aplicadaEm: "22/08/2021",
+            fonte: "Cebraspe — 2021 — PC-DF — Agente de Polícia — prova de 22/8/2021",
+            cadernos: { comum: "PC_DF_20_AGENTE" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
 ];

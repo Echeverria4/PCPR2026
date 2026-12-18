@@ -3,6 +3,1046 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_09: QuestaoCurso[] = [
  {
+  "id": "mn-especial-09-1-13",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "semáforo e classes de sinais",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar o grupo (luminosos) de uma espécie dele (semáforo).",
+  "enunciado": "O art. 87 do CTB não prevê a sinalização semafórica como classe própria, pois o semáforo se enquadra entre os sinais luminosos, grupo que abrange também os painéis eletrônicos e as luzes de controle de faixa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 87 lista sinais verticais, horizontais, dispositivos auxiliares, luminosos, sonoros e gestos. O semáforo é um tipo de sinal luminoso. Painéis e luzes de faixa também são luminosos, mas não são semáforos.",
+  "pegadinha": "Procurar a palavra “semafórica” na lista do art. 87.",
+  "conhecimento": "Todo semáforo é sinal luminoso, mas nem todo sinal luminoso é semáforo (art. 87).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-14",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "marca amarela junto ao meio-fio",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar o que a marca controla: o fluxo ou o estacionamento.",
+  "enunciado": "A linha amarela pintada junto ao meio-fio, que indica trecho em que é proibido estacionar ou parar, integra o grupo das marcas de canalização, por direcionar a circulação dos veículos para longe da calçada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A linha amarela ali indica mesmo a proibição. Mas ela pertence às marcas de delimitação e controle de estacionamento e parada. As de canalização servem para orientar fluxos e marcar áreas não utilizáveis.",
+  "pegadinha": "O significado da marca está certo, e a classificação está trocada.",
+  "conhecimento": "Marca que proíbe estacionar ou parar é de delimitação e controle, não de canalização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-15",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "luz amarela fixa",
+  "dificuldade": 5,
+  "raciocinio": "Separar a regra (parar) da exceção (perigo atrás).",
+  "enunciado": "Diante da luz amarela fixa do semáforo, a regra é parar, ressalvada a hipótese em que a parada ponha em risco a segurança dos veículos que vêm atrás.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Amarelo não quer dizer acelerar nem passar com cuidado. Ele avisa que o sinal vai fechar e manda parar. A exceção existe para evitar batida na traseira quando o condutor já está muito perto.",
+  "pegadinha": "Tratar o amarelo como simples aviso para reduzir a velocidade.",
+  "conhecimento": "Amarelo fixo: parar, salvo se a parada criar perigo para quem vem atrás.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-16",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "vermelho piscando para pedestres",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar quem ainda não começou de quem já está na faixa.",
+  "enunciado": "No semáforo de pedestres, a luz vermelha piscando indica que o tempo de travessia está acabando, devendo quem já iniciou a passagem retornar à calçada de origem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O vermelho piscando avisa que a travessia não deve ser iniciada. Quem já está na faixa conclui a passagem. Voltar deixaria a pessoa mais tempo na pista e aumentaria o risco.",
+  "pegadinha": "O aviso sobre o tempo está certo, e a conduta pedida é que está errada.",
+  "conhecimento": "Vermelho piscando: não comece; se já começou, conclua a travessia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-17",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "cor das vagas regulamentadas",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a cor de cada marca.",
+  "enunciado": "As vagas de estacionamento regulamentado são delimitadas em amarelo, a mesma cor usada para marcar os trechos em que é proibido estacionar, distinguindo-se uma situação da outra pela placa de regulamentação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As vagas regulamentadas são pintadas em branco. O amarelo fica para onde é proibido parar ou estacionar e para separar sentidos opostos. A própria cor já diferencia as duas situações.",
+  "pegadinha": "O uso do amarelo na proibição está certo, mas não vale para as vagas.",
+  "conhecimento": "Vaga permitida: branca. Proibição de parar ou estacionar: amarela.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-18",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "tachas e tachões",
+  "dificuldade": 5,
+  "raciocinio": "Olhar a função do elemento, e não onde ele foi colocado.",
+  "enunciado": "As tachas e os tachões, embora fixados diretamente no pavimento, não compõem a sinalização horizontal, e sim os dispositivos de sinalização auxiliar, com a função de delimitar a pista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A sinalização horizontal é formada por marcas, símbolos e legendas pintados ou aplicados no chão. Tachas e tachões são peças em relevo que reforçam esses sinais. Por isso ficam no grupo dos dispositivos auxiliares, como delimitadores.",
+  "pegadinha": "Classificar o sinal só pelo lugar em que está, o pavimento.",
+  "conhecimento": "Tacha, tachão e balizador são dispositivos auxiliares delimitadores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-19",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "linha de retenção",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual marca fixa o ponto de parada.",
+  "enunciado": "Havendo linha de retenção antes da faixa de pedestres, o condutor que para o veículo já além dessa linha, mas sem invadir a faixa, cumpre a indicação da marca, cuja finalidade é proteger a área de travessia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A linha de retenção mostra o limite em que o veículo deve parar. A parada correta acontece antes dela. Parar entre a linha e a faixa já descumpre a marca, mesmo que a faixa fique livre.",
+  "pegadinha": "Achar que basta não pisar na faixa de pedestres.",
+  "conhecimento": "Linha de retenção: limite para a parada do veículo, que deve ficar antes dela.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-20",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "linha amarela simples contínua",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há algum traço seccionado que libere um dos lados.",
+  "enunciado": "Em pista simples com dois sentidos, a linha dupla contínua amarela proíbe a ultrapassagem nos dois sentidos, enquanto a linha simples contínua amarela a proíbe só para o sentido em que houver placa de proibição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A linha simples contínua amarela também vale para os dois sentidos. O traço contínuo já proíbe cruzar a marca, e não depende de placa. Para liberar um dos lados, seria preciso um traço seccionado junto dele.",
+  "pegadinha": "Achar que a linha simples é mais fraca que a dupla.",
+  "conhecimento": "Linha amarela contínua, simples ou dupla, proíbe ultrapassar nos dois sentidos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-01",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Sistema de livre passagem (free flow)",
+  "subassunto": "sistema sem homologação",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o sistema cumpriu o requisito prévio.",
+  "enunciado": "Ainda que a concessionária já opere o trecho e tenha registrado a passagem do veículo, a falta de homologação do sistema de livre passagem pela Senatran impede a autuação pelo não pagamento da tarifa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Resolução 1.013/2024 exige que o sistema seja homologado pela Senatran antes de operar. Sem essa homologação, o registro da passagem não serve para gerar a multa do art. 209-A. A tarifa é um assunto, e a multa de trânsito é outro.",
+  "pegadinha": "Achar que basta o contrato de concessão para a multa ser válida.",
+  "conhecimento": "Sem homologação da Senatran, não há autuação do art. 209-A (Res. 1.013/2024, arts. 3º e 9º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-02",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Sistema de livre passagem (free flow)",
+  "subassunto": "guarda das imagens",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a exceção do prazo de guarda.",
+  "enunciado": "As imagens da passagem no sistema de livre passagem devem ser guardadas por no mínimo noventa dias, prazo que se mantém inalterado quando a falta de pagamento da tarifa dá origem à infração de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo mínimo comum é mesmo de 90 dias, contados da passagem. Havendo a infração do art. 209-A, as imagens viram prova e ficam guardadas por 5 anos. O item acertou a regra e apagou a exceção.",
+  "pegadinha": "O número de 90 dias está certo, e por isso o resto da frase passa despercebido.",
+  "conhecimento": "Imagens do free flow: 90 dias; com infração, 5 anos (Res. 1.013/2024, art. 5º, § 7º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-03",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Sistema de livre passagem (free flow)",
+  "subassunto": "contestação da cobrança",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a contestação tem ou não efeito sobre o prazo.",
+  "enunciado": "A contestação da tarifa, apresentada pelo usuário dentro dos trinta dias previstos para o pagamento, interrompe esse prazo, que volta a correr por inteiro após a resposta da concessionária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os 30 dias para pagar estão certos. Mas contestar a cobrança não interrompe o prazo. Quem contesta e deixa passar a data sem pagar fica sujeito à autuação.",
+  "pegadinha": "Aplicar ao pedágio a lógica dos recursos que suspendem prazo.",
+  "conhecimento": "Contestar a tarifa do free flow não interrompe o prazo de 30 dias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-04",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Sistema de livre passagem (free flow)",
+  "subassunto": "constatação da infração",
+  "dificuldade": 5,
+  "raciocinio": "Entender o termo “não metrológico”: registra, mas não mede.",
+  "enunciado": "A falta de pagamento da tarifa no prazo pode ser constatada por sistema automático não metrológico, o que torna prescindível a presença de agente da autoridade de trânsito no ponto da passagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A infração do art. 209-A pode ser registrada pelo próprio sistema automático. Ele é chamado de não metrológico porque não mede nada, como velocidade ou peso. Prescindível quer dizer dispensável: o agente não precisa estar no local.",
+  "pegadinha": "Confundir com o radar, que é equipamento metrológico.",
+  "conhecimento": "Infração do free flow: constatada por sistema automático não metrológico (Res. 1.013/2024, art. 9º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-05",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Sistema de livre passagem (free flow)",
+  "subassunto": "falta de consulta digital",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a multa depende de deveres cumpridos pelo operador.",
+  "enunciado": "Se o usuário não dispuser de meio digital para consultar as passagens registradas e a situação do pagamento, não caberá a autuação por falta de quitação da tarifa do sistema de livre passagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Como não há cabine, o motorista depende da consulta digital para saber quanto deve. Por isso o art. 8º da Resolução 1.013/2024 garante esse acesso. Sem ele, a pessoa não pode ser multada por não ter pago.",
+  "pegadinha": "Achar que a obrigação de pagar dispensa qualquer dever do operador.",
+  "conhecimento": "Sem os meios digitais de consulta, não há autuação por falta de pagamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-06",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Sistema de livre passagem (free flow)",
+  "subassunto": "natureza da infração",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o art. 209-A separa as duas condutas.",
+  "enunciado": "Evadir-se da cobrança em praça de pedágio constitui infração grave, ao passo que deixar de pagar a tarifa do sistema de livre passagem na forma estabelecida, por não envolver manobra de fuga, constitui infração média.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 209-A do CTB reúne as duas condutas na mesma regra. Fugir da cobrança e deixar de pagar na forma estabelecida são infrações graves, com multa. A lei não criou punição menor para quem só deixou de pagar.",
+  "pegadinha": "A justificativa da falta de manobra parece lógica, mas não está na lei.",
+  "conhecimento": "Evadir-se ou deixar de pagar o pedágio: infração grave, com multa (art. 209-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-07",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Segurança e classificação dos veículos",
+  "subassunto": "certificado de segurança",
+  "dificuldade": 5,
+  "raciocinio": "Separar quem certifica de quem registra.",
+  "enunciado": "Para registrar e licenciar veículo de fabricação artesanal, exige-se certificado de segurança expedido por instituição técnica credenciada por entidade de metrologia legal, e não pelo órgão executivo de trânsito do Estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 106 cuida da fabricação artesanal, da modificação e da troca de equipamento de segurança. Nesses casos, quem atesta a segurança é uma instituição técnica credenciada por órgão de metrologia legal. O órgão de trânsito recebe o certificado e faz o registro.",
+  "pegadinha": "Achar que o órgão que registra é também quem atesta a segurança.",
+  "conhecimento": "Veículo artesanal ou modificado: certificado de instituição técnica credenciada pela metrologia legal (art. 106).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-08",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Segurança e classificação dos veículos",
+  "subassunto": "isenção de inspeção",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as condições que mantêm a isenção.",
+  "enunciado": "O automóvel particular novo, com capacidade para até sete passageiros, fica isento da inspeção de segurança por três anos contados do primeiro licenciamento, isenção que se mantém ainda que o veículo tenha suas características originais de fábrica alteradas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 104, § 6º, dá mesmo três anos de isenção a esse automóvel. Mas a lei impõe duas condições: manter as características originais e não se envolver em sinistro com danos de média ou grande monta. Alterado o veículo, a isenção se perde.",
+  "pegadinha": "O prazo e a capacidade estão certos, e o erro vem na condição final.",
+  "conhecimento": "Isenção de 3 anos depende de manter as características de fábrica e não ter dano médio ou grande (art. 104, § 6º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-09",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "autorização do escolar",
+  "dificuldade": 5,
+  "raciocinio": "Separar o contrato do serviço da autorização de trânsito.",
+  "enunciado": "A van contratada por um Município para levar alunos da rede pública depende, para circular, de autorização do órgão executivo de trânsito do Estado, não a suprindo o contrato firmado com o ente municipal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 136 exige autorização do órgão executivo de trânsito do Estado ou do ente distrital. O contrato com o Município trata da prestação do serviço. Ele não substitui a autorização para circular com escolares.",
+  "pegadinha": "Achar que quem contrata é quem autoriza a circulação.",
+  "conhecimento": "Transporte escolar: autorização do órgão executivo de trânsito estadual ou distrital (art. 136).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-10",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "carroçaria amarela",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a lei manda inverter, e não dispensar.",
+  "enunciado": "No veículo escolar de carroçaria pintada de amarelo, fica dispensada a faixa horizontal de quarenta centímetros nas laterais e na traseira, bastando o dístico “ESCOLAR” em preto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A carroçaria amarela não dispensa a faixa. Nesse caso, o art. 136, III, manda inverter as cores: a faixa fica preta e a palavra ESCOLAR fica amarela. A medida de 40 cm e a posição continuam iguais.",
+  "pegadinha": "Pensar que, sendo o veículo todo amarelo, a faixa perde o sentido.",
+  "conhecimento": "Carroçaria amarela: faixa preta com o dístico em amarelo (cores invertidas).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-11",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "quem autoriza cada serviço",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o órgão indicado nos arts. 136 e 139-A.",
+  "enunciado": "O transporte coletivo de escolares e o motofrete dependem de autorização para circular, cabendo a primeira ao órgão executivo de trânsito do Estado e a segunda ao órgão executivo de trânsito do Município.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas atividades precisam mesmo de autorização. Só que, nos dois casos, o CTB aponta o órgão executivo de trânsito do Estado ou do ente distrital. O Município pode criar exigências próprias, mas não é dele a autorização do art. 139-A.",
+  "pegadinha": "O motofrete parece assunto só da cidade, e isso leva ao erro.",
+  "conhecimento": "Escolar e motofrete: autorização do órgão executivo de trânsito estadual ou distrital (arts. 136 e 139-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-12",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "lanternas do veículo escolar",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a cor permitida em cada ponta do veículo.",
+  "enunciado": "Atende ao CTB, quanto às lanternas, o micro-ônibus escolar que as tem de luz amarela nas extremidades da parte superior dianteira e de luz vermelha na extremidade superior da parte traseira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frente, o art. 136, V, aceita luz branca, fosca ou amarela, no alto e nas pontas. Atrás, no alto, a luz tem de ser vermelha. O veículo do item cumpre as duas partes.",
+  "pegadinha": "Achar que na frente só vale a luz branca.",
+  "conhecimento": "Lanternas do escolar: branca, fosca ou amarela na frente; vermelha atrás (art. 136, V).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-13",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "local da autorização",
+  "dificuldade": 5,
+  "raciocinio": "Conferir onde a lei manda afixar.",
+  "enunciado": "A autorização do veículo escolar deve conter a lotação permitida e ser afixada na parte externa da carroçaria, em local visível, de modo a permitir a conferência pelos pais e pela fiscalização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 137 manda afixar a autorização na parte interna do veículo, em local visível, com a lotação permitida. A exigência de visibilidade e a lotação estão certas. O erro está em colocar o documento do lado de fora.",
+  "pegadinha": "A justificativa da conferência pelos pais faz o lado externo parecer lógico.",
+  "conhecimento": "Autorização do escolar: parte interna, local visível, com a lotação (art. 137).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-14",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "tacógrafo e cintos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar cada requisito separadamente.",
+  "enunciado": "Está irregular o veículo escolar que, embora tenha cintos em número igual à lotação, possua registrador de velocidade e tempo cujos dados possam ser modificados pelo condutor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 136 exige os cintos em número igual à lotação e também o registrador instantâneo inalterável. Inalterável quer dizer que ninguém pode mudar os dados gravados. Cumprir um requisito não compensa a falta do outro.",
+  "pegadinha": "Parar a leitura nos cintos, que estão corretos.",
+  "conhecimento": "Registrador do escolar: instantâneo e inalterável, de velocidade e tempo (art. 136, IV).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-15",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "gravíssimas em datas diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Contar só as infrações dos últimos 12 meses.",
+  "enunciado": "Um condutor de escolares que cometeu uma infração gravíssima há quatorze meses e outra há três meses não está impedido, só por essas infrações, de continuar na atividade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 138, IV, proíbe mais de uma gravíssima nos últimos 12 meses. A infração de 14 meses atrás ficou fora dessa conta. Sobra apenas uma dentro do período, e uma só não impede.",
+  "pegadinha": "Somar as duas gravíssimas sem olhar as datas.",
+  "conhecimento": "Escolar: impedimento só com mais de uma gravíssima nos últimos 12 meses (art. 138, IV).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-16",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "idade para o mototáxi",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os quatro requisitos, um por um.",
+  "enunciado": "Aos vinte anos de idade, habilitado há dois anos na categoria A, aprovado em curso especializado e vestido com colete retrorrefletivo, o condutor preenche os requisitos legais para atuar como mototaxista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 12.009/2009 exige 21 anos completos, além de dois anos de habilitação na categoria, curso especializado e colete com dispositivos retrorrefletivos. O condutor cumpre os outros requisitos. Falta a idade.",
+  "pegadinha": "Dois anos de categoria A parecem bastar, mas a idade é requisito à parte.",
+  "conhecimento": "Mototaxista e motofretista: 21 anos completos e 2 anos na categoria (Lei 12.009/2009, art. 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-17",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "tempo na categoria",
+  "dificuldade": 5,
+  "raciocinio": "Ver em qual categoria o tempo é contado.",
+  "enunciado": "Habilitada há dez anos na categoria B e há dezoito meses na categoria A, uma condutora de trinta anos ainda não cumpre o tempo de habilitação exigido para o exercício do motofrete.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os dois anos exigidos pela Lei 12.009/2009 são contados na categoria da motocicleta. Ela tem só 18 meses na categoria A. Os dez anos dirigindo carro não entram nessa conta.",
+  "pegadinha": "Usar o tempo total de CNH em vez do tempo na categoria A.",
+  "conhecimento": "Motofrete: 2 anos de habilitação na própria categoria (Lei 12.009/2009, art. 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-18",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "equipamentos trocados",
+  "dificuldade": 5,
+  "raciocinio": "Ligar cada equipamento à sua função.",
+  "enunciado": "No motofrete, o aparador de linha é fixado no chassi e protege o motor e a perna do condutor em caso de tombamento, enquanto o protetor de motor evita lesões provocadas por linha esticada sobre a via.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As funções foram trocadas. O protetor de motor, o mata-cachorro, vai no chassi e protege o motor e a perna no tombamento. O aparador de linha, a antena corta-pipas, protege contra a linha de pipa.",
+  "pegadinha": "Os dois equipamentos existem na lei, e só as funções estão invertidas.",
+  "conhecimento": "Protetor de motor: tombamento. Aparador de linha: linha de pipa (art. 139-A, II e III).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-19",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "gasolina com side-car",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que a exceção alcança.",
+  "enunciado": "O uso de side-car não autoriza o motofretista a transportar galão de gasolina, pois a ressalva do CTB à proibição de produtos inflamáveis e de galões alcança apenas o gás de cozinha e a água mineral.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 139-A, § 2º, proíbe combustíveis, inflamáveis, tóxicos e galões no motofrete. A exceção é curta: gás de cozinha e galões de água mineral, com side-car. Gasolina não está nela, com ou sem side-car.",
+  "pegadinha": "Achar que o side-car torna seguro qualquer produto.",
+  "conhecimento": "Side-car libera só gás de cozinha e galões de água mineral (art. 139-A, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-20",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "exigências locais",
+  "dificuldade": 5,
+  "raciocinio": "Comparar os arts. 139 e 139-B.",
+  "enunciado": "Estados e Municípios podem aplicar ao motofrete as exigências de seus próprios regulamentos, possibilidade que o CTB não reconhece aos Municípios quanto ao transporte de escolares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está no art. 139-B. Mas o art. 139 diz o mesmo para o transporte de escolares: as regras do CTB não tiram a competência municipal de aplicar as exigências dos seus regulamentos. O Município pode exigir mais nos dois casos.",
+  "pegadinha": "A regra do motofrete está certa e faz parecer que só vale para ele.",
+  "conhecimento": "O Município pode ter exigências próprias para escolares (art. 139) e para motofrete (art. 139-B).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-21",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação: categorias e requisitos",
+  "subassunto": "automóvel com reboque",
+  "dificuldade": 5,
+  "raciocinio": "Olhar o peso e a quantidade de reboques.",
+  "enunciado": "Respeitada a capacidade máxima de tração, o condutor da categoria B pode dirigir automóvel que puxa um único reboque de 2.000 kg de peso bruto total, sem necessidade de habilitar-se na categoria E.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 143, § 4º, permite isso aos condutores das categorias B, C e D. A unidade que puxa tem de caber na categoria do condutor. O reboque precisa ter menos de 6.000 kg de peso bruto total e lotação de até 8 lugares.",
+  "pegadinha": "Achar que qualquer reboque exige a categoria E.",
+  "conhecimento": "Reboque único com menos de 6.000 kg de PBT: vale a categoria da unidade que puxa (art. 143, § 4º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-22",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação: categorias e requisitos",
+  "subassunto": "duas unidades tracionadas",
+  "dificuldade": 5,
+  "raciocinio": "Contar os reboques antes de olhar o peso.",
+  "enunciado": "O condutor da categoria C pode dirigir combinação formada por caminhão e dois reboques, desde que a soma do peso bruto total das unidades tracionadas seja inferior a 6.000 kg.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com mais de uma unidade tracionada, o art. 143, § 3º, exige a categoria E. A lei diz que isso independe do peso bruto total e da capacidade de tração. O limite de 6.000 kg só interessa quando há um único reboque.",
+  "pegadinha": "Usar o limite de 6.000 kg, que é da combinação com um só reboque.",
+  "conhecimento": "Mais de uma unidade tracionada: sempre categoria E (art. 143, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-23",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação: categorias e requisitos",
+  "subassunto": "trator agrícola na via",
+  "dificuldade": 5,
+  "raciocinio": "Separar o tipo de trator e o serviço que ele faz.",
+  "enunciado": "Na via pública, o condutor da categoria B pode dirigir trator de roda, mas não trator de esteira empregado em obra de terraplenagem, que exige habilitação nas categorias C, D ou E.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 144 exige C, D ou E para tratores e máquinas de obra. O parágrafo único abre exceção para o trator de roda e para as máquinas de trabalho agrícola, que também aceitam a categoria B. O trator de esteira em terraplenagem não entra na exceção.",
+  "pegadinha": "Aplicar a exceção do trator de roda a todos os tratores.",
+  "conhecimento": "Trator de roda e máquina agrícola: também na B; demais tratores e máquinas de obra: C, D ou E (art. 144).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-24",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação: categorias e requisitos",
+  "subassunto": "motor-casa na categoria B",
+  "dificuldade": 5,
+  "raciocinio": "Identificar a espécie do veículo antes de aplicar o limite.",
+  "enunciado": "O condutor da categoria B que dirige motor-casa de 5.000 kg, com lotação de cinco lugares, conduz veículo de categoria diferente da sua, porque o limite dessa categoria é de 3.500 kg de peso bruto total.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite de 3.500 kg é a regra geral da categoria B. Para o motor-casa, o art. 143, § 2º, traz uma regra especial, que vai até 6.000 kg. O veículo do item está dentro desse limite.",
+  "pegadinha": "O limite geral de 3.500 kg está certo, mas não é o que vale para o motor-casa.",
+  "conhecimento": "Categoria B: motor-casa de até 6.000 kg (art. 143, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-25",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação: categorias e requisitos",
+  "subassunto": "condução de ambulância",
+  "dificuldade": 5,
+  "raciocinio": "Notar que o art. 145-A acrescenta, e não substitui.",
+  "enunciado": "Além dos requisitos comuns à condução de veículos de emergência, quem conduz ambulância deve comprovar treinamento especializado e reciclagem em cursos específicos a cada cinco anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 145 traz os requisitos gerais, como idade e curso especializado. O art. 145-A soma outros dois para a ambulância: treinamento especializado e reciclagem a cada 5 anos. Os requisitos se acumulam.",
+  "pegadinha": "Achar que o curso feito uma vez vale para sempre.",
+  "conhecimento": "Ambulância: requisitos do art. 145, mais treinamento e reciclagem a cada 5 anos (art. 145-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-26",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação: categorias e requisitos",
+  "subassunto": "autorização para ciclomotor",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o veículo tem motor.",
+  "enunciado": "Compete aos Municípios conceder a autorização para conduzir veículos de propulsão humana e de tração animal, bem como regulamentar a autorização para conduzir ciclomotores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A bicicleta e a carroça ficam mesmo com os Municípios, pelo art. 141, § 1º. Já a autorização para conduzir ciclomotores é regulamentada pelo Contran. O ciclomotor tem motor e segue a regra nacional.",
+  "pegadinha": "Pôr o ciclomotor junto com a bicicleta por ser um veículo pequeno.",
+  "conhecimento": "Propulsão humana e tração animal: Município; ciclomotor: regras do Contran (art. 141).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-01",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "cegonha dentro de todos os limites",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as quatro medidas, uma a uma.",
+  "enunciado": "Uma combinação articulada para transporte de automóveis com 22,00 m de comprimento, 17,00 m entre os eixos extremos, 2,60 m de largura e 4,65 m de altura circula regularmente sem autorização especial de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Até 4,70 m de altura, a cegonha não precisa de autorização especial, desde que respeite a largura e o comprimento da resolução. Ela tem menos de 23,00 m, menos de 18,00 m entre os eixos extremos e a largura exata de 2,60 m. Tudo está dentro do permitido.",
+  "pegadinha": "Aplicar à cegonha a altura geral de 4,40 m.",
+  "conhecimento": "Cegonha de até 4,70 m de altura, com largura e comprimento nos limites, dispensa AET (Res. 735/2018).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-02",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "eixos extremos no veículo com reboque",
+  "dificuldade": 5,
+  "raciocinio": "Ver a que tipo de veículo a condição se refere.",
+  "enunciado": "Na combinação para transporte de veículos formada por caminhão e reboque, o comprimento de até 23,00 m está condicionado, como no veículo articulado, à distância máxima de 18,00 m entre os eixos extremos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite de 18,00 m entre os eixos extremos foi escrito para o veículo articulado. Para o veículo com reboque, a resolução fixa só o comprimento total de até 23,00 m. O item estendeu a condição a quem não a tem.",
+  "pegadinha": "Os números estão certos, e o erro está em igualar os dois tipos de veículo.",
+  "conhecimento": "Articulado: até 23,00 m, com até 18,00 m entre eixos extremos. Com reboque: até 23,00 m.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-03",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "altura do caminhão-baú",
+  "dificuldade": 5,
+  "raciocinio": "Identificar primeiro o tipo de veículo.",
+  "enunciado": "Um caminhão-baú comum, com 4,60 m de altura, dispensa autorização especial de trânsito, pois a altura livre de autorização é de 4,70 m para os veículos de carga em geral.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os 4,70 m são uma regra própria das combinações que transportam veículos. Para os demais veículos, o limite geral da Resolução 882/2021 é de 4,40 m. O caminhão-baú do item passou desse limite.",
+  "pegadinha": "Usar a regra especial da cegonha para qualquer caminhão.",
+  "conhecimento": "Altura sem AET: 4,40 m na regra geral; 4,70 m na cegonha.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-04",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "medição do comprimento",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a medida considera os dois andares.",
+  "enunciado": "O comprimento da combinação para transporte de veículos é medido do para-choque dianteiro à extremidade traseira da carroceria, considerados os planos inferior e superior, de modo que a plataforma de cima também entra na medida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A cegonha tem dois andares, e o de cima pode avançar mais que o de baixo. Por isso a resolução manda considerar os dois planos. Vale o ponto mais distante, e não só a base do veículo.",
+  "pegadinha": "Medir apenas o chassi ou a plataforma inferior.",
+  "conhecimento": "Comprimento da cegonha: do para-choque dianteiro à traseira da carroceria, nos dois planos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-05",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "altura acima do teto",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a altura com o limite máximo, e não só com o de dispensa.",
+  "enunciado": "O conjunto carregado com 5,00 m de altura pode circular com autorização especial de trânsito, desde que o órgão executivo rodoviário com circunscrição sobre a via delibere, em caráter excepcional, pela admissão dessa altura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A resolução permite que o órgão rodoviário admita altura maior, mas só até 4,95 m com a carga. Esse é o teto da cegonha. Com 5,00 m, a combinação não atende à norma, e a autorização não pode ser concedida.",
+  "pegadinha": "A menção à decisão do órgão rodoviário faz parecer que não há teto.",
+  "conhecimento": "Altura máxima da cegonha carregada: 4,95 m, a critério do órgão executivo rodoviário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-06",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "largura de 3,00 m",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que está sendo transportado.",
+  "enunciado": "A largura de até 3,00 m admitida pela Resolução Contran 735/2018 decorre do tipo de veículo transportado, e não do tipo de combinação, razão pela qual pode beneficiar tanto a CTV quanto a CTVP.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra é de 2,60 m de largura. Os 3,00 m valem quando a carga são ônibus, chassis de ônibus ou caminhões. A resolução não separa CTV de CTVP nesse ponto.",
+  "pegadinha": "Achar que a largura maior é exclusiva de uma das combinações.",
+  "conhecimento": "Largura de até 3,00 m: transporte de ônibus, chassis de ônibus e caminhões, em CTV ou CTVP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-07",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "espaço da carga na CTVP",
+  "dificuldade": 5,
+  "raciocinio": "Separar a medida da carga da medida da combinação.",
+  "enunciado": "Na CTVP, o espaço ocupado pelas peças e pelos componentes transportados limita-se a 10,00 m de comprimento, 2,60 m de largura e 2,25 m de altura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O comprimento e a altura estão certos. A largura máxima dessa carga é de 2,40 m. Os 2,60 m são o limite de largura da própria combinação, e não do espaço das peças.",
+  "pegadinha": "Trocar a largura da carga pela largura do veículo.",
+  "conhecimento": "Carga da CTVP: 10,00 m × 2,40 m × 2,25 m (Res. 735/2018, art. 12).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-08",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "combinação de 19,80 m",
+  "dificuldade": 5,
+  "raciocinio": "Reparar na diferença entre “igual a” e “superior a”.",
+  "enunciado": "Uma combinação para transporte de veículos com exatos 19,80 m de comprimento não precisa da sinalização especial na traseira exigida das mais longas, mas deve ter lanternas laterais em intervalos de no máximo 3,00 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A sinalização especial traseira é exigida só quando o comprimento passa de 19,80 m. Com a medida exata, ela ainda não é obrigatória. Já as lanternas laterais são exigidas sem essa condição de comprimento.",
+  "pegadinha": "Incluir os 19,80 m exatos na regra do “superior a”.",
+  "conhecimento": "Sinalização especial traseira: acima de 19,80 m. Lanternas laterais: a cada 3,00 m, no máximo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-09",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "comprimento do caminhão simples",
+  "dificuldade": 5,
+  "raciocinio": "Comparar cada medida com o seu limite.",
+  "enunciado": "Um caminhão não articulado com 14,50 m de comprimento, 2,60 m de largura e 4,40 m de altura excede um dos limites gerais de dimensões fixados pelo Contran, embora respeite os outros dois.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os limites gerais são largura de 2,60 m, altura de 4,40 m e comprimento de 14,00 m para o veículo não articulado. Largura e altura estão no limite exato, o que é permitido. O comprimento passou em meio metro.",
+  "pegadinha": "Achar que medida igual ao limite já é excesso e contar três irregularidades.",
+  "conhecimento": "Veículo não articulado: até 14,00 m; largura 2,60 m; altura 4,40 m (Res. 882/2021).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-10",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "balanço traseiro do ônibus",
+  "dificuldade": 5,
+  "raciocinio": "Identificar a posição do motor e depois fazer a conta.",
+  "enunciado": "Um ônibus com motor traseiro e 6,00 m de distância entre os eixos pode ter balanço traseiro de 4,00 m, medida inferior ao limite que a norma do Contran estabelece para esse tipo de veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No ônibus com motor traseiro, o balanço vai até 62% da distância entre os eixos. A conta é 0,62 × 6,00 m = 3,72 m. Os 4,00 m passam desse limite. Só caberiam em ônibus com motor dianteiro, em que o limite é de 71%, ou 4,26 m.",
+  "pegadinha": "Usar o percentual de 71%, que é do motor dianteiro.",
+  "conhecimento": "Balanço traseiro de passageiros: motor traseiro 62%, central 66%, dianteiro 71%.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-11",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "ônibus de quinze metros",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o CTB tem regra própria para o chassi 8x2.",
+  "enunciado": "O CTB permite a fabricação de veículo de transporte de passageiros com até quinze metros de comprimento, desde que na configuração de chassi 8x2.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 100, § 3º, traz essa permissão para veículos de passageiros. Ela depende da configuração de chassi 8x2, que tem quatro eixos. É uma medida maior que os 14,00 m do veículo não articulado comum.",
+  "pegadinha": "Achar que os 14,00 m valem sem exceção.",
+  "conhecimento": "Veículo de passageiros de até 15 m: chassi 8x2 (CTB, art. 100, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-12",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "autorização para guindaste",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual é o veículo antes de pensar no prazo.",
+  "enunciado": "A autorização especial de trânsito para guindaste autopropelido pode ser concedida com prazo de seis meses, ao passo que a da combinação para transporte de veículos pode ter validade de até um ano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São duas regras diferentes. O art. 101, § 3º, do CTB fixa seis meses para guindastes autopropelidos ou sobre caminhões. Já a Resolução 735/2018 permite até um ano para as cegonhas.",
+  "pegadinha": "Aplicar o mesmo prazo a todas as autorizações especiais.",
+  "conhecimento": "AET: guindaste, 6 meses (CTB, art. 101, § 3º); cegonha, até 1 ano (Res. 735/2018).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-13",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "quem decide a dispensa",
+  "dificuldade": 5,
+  "raciocinio": "Separar quem fiscaliza de quem administra a via.",
+  "enunciado": "Em rodovia federal, cabe à Polícia Rodoviária Federal deliberar pela dispensa da autorização especial de trânsito da combinação para transporte de veículos com altura entre 4,71 m e 4,95 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Essa decisão é dos órgãos executivos rodoviários, como a autarquia federal que cuida das rodovias. A PRF fiscaliza se a combinação está regular. Ela não decide sobre a dispensa da autorização.",
+  "pegadinha": "Por ser rodovia federal, parece que tudo cabe à PRF.",
+  "conhecimento": "Dispensa de AET entre 4,71 m e 4,95 m: a critério do órgão executivo rodoviário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-14",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "alcance da dispensa por altura",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as outras medidas depois da altura.",
+  "enunciado": "Com altura de 4,60 m, a combinação para transporte de veículos fica dispensada da autorização especial de trânsito, ainda que seu comprimento total seja de 23,50 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A dispensa até 4,70 m de altura tem condição: a largura e o comprimento também precisam respeitar a resolução. O comprimento máximo da cegonha é de 23,00 m. Com 23,50 m, a dispensa não se aplica, nem a norma é atendida.",
+  "pegadinha": "Olhar só a altura, que está correta.",
+  "conhecimento": "Dispensa por altura exige também largura e comprimento dentro do art. 3º da Res. 735/2018.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-15",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "noite em pista dupla",
+  "dificuldade": 5,
+  "raciocinio": "Ver o tipo de pista antes de olhar a carga.",
+  "enunciado": "À noite, uma combinação para transporte de veículos com 22,00 m, carregada nas duas plataformas, pode trafegar em rodovia de pista dupla que tenha separador físico e duas faixas de circulação em cada sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Acima de 19,80 m, a regra é circular do amanhecer ao pôr do sol. Há exceção para a pista dupla com separador físico e duas ou mais faixas no mesmo sentido. Nessa situação, a resolução não limita a carga à plataforma inferior.",
+  "pegadinha": "Levar para a pista dupla a exigência de carga só embaixo, que é da pista simples.",
+  "conhecimento": "De 19,80 m a 23,00 m à noite: pista dupla, separador físico e 2 ou mais faixas por sentido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-16",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "requisitos da pista dupla",
+  "dificuldade": 5,
+  "raciocinio": "Contar os requisitos da exceção.",
+  "enunciado": "Para o trânsito noturno de combinação para transporte de veículos com 21,00 m de comprimento, basta que a rodovia tenha pista dupla com separador físico, independentemente do número de faixas em cada sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os requisitos se somam: pista dupla, separador físico e duas ou mais faixas no mesmo sentido. Se houver uma só faixa por sentido, falta um deles. O item trocou essa exigência por “independentemente”.",
+  "pegadinha": "Dois dos três requisitos estão certos, e o terceiro foi dispensado.",
+  "conhecimento": "Noite acima de 19,80 m: o número de faixas por sentido também conta (duas ou mais).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-17",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "velocidade das combinações menores",
+  "dificuldade": 5,
+  "raciocinio": "Ver exatamente o que a exceção libera.",
+  "enunciado": "As combinações para transporte de veículos com até 19,80 m de comprimento não se sujeitam à restrição de horário nem ao limite de 80 km/h, ambos impostos só às combinações de comprimento superior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A resolução afasta dessas combinações só a restrição de horário. O limite de 80 km/h continua valendo para todas. Se a placa da via indicar velocidade menor, vale a placa.",
+  "pegadinha": "A liberação do horário está certa, e a da velocidade foi acrescentada.",
+  "conhecimento": "Até 19,80 m: sem restrição de horário, mas com máxima de 80 km/h.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-1-18",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Transporte de veículos (CTV e CTVP)",
+  "subassunto": "troca do caminhão-trator",
+  "dificuldade": 5,
+  "raciocinio": "Notar o limite “exclusivamente”.",
+  "enunciado": "Se uma pane impedir o uso do caminhão-trator de combinação articulada para transporte de veículos, admite-se sua substituição por outro, mas exclusivamente para completar a viagem em curso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A autorização é dada para um conjunto determinado. Por isso a troca do caminhão-trator é exceção. A resolução a permite em caso de pane ou de outro evento que impeça o uso, e só até o fim daquela viagem.",
+  "pegadinha": "Achar que o novo caminhão-trator pode ficar no conjunto de vez.",
+  "conhecimento": "Troca do caminhão-trator: só por evento que impeça o uso e só para completar a viagem.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-especial-x12-1-19",
   "materia": "transito",
   "aula": "transito-15",
@@ -4870,994 +5910,6 @@ export const FX_09: QuestaoCurso[] = [
   "explicacao": "O prazo e o meio estão certos, mas o aviso é dever da autoridade de trânsito com circunscrição sobre a via (art. 95, § 2º). O responsável pela obra tem o dever de sinalizar.",
   "pegadinha": "Passar ao executor da obra uma tarefa da autoridade.",
   "conhecimento": "Sinaliza: o responsável pela obra. Avisa a comunidade: a autoridade de trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-24",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "evento em rodovia federal",
-  "dificuldade": 5,
-  "enunciado": "A permissão prévia para evento que possa interromper a circulação em uma rodovia federal deve ser dada pelo órgão com circunscrição sobre a rodovia, não bastando a autorização do município em que o trecho se localiza.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 95 exige permissão de quem tem circunscrição sobre a via. Na rodovia federal, esse órgão é da União. O município não decide sobre ela, mesmo que o trecho passe pelo seu território.",
-  "pegadinha": "Confundir o lugar do evento com quem responde pela via.",
-  "conhecimento": "A permissão é do órgão com circunscrição sobre a via (art. 95).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-25",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "natureza da punição",
-  "dificuldade": 5,
-  "enunciado": "Iniciar obra que perturbe a circulação sem permissão prévia é infração gravíssima, com registro de sete pontos na habilitação do responsável pela execução.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 95, § 3º, prevê uma multa própria, entre R$ 81,35 e R$ 488,10, além da multa diária. Não há classificação em leve, média, grave ou gravíssima nem pontos na habilitação.",
-  "pegadinha": "Usar a tabela de infrações dos condutores para quem executa obra.",
-  "conhecimento": "Obra sem permissão: multa própria de R$ 81,35 a R$ 488,10, sem pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-01",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Processo de habilitação e exames",
-  "subassunto": "quem pode aplicar os exames",
-  "dificuldade": 5,
-  "enunciado": "Os exames de habilitação, inclusive o de direção veicular, podem ser aplicados por entidades privadas credenciadas pelo órgão executivo de trânsito, conforme as normas do Contran.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O credenciamento de entidades públicas ou privadas é possível para os exames de habilitação, mas o art. 148 deixa de fora justamente o de direção veicular.",
-  "pegadinha": "A palavra “inclusive” ocupa o lugar de “exceto”.",
-  "conhecimento": "Exames podem ser credenciados, exceto o de direção veicular (art. 148).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-02",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "retenção de transporte coletivo",
-  "dificuldade": 5,
-  "enunciado": "A critério do agente, pode deixar de ser retido de imediato o ônibus que transporta passageiros, desde que ofereça condições de segurança para circular em via pública.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 270, § 5º, evita que os passageiros fiquem parados na via. A mesma regra vale para produto perigoso ou perecível. Sem segurança para circular, o veículo fica retido.",
-  "pegadinha": "Achar que a retenção é sempre automática.",
-  "conhecimento": "Coletivo com passageiros, carga perigosa ou perecível: retenção imediata pode ser dispensada, se houver segurança.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-03",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "falta de condutor habilitado",
-  "dificuldade": 5,
-  "enunciado": "Se nenhum condutor habilitado se apresentar no local, o veículo em condições de segurança permanecerá retido na via, sob a guarda do agente, até o prazo de trinta dias para a regularização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Sem condutor habilitado no local, a retenção se transforma em remoção ao depósito (art. 270, § 4º). Os trinta dias são para regularizar a falha de veículo já liberado a pessoa habilitada.",
-  "pegadinha": "O prazo de trinta dias existe, mas para outra situação.",
-  "conhecimento": "Sem condutor habilitado no local: remoção ao depósito (art. 270, § 4º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-04",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "limite da cobrança da estada",
-  "dificuldade": 5,
-  "enunciado": "Um veículo que ficou nove meses no depósito só pode ter a estada cobrada, no máximo, pelo período correspondente a seis meses.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A cobrança é feita pelos dias em que o veículo ficou no depósito, mas tem teto de seis meses (art. 271, § 10). Os três meses restantes não podem ser cobrados.",
-  "pegadinha": "Aplicar só a primeira parte da regra, a do período integral.",
-  "conhecimento": "Despesas de remoção e estada: período integral em dias, até o limite de seis meses.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-05",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "notificação do proprietário ausente",
-  "dificuldade": 5,
-  "enunciado": "Não estando presente o proprietário no momento da remoção do veículo, a notificação sobre as providências para a restituição será feita diretamente por edital, no prazo de dez dias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo de dez dias está certo, mas a notificação vai primeiro por remessa postal ou meio tecnológico que garanta a ciência. O edital só é usado se essa tentativa falhar (art. 271, § 6º).",
-  "pegadinha": "O edital direto é a regra para o veículo licenciado no exterior.",
-  "conhecimento": "Proprietário ausente: notificação em dez dias, por via postal ou tecnológica; edital só depois.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-06",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "documento digital",
-  "dificuldade": 5,
-  "enunciado": "A apresentação da CNH apenas em meio digital não impede a medida administrativa de recolhimento do documento, que se efetiva por registro no Renach.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Não há papel para o agente guardar, mas a medida existe. Ela é feita no Renach para os documentos de habilitação e no Renavam para os documentos do veículo (art. 269, § 5º).",
-  "pegadinha": "Pensar que o documento digital impede a medida administrativa.",
-  "conhecimento": "Documento digital: recolhimento por registro no Renach ou no Renavam.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-07",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "transbordo da carga",
-  "dificuldade": 5,
-  "enunciado": "O transbordo da carga com peso excedente é feito à custa do embarcador e, uma vez realizado, afasta a multa por excesso de peso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem paga o transbordo é o proprietário do veículo, e a multa continua aplicável (art. 275). O transbordo serve apenas para que o veículo possa seguir viagem.",
-  "pegadinha": "Corrigir a irregularidade não apaga a infração já cometida.",
-  "conhecimento": "Transbordo: à custa do proprietário do veículo e sem prejuízo da multa (art. 275).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-08",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "veículo sinistrado sem responsável",
-  "dificuldade": 5,
-  "enunciado": "O veículo sinistrado, quando não houver responsável por ele no local, poderá ser removido para o depósito mesmo que não se constate infração de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 279-A autoriza a remoção do veículo abandonado ou sinistrado sem exigir infração. No caso do sinistrado, é preciso que não haja no local quem responda por ele.",
-  "pegadinha": "Ligar toda remoção a uma infração cometida.",
-  "conhecimento": "Veículo abandonado ou sinistrado: remoção independe de infração (art. 279-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-09",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "disco do registrador de velocidade",
-  "dificuldade": 5,
-  "enunciado": "Em sinistro com vítima, o policial que primeiro chegar ao local deve retirar o disco do registrador instantâneo de velocidade e tempo, para preservar a prova.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nessa situação, somente o perito oficial encarregado do levantamento pode retirar o disco ou a unidade armazenadora (art. 279). Ao policial cabe preservar o local e o equipamento.",
-  "pegadinha": "A finalidade de preservar a prova parece justificar a retirada.",
-  "conhecimento": "Sinistro com vítima: só o perito oficial retira o disco do registrador (art. 279).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-10",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "reparo fora do depósito",
-  "dificuldade": 5,
-  "enunciado": "Se o reparo exigido para a liberação não puder ser feito no depósito, o veículo removido será liberado para conserto na forma transportada, mediante autorização e com prazo para reapresentação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O veículo sai para ser consertado, mas não sai rodando. A autoridade autoriza o transporte e marca o prazo para que ele seja reapresentado (art. 271, § 3º).",
-  "pegadinha": "Supor que o veículo só sai depois de consertado.",
-  "conhecimento": "Reparo impossível no depósito: sai transportado, com autorização e prazo de reapresentação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-11",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "venda sem transferência",
-  "dificuldade": 5,
-  "enunciado": "Vendido o veículo e não transferida a propriedade em trinta dias, a medida administrativa prevista é o recolhimento do Certificado de Licenciamento Anual.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nesse caso, recolhe-se o Certificado de Registro (art. 273, II). O de Licenciamento Anual é recolhido, por exemplo, quando o prazo de licenciamento está vencido (art. 274, II).",
-  "pegadinha": "Trocar os dois certificados do veículo.",
-  "conhecimento": "Propriedade não transferida em trinta dias: recolhe-se o Certificado de Registro.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-12",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "excesso de peso nos eixos",
-  "dificuldade": 5,
-  "enunciado": "A infração é de responsabilidade do transportador se a carga de um único remetente, com peso corretamente declarado e dentro do limite total, causar excesso em um dos eixos por má distribuição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O transportador responde pelo excesso nos eixos (art. 257, § 5º). O embarcador só responderia se, além de único remetente, tivesse declarado peso menor que o aferido, o que não ocorreu.",
-  "pegadinha": "Ver “único remetente” e apontar logo o embarcador.",
-  "conhecimento": "Excesso nos eixos sem declaração a menor: responde o transportador.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-13",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "responsabilidade solidária",
-  "dificuldade": 5,
-  "enunciado": "Havendo responsabilidade solidária entre o proprietário e o condutor, é imposta uma só penalidade, cujo valor pode ser cobrado integralmente de qualquer um dos dois.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No CTB, a regra é outra. As penalidades são impostas aos dois ao mesmo tempo, e cada um responde, de per si, pela falta em comum (art. 257, § 1º).",
-  "pegadinha": "A frase descreve a solidariedade das dívidas, não a do CTB.",
-  "conhecimento": "Solidariedade no CTB: penalidades concomitantes, cada um responde por si.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-14",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "indicação do principal condutor",
-  "dificuldade": 5,
-  "enunciado": "A indicação do principal condutor pelo proprietário só produz a inscrição do nome no Renavam depois de aceita pela pessoa indicada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O proprietário pode indicar, mas ninguém vira principal condutor sem concordar. Depois da aceitação, o nome entra em campo próprio do cadastro do veículo (art. 257, § 10).",
-  "pegadinha": "Tratar a indicação como ato só do proprietário.",
-  "conhecimento": "Principal condutor: indicação do proprietário e aceitação do indicado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-15",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "exclusão do principal condutor",
-  "dificuldade": 5,
-  "enunciado": "Uma vez inscrito no Renavam, o principal condutor só pode ser excluído do cadastro a pedido do proprietário do veículo ou em razão da transferência da propriedade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O próprio principal condutor também pode pedir a exclusão. Ela ocorre ainda quando outro principal condutor é indicado (art. 257, § 11).",
-  "pegadinha": "As duas hipóteses citadas são verdadeiras, mas não são as únicas.",
-  "conhecimento": "Exclusão: venda do veículo, pedido do condutor ou do proprietário e nova indicação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-16",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "condutor sem categoria compatível",
-  "dificuldade": 5,
-  "enunciado": "Cabe ao proprietário a responsabilidade pela infração referente à falta de habilitação compatível daquele que conduz o seu veículo, quando ela for exigida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 257, § 2º, coloca a habilitação legal e compatível dos condutores entre os deveres do proprietário. Antes de entregar o veículo, ele deve conferir se a categoria do documento serve.",
-  "pegadinha": "Achar que tudo o que envolve a CNH é só do condutor.",
-  "conhecimento": "Habilitação compatível de quem conduz: dever do proprietário (art. 257, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-17",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "início do prazo de indicação",
-  "dificuldade": 5,
-  "enunciado": "Quando a identificação do infrator não é imediata, o proprietário tem trinta dias, contados da data da infração, para apresentá-lo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "São trinta dias, mas contados da notificação da autuação (art. 257, § 7º). Se a contagem começasse na data da infração, o prazo poderia acabar antes de o proprietário saber da autuação.",
-  "pegadinha": "O número está certo; o início da contagem, não.",
-  "conhecimento": "Indicação do condutor: trinta dias da notificação da autuação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-18",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "condutor identificado na abordagem",
-  "dificuldade": 5,
-  "enunciado": "Se o condutor for identificado na abordagem, a empresa proprietária do veículo não se sujeita à nova multa por falta de identificação do infrator.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A nova multa pune a pessoa jurídica que deixa de apresentar o infrator desconhecido (art. 257, § 8º). Se o agente já identificou o condutor no local, não há nada a indicar.",
-  "pegadinha": "Aplicar a nova multa a toda infração com veículo de empresa.",
-  "conhecimento": "Multa por não indicar condutor: só quando o infrator não foi identificado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-19",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "licenciamento atrasado",
-  "dificuldade": 5,
-  "enunciado": "Se o veículo sem licenciamento for conduzido por pessoa que não seja a sua proprietária, a infração caberá ao condutor, por ter sido praticada na direção do veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O licenciamento é condição prévia para o veículo circular, e cuidar dela é dever do proprietário (art. 257, § 2º). Ao condutor cabem os atos de direção, como avançar o sinal.",
-  "pegadinha": "O veículo estava em movimento, mas a falha é anterior à direção.",
-  "conhecimento": "Regularização prévia do veículo: responde o proprietário.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-20",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "avaliação psicológica do suspenso",
-  "dificuldade": 5,
-  "enunciado": "O condutor suspenso do direito de dirigir deve, só por esse motivo, submeter-se tanto ao curso de reciclagem quanto à avaliação psicológica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A suspensão obriga ao curso, mas não à avaliação psicológica. Esta é exigida de quem contribuiu para sinistro grave, foi condenado por delito de trânsito ou põe em risco a segurança do trânsito.",
-  "pegadinha": "Estender a avaliação a todos os casos de reciclagem.",
-  "conhecimento": "Avaliação psicológica: incisos III, IV e V do art. 268; a suspensão fica de fora.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-21",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "condutor que põe em risco o trânsito",
-  "dificuldade": 5,
-  "enunciado": "A submissão ao curso de reciclagem do condutor que esteja colocando em risco a segurança do trânsito prescinde de suspensão do direito de dirigir e é acompanhada de avaliação psicológica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 268, V, permite o curso a qualquer tempo nessa hipótese, sem suspensão, pontos ou condenação. O parágrafo único acrescenta a avaliação psicológica.",
-  "pegadinha": "Exigir suspensão anterior para impor o curso.",
-  "conhecimento": "Risco à segurança do trânsito: reciclagem a qualquer tempo, com avaliação psicológica.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-22",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "sinistro grave e processo judicial",
-  "dificuldade": 5,
-  "enunciado": "O condutor que tenha contribuído para sinistro grave só pode ser submetido ao curso de reciclagem depois de concluído o processo judicial sobre o fato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 268, III, manda aplicar o curso independentemente de processo judicial. O que importa é ter contribuído para o sinistro grave.",
-  "pegadinha": "Misturar com a hipótese da condenação por delito de trânsito.",
-  "conhecimento": "Sinistro grave com contribuição do condutor: reciclagem sem esperar a Justiça.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-23",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "nova opção pelo curso preventivo",
-  "dificuldade": 5,
-  "enunciado": "O motorista profissional que optar pelo curso preventivo de reciclagem não poderá fazer nova opção por ele no período de doze meses.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O curso preventivo elimina os pontos e evita a suspensão. Para que não seja usado sem limite, o CTB impede nova opção dentro de doze meses (art. 261, § 7º).",
-  "pegadinha": "Pensar que o curso pode ser refeito sempre que os pontos voltarem.",
-  "conhecimento": "Curso preventivo: uma opção a cada período de doze meses.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-24",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "pontos na advertência",
-  "dificuldade": 5,
-  "enunciado": "A penalidade de advertência por escrito dispensa o infrator do pagamento da multa, mas mantém o registro dos pontos da infração no prontuário.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A advertência entra no lugar da multa e não gera pontos. Ela é registrada apenas para que se saiba que o infrator já recebeu o benefício.",
-  "pegadinha": "Achar que o benefício alcança só o valor da multa.",
-  "conhecimento": "Advertência por escrito: sem multa e sem pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-25",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "devolução da CNH",
-  "dificuldade": 5,
-  "enunciado": "Cumprido o prazo da suspensão, a CNH só é devolvida ao condutor depois de realizado também o curso de reciclagem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O CTB exige as duas coisas: cumprir a penalidade e fazer o curso (art. 261, § 2º). Terminado só o prazo, o condutor continua sem poder dirigir.",
-  "pegadinha": "Considerar que o fim do prazo, sozinho, encerra a restrição.",
-  "conhecimento": "Devolução da CNH: prazo cumprido e curso de reciclagem feito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-01",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "passageiro de ônibus sem cinto",
-  "dificuldade": 5,
-  "enunciado": "Em linha regular interestadual de ônibus, a infração praticada pelo passageiro que viaja sem o cinto de segurança não gera pontos para o condutor do veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 259, § 4º, I, retira do condutor os pontos das infrações praticadas por passageiros do transporte rodoviário de longa distância. A infração existe, mas a pontuação não recai sobre ele.",
-  "pegadinha": "No carro particular, a falta do cinto do passageiro gera pontos ao condutor.",
-  "conhecimento": "Infração do passageiro de ônibus de longa distância: sem pontos para o condutor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-02",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "pontos e multa agravada",
-  "dificuldade": 5,
-  "enunciado": "A infração gravíssima punida com multa multiplicada por três gera vinte e um pontos no prontuário do condutor, pois o fator multiplicador também se aplica à pontuação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O fator multiplicador atinge só o valor da multa. A infração gravíssima vale sete pontos, qualquer que seja o agravamento da multa (arts. 258, § 2º, e 259).",
-  "pegadinha": "Multiplicar os pontos junto com o dinheiro.",
-  "conhecimento": "Fator multiplicador altera o valor da multa, nunca os pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-03",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "quando a multa é agravada",
-  "dificuldade": 5,
-  "enunciado": "O enquadramento de uma infração como gravíssima não basta, por si só, para que a multa seja multiplicada, pois o fator precisa estar previsto no CTB para aquela infração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Há infrações gravíssimas com multa simples, como transportar criança sem as normas de segurança. O fator multiplicador só vale onde o próprio artigo o prevê (art. 258, § 2º).",
-  "pegadinha": "Associar toda gravíssima à multa multiplicada.",
-  "conhecimento": "Multa agravada depende de previsão expressa no artigo da infração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-04",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "objeto atirado do veículo",
-  "dificuldade": 5,
-  "enunciado": "O condutor que atira uma lata vazia pela janela do carro comete infração leve, desde que nenhum outro usuário da via seja atingido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Atirar do veículo ou abandonar na via objetos ou substâncias é infração média (art. 172). A lei não exige que alguém seja atingido nem reduz a natureza quando não há dano.",
-  "pegadinha": "A condição sobre o dano foi inventada e parece razoável.",
-  "conhecimento": "Atirar ou abandonar objetos na via: infração média (art. 172).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-05",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "soma de pontos",
-  "dificuldade": 5,
-  "enunciado": "Um condutor identificado que cometeu uma infração grave, uma infração média e, em outra data, disputou corrida na via soma nove pontos no prontuário em razão dessas três infrações.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A grave vale cinco pontos e a média vale quatro, o que dá nove. Disputar corrida é gravíssima, mas já é punida de forma específica com a suspensão e, por isso, não soma pontos (art. 259, § 4º, III).",
-  "pegadinha": "Somar os sete pontos da gravíssima e chegar a dezesseis.",
-  "conhecimento": "Infração punida de forma específica com suspensão não gera pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-06",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "quem arrecada a multa",
-  "dificuldade": 5,
-  "enunciado": "A multa por infração cometida em rodovia federal, com veículo registrado em outra unidade da Federação, é imposta e arrecadada pelo órgão executivo de trânsito do local de registro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem impõe e arrecada é o órgão com circunscrição sobre a via onde a infração ocorreu (art. 260). O órgão de registro do veículo pode ser comunicado e notificar o proprietário.",
-  "pegadinha": "Dar importância ao registro do veículo, e não ao local da infração.",
-  "conhecimento": "Multa: impõe e arrecada quem tem circunscrição sobre a via da infração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-07",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "veículo licenciado no exterior",
-  "dificuldade": 5,
-  "enunciado": "A multa por infração cometida com veículo licenciado no exterior, em trânsito no território nacional, deve ser paga antes da saída do País, respeitado o princípio da reciprocidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a regra do art. 260, § 4º. Depois que o veículo cruza a fronteira, a cobrança ficaria muito difícil, e por isso o pagamento vem antes.",
-  "pegadinha": "Supor que a multa é enviada ao país de origem.",
-  "conhecimento": "Veículo do exterior: multa paga antes de sair do País, com reciprocidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-08",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "conceito de infração de trânsito",
-  "dificuldade": 5,
-  "enunciado": "Constitui infração de trânsito somente a inobservância de preceito do próprio CTB, não alcançando o descumprimento da legislação complementar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 161 inclui as duas coisas: os preceitos do Código e os da legislação complementar. O infrator fica sujeito às penalidades e às medidas indicadas em cada artigo.",
-  "pegadinha": "A palavra “somente” restringe o que a lei ampliou.",
-  "conhecimento": "Infração: descumprir preceito do CTB ou da legislação complementar (art. 161).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-09",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "reincidência em manobra perigosa",
-  "dificuldade": 5,
-  "enunciado": "Na utilização do veículo para exibir manobra perigosa, com derrapagem, a multa de dez vezes é aplicada em dobro se houver reincidência no período de doze meses.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 175, parágrafo único, dobra a multa do reincidente. A infração é gravíssima e traz também a suspensão do direito de dirigir.",
-  "pegadinha": "Achar que a reincidência só dobra a multa na embriaguez.",
-  "conhecimento": "Manobra perigosa: gravíssima, dez vezes, em dobro na reincidência em doze meses.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-10",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "ameaça a pedestres",
-  "dificuldade": 5,
-  "enunciado": "Dirigir ameaçando pedestres que atravessam a via pública é infração gravíssima punida com multa multiplicada por dez e suspensão do direito de dirigir.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A infração é gravíssima e suspende o direito de dirigir, mas a multa é simples, sem fator multiplicador (art. 170). A multa de dez vezes é de outras condutas, como disputar corrida.",
-  "pegadinha": "Só o fator multiplicador está errado.",
-  "conhecimento": "Ameaçar pedestres ou veículos: multa simples e suspensão (art. 170).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-11",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "cadastro desatualizado",
-  "dificuldade": 5,
-  "enunciado": "Deixar de atualizar o cadastro de registro do veículo é infração leve, punida com multa, mas não gera pontos para o condutor identificado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 241 prevê a infração leve e a multa. O art. 259, § 4º, II, retira essa infração da contagem de pontos.",
-  "pegadinha": "Aplicar os três pontos da infração leve sem olhar a exceção.",
-  "conhecimento": "Cadastro desatualizado: infração leve, com multa e sem pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-12",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "criança e adulto sem proteção",
-  "dificuldade": 5,
-  "enunciado": "Transportar criança sem observar as normas de segurança e permitir que passageiro adulto viaje sem cinto em carro particular são infrações de mesma natureza.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A falta do cinto é infração grave (art. 167). O transporte irregular de criança é gravíssima (art. 168). A lei trata com mais rigor quem não protege a criança.",
-  "pegadinha": "As duas condutas são parecidas, e a retenção existe nas duas.",
-  "conhecimento": "Sem cinto: grave. Criança sem as normas de segurança: gravíssima.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-13",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "falta de cuidado ao dirigir",
-  "dificuldade": 5,
-  "enunciado": "Dirigir sem os cuidados indispensáveis à segurança é infração de natureza menos grave que atirar do veículo objetos na via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A falta de cuidado é infração leve (art. 169). Atirar do veículo ou abandonar na via objetos ou substâncias é infração média (art. 172).",
-  "pegadinha": "O senso comum coloca a falta de cuidado como a conduta mais grave.",
-  "conhecimento": "Falta de atenção ou de cuidado: leve. Atirar objetos na via: média.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-14",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "direito de dirigir suspenso",
-  "dificuldade": 5,
-  "enunciado": "Dirigir com o direito de dirigir suspenso é infração gravíssima, com multa de três vezes, recolhimento do documento de habilitação e retenção do veículo até que se apresente condutor habilitado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 162, II, trata igual a habilitação cassada e a suspensa. São duas medidas administrativas: uma sobre o documento, outra sobre o veículo.",
-  "pegadinha": "Esquecer uma das duas medidas administrativas.",
-  "conhecimento": "CNH cassada ou suspensa: gravíssima, três vezes, recolhimento e retenção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-15",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "categoria diferente da exigida",
-  "dificuldade": 5,
-  "enunciado": "Dirigir veículo de categoria diferente da indicada na CNH sujeita o condutor à multa de três vezes, a mesma aplicada a quem dirige sem possuir habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As duas infrações são gravíssimas, mas a multa não é igual. Para categoria diferente, são duas vezes; para quem não possui habilitação, três vezes (art. 162, I e III).",
-  "pegadinha": "A mesma natureza não significa a mesma multa.",
-  "conhecimento": "Sem habilitação: três vezes. Categoria diferente: duas vezes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-16",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "condutor habilitado sem condições",
-  "dificuldade": 5,
-  "enunciado": "Quem confia a direção a pessoa habilitada, mas visivelmente exausta, comete infração gravíssima punida com multa de valor inferior à aplicada a quem a entrega a pessoa não habilitada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As duas infrações são gravíssimas. Confiar o veículo a quem não está em condições gera multa simples (art. 166). Entregar a direção a pessoa não habilitada gera multa de três vezes (arts. 163 e 162, I).",
-  "pegadinha": "A mesma natureza não significa o mesmo valor de multa.",
-  "conhecimento": "Exausto, mas habilitado: multa simples. Não habilitado: três vezes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-17",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "entrega a condutor suspenso",
-  "dificuldade": 5,
-  "enunciado": "O proprietário que entrega o carro a pessoa com o direito de dirigir suspenso comete infração grave, e só o condutor responde pela gravíssima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 163 manda aplicar a quem entrega a direção as mesmas infrações e penalidades do art. 162. Assim, o proprietário também comete infração gravíssima, com multa de três vezes.",
-  "pegadinha": "Dar ao proprietário uma punição menor por não estar dirigindo.",
-  "conhecimento": "Entregar a direção: mesma infração e mesma penalidade do condutor irregular.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-18",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "exame toxicológico periódico",
-  "dificuldade": 5,
-  "enunciado": "O condutor da categoria D que deixa passar mais de trinta dias do vencimento do exame toxicológico periódico comete infração, ainda que não seja flagrado dirigindo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 165-D pune a própria falta do exame periódico. Se, além disso, ele for flagrado dirigindo, responderá pela infração do art. 165-B.",
-  "pegadinha": "Exigir o flagrante ao volante em qualquer caso.",
-  "conhecimento": "Toxicológico periódico vencido há mais de trinta dias: infração mesmo sem dirigir.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-19",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "toxicológico e suspensão imediata",
-  "dificuldade": 5,
-  "enunciado": "Dirigir sem ter feito o exame toxicológico exigido é infração gravíssima punida, já na primeira vez, com multa de cinco vezes e suspensão do direito de dirigir.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na primeira vez, a penalidade é só a multa de cinco vezes. A reincidência em até doze meses leva à multa de dez vezes e à suspensão do direito de dirigir (art. 165-B).",
-  "pegadinha": "Antecipar para a primeira infração a punição do reincidente.",
-  "conhecimento": "Sem toxicológico: cinco vezes; na reincidência, dez vezes e suspensão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-20",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "perigo no local do sinistro",
-  "dificuldade": 5,
-  "enunciado": "O condutor envolvido em sinistro com vítima que presta socorro, mas, podendo, não adota providências para evitar perigo ao trânsito no local, comete infração gravíssima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 176 traz cinco deveres separados. Cumprir um deles não afasta a infração pelo descumprimento de outro. A multa é de cinco vezes, com suspensão do direito de dirigir.",
-  "pegadinha": "Considerar que o socorro prestado cobre os outros deveres.",
-  "conhecimento": "Sinistro com vítima: socorrer, evitar perigo, preservar, remover e identificar-se.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-21",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "falsa declaração de domicílio",
-  "dificuldade": 5,
-  "enunciado": "Fazer falsa declaração de domicílio para fins de habilitação é infração leve, a mesma natureza atribuída a quem deixa de atualizar o cadastro de habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Deixar de atualizar o cadastro é infração leve (art. 241). Mentir sobre o domicílio é infração gravíssima (art. 242), porque há informação falsa, e não simples falta de atualização.",
-  "pegadinha": "Tratar a mentira como simples descuido.",
-  "conhecimento": "Cadastro desatualizado: leve. Declaração falsa de domicílio: gravíssima.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-22",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "calçado do condutor",
-  "dificuldade": 5,
-  "enunciado": "Comete infração média o condutor que dirige com chinelo que não se firma nos pés, conduta que o CTB trata de forma diversa do ato de dirigir descalço.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 252, IV, pune o calçado que não se firma nos pés ou que compromete o uso dos pedais. Não há infração prevista para quem dirige sem calçado.",
-  "pegadinha": "A crença popular de que dirigir descalço é proibido.",
-  "conhecimento": "Calçado solto nos pés: infração média. Descalço: sem infração prevista.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-23",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "uma das mãos ao volante",
-  "dificuldade": 5,
-  "enunciado": "Comete infração média o condutor que dirige com apenas uma das mãos, ainda que o faça para acionar equipamento do veículo ou para realizar sinal regulamentar de braço.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Dirigir com uma só mão é infração média, mas o art. 252, V, ressalva justamente os sinais de braço, a mudança de marcha e o acionamento de equipamentos e acessórios.",
-  "pegadinha": "A regra é verdadeira; as situações citadas são as exceções.",
-  "conhecimento": "Uma só mão é permitida para sinal de braço, marcha e equipamentos do veículo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-24",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "duas infrações no mesmo fato",
-  "dificuldade": 5,
-  "enunciado": "Se o proprietário entrega o automóvel a pessoa não habilitada e ela passa a conduzi-lo na via, há uma infração praticada pelo condutor e outra praticada pelo proprietário.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O condutor infringe o art. 162, I, por dirigir sem habilitação. O proprietário infringe o art. 163, por entregar a direção. São condutas diferentes, cada uma com o seu autor.",
-  "pegadinha": "Pensar que a punição de um exclui a do outro.",
-  "conhecimento": "Dirigir sem habilitação e entregar a direção: duas infrações distintas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-2-01",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Fiscalização de velocidade",
-  "subassunto": "medição indispensável",
-  "dificuldade": 5,
-  "enunciado": "O policial que segue um automóvel e lê, no velocímetro da viatura, velocidade superior à máxima da via não pode autuar o condutor por excesso de velocidade com base nessa leitura, ainda que descreva o fato em detalhes no auto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A infração de excesso de velocidade só se caracteriza com medição feita por medidor de velocidade. Esse equipamento precisa de aprovação metrológica e deve registrar a imagem do veículo. O velocímetro da viatura não atende a isso, e a palavra do agente não supre a falta.",
-  "pegadinha": "A fé pública do agente vale para muitas infrações, mas não substitui o medidor nesta.",
-  "conhecimento": "A medição por medidor de velocidade é indispensável para caracterizar o excesso de velocidade.",
   "origem": "inedita"
  }
 ];

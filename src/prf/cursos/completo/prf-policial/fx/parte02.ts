@@ -1223,6 +1223,246 @@ export const FX_02: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-espanhol-x01-01",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Leitura inicial",
+  "subassunto": "Identidade gráfica e semelhança",
+  "dificuldade": 5,
+  "raciocinio": "Compare a grafia de cada termo com a do equivalente em português.",
+  "enunciado": "No título “Crisis del sistema de salud”, a marcação inicial das palavras de grafia idêntica à dos equivalentes em português inclui “sistema” e “de”, ao passo que “crisis” fica para a etapa das semelhantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O título pode ser traduzido como “Crise do sistema de saúde”. A escrita de “sistema” e “de” se mantém. A de “crisis” muda para “crise”.",
+  "pegadinha": "O sentido familiar de “crisis” pode levar o leitor a antecipar sua marcação.",
+  "conhecimento": "Na primeira etapa, a comparação exige identidade gráfica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x01-02",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Tradução livre",
+  "subassunto": "Título e falsos amigos",
+  "dificuldade": 5,
+  "raciocinio": "Use a medida indicada no texto para conferir o sentido sugerido pela grafia.",
+  "enunciado": "Sob o título “Dimensiones del vehículo”, lê-se “El vehículo mide cinco metros de largo”. A versão “O veículo mede cinco metros de largura” preserva tanto o valor da medida quanto a dimensão indicada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O valor continua sendo cinco metros. Nesse contexto, “largo” indica comprimento. A versão proposta troca a dimensão medida.",
+  "pegadinha": "A semelhança com “largo” em português induz a pensar na largura.",
+  "conhecimento": "Um falso amigo pode alterar o sentido mesmo quando o número foi mantido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x01-03",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Técnicas de leitura",
+  "subassunto": "Cópia, marcação e dicionário",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a triagem visual das dúvidas que persistem na leitura.",
+  "enunciado": "Ao copiar à mão um trecho em espanhol, um leitor conservou a redação original e marcou as palavras iguais e semelhantes às do português. Pelo método de leitura proposto, as palavras restantes já constituem a lista definitiva de consulta ao dicionário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A marcação precede a leitura. O título e o contexto podem esclarecer termos que ficaram sem marca. O leitor registra no caderno as dúvidas que persistem e pesquisa seus significados.",
+  "pegadinha": "A ausência de marca é tomada como prova de dificuldade de compreensão.",
+  "conhecimento": "A cópia preserva a escrita original e a leitura orienta a seleção do vocabulário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x01-04",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Tradução livre",
+  "subassunto": "Expressões e contexto temporal",
+  "dificuldade": 5,
+  "raciocinio": "Observe a diferença entre a expressão completa e a palavra isolada.",
+  "enunciado": "Em “El servicio volverá pronto” e “De pronto, el servicio volvió”, é possível traduzir a primeira indicação de tempo por “em breve” e a segunda por “de repente”, sem atribuir à segunda a ideia de rapidez no restabelecimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, “pronto” indica que a volta está próxima. Na segunda, “de pronto” indica surpresa. O serviço pode ter demorado a voltar e ainda assim ter voltado de repente.",
+  "pegadinha": "Uma volta inesperada pode ser confundida com uma volta rápida.",
+  "conhecimento": "A expressão “de pronto” pode indicar que algo ocorreu de modo repentino.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x01-05",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Alfabeto",
+  "subassunto": "Nome da letra e representação sonora",
+  "dificuldade": 5,
+  "raciocinio": "Separe o nome usado na soletração do som produzido na palavra.",
+  "enunciado": "Na soletração de “ahora”, entre “a” e “o” figura “hache”. Na leitura da palavra, porém, nenhuma consoante é pronunciada entre essas duas vogais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A letra escrita entre as duas vogais é o h. Seu nome em espanhol é “hache”. Nessa palavra, o h é mudo.",
+  "pegadinha": "A pronúncia do nome da letra pode sugerir um som ausente na palavra.",
+  "conhecimento": "O h mudo integra a grafia e participa da soletração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x01-06",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Pontuação",
+  "subassunto": "Abreviatura e fim de parágrafo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o que vem depois de cada ponto e se há mudança de parágrafo.",
+  "enunciado": "Em “El Dr. Luis llegó tarde. Nadie lo vio entrar.”, trecho que encerra o primeiro de dois parágrafos, os pontos após “tarde” e “entrar” classificam-se, respectivamente, como “punto y seguido” e “punto final”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Após “tarde”, a frase seguinte continua no mesmo parágrafo. Após “entrar”, começa outro parágrafo do texto. Esse último sinal é “punto y aparte”.",
+  "pegadinha": "O fim do trecho citado parece coincidir com o fim do texto.",
+  "conhecimento": "A classificação do ponto depende da continuidade da frase, do parágrafo ou do texto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x01-07",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Pontuação",
+  "subassunto": "Vocativo e elipse verbal",
+  "dificuldade": 5,
+  "raciocinio": "Reconstitua o verbo omitido e identifique a quem se dirige a fala.",
+  "enunciado": "Em “Ana, el primer grupo revisa los datos y el segundo, las imágenes”, apenas a segunda vírgula assinala a omissão de “revisa”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A primeira vírgula separa o nome da pessoa a quem se dirige a fala. No segundo trecho, lê-se “el segundo revisa las imágenes”. A vírgula depois de “segundo” marca a omissão de “revisa”.",
+  "pegadinha": "A vírgula após “segundo” pode parecer parte da enumeração dos grupos.",
+  "conhecimento": "A vírgula pode marcar a omissão de um verbo já mencionado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x01-08",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Pontuação",
+  "subassunto": "Enumeração com vírgulas internas",
+  "dificuldade": 5,
+  "raciocinio": "Identifique os grupos maiores antes de interpretar as pausas internas.",
+  "enunciado": "Em “Se formaron tres grupos: Ana, Luis y Eva; Pedro y Rosa; Marta, Pablo y Juan”, o segundo ponto e vírgula pode ser substituído por vírgula sem alterar a delimitação explícita dos três grupos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os dois-pontos anunciam os grupos. Cada ponto e vírgula marca o fim de um grupo antes do seguinte. Com a troca, a separação entre Rosa e Marta passa a ter a mesma marca usada entre integrantes de um grupo.",
+  "pegadinha": "O grupo central não contém vírgula interna, mas integra uma lista complexa.",
+  "conhecimento": "O ponto e vírgula distingue os blocos de uma enumeração que já contém vírgulas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x01-09",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Pontuação",
+  "subassunto": "Dois-pontos e citação direta",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie o anúncio de uma fala da relação entre os fatos narrados nela.",
+  "enunciado": "Em “Ana declaró: «El servicio se interrumpió: faltaba energía»”, os primeiros dois-pontos introduzem uma citação e os segundos apresentam a consequência da interrupção relatada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As aspas delimitam as palavras de Ana. Dentro da fala, a falta de energia explica por que o serviço parou. Ela é a causa da interrupção.",
+  "pegadinha": "A ordem das informações foi confundida com a ordem de causa e efeito.",
+  "conhecimento": "Os dois-pontos podem introduzir a explicação de um fato já apresentado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x01-10",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Pontuação",
+  "subassunto": "Reticências em transcrições",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a intervenção de quem recorta o texto de uma pausa de quem fala.",
+  "enunciado": "Na transcrição “El equipo llegó […] después de la reunión”, a troca de “[…]” por “(…)” permite conservar a indicação de que quem transcreveu o trecho suprimiu parte do original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As reticências entre colchetes assinalam um corte na citação. As reticências entre parênteses também podem cumprir essa função. A marca não implica hesitação de quem falou.",
+  "pegadinha": "A função de indicar um corte pode parecer exclusiva dos colchetes.",
+  "conhecimento": "Em uma citação, tanto “[…]” quanto “(…)” podem representar texto omitido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x01-11",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Pontuação",
+  "subassunto": "Hífen e travessão duplo",
+  "dificuldade": 5,
+  "raciocinio": "Confira o papel dos sinais internos e dos que delimitam o comentário.",
+  "enunciado": "Em “El informe —véanse las páginas 8-12— incluye datos nuevos”, a substituição dos dois travessões por parênteses preserva o caráter explicativo da referência e dispensa a troca do hífen entre os números.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os travessões isolam uma indicação de leitura que também cabe entre parênteses. O hífen liga os extremos do intervalo de páginas. Sua função independe dos sinais externos.",
+  "pegadinha": "A presença de três traços próximos pode sugerir que todos exercem a mesma função.",
+  "conhecimento": "O hífen de intervalo pode aparecer dentro de um esclarecimento entre travessões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x01-12",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Pontuação",
+  "subassunto": "Rubrica e enumeração suspensa",
+  "dificuldade": 5,
+  "raciocinio": "Separe a orientação de cena do conteúdo pronunciado e examine o fim da lista.",
+  "enunciado": "Na fala teatral “ANA (en voz baja). Faltan datos, fechas, nombres…”, a tradução que se limite às palavras proferidas pela personagem deve conservar “em voz baixa” e deixar a enumeração em aberto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A expressão entre parênteses orienta a atriz sobre como falar. Ela fica fora das palavras pronunciadas. As reticências ao fim da fala sugerem que a lista continua.",
+  "pegadinha": "Traduzir a rubrica como fala atribui à personagem palavras dirigidas à atriz.",
+  "conhecimento": "Os parênteses podem separar instruções de cena do texto falado.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-especial-01-01",
   "materia": "especial",
   "aula": "especial-06",
@@ -5760,246 +6000,6 @@ export const FX_02: QuestaoCurso[] = [
   "explicacao": "Se o representante for militar, a lei exige oficial-general (art. 10, § 4º, do CTB). Oficial superior é outra categoria, que vai de major a coronel, abaixo de general. A parte do CCE 17 está certa.",
   "pegadinha": "Ler “oficial superior” como se fosse o posto mais alto.",
   "conhecimento": "Representante no Contran: CCE 17 ou mais, ou oficial-general.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x08-12",
-  "materia": "transito",
-  "aula": "transito-03",
-  "topico": "Competências",
-  "subassunto": "Delegação das privativas",
-  "dificuldade": 5,
-  "raciocinio": "Veja o que o parágrafo único do art. 24-A permite.",
-  "enunciado": "As infrações que a Lei nº 14.599/2023 reservou, em caráter privativo, aos órgãos executivos de trânsito dos estados não podem ser fiscalizadas por órgão municipal, nem mesmo mediante convênio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As competências privativas do estado e do município podem ser delegadas pelo convênio do art. 25 do CTB (art. 24-A, parágrafo único). Privativa, aqui, não quer dizer que não se possa passar adiante.",
-  "pegadinha": "Tratar privativo como se fosse exclusivo e indelegável.",
-  "conhecimento": "Competência privativa no CTB: delegável por convênio.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x09-01",
-  "materia": "transito",
-  "aula": "transito-11",
-  "topico": "Etilômetro",
-  "subassunto": "Desconto de 8% e corte das casas",
-  "dificuldade": 5,
-  "raciocinio": "Faça a conta do erro e corte as casas, sem arredondar.",
-  "enunciado": "Em fiscalização de rotina, o etilômetro de um agente registrou medição de 0,90 mg/L de álcool no ar alveolar. Nessa situação, o valor considerado que deve constar do auto de infração é de 0,82 mg/L.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Acima de 0,40 até 2,00 mg/L, o erro máximo admissível é de 8% do valor medido. Conta: 8% de 0,90 = 0,072; e 0,90 − 0,072 = 0,828. Só valem duas casas decimais, e o resto é cortado, sem arredondar: fica 0,82. É a tabela do Anexo I da Resolução Contran nº 1.031/2026.",
-  "pegadinha": "Arredondar 0,828 para 0,83.",
-  "conhecimento": "De 0,40 a 2,00 mg/L: desconta 8% e corta na segunda casa.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x09-02",
-  "materia": "transito",
-  "aula": "transito-11",
-  "topico": "Outras substâncias",
-  "subassunto": "Resultado qualitativo",
-  "dificuldade": 5,
-  "raciocinio": "Veja se o meio está nas duas listas, a do art. 8º e a do art. 9º.",
-  "enunciado": "O resultado positivo em aparelho certificado para detectar substância psicoativa diversa do álcool, embora não indique a quantidade presente no organismo, é meio apto a caracterizar tanto a infração de dirigir sob influência quanto o crime de embriaguez ao volante.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Esse aparelho só responde positivo ou negativo, sem medir quantidade. Mesmo assim, o positivo aparece nas duas listas da Resolução Contran nº 1.031/2026: a da infração (art. 8º) e a do crime (art. 9º).",
-  "pegadinha": "Pensar que o crime sempre exige uma quantidade mínima medida.",
-  "conhecimento": "Aparelho positivo para outra substância: infração e crime.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x09-03",
-  "materia": "transito",
-  "aula": "transito-11",
-  "topico": "Recusa",
-  "subassunto": "Condutor sem sinais",
-  "dificuldade": 5,
-  "raciocinio": "Separe duas perguntas: pode oferecer o teste? E o que acontece se a pessoa nega?",
-  "enunciado": "O condutor que não apresenta sinal algum de alteração pode ser submetido ao etilômetro, e a sua recusa ao teste configura infração autônoma, com as mesmas penalidades previstas para quem dirige sob a influência de álcool.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A fiscalização pode alcançar qualquer condutor, mesmo sem sinal de bebida. Quem recusa o teste e não tem dois sinais responde pelo art. 165-A do CTB: multa multiplicada por dez e suspensão por 12 meses. São as mesmas penalidades do art. 165.",
-  "pegadinha": "Achar que o agente precisa ver sinais antes de oferecer o teste.",
-  "conhecimento": "Recusa sem sinais: art. 165-A, com as penas do art. 165.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x09-04",
-  "materia": "transito",
-  "aula": "transito-11",
-  "topico": "Auto de infração",
-  "subassunto": "Quem recebeu o veículo",
-  "dificuldade": 5,
-  "raciocinio": "Prescinde quer dizer dispensa: pense no que é essencial no auto.",
-  "enunciado": "Para a regularidade do auto de infração por dirigir sob a influência de álcool, prescinde-se do registro dos procedimentos de fiscalização realizados com o condutor habilitado que recebeu o veículo retido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Quem busca o veículo também é fiscalizado antes de sair dirigindo. Mas o art. 11 da Resolução Contran nº 1.031/2026 não exige que isso conste do auto para ele ser válido. O auto trata do condutor autuado, e não de quem veio buscar o carro.",
-  "pegadinha": "Confundir o dever de fiscalizar quem busca o veículo com o dever de registrar isso no auto.",
-  "conhecimento": "Fiscalizar quem recebe o veículo: sim. Escrever isso no auto: não é requisito.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x09-05",
-  "materia": "transito",
-  "aula": "transito-11",
-  "topico": "Etilômetro",
-  "subassunto": "Menor medição que gera infração",
-  "dificuldade": 5,
-  "raciocinio": "Desconte 0,032 e compare com o limite, que é zero.",
-  "enunciado": "Um condutor, sem sinais de alteração, soprou um etilômetro regular, que registrou medição de 0,05 mg/L. Nesse caso, o valor considerado é de 0,01 mg/L, suficiente para a autuação por dirigir sob a influência de álcool.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Abaixo de 0,40 mg/L, desconta-se 0,032. Conta: 0,05 − 0,032 = 0,018, que vira 0,01, porque só valem duas casas, sem arredondar. Como o limite da infração é zero, 0,01 já leva ao art. 165 do CTB.",
-  "pegadinha": "Pensar que 0,05 é tolerância e que só acima dela há infração.",
-  "conhecimento": "0,05 medido vira 0,01 considerado: aí começa a infração.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x09-06",
-  "materia": "transito",
-  "aula": "transito-11",
-  "topico": "Crime",
-  "subassunto": "Exame suplementar como contraprova",
-  "dificuldade": 5,
-  "raciocinio": "Separe o uso do exame no inquérito do uso do etilômetro na autuação.",
-  "enunciado": "Caracterizado o crime de embriaguez ao volante por medição no etilômetro, o exame de sangue feito depois pode servir de contraprova no inquérito, sem que o teste de ar alveolar perca a validade para a infração administrativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pela Resolução Contran nº 1.031/2026, art. 9º, sangue, exame clínico e laboratório são exames suplementares do crime e podem servir de contraprova no inquérito. O etilômetro continua valendo para a infração do art. 165. As duas esferas, a penal e a administrativa, andam juntas.",
-  "pegadinha": "Achar que o exame posterior anula o resultado do etilômetro para a multa.",
-  "conhecimento": "Exames suplementares: contraprova no inquérito; a infração segue pelo etilômetro.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x09-07",
-  "materia": "transito",
-  "aula": "transito-11",
-  "topico": "Infração",
-  "subassunto": "Exame de sangue",
-  "dificuldade": 5,
-  "raciocinio": "Lembre qual lista traz o exame de sangue: a da infração ou a do crime.",
-  "enunciado": "Entre os meios de caracterização da infração de dirigir sob a influência de álcool, a Resolução Contran nº 1.031/2026 prevê o etilômetro, os sinais de alteração da capacidade psicomotora e o exame de sangue com qualquer concentração de álcool.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 8º da Resolução Contran nº 1.031/2026 lista o etilômetro, o aparelho de outras substâncias e os sinais. O exame de sangue saiu da lista da infração. Hoje ele aparece só no crime (art. 9º), a partir de 6 dg de álcool por litro de sangue. Na resolução antiga, a 432/2013, o sangue servia para a infração.",
-  "pegadinha": "Responder pela regra antiga, da Resolução 432/2013.",
-  "conhecimento": "Na 1.031, sangue é meio do crime, não da infração.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x09-08",
-  "materia": "transito",
-  "aula": "transito-11",
-  "topico": "Crime",
-  "subassunto": "Quem decide os exames suplementares",
-  "dificuldade": 5,
-  "raciocinio": "Veja em que fase o exame ocorre: na via ou já na Polícia Judiciária.",
-  "enunciado": "Configurado o crime de embriaguez ao volante, a realização dos exames suplementares de sangue, clínico ou de laboratório fica a critério do agente da autoridade de trânsito que fez a abordagem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem decide sobre esses exames é a autoridade policial, para quem o condutor é encaminhado (art. 9º da Resolução Contran nº 1.031/2026). O agente de trânsito escolhe os procedimentos da fiscalização na via, como o etilômetro, e reúne as provas.",
-  "pegadinha": "Trocar a autoridade policial pelo agente de trânsito.",
-  "conhecimento": "Exames suplementares do crime: critério da autoridade policial.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x09-09",
-  "materia": "transito",
-  "aula": "transito-11",
-  "topico": "Outras substâncias",
-  "subassunto": "Certificação do aparelho",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte de qual aparelho é essa exigência.",
-  "enunciado": "O aparelho destinado a detectar substância psicoativa diversa do álcool deve ter modelo aprovado pelo Inmetro e passar pelas verificações inicial, eventual, em serviço e periódica, sob pena de não servir à autuação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Modelo aprovado pelo Inmetro e quatro verificações são exigências do etilômetro (art. 5º). O aparelho de outras substâncias precisa de certificação no sistema de avaliação da conformidade, feita por organismo acreditado pelo Inmetro (art. 6º da Resolução Contran nº 1.031/2026).",
-  "pegadinha": "Passar para um aparelho a exigência que é do outro.",
-  "conhecimento": "Etilômetro: modelo aprovado e quatro verificações. Outro aparelho: certificação por organismo acreditado.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x09-10",
-  "materia": "transito",
-  "aula": "transito-11",
-  "topico": "Recusa",
-  "subassunto": "Recusa com dois sinais",
-  "dificuldade": 5,
-  "raciocinio": "Confira se o crime depende sempre do número do aparelho.",
-  "enunciado": "O condutor que recusa o etilômetro e apresenta, em conjunto, dificuldade de equilíbrio e fala alterada deve ser autuado por dirigir sob a influência de álcool, ficando afastado o crime por falta de medição do teor alcoólico.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte segue o art. 8º da Resolução Contran nº 1.031/2026: com dois sinais, a autuação é pelo art. 165. O erro está no fim. O crime também pode ser provado por sinais (art. 306, § 1º, II, do CTB), mesmo sem nenhuma medição.",
-  "pegadinha": "A primeira parte é verdadeira e distrai do erro no final.",
-  "conhecimento": "Dois sinais provam a infração e também podem provar o crime.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x09-11",
-  "materia": "transito",
-  "aula": "transito-11",
-  "topico": "Auto de infração",
-  "subassunto": "Aparelho descartável",
-  "dificuldade": 5,
-  "raciocinio": "Veja se ser descartável muda os dados do auto.",
-  "enunciado": "No auto de infração lavrado com base em aparelho descartável que detectou substância psicoativa diversa do álcool, devem constar a marca, o modelo e a substância detectada, dispensado o número de identificação do aparelho.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 10 da Resolução Contran nº 1.031/2026 pede marca, modelo, número de identificação e tipo de substância detectada. O número é exigido mesmo quando o aparelho é descartável. O que o auto pode deixar de trazer é o limite regulamentado, que é sempre zero.",
-  "pegadinha": "Parece lógico dispensar o número de um aparelho que vai para o lixo.",
-  "conhecimento": "Aparelho descartável também tem número de identificação no auto.",
   "origem": "inedita"
  }
 ];

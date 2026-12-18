@@ -3,6 +3,246 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_07: QuestaoCurso[] = [
  {
+  "id": "fx-rlm-06-01",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Conceito de razão e alteração ao somar constante igual aos termos",
+  "dificuldade": 5,
+  "raciocinio": "Testar a soma de constante igual com um exemplo concreto da razão 3/5 e conferir se o quociente se mantém.",
+  "enunciado": "Em um turno de fiscalização, a razão entre caminhões e automóveis abordados foi 3/5. Se, no turno seguinte, cada uma dessas duas quantidades aumentar em exatamente 10 unidades, a nova razão entre caminhões e automóveis permanecerá igual a 3/5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em uma jarra com 3 copos de suco e 5 de água. Jogar 10 copos de suco e 10 de água deixa a mistura mais forte, pois soma partes iguais ao que era desigual.\nFórmula: Razão é A ÷ B, e duas razões são iguais quando A × D = B × C. Serve para testar se a fração nova equivale à antiga.\nPasso 1: escolher um caso com razão 3/5, como 30 caminhões e 50 automóveis (30 ÷ 50 = 3/5).\nPasso 2: somar 10 em cada quantidade. Caminhões = 30 + 10 = 40; automóveis = 50 + 10 = 60.\nPasso 3: simplificar a nova razão. 40 ÷ 60 = 2/3, diferente de 3/5.\nConclusão: A razão mudou para 2/3, logo o enunciado está equivocado. O erro comum é confundir somar um valor igual com multiplicar pelo mesmo fator.\nRegra rápida: Somar o mesmo número positivo aos dois termos sempre muda a razão quando ela não é 1.",
+  "pegadinha": "Induzir o candidato a achar que somar o mesmo valor aos dois termos mantém a proporção intacta.",
+  "conhecimento": "Uma razão A/B diferente de 1 só se preserva ao multiplicar ou dividir ambos os termos pelo mesmo fator não nulo, nunca ao somar a mesma constante positiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-02",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Propriedade fundamental da proporção com expressões algébricas",
+  "dificuldade": 5,
+  "raciocinio": "Montar (x + 8) ÷ (2x − 4) = 5 ÷ 6, multiplicar em cruz usando distributiva e somar os valores dos dois setores.",
+  "enunciado": "Dois setores têm, respectivamente, (x + 8) e (2x − 4) processos pendentes, em uma razão de 5 para 6, nessa ordem. Nessas condições, os dois setores somam exatamente 55 processos pendentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma balança de dois pratos com caixas de peso desconhecido x e pesos soltos. Multiplicar em cruz nivela tudo na mesma linha e revela quanto pesa cada caixa.\nFórmula: Na proporção A ÷ B = C ÷ D, vale A × D = B × C, em que A e B seguem a ordem do texto. Serve para transformar a igualdade de frações em equação simples.\nPasso 1: montar a proporção na ordem dada. (x + 8) ÷ (2x − 4) = 5 ÷ 6.\nPasso 2: multiplicar em cruz com distributiva. 6 × (x + 8) = 5 × (2x − 4), logo 6x + 48 = 10x − 20.\nPasso 3: isolar x. 48 + 20 = 10x − 6x, logo 68 = 4x e x = 68 ÷ 4 = 17.\nPasso 4: substituir x em cada setor e somar. Primeiro = 17 + 8 = 25; segundo = 2 × 17 − 4 = 30; total = 25 + 30 = 55.\nConclusão: A soma real é 55 processos, confirmando exatamente o que foi afirmado.\nRegra rápida: Multiplique em cruz distribuindo o fator por toda a soma ou subtração, e sempre cheque o que a questão pediu no fim.",
+  "pegadinha": "Esquecer de aplicar a distributiva ao multiplicar em cruz ou parar no valor de x = 17 sem somar os dois setores.",
+  "conhecimento": "Pela propriedade fundamental das proporções, o produto dos extremos é igual ao produto dos meios, mantendo-se a ordem dos termos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-03",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Cálculo de uma parte a partir da outra parte conhecida e comparação ponderada",
+  "dificuldade": 5,
+  "raciocinio": "Usar 84 como a parte correspondente ao peso 7 (não como total), achar os 60 autos graves e comparar os totais de pontos.",
+  "enunciado": "Em uma fiscalização, a razão entre autos graves e leves lavrados foi de 5 para 7, nessa ordem, sendo 84 o total de autos leves. Se cada auto grave equivale a 5 pontos e cada leve a 3 pontos, a soma de pontos dos autos leves superou a dos graves.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em duas pilhas de moedas, uma de R$ 5 e outra de R$ 3. Mesmo com menos moedas na pilha de R$ 5, ela pode somar mais dinheiro no total.\nFórmula: Na proporção G ÷ L = 5 ÷ 7, G é a quantidade de autos graves e L a de leves. Serve para achar uma parte usando a outra parte conhecida.\nPasso 1: substituir L = 84 na razão, respeitando a ordem. G ÷ 84 = 5 ÷ 7.\nPasso 2: multiplicar em cruz para achar G. 7 × G = 5 × 84 = 420, logo G = 420 ÷ 7 = 60 autos graves.\nPasso 3: calcular os pontos de cada grupo. Graves = 60 × 5 = 300 pontos; leves = 84 × 3 = 252 pontos.\nConclusão: Os autos graves somaram 300 pontos e superaram os 252 dos leves, contradizendo o texto. O descuido comum é somar 5 + 7 = 12 e dividir 84 por 12, tratando 84 como o total em vez de só os leves.\nRegra rápida: Antes de somar as partes da razão, confirme se o número dado no enunciado é o total ou apenas uma das partes.",
+  "pegadinha": "Tratar o número 84 como total geral e dividir por 5 + 7 = 12, achando 35 autos graves (175 pontos) em vez de 60 (300 pontos).",
+  "conhecimento": "Quando o enunciado fornece o valor de uma das partes da razão, iguala-se esse valor ao termo correspondente na proporção, e não à soma dos termos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-04",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Conversão de razão parte/total em razão parte/parte e cálculo do total",
+  "dificuldade": 5,
+  "raciocinio": "Achar que os irregulares correspondem a 3/8 do total, descobrir 1 parte = 15 e confirmar razão 3/5 e total 120.",
+  "enunciado": "Em uma blitz, 45 veículos estavam irregulares e os demais regulares, sendo de 5/8 a razão entre regulares e o total abordado. Nesse caso, a razão entre irregulares e regulares foi de 3/5, e o total de veículos abordados foi de 120.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma barra de chocolate com 8 quadradinhos iguais. Se 5 são de chocolate ao leite, os outros 3 só podem ser amargos, dando 3 amargos para cada 5 ao leite.\nFórmula: Razão parte/total = parte ÷ total; a outra parte é o complemento (total − parte). Serve para achar cada fatia e comparar uma parte com a outra.\nPasso 1: achar a fração dos irregulares sobre o total. 8 − 5 = 3 partes de 8, ou seja, 3/8 do total.\nPasso 2: achar quanto vale 1 parte (k). Como 3 partes equivalem a 45 veículos, 1 parte = 45 ÷ 3 = 15 veículos.\nPasso 3: calcular regulares e o total. Regulares = 5 × 15 = 75; total = 8 × 15 = 120 veículos.\nPasso 4: montar a razão entre irregulares e regulares. 45 ÷ 75 = 3/5.\nConclusão: A razão é 3/5 e o total é 120, confirmando integralmente a afirmação.\nRegra rápida: Se uma parte vale a/b do total, a outra vale (b − a)/b, e a razão entre elas é (b − a)/a.",
+  "pegadinha": "Usar os 45 veículos irregulares diretamente sobre 5/8 ou inverter a ordem para 5/3 ao montar a razão entre irregulares e regulares.",
+  "conhecimento": "A razão entre uma parte e o todo define a fração complementar da outra parte e permite obter diretamente a razão parte/parte e o total.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-05",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Alteração da razão após acréscimo em uma única parte",
+  "dificuldade": 5,
+  "raciocinio": "Montar 4k ÷ (3k + 18) = 2 ÷ 3 para achar k = 6 e somar os 18 utilitários novos ao total inicial de 42.",
+  "enunciado": "Em um pátio, a razão entre caminhonetes e utilitários era de 4 para 3, nessa ordem. Com a entrada de 18 novos utilitários, sem mudança nas caminhonetes, a razão passou a 2 para 3. Nessas condições, o pátio passou a abrigar 42 veículos ao todo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma caixa com 4 canetas azuis para cada 3 pretas. Se você só acrescenta canetas pretas, a proporção muda e o total final precisa incluir as canetas novas.\nFórmula: Escrevemos C = 4k e U = 3k, em que k é o tamanho de cada parte, e montamos C ÷ (U + 18) = 2 ÷ 3. Serve para ligar a situação antiga à nova.\nPasso 1: substituir C e U na nova razão. 4k ÷ (3k + 18) = 2 ÷ 3.\nPasso 2: multiplicar em cruz. 3 × 4k = 2 × (3k + 18), logo 12k = 6k + 36, 6k = 36 e k = 6.\nPasso 3: achar as quantidades iniciais. Caminhonetes = 4 × 6 = 24; utilitários antes = 3 × 6 = 18.\nPasso 4: somar os 18 utilitários que entraram. Utilitários depois = 18 + 18 = 36; total final = 24 + 36 = 60.\nConclusão: O total final é 60, e não 42. O número 42 vem do descuido de somar 24 + 18 e esquecer os 18 novos utilitários.\nRegra rápida: Quando entram itens novos, confira se o enunciado pede o total inicial ou o total após o acréscimo.",
+  "pegadinha": "Apresentar 42 (o total inicial antes da entrada dos 18 utilitários) como se fosse o total final do pátio.",
+  "conhecimento": "Ao acrescentar elementos a apenas uma das partes de uma razão, resolve-se a nova proporção pela constante k e atualiza-se o total com o acréscimo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-06",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Alteração da razão por transferência entre duas partes com total constante",
+  "dificuldade": 5,
+  "raciocinio": "Subtrair 12 de Alfa e somar 12 em Beta na proporção (5k − 12) ÷ (3k + 12) = 7 ÷ 9 para achar k = 8 e total 8k = 64.",
+  "enunciado": "A razão entre os efetivos dos postos Alfa e Beta era de 5 para 3, nessa ordem. Após a transferência de 12 agentes de Alfa para Beta, sem outras alterações, a razão entre os efetivos de Alfa e Beta passou a 7 para 9. Assim, os dois postos somam exatamente 64 agentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em tirar 12 moedas do bolso esquerdo e pôr no bolso direito. A quantia total não muda, mas um bolso perde 12 e o outro ganha 12 ao mesmo tempo.\nFórmula: Com Alfa = 5k e Beta = 3k, a transferência gera (5k − 12) ÷ (3k + 12) = 7 ÷ 9. Serve para achar o valor de cada parte k quando há troca entre grupos.\nPasso 1: multiplicar em cruz. 9 × (5k − 12) = 7 × (3k + 12), logo 45k − 108 = 21k + 84.\nPasso 2: juntar termos com k e números. 45k − 21k = 84 + 108, logo 24k = 192 e k = 192 ÷ 24 = 8.\nPasso 3: achar os efetivos iniciais e a soma. Alfa = 5 × 8 = 40; Beta = 3 × 8 = 24; total = 40 + 24 = 64.\nPasso 4: conferir depois da troca. (40 − 12) ÷ (24 + 12) = 28 ÷ 36 = 7/9.\nConclusão: A soma dos dois efetivos é exatamente 64 agentes, confirmando a afirmação.\nRegra rápida: Em transferência entre dois grupos, subtraia o valor de quem envia e some o mesmo valor em quem recebe.",
+  "pegadinha": "Alterar apenas um dos termos da razão na transferência, esquecendo que a saída de um grupo é entrada no outro.",
+  "conhecimento": "Em transferências internas entre dois grupos, a soma total permanece constante enquanto um termo diminui e o outro aumenta na mesma quantidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-07",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Aplicação de razão sobre subconjunto restante após exclusão de parcela do total",
+  "dificuldade": 5,
+  "raciocinio": "Descontar os 34 veículos fora da carga dos 210, dividir 176 por 11 partes (k = 16) e achar a diferença (7 − 4) × 16 = 48.",
+  "enunciado": "Em uma operação com 210 veículos abordados, 34 não pertenciam ao transporte de carga, e os demais dividiam-se entre carga seca e tanque na razão de 7 para 4, nessa ordem. Nessas condições, o número de veículos de carga seca superou o de tanque em exatamente 48 unidades.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense na conta de um lanche em que uma pessoa paga separado o próprio item e duas amigas dividem o resto. Primeiro você desconta a parte avulsa, só depois divide o que sobrou.\nFórmula: Restante = total − excluídos; cada parte k = restante ÷ (a + b), onde a e b são os termos da razão. Serve para aplicar a proporção apenas ao grupo certo.\nPasso 1: descontar os veículos que não são de carga. 210 − 34 = 176 veículos.\nPasso 2: dividir o restante pela soma das partes da razão (7 + 4 = 11). k = 176 ÷ 11 = 16.\nPasso 3: calcular cada tipo. Carga seca = 7 × 16 = 112; tanque = 4 × 16 = 64.\nPasso 4: achar a diferença entre os dois. 112 − 64 = 48 unidades.\nConclusão: A diferença é de 48 veículos, exatamente como afirma o enunciado.\nRegra rápida: Sempre retire do total o grupo que está fora da razão antes de dividir pela soma das partes.",
+  "pegadinha": "Aplicar a razão 7 para 4 diretamente sobre o total de 210 sem antes subtrair os 34 veículos excluídos.",
+  "conhecimento": "Quando uma razão refere-se apenas ao restante de um conjunto, deve-se subtrair previamente a parcela excluída antes de dividir pela soma das partes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-08",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Proporção múltipla diretamente proporcional com condição de diferença e ordem da citação",
+  "dificuldade": 5,
+  "raciocinio": "Montar A/3 = B/5 = C/8 = k, usar C − A = 5k = 45 para achar k = 9 e calcular B = 5 × 9 = 45.",
+  "enunciado": "As unidades A, B e C receberam cones em quantidades diretamente proporcionais a 3, 5 e 8, nessa ordem. Se a unidade C recebeu 45 cones a mais que a unidade A, então a unidade B recebeu exatamente 75 cones.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em três tábuas medindo 3, 5 e 8 palmos. Se você sabe quantos centímetros a maior supera a menor, divide essa diferença pela diferença de palmos para achar o tamanho de 1 palmo.\nFórmula: Na proporção A ÷ 3 = B ÷ 5 = C ÷ 8 = k, cada letra vale seu peso vezes k. Serve para ligar qualquer diferença entre partes ao valor de k.\nPasso 1: escrever a diferença entre C e A em função de k. C − A = 8k − 3k = 5k.\nPasso 2: igualar a 45 e achar k. 5k = 45, logo k = 45 ÷ 5 = 9.\nPasso 3: calcular os cones da unidade B. B = 5 × 9 = 45 cones.\nConclusão: A unidade B recebeu 45 cones, e não 75. O número 75 surge do descuido de dividir 45 por 3 (usando C − B = 3k ou o peso 3 de A), achando k = 15 e fazendo 5 × 15 = 75.\nRegra rápida: Respeite a ordem dos nomes e divida a diferença dada exatamente pela diferença dos pesos correspondentes.",
+  "pegadinha": "Dividir 45 por 3 (diferença entre C e B ou peso de A) em vez de 5 (diferença entre 8 e 3), obtendo k = 15 e B = 75.",
+  "conhecimento": "Em proporções múltiplas A/a = B/b = C/c = k, a diferença entre dois termos equivale ao produto de k pela diferença de seus respectivos pesos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-09",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Proporção múltipla diretamente proporcional com soma parcial dada",
+  "dificuldade": 5,
+  "raciocinio": "Dividir 390 pela soma apenas dos pesos de Alfa e Gama (4 + 9 = 13) para achar k = 30, depois calcular Beta (210) e o total (600).",
+  "enunciado": "As abordagens feitas pelas equipes Alfa, Beta e Gama foram proporcionais a 4, 7 e 9, respectivamente. Se Alfa e Gama somaram 390 abordagens, então a equipe Beta realizou 210 abordagens e o total das três equipes foi de 600.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em três amigos que compraram 4, 7 e 9 rifas iguais. Se você sabe quanto pagaram juntos o primeiro e o terceiro, divide esse valor pelas 13 rifas deles para descobrir o preço de cada rifa.\nFórmula: Alfa ÷ 4 = Beta ÷ 7 = Gama ÷ 9 = k, onde k é o valor de uma parte. Serve para achar k usando a soma apenas das partes informadas.\nPasso 1: somar as partes de Alfa e Gama. 4k + 9k = 13k.\nPasso 2: igualar a 390 e achar k. 13k = 390, logo k = 390 ÷ 13 = 30.\nPasso 3: calcular Beta. Beta = 7 × 30 = 210 abordagens.\nPasso 4: calcular o total das três equipes. (4 + 7 + 9) × 30 = 20 × 30 = 600 abordagens.\nConclusão: Beta fez 210 abordagens e o total foi 600, confirmando os dois valores do enunciado.\nRegra rápida: Divida uma soma parcial apenas pela soma dos pesos das partes que entraram nessa soma, nunca pelo total de pesos.",
+  "pegadinha": "Dividir 390 pela soma dos três pesos (20) em vez de somar apenas os pesos de Alfa e Gama (4 + 9 = 13).",
+  "conhecimento": "Na proporção múltipla, a constante k é obtida dividindo a soma de quaisquer parcelas pela soma dos respectivos coeficientes proporcionais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-06-10",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Razão e proporção",
+  "subassunto": "Retirada de elementos de uma parte para atingir nova razão-alvo",
+  "dificuldade": 5,
+  "raciocinio": "Achar 100 cones e 40 cavaletes no início, calcular que devem restar 60 cones para a razão 3/2 e subtrair 100 − 60 = 40 retirados.",
+  "enunciado": "Um depósito guarda 140 itens entre cones e cavaletes, na razão de 5 para 2, nessa ordem. Sem alterar a quantidade de cavaletes, para que a razão entre cones e cavaletes passe a 3 para 2, deverão ser retirados exatamente 60 cones.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma estante com 5 livros de capa azul para cada 2 de capa verde. Para reduzir os azuis até ficar 3 para 2 sem mexer nos verdes, você acha quantos devem ficar e subtrai do que havia.\nFórmula: Primeiro, k = total ÷ (5 + 2) acha as quantidades iniciais; depois, cones finais ÷ cavaletes = 3 ÷ 2 acha quantos cones restam. Serve para ligar o antes e o depois mantendo os cavaletes fixos.\nPasso 1: achar a situação inicial. k = 140 ÷ 7 = 20; cones = 5 × 20 = 100; cavaletes = 2 × 20 = 40.\nPasso 2: calcular quantos cones devem ficar para a razão ser 3/2 com 40 cavaletes. Cones finais ÷ 40 = 3 ÷ 2, logo cones finais = (40 × 3) ÷ 2 = 60.\nPasso 3: calcular quantos cones saem. Retirados = 100 − 60 = 40 cones.\nConclusão: Devem sair 40 cones, e não 60. O erro comum é responder 60, que é a quantidade que fica no depósito, esquecendo a subtração final.\nRegra rápida: Quando a questão pedir quantos itens retirar ou acrescentar, faça a diferença entre a quantidade final e a inicial.",
+  "pegadinha": "Trocar o número de cones retirados (40) pelo número de cones que permanecem no depósito (60).",
+  "conhecimento": "Para atingir uma nova razão alterando apenas uma das partes, calcula-se a nova quantidade proporcional à parte fixa e determina-se a diferença em relação à quantidade inicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-07-01",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Grandezas diretamente proporcionais",
+  "subassunto": "Razão constante versus crescimento simultâneo",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o aumento simultâneo garante por si só razão constante entre valores correspondentes.",
+  "enunciado": "Duas grandezas positivas são diretamente proporcionais somente quando a razão entre seus valores correspondentes permanece constante, de modo que o mero aumento simultâneo de ambas não assegura proporcionalidade direta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine comprar maçãs por quilo na feira: se você dobra o peso, o valor dobra. Já numa corrida com taxa fixa de partida mais valor por quilômetro, a distância e o preço sobem juntos, mas dobrar a distância não dobra a conta.\nRegra: Duas grandezas positivas A e B são diretamente proporcionais apenas quando a divisão A ÷ B resulta sempre no mesmo número (razão constante). Crescer juntas ocorre em muitas relações que não mantêm essa razão.\nConclusão: A afirmação coincide com a definição matemática: apenas subir junto não garante proporcionalidade direta, sendo indispensável a razão constante.\nRegra rápida: Para ser diretamente proporcional, dobrar uma grandeza precisa dobrar a outra, mantendo A ÷ B constante.",
+  "pegadinha": "Desconfiar da palavra “somente” ou achar que duas grandezas que crescem juntas são sempre diretamente proporcionais.",
+  "conhecimento": "Grandezas diretamente proporcionais exigem razão constante entre pares correspondentes, não apenas variação no mesmo sentido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-07-02",
+  "materia": "rlm",
+  "aula": "rlm-06",
+  "topico": "Grandezas inversamente proporcionais",
+  "subassunto": "Soma constante versus produto constante",
+  "dificuldade": 5,
+  "raciocinio": "Testar se dobrar o volume consumido reduz o volume restante à metade.",
+  "enunciado": "Em um reservatório com capacidade fixa de 100 litros, totalmente cheio, o volume de combustível já consumido e o volume ainda restante constituem grandezas inversamente proporcionais, pois o aumento de uma acarreta a diminuição da outra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa pizza de 8 fatias: quanto mais fatias você come, menos fatias sobram na caixa. Se você dobra o que come de 2 para 4 fatias, o que sobra cai de 6 para 4, e não para a metade de 6 (que seria 3).\nRegra: Duas grandezas são inversamente proporcionais quando o produto entre elas permanece constante (dobrar uma reduz a outra à metade). No reservatório de 100 litros, o que fica fixo é a soma: consumido + restante = 100. Com 20 L consumidos restam 80 L (20 × 80 = 1.600); dobrando para 40 L restam 60 L (40 × 60 = 2.400).\nConclusão: O volume consumido e o restante não são inversamente proporcionais. O erro do enunciado nasce de confundir “uma sobe e a outra desce” com proporcionalidade inversa.\nRegra rápida: Na proporção inversa o produto é constante; quando a soma é fixa, as grandezas não são inversamente proporcionais.",
+  "pegadinha": "Aceitar o motivo verdadeiro no fim da frase (“uma aumenta e a outra diminui”) como suficiente para proporcionalidade inversa.",
+  "conhecimento": "Grandezas inversamente proporcionais mantêm produto constante; quando a soma é constante, não há proporcionalidade inversa.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-rlm-07-03",
   "materia": "rlm",
   "aula": "rlm-06",
@@ -5760,246 +6000,6 @@ export const FX_07: QuestaoCurso[] = [
   "explicacao": "Sobrepreço é o preço expressivamente acima do mercado. Na empreitada por preço global, ele é medido no valor global, e não item a item. Superfaturamento é o dano efetivo ao patrimônio, e a medição a maior é um dos exemplos da lei.",
   "pegadinha": "Os dois termos costumam ser trocados um pelo outro.",
   "conhecimento": "Sobrepreço: preço acima do mercado. Superfaturamento: dano, como a medição a maior (Lei 14.133/2021, art. 6º, LVI e LVII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-2-03",
-  "materia": "adm-b",
-  "aula": "adm-b-09",
-  "topico": "Contratos administrativos",
-  "subassunto": "contrato por escopo",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que no escopo o objeto vale mais que a data.",
-  "enunciado": "Em contrato que preveja a conclusão de escopo predefinido, não concluído o objeto no período firmado, o prazo de vigência é automaticamente prorrogado, sem prejuízo de, havendo culpa do contratado, sua constituição em mora e a aplicação das sanções cabíveis.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No contrato por escopo, o que importa é entregar o objeto. Se o prazo acaba antes, a vigência se prorroga automaticamente. Se o atraso for culpa do contratado, ele fica em mora e pode ser punido, e a Administração pode optar pela extinção.",
-  "pegadinha": "O automaticamente parece dispensar a análise de culpa, mas não dispensa.",
-  "conhecimento": "Escopo não concluído: prorrogação automática da vigência; culpa do contratado gera mora e sanções (Lei 14.133/2021, art. 111).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-2-04",
-  "materia": "adm-b",
-  "aula": "adm-b-09",
-  "topico": "Contratos administrativos",
-  "subassunto": "duração dos serviços contínuos",
-  "dificuldade": 5,
-  "raciocinio": "Procurar o teto da soma das prorrogações.",
-  "enunciado": "Contrato de serviço contínuo de limpeza pode ser celebrado por até cinco anos e prorrogado sucessivamente, desde que, a cada prorrogação, a autoridade competente ateste a vantajosidade das condições e dos preços, sem limite total de vigência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo inicial de até cinco anos e as prorrogações sucessivas com atestado de vantajosidade estão certos. O erro está no fim: a vigência total tem limite de dez anos. Também é preciso que o edital preveja a prorrogação.",
-  "pegadinha": "Tudo está certo até a última expressão.",
-  "conhecimento": "Serviços contínuos: até 5 anos, prorrogáveis até a vigência máxima decenal (Lei 14.133/2021, arts. 106 e 107).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-2-05",
-  "materia": "adm-b",
-  "aula": "adm-b-09",
-  "topico": "Contratos administrativos",
-  "subassunto": "alteração unilateral e cláusulas econômicas",
-  "dificuldade": 5,
-  "raciocinio": "Ver qual cláusula está sendo mudada.",
-  "enunciado": "A prerrogativa de alterar unilateralmente o contrato permite à Administração modificar suas cláusulas econômico-financeiras e monetárias, independentemente da concordância do contratado, desde que para melhor adequação às finalidades de interesse público.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Administração pode alterar o contrato sozinha para adequá-lo ao interesse público, mas há um limite. As cláusulas econômico-financeiras e monetárias não podem ser alteradas sem a concordância prévia do contratado. Isso protege o equilíbrio do contrato.",
-  "pegadinha": "O interesse público do fim parece justificar qualquer alteração.",
-  "conhecimento": "Cláusulas econômico-financeiras e monetárias só mudam com prévia concordância do contratado (Lei 14.133/2021, art. 104, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-2-06",
-  "materia": "adm-b",
-  "aula": "adm-b-09",
-  "topico": "Contratos administrativos",
-  "subassunto": "atraso de pagamento",
-  "dificuldade": 5,
-  "raciocinio": "Contar o prazo a partir da nota fiscal.",
-  "enunciado": "Atraso superior a dois meses, contado da emissão da nota fiscal, nos pagamentos devidos pela Administração assegura ao contratado o direito de optar pela suspensão do cumprimento de suas obrigações até a normalização da situação, em vez de pedir a extinção do contrato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O atraso de mais de dois meses dá ao contratado o direito de pedir a extinção. A lei também lhe garante a opção de apenas suspender a execução até a Administração regularizar os pagamentos. Esse direito não vale em calamidade pública, grave perturbação da ordem ou guerra.",
-  "pegadinha": "Muitos acham que o contratado nunca pode parar de executar.",
-  "conhecimento": "Atraso superior a 2 meses: extinção ou suspensão, à escolha do contratado (Lei 14.133/2021, art. 137, §§ 2º e 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-2-07",
-  "materia": "adm-b",
-  "aula": "adm-b-09",
-  "topico": "Contratos administrativos",
-  "subassunto": "nulidade e indenização",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar quem causou a nulidade.",
-  "enunciado": "Declarada a nulidade do contrato administrativo, a Administração fica dispensada de indenizar o contratado pelo que ele já executou, pois a declaração opera efeitos retroativos e desconstitui todos os efeitos jurídicos do ajuste.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A nulidade retroage, mas não libera a Administração de pagar o que foi executado até a data da declaração e outros prejuízos comprovados. A exceção é quando a nulidade for imputável ao próprio contratado. Assim se evita o enriquecimento sem causa.",
-  "pegadinha": "O efeito retroativo é verdadeiro e induz à conclusão errada.",
-  "conhecimento": "A nulidade não exonera a Administração de indenizar o executado, salvo culpa do contratado (Lei 14.133/2021, art. 149).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-06-1-01",
-  "materia": "adm-a",
-  "aula": "adm-a-09",
-  "topico": "Controle administrativo",
-  "subassunto": "representação × reclamação",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se o fato atingia o próprio denunciante.",
-  "enunciado": "Cidadão que tomou conhecimento de irregularidade praticada em órgão federal, sem que o fato o atingisse pessoalmente, formalizou denúncia à autoridade competente pedindo a apuração. Nessa situação, o instrumento empregado é a representação, e não a reclamação administrativa, cujo uso pressupõe a defesa de direito ou interesse próprio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na representação, qualquer pessoa leva ao conhecimento da autoridade uma irregularidade, mesmo sem ser atingida por ela. Na reclamação, a pessoa se opõe a ato que afeta direito ou interesse dela. Quem não foi atingido denuncia por representação.",
-  "pegadinha": "As duas palavras parecem sinônimas no uso comum.",
-  "conhecimento": "Representação: denúncia de irregularidade por qualquer pessoa. Reclamação: defesa de interesse próprio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-06-1-02",
-  "materia": "adm-a",
-  "aula": "adm-a-09",
-  "topico": "Controle administrativo",
-  "subassunto": "pedido de reconsideração",
-  "dificuldade": 5,
-  "raciocinio": "Ver a quem o pedido foi dirigido.",
-  "enunciado": "Servidor punido com suspensão pelo diretor do órgão dirigiu pedido de reconsideração ao superior hierárquico do diretor, requerendo novo exame da penalidade. Nessa situação, o instrumento foi bem utilizado, porque o pedido de reconsideração é endereçado à autoridade imediatamente superior àquela que praticou o ato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O pedido de reconsideração vai para a mesma autoridade que praticou o ato, para que ela reveja a própria decisão. O que sobe para a autoridade superior é o recurso hierárquico. O servidor trocou os instrumentos.",
-  "pegadinha": "O erro está só no destinatário, no fim do item.",
-  "conhecimento": "Reconsideração: mesma autoridade. Recurso hierárquico: autoridade superior.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-06-1-03",
-  "materia": "adm-a",
-  "aula": "adm-a-09",
-  "topico": "Controle administrativo",
-  "subassunto": "recurso hierárquico próprio × impróprio",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o recurso sai da pessoa jurídica que decidiu.",
-  "enunciado": "O recurso contra decisão de dirigente de autarquia federal dirigido ao ministério supervisor só é admitido havendo previsão legal expressa, ao passo que o recurso dirigido à autoridade superior dentro da própria autarquia independe de previsão em lei.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O recurso dentro da mesma pessoa jurídica é o hierárquico próprio e decorre da própria hierarquia, sem precisar de lei. O recurso para órgão de outra pessoa jurídica, como o ministério que supervisiona a autarquia, é o impróprio. Como não há hierarquia entre eles, só cabe se a lei previr.",
-  "pegadinha": "A supervisão ministerial não é hierarquia.",
-  "conhecimento": "Próprio: mesma pessoa jurídica, independe de lei. Impróprio: outra pessoa jurídica, depende de lei.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-06-1-04",
-  "materia": "adm-a",
-  "aula": "adm-a-09",
-  "topico": "Controle administrativo",
-  "subassunto": "revisão e agravamento",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a quem a revisão aproveita.",
-  "enunciado": "Servidor punido com advertência pediu a revisão do processo disciplinar, alegando fatos novos. Nessa situação, se o exame dos fatos novos revelar conduta mais grave que a apurada, a autoridade poderá converter a advertência em suspensão, porque a revisão devolve o exame integral da matéria.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A revisão serve para beneficiar o punido. Da revisão do processo não pode resultar agravamento da sanção. O servidor que pede revisão não corre o risco de sair com pena maior.",
-  "pegadinha": "A justificativa do fim parece lógica, mas a lei a proíbe.",
-  "conhecimento": "Da revisão não pode resultar agravamento da sanção (Lei 9.784/1999, art. 65, parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-06-1-05",
-  "materia": "adm-a",
-  "aula": "adm-a-09",
-  "topico": "Controle administrativo",
-  "subassunto": "revisão a qualquer tempo",
-  "dificuldade": 5,
-  "raciocinio": "Separar recurso, que tem prazo, de revisão, que não tem.",
-  "enunciado": "Penalidade aplicada a empresa contratada tornou-se definitiva na esfera administrativa há três anos. Surgindo documento novo que demonstra a inadequação da sanção, a Administração pode rever o processo de ofício, ainda que esgotados os prazos recursais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os processos de que resultem sanções podem ser revistos a qualquer tempo, a pedido ou de ofício. Basta surgirem fatos novos ou circunstâncias relevantes que mostrem que a sanção foi inadequada. O fim do prazo de recurso não impede a revisão.",
-  "pegadinha": "Os três anos e o prazo esgotado sugerem preclusão.",
-  "conhecimento": "Revisão: a qualquer tempo, a pedido ou de ofício, diante de fatos novos (Lei 9.784/1999, art. 65).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-06-1-06",
-  "materia": "adm-a",
-  "aula": "adm-a-09",
-  "topico": "Controle administrativo",
-  "subassunto": "decadência e interrupção",
-  "dificuldade": 5,
-  "raciocinio": "Identificar se o prazo é de prescrição ou de decadência.",
-  "enunciado": "Vantagem concedida a servidor por erro da Administração e recebida de boa-fé foi questionada internamente quatro anos após o primeiro pagamento. Nessa situação, a abertura de processo administrativo para anulação interrompe o prazo decadencial, que recomeça a contar por inteiro a partir da instauração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo para anular é de decadência, e decadência não se interrompe nem recomeça. A lei considera que qualquer medida da autoridade que impugne a validade do ato já é o exercício do direito de anular. Não existe um novo prazo de cinco anos.",
-  "pegadinha": "Interrupção é própria da prescrição, não da decadência.",
-  "conhecimento": "Medida de autoridade que impugne a validade do ato é exercício do direito de anular (Lei 9.784/1999, art. 54, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-06-1-07",
-  "materia": "adm-a",
-  "aula": "adm-a-09",
-  "topico": "Controle administrativo",
-  "subassunto": "decadência, má-fé e efeitos contínuos",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a ressalva e o termo inicial.",
-  "enunciado": "O prazo de cinco anos para a Administração anular atos de que decorram efeitos favoráveis ao destinatário não se aplica quando comprovada a má-fé do beneficiário e, nos atos com efeitos patrimoniais contínuos, conta-se da percepção do primeiro pagamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei protege quem recebeu de boa-fé. Se houver má-fé comprovada, o prazo de cinco anos não se aplica. Quando o ato gera pagamentos mensais, o prazo começa no primeiro pagamento, e não em cada parcela.",
-  "pegadinha": "Os dois requisitos juntos fazem duvidar de um deles.",
-  "conhecimento": "Cinco anos, salvo má-fé; efeitos patrimoniais contínuos: conta do primeiro pagamento (Lei 9.784/1999, art. 54, § 1º).",
   "origem": "inedita"
  }
 ];

@@ -3,6 +3,246 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_04: QuestaoCurso[] = [
  {
+  "id": "fx-geopolitica-x04-10",
+  "materia": "geopolitica",
+  "aula": "geopolitica-04",
+  "topico": "Logística agrícola",
+  "subassunto": "Intermodalidade e custo do frete",
+  "dificuldade": 5,
+  "raciocinio": "Considere o volume consolidado e a função de cada trecho.",
+  "enunciado": "Em um corredor de exportação de grãos, o baixo custo hidroviário por tonelada-quilômetro pode justificar o transbordo do caminhão para a barcaça mesmo quando a coleta rodoviária alcança diretamente cada produtor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A facilidade de chegar às propriedades favorece o caminhão na coleta. Com grande volume reunido, percurso fluvial longo e prazo folgado, a economia no frete pode compensar a transferência da carga.",
+  "pegadinha": "A vantagem do serviço porta a porta pode se limitar a uma etapa do percurso.",
+  "conhecimento": "A integração modal combina a capilaridade rodoviária com a capacidade hidroviária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-11",
+  "materia": "geopolitica",
+  "aula": "geopolitica-04",
+  "topico": "Transporte dutoviário",
+  "subassunto": "Fluxo e velocidade",
+  "dificuldade": 5,
+  "raciocinio": "Separe a quantidade movimentada da velocidade de deslocamento.",
+  "enunciado": "Em um corredor de exportação de minério, o elevado investimento inicial em dutos pode ser compensado pela operação contínua de baixo custo, mesmo com baixa velocidade de deslocamento da carga.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Um mineroduto pode movimentar grandes volumes ao longo do tempo. O fluxo contínuo e o baixo custo de operação ajudam a recuperar o investimento inicial, ainda que cada parcela avance devagar.",
+  "pegadinha": "A velocidade do produto e o volume total transportado são medidas distintas.",
+  "conhecimento": "Os dutos favorecem fluxos regulares de grande volume entre pontos fixos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-12",
+  "materia": "geopolitica",
+  "aula": "geopolitica-04",
+  "topico": "Transporte aéreo",
+  "subassunto": "Distribuição espacial da rede",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie acesso a áreas remotas e concentração do tráfego.",
+  "enunciado": "A capacidade do transporte aéreo de atender localidades isoladas aproxima sua distribuição espacial da observada na navegação interior, com predomínio do fluxo nacional de passageiros na região Norte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A aviação permite alcançar áreas isoladas, mas o movimento de passageiros se concentra no Centro-Sul. A navegação interior é que se destaca no Norte. Muitas pistas locais têm pouco movimento.",
+  "pegadinha": "A distribuição das pistas pode diferir da distribuição dos passageiros.",
+  "conhecimento": "O alcance territorial da aviação convive com a concentração do tráfego em poucos aeroportos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-01",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Fecundidade",
+  "subassunto": "Reposição e crescimento natural",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a média por mulher do total de nascimentos.",
+  "enunciado": "Em uma população com saldo migratório nulo, a fecundidade inferior ao nível de reposição é compatível com aumento do contingente total e estreitamento relativo da base da pirâmide etária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Se há muitas mulheres em idade fértil, os nascimentos ainda podem superar os óbitos. Com maior longevidade, as crianças podem perder participação no total enquanto a população cresce.",
+  "pegadinha": "Confundir reposição entre gerações com equilíbrio imediato entre nascimentos e mortes.",
+  "conhecimento": "A composição etária influencia o crescimento natural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-02",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Indicadores demográficos",
+  "subassunto": "Mortalidade infantil e natalidade",
+  "dificuldade": 5,
+  "raciocinio": "Compare as bases de cálculo dos indicadores.",
+  "enunciado": "Em uma localidade com população média constante, a queda da natalidade acompanhada de redução proporcionalmente menor nos óbitos de menores de um ano implica queda da taxa de mortalidade infantil.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com a população média constante, os nascidos vivos diminuíram na mesma proporção que a natalidade. Como os óbitos infantis caíram menos, passaram a representar uma fração maior dos nascidos vivos.",
+  "pegadinha": "Usar a população total como denominador das duas taxas.",
+  "conhecimento": "A mortalidade infantil relaciona os óbitos antes do primeiro aniversário aos nascidos vivos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-03",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Estrutura etária",
+  "subassunto": "Variação regional da idade mediana",
+  "dificuldade": 5,
+  "raciocinio": "Separe a posição final de cada região da variação no período.",
+  "enunciado": "Entre os censos de 2010 e 2022, a idade mediana aumentou mais no Nordeste que no Sul, embora a população sulista tenha encerrado o período com idade mediana superior à nordestina.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No Nordeste, a mediana passou de 27 para 33 anos. No Sul, passou de 31 para 36 anos. O Nordeste avançou seis anos e o Sul, cinco.",
+  "pegadinha": "Tomar a região mais envelhecida pela que teve maior avanço da mediana.",
+  "conhecimento": "A idade mediana divide a população ordenada por idade em duas metades.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-04",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Envelhecimento",
+  "subassunto": "Razão de dependência",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem entra no denominador e compare as variações relativas.",
+  "enunciado": "Se a população de 15 a 64 anos crescer à mesma taxa que a população total, a razão de dependência aumentará caso o contingente de idosos cresça mais depressa que o de crianças.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A parcela de pessoas em idade ativa permanece constante. A parcela restante também permanece constante, ainda que os idosos ganhem espaço entre os dependentes. A razão entre as duas parcelas fica igual.",
+  "pegadinha": "Confundir o peso dos idosos entre os dependentes com o peso de todos os dependentes sobre a população em idade ativa.",
+  "conhecimento": "A razão de dependência total reúne os menores de 15 anos e as pessoas de 65 anos ou mais no numerador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-05",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Bônus demográfico",
+  "subassunto": "Produtividade e longevidade",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o mecanismo que compensa a redução da força de trabalho.",
+  "enunciado": "Na distinção entre os bônus demográficos, a manutenção da produção com menos trabalhadores, decorrente de maior rendimento por trabalhador, caracteriza o bônus da longevidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O ganho descrito é de produtividade. O bônus da longevidade decorre da possibilidade de participação ativa das pessoas que vivem mais e envelhecem com saúde.",
+  "pegadinha": "Classificar o ganho pela época em que surge, em vez de identificar sua causa.",
+  "conhecimento": "O aumento da produção por trabalhador pode compensar a redução da força de trabalho.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-06",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Políticas públicas",
+  "subassunto": "Envelhecimento e financiamento",
+  "dificuldade": 5,
+  "raciocinio": "Compare o número de alunos e a relação entre contribuintes e aposentados.",
+  "enunciado": "A queda persistente da fecundidade pode ampliar o gasto por aluno sem aumento do orçamento real do ensino e, mais tarde, reduzir o número de novos contribuintes por aposentado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com menos matrículas e o mesmo orçamento, há mais recursos por aluno. Quando as gerações menores chegam ao mercado de trabalho, há menos contribuintes potenciais para financiar as aposentadorias.",
+  "pegadinha": "Ignorar o intervalo entre a entrada na escola e o ingresso no trabalho.",
+  "conhecimento": "A redução dos nascimentos afeta a demanda escolar antes de afetar a oferta de novos trabalhadores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-07",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Recenseamento",
+  "subassunto": "Identificação de indígenas e quilombolas",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie a ampliação da coleta da estreia de um quesito.",
+  "enunciado": "No censo nacional de 2022, a ampliação da investigação em localidades indígenas coincidiu com a primeira identificação censitária específica da população quilombola.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A população indígena já aparecia em levantamentos anteriores. A coleta passou a alcançar outras localidades indígenas, enquanto a identificação específica dos quilombolas estreou nesse censo.",
+  "pegadinha": "Atribuir a estreia no recenseamento aos dois grupos.",
+  "conhecimento": "Mudanças na cobertura da coleta exigem cautela na comparação dos totais indígenas entre censos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-08",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Migrações internas",
+  "subassunto": "Fronteira agrícola e êxodo rural",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a atração regional do destino dos trabalhadores rurais.",
+  "enunciado": "No Centro-Oeste, a expansão da agricultura mecanizada favoreceu a imigração inter-regional e, simultaneamente, o êxodo rural em áreas de substituição de mão de obra por máquinas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A abertura de áreas de produção atraiu migrantes de outras regiões. Nas propriedades mecanizadas, parte dos trabalhadores perdeu ocupação e buscou emprego nas cidades.",
+  "pegadinha": "Supor que a atração de migrantes pela região assegure a permanência da mão de obra no campo.",
+  "conhecimento": "A expansão da fronteira agrícola e a saída de trabalhadores do campo podem coexistir na mesma região.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x05-09",
+  "materia": "geopolitica",
+  "aula": "geopolitica-05",
+  "topico": "Mobilidade populacional",
+  "subassunto": "Sazonalidade e deslocamento pendular",
+  "dificuldade": 5,
+  "raciocinio": "Separe a duração do contrato da frequência do retorno ao domicílio.",
+  "enunciado": "Durante a alta temporada, uma trabalhadora contratada por uma pousada em município vizinho retorna à sua residência após cada jornada. A periodicidade anual da contratação torna sazonal esse deslocamento diário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O emprego é sazonal. O trajeto é pendular, pois a trabalhadora retorna para casa a cada dia. Na migração sazonal, ela passaria a temporada fora e voltaria ao fim do período.",
+  "pegadinha": "Transferir a periodicidade da contratação para o trajeto.",
+  "conhecimento": "A frequência do retorno à residência distingue a mobilidade pendular da mudança temporária de temporada.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-geopolitica-x05-10",
   "materia": "geopolitica",
   "aula": "geopolitica-05",
@@ -5760,246 +6000,6 @@ export const FX_04: QuestaoCurso[] = [
   "explicacao": "Pelo art. 138, § 3º, do Código Penal, a exceção da verdade na calúnia é admitida em regra, mas proibida em três casos. Um deles é o crime de ação pública em que o ofendido já foi absolvido por sentença irrecorrível (inciso III). Outro é o crime de ação privada sem condenação por sentença irrecorrível (inciso I), de modo que, estando pendente de julgamento definitivo, a prova da verdade também é vedada.",
   "pegadinha": "Acertar a vedação do inciso III e inverter a regra do inciso I, sugerindo que a pendência do processo de ação privada permitiria provar a verdade.",
   "conhecimento": "Na calúnia sobre crime de ação privada, a exceção da verdade só é admitida se o ofendido já tiver sido condenado por sentença irrecorrível.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-04-12",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Retratação",
-  "subassunto": "Marco temporal, difamação e meios de comunicação",
-  "dificuldade": 5,
-  "raciocinio": "Checar o prazo limite da retratação, se ela vale para difamação e de quem depende o uso do mesmo meio de comunicação.",
-  "enunciado": "O querelado que, antes da sentença, retratar-se cabalmente de difamação cometida por meio de comunicação fica isento de pena, devendo a retratação ocorrer pelos mesmos meios empregados na ofensa se assim desejar o ofendido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "De acordo com o art. 143, caput, do Código Penal, o querelado que se retrata de forma completa antes da sentença nos crimes de calúnia ou difamação fica isento de pena. Quando a ofensa tiver sido praticada por meios de comunicação, o parágrafo único do mesmo artigo prevê que a retratação será feita pelos mesmos meios, desde que assim deseje o ofendido.",
-  "pegadinha": "Misturar três detalhes que costumam confundir: cabimento na difamação, limite antes da sentença e a condição de ser opção do ofendido exigir o mesmo meio.",
-  "conhecimento": "A retratação cabal antes da sentença isenta de pena na calúnia e na difamação, e nos meios de comunicação segue o mesmo meio se o ofendido desejar.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-05-01",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Constrangimento ilegal",
-  "subassunto": "Majorantes do art. 146, § 1º, e emprego de simulacro",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se o número de agentes ultrapassa três e se o simulacro de arma autoriza o aumento de pena do art. 146, § 1º.",
-  "enunciado": "Caso três agentes, utilizando simulacro de arma de fogo, obriguem um motorista a alterar seu trajeto habitual e este acate a ordem por temor, configura-se constrangimento ilegal consumado, com aplicação cumulativa e em dobro das penas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No art. 146 do Código Penal, o constrangimento ilegal é crime material e se consuma quando a vítima faz o que a lei não manda, bastando o simulacro de arma para intimidá-la. Contudo, a causa de aumento do § 1º não se aplica nessa situação por dois motivos. Primeiro, a lei exige a reunião de mais de três pessoas, ou seja, quatro ou mais agentes. Segundo, o entendimento dominante afasta a majorante do emprego de arma quando se utiliza apenas simulacro ou arma de brinquedo.",
-  "pegadinha": "Misturar a configuração válida do crime com simulacro com a exigência mais rígida da majorante de mais de três pessoas e arma verdadeira.",
-  "conhecimento": "A majorante do art. 146, § 1º, exige quatro ou mais agentes ou emprego de arma de verdade, não alcançando o simulacro.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-05-02",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Sequestro e cárcere privado",
-  "subassunto": "Natureza permanente, Súmula 711 do STF e qualificadora temporal",
-  "dificuldade": 5,
-  "raciocinio": "Verificar qual é o prazo exato previsto no art. 148, § 1º, III, do Código Penal para qualificar o cárcere privado.",
-  "enunciado": "O cárcere privado, espécie de sequestro marcada pelo enclausuramento, constitui delito permanente sujeito à lei penal mais grave que entrar em vigor antes de cessar a permanência e qualifica-se quando a privação de liberdade ultrapassa vinte e quatro horas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O cárcere privado é de fato uma espécie de sequestro caracterizada pelo enclausuramento da vítima e tem natureza de crime permanente, aplicando-se a Súmula 711 do STF quando surge lei mais grave antes de a vítima ser libertada. O erro está no tempo necessário para qualificar o crime. Pelo art. 148, § 1º, III, do Código Penal, a pena só sobe para a forma qualificada quando a privação da liberdade dura mais de quinze dias, e não vinte e quatro horas.",
-  "pegadinha": "Trocar o prazo legal de mais de quinze dias do art. 148, § 1º, III, pelo prazo de vinte e quatro horas de outro delito.",
-  "conhecimento": "No sequestro e cárcere privado, a qualificadora ligada à duração da privação de liberdade exige prazo superior a quinze dias.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-05-03",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Intimidação sistemática",
-  "subassunto": "Subsidiariedade, habitualidade, ação penal e penas do art. 146-A",
-  "dificuldade": 5,
-  "raciocinio": "Checar o caráter subsidiário, a impossibilidade de tentativa, a ação penal incondicionada e as penas do caput e do parágrafo único do art. 146-A.",
-  "enunciado": "O delito de intimidação sistemática possui natureza subsidiária, não admite tentativa e submete-se a ação penal pública incondicionada, sendo a modalidade simples punida exclusivamente com multa e a forma qualificada virtual com reclusão e multa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 146-A do Código Penal traz subsidiariedade expressa, pois só se aplica se a conduta não constituir crime mais grave. Por exigir atos repetitivos e constantes, tem característica de crime habitual e não admite tentativa, sendo a ação penal pública incondicionada. Na forma simples do caput, a pena é apenas de multa, enquanto na forma qualificada virtual do parágrafo único a pena é de reclusão de dois a quatro anos e multa.",
-  "pegadinha": "Desconfiar do termo exclusivamente ao ver pena só de multa no caput ou achar que o delito depende de representação da vítima.",
-  "conhecimento": "A intimidação sistemática do art. 146-A é crime habitual, subsidiário e de ação pública incondicionada, com multa no caput e reclusão e multa no parágrafo único.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-05-04",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Violação de domicílio",
-  "subassunto": "Sujeito ativo e conceito penal de casa no art. 150",
-  "dificuldade": 5,
-  "raciocinio": "Conferir quem pode ser sujeito ativo e quais locais integram ou ficam fora do conceito penal de casa nos §§ 4º e 5º do art. 150.",
-  "enunciado": "O proprietário de imóvel locado pode figurar como sujeito ativo do crime de violação de domicílio, delito de mera conduta cujo conceito de casa abrange a boleia de caminhão usada como moradia, mas exclui a hospedaria enquanto aberta, ressalvado o aposento ocupado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A violação de domicílio do art. 150 do Código Penal é crime comum e de mera conduta, podendo ser praticada até pelo proprietário quando o imóvel está alugado, pois a lei protege o morador. O conceito de casa inclui a boleia de caminhão utilizada como moradia pelo motorista. Além disso, conforme o art. 150, § 5º, I, combinado com o § 4º, II, a hospedaria enquanto aberta não é considerada casa, mas o aposento ocupado dentro dela é protegido.",
-  "pegadinha": "Achar que o dono do imóvel não pode cometer violação de domicílio ou que a boleia de caminhão fica fora do conceito penal de casa.",
-  "conhecimento": "No art. 150 do Código Penal, protege-se o morador contra qualquer invasor, inclusive o locador, abrangendo a boleia de caminhão habitada e o quarto ocupado de hospedaria.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-05-05",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Perseguição",
-  "subassunto": "Majorante contra mulher e ação penal no art. 147-A",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir a regra de ação penal da perseguição no art. 147-A, § 3º, da exceção criada para o crime de ameaça.",
-  "enunciado": "Praticado reiteradamente contra mulher por razões da condição de sexo feminino, o crime de perseguição tem sua pena aumentada de metade, afasta o procedimento dos juizados especiais criminais e passa a proceder-se mediante ação penal pública incondicionada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No art. 147-A, § 1º, II, do Código Penal, a perseguição contra mulher por razões da condição de sexo feminino realmente aumenta a pena de metade e afasta o rito dos juizados especiais criminais. Porém, ao contrário do crime de ameaça, a lei não criou exceção quanto à ação penal. Pelo § 3º do art. 147-A, a perseguição procede-se mediante representação em todos os casos, inclusive quando a vítima é mulher nessa condição.",
-  "pegadinha": "Importar para o crime de perseguição a exceção de ação penal pública incondicionada prevista apenas no art. 147, § 2º, para a ameaça.",
-  "conhecimento": "O crime de perseguição do art. 147-A é de ação penal pública condicionada à representação em todas as hipóteses, sem exceção.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-05-06",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Violência psicológica contra a mulher",
-  "subassunto": "Classificação, âmbito de incidência, sujeitos e ação penal do art. 147-B",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se o art. 147-B limita-se ao ambiente doméstico, quem pode praticá-lo e qual a sua classificação e ação penal.",
-  "enunciado": "O crime de violência psicológica contra a mulher, de natureza material e subsidiária, alcança condutas praticadas fora do âmbito doméstico e familiar, admite qualquer pessoa como sujeito ativo e processa-se mediante ação penal pública incondicionada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 147-B do Código Penal descreve crime material, pois exige efetiva comprovação de dano emocional à vítima, e subsidiário, já que só incide se o fato não configurar crime mais grave. Embora a vítima tenha de ser mulher, qualquer pessoa pode ser o autor do delito, que abrange também violências ocorridas fora do ambiente doméstico ou familiar, como no âmbito comunitário ou estatal. A ação penal é pública incondicionada.",
-  "pegadinha": "Restringir o art. 147-B ao contexto da Lei Maria da Penha ou supor que apenas homens podem praticá-lo.",
-  "conhecimento": "A violência psicológica do art. 147-B é crime material, subsidiário, comum quanto ao autor, de ação pública incondicionada e aplicável mesmo fora do lar.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-05-07",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Tráfico de pessoas",
-  "subassunto": "Competência, minorante do art. 149-A, § 2º, e acordo de não persecução penal",
-  "dificuldade": 5,
-  "raciocinio": "Checar a regra de competência, os requisitos cumulativos do § 2º do art. 149-A e o cabimento de acordo de não persecução penal na forma privilegiada.",
-  "enunciado": "No tráfico de pessoas, cuja competência de julgamento pertence em regra à Justiça Estadual, a causa de diminuição de pena de um a dois terços exige que o agente seja primário e não integre organização criminosa, sendo vedado o acordo de não persecução penal mesmo nessa forma privilegiada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A competência para julgar o tráfico de pessoas do art. 149-A do Código Penal é, em regra, da Justiça Estadual, passando à Justiça Federal quando há transposição de fronteiras. Também está correto que a redução de pena de um a dois terços do § 2º exige agente primário que não integre organização criminosa. O erro está na parte final, pois justamente nessa forma privilegiada é cabível o acordo de não persecução penal do art. 28-A do CPP, desde que o crime não envolva violência ou grave ameaça.",
-  "pegadinha": "Estender a vedação prática do acordo de não persecução penal da forma simples (pena mínima de quatro anos) para a modalidade privilegiada.",
-  "conhecimento": "No tráfico de pessoas privilegiado do art. 149-A, § 2º, admite-se acordo de não persecução penal quando não houver violência ou grave ameaça.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-05-08",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Redução a condição análoga à de escravo",
-  "subassunto": "Figura equiparada do art. 149, § 1º, II, permanência e consumação",
-  "dificuldade": 5,
-  "raciocinio": "Verificar a equiparação legal pela retenção de documentos com fim específico e se a consumação exige prova de sofrimento da vítima.",
-  "enunciado": "Incorre nas mesmas penas da redução a condição análoga à de escravo quem se apodera de documentos pessoais do trabalhador com o fim específico de retê-lo no local de trabalho, crime permanente cuja consumação prescinde de efetivo sofrimento da vítima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 149, § 1º, II, do Código Penal, aplica-se a mesma pena do caput a quem se apodera de documentos ou objetos pessoais do trabalhador com o objetivo específico de retê-lo no local de trabalho. Trata-se de crime permanente, permitindo prisão em flagrante enquanto durar a situação. Para a consumação, basta a efetiva subjugação mediante uma das condutas descritas na lei, não sendo necessário comprovar efetivo sofrimento da vítima.",
-  "pegadinha": "Supor que a retenção de documentos sem violência física não se equipara ao caput ou exigir demonstração de sofrimento efetivo do trabalhador.",
-  "conhecimento": "O apoderamento de documentos com o fim de reter o trabalhador equipara-se ao caput do art. 149, sendo delito permanente que dispensa sofrimento efetivo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-05-09",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Correspondência comercial",
-  "subassunto": "Sujeitos, tentativa, ação penal e Lei nº 9.099/1995 no art. 152",
-  "dificuldade": 5,
-  "raciocinio": "Conferir os sujeitos ativo e passivo, a admissibilidade de tentativa, a ação penal e a pena máxima do art. 152 do Código Penal.",
-  "enunciado": "O crime de correspondência comercial tem como sujeito passivo o estabelecimento comercial ou industrial, exige como sujeito ativo sócio ou empregado, admite tentativa e procede-se somente mediante representação, sujeitando-se aos institutos da Lei nº 9.099/1995.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 152 do Código Penal tipifica crime próprio, que só pode ser praticado por sócio ou empregado que abusa dessa condição, tendo como vítima o estabelecimento comercial ou industrial. A conduta admite tentativa e, conforme o parágrafo único, a ação penal é pública condicionada à representação. Como a pena é de detenção de três meses a dois anos, trata-se de infração de menor potencial ofensivo sujeita aos benefícios da Lei nº 9.099/1995.",
-  "pegadinha": "Desconfiar do termo somente ou duvidar que o crime comporte tentativa e os benefícios dos juizados especiais criminais.",
-  "conhecimento": "A violação de correspondência comercial do art. 152 é crime próprio de sócio ou empregado, de ação condicionada à representação e de menor potencial ofensivo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-05-10",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Violação de correspondência",
-  "subassunto": "Vigência do art. 151, § 1º, II, e ação penal na forma qualificada do § 3º",
-  "dificuldade": 5,
-  "raciocinio": "Checar se a Lei nº 9.296/1996 revogou o art. 151, § 1º, II, e qual é a ação penal na forma qualificada do art. 151, § 3º.",
-  "enunciado": "A conduta de divulgar indevidamente conversação telefônica entre terceiros, não revogada pela lei de interceptações telefônicas, submete-se à ação penal pública condicionada à representação, inclusive quando praticada com abuso de função em serviço telefônico.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A divulgação indevida de conversação telefônica entre terceiros, prevista no art. 151, § 1º, II, do Código Penal, realmente não foi revogada pela Lei nº 9.296/1996, pois tutelam condutas distintas. Em regra, esse crime depende de representação da vítima. Entretanto, o § 4º do art. 151 excepciona expressamente a forma qualificada do § 3º, de modo que, havendo abuso de função em serviço postal, telegráfico, radioelétrico ou telefônico, a ação penal é pública incondicionada.",
-  "pegadinha": "Ignorar a ressalva expressa do art. 151, § 4º, que torna pública incondicionada a ação penal quando há abuso de função do § 3º.",
-  "conhecimento": "No art. 151 do Código Penal, a ação penal é condicionada à representação como regra, mas torna-se pública incondicionada na forma qualificada pelo abuso de função.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-05-11",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Divulgação de segredo",
-  "subassunto": "Qualificadora do art. 153, § 1º-A, ação penal e dispensa de potencialidade lesiva",
-  "dificuldade": 5,
-  "raciocinio": "Confrontar os requisitos do caput e do § 1º-A do art. 153 quanto à potencialidade de causar dano e à ação penal do § 2º.",
-  "enunciado": "Na modalidade qualificada de divulgação de segredo relativa a informações sigilosas ou reservadas, contidas ou não em bancos de dados da Administração Pública, a ação penal é incondicionada se resultar prejuízo ao poder público, exigindo o tipo a potencialidade de causar dano a outrem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 153, § 1º-A, do Código Penal, pune-se de forma qualificada a divulgação sem justa causa de informações sigilosas ou reservadas, estejam ou não em sistemas ou bancos de dados da Administração Pública, sendo a ação penal incondicionada se resultar prejuízo ao ente estatal, nos termos do § 2º. O erro está na exigência final, pois a potencialidade de produzir dano a outrem só é elemento do caput. Na qualificadora do § 1º-A, basta a mera revelação indevida.",
-  "pegadinha": "Transpor para a qualificadora do § 1º-A a exigência de potencialidade de causar dano que existe apenas no caput do art. 153.",
-  "conhecimento": "A qualificadora do art. 153, § 1º-A, dispensa a potencialidade de dano a outrem e tem ação penal incondicionada quando resulta prejuízo à Administração Pública.",
   "origem": "inedita"
  }
 ];

@@ -3,6 +3,246 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_03: QuestaoCurso[] = [
  {
+  "id": "fx-especial-x08-12",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Competências",
+  "subassunto": "Delegação das privativas",
+  "dificuldade": 5,
+  "raciocinio": "Veja o que o parágrafo único do art. 24-A permite.",
+  "enunciado": "As infrações que a Lei nº 14.599/2023 reservou, em caráter privativo, aos órgãos executivos de trânsito dos estados não podem ser fiscalizadas por órgão municipal, nem mesmo mediante convênio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As competências privativas do estado e do município podem ser delegadas pelo convênio do art. 25 do CTB (art. 24-A, parágrafo único). Privativa, aqui, não quer dizer que não se possa passar adiante.",
+  "pegadinha": "Tratar privativo como se fosse exclusivo e indelegável.",
+  "conhecimento": "Competência privativa no CTB: delegável por convênio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-01",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Etilômetro",
+  "subassunto": "Desconto de 8% e corte das casas",
+  "dificuldade": 5,
+  "raciocinio": "Faça a conta do erro e corte as casas, sem arredondar.",
+  "enunciado": "Em fiscalização de rotina, o etilômetro de um agente registrou medição de 0,90 mg/L de álcool no ar alveolar. Nessa situação, o valor considerado que deve constar do auto de infração é de 0,82 mg/L.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Acima de 0,40 até 2,00 mg/L, o erro máximo admissível é de 8% do valor medido. Conta: 8% de 0,90 = 0,072; e 0,90 − 0,072 = 0,828. Só valem duas casas decimais, e o resto é cortado, sem arredondar: fica 0,82. É a tabela do Anexo I da Resolução Contran nº 1.031/2026.",
+  "pegadinha": "Arredondar 0,828 para 0,83.",
+  "conhecimento": "De 0,40 a 2,00 mg/L: desconta 8% e corta na segunda casa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-02",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Outras substâncias",
+  "subassunto": "Resultado qualitativo",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o meio está nas duas listas, a do art. 8º e a do art. 9º.",
+  "enunciado": "O resultado positivo em aparelho certificado para detectar substância psicoativa diversa do álcool, embora não indique a quantidade presente no organismo, é meio apto a caracterizar tanto a infração de dirigir sob influência quanto o crime de embriaguez ao volante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Esse aparelho só responde positivo ou negativo, sem medir quantidade. Mesmo assim, o positivo aparece nas duas listas da Resolução Contran nº 1.031/2026: a da infração (art. 8º) e a do crime (art. 9º).",
+  "pegadinha": "Pensar que o crime sempre exige uma quantidade mínima medida.",
+  "conhecimento": "Aparelho positivo para outra substância: infração e crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-03",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Recusa",
+  "subassunto": "Condutor sem sinais",
+  "dificuldade": 5,
+  "raciocinio": "Separe duas perguntas: pode oferecer o teste? E o que acontece se a pessoa nega?",
+  "enunciado": "O condutor que não apresenta sinal algum de alteração pode ser submetido ao etilômetro, e a sua recusa ao teste configura infração autônoma, com as mesmas penalidades previstas para quem dirige sob a influência de álcool.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A fiscalização pode alcançar qualquer condutor, mesmo sem sinal de bebida. Quem recusa o teste e não tem dois sinais responde pelo art. 165-A do CTB: multa multiplicada por dez e suspensão por 12 meses. São as mesmas penalidades do art. 165.",
+  "pegadinha": "Achar que o agente precisa ver sinais antes de oferecer o teste.",
+  "conhecimento": "Recusa sem sinais: art. 165-A, com as penas do art. 165.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-04",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Auto de infração",
+  "subassunto": "Quem recebeu o veículo",
+  "dificuldade": 5,
+  "raciocinio": "Prescinde quer dizer dispensa: pense no que é essencial no auto.",
+  "enunciado": "Para a regularidade do auto de infração por dirigir sob a influência de álcool, prescinde-se do registro dos procedimentos de fiscalização realizados com o condutor habilitado que recebeu o veículo retido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem busca o veículo também é fiscalizado antes de sair dirigindo. Mas o art. 11 da Resolução Contran nº 1.031/2026 não exige que isso conste do auto para ele ser válido. O auto trata do condutor autuado, e não de quem veio buscar o carro.",
+  "pegadinha": "Confundir o dever de fiscalizar quem busca o veículo com o dever de registrar isso no auto.",
+  "conhecimento": "Fiscalizar quem recebe o veículo: sim. Escrever isso no auto: não é requisito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-05",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Etilômetro",
+  "subassunto": "Menor medição que gera infração",
+  "dificuldade": 5,
+  "raciocinio": "Desconte 0,032 e compare com o limite, que é zero.",
+  "enunciado": "Um condutor, sem sinais de alteração, soprou um etilômetro regular, que registrou medição de 0,05 mg/L. Nesse caso, o valor considerado é de 0,01 mg/L, suficiente para a autuação por dirigir sob a influência de álcool.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Abaixo de 0,40 mg/L, desconta-se 0,032. Conta: 0,05 − 0,032 = 0,018, que vira 0,01, porque só valem duas casas, sem arredondar. Como o limite da infração é zero, 0,01 já leva ao art. 165 do CTB.",
+  "pegadinha": "Pensar que 0,05 é tolerância e que só acima dela há infração.",
+  "conhecimento": "0,05 medido vira 0,01 considerado: aí começa a infração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-06",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Crime",
+  "subassunto": "Exame suplementar como contraprova",
+  "dificuldade": 5,
+  "raciocinio": "Separe o uso do exame no inquérito do uso do etilômetro na autuação.",
+  "enunciado": "Caracterizado o crime de embriaguez ao volante por medição no etilômetro, o exame de sangue feito depois pode servir de contraprova no inquérito, sem que o teste de ar alveolar perca a validade para a infração administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pela Resolução Contran nº 1.031/2026, art. 9º, sangue, exame clínico e laboratório são exames suplementares do crime e podem servir de contraprova no inquérito. O etilômetro continua valendo para a infração do art. 165. As duas esferas, a penal e a administrativa, andam juntas.",
+  "pegadinha": "Achar que o exame posterior anula o resultado do etilômetro para a multa.",
+  "conhecimento": "Exames suplementares: contraprova no inquérito; a infração segue pelo etilômetro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-07",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Infração",
+  "subassunto": "Exame de sangue",
+  "dificuldade": 5,
+  "raciocinio": "Lembre qual lista traz o exame de sangue: a da infração ou a do crime.",
+  "enunciado": "Entre os meios de caracterização da infração de dirigir sob a influência de álcool, a Resolução Contran nº 1.031/2026 prevê o etilômetro, os sinais de alteração da capacidade psicomotora e o exame de sangue com qualquer concentração de álcool.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 8º da Resolução Contran nº 1.031/2026 lista o etilômetro, o aparelho de outras substâncias e os sinais. O exame de sangue saiu da lista da infração. Hoje ele aparece só no crime (art. 9º), a partir de 6 dg de álcool por litro de sangue. Na resolução antiga, a 432/2013, o sangue servia para a infração.",
+  "pegadinha": "Responder pela regra antiga, da Resolução 432/2013.",
+  "conhecimento": "Na 1.031, sangue é meio do crime, não da infração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-08",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Crime",
+  "subassunto": "Quem decide os exames suplementares",
+  "dificuldade": 5,
+  "raciocinio": "Veja em que fase o exame ocorre: na via ou já na Polícia Judiciária.",
+  "enunciado": "Configurado o crime de embriaguez ao volante, a realização dos exames suplementares de sangue, clínico ou de laboratório fica a critério do agente da autoridade de trânsito que fez a abordagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem decide sobre esses exames é a autoridade policial, para quem o condutor é encaminhado (art. 9º da Resolução Contran nº 1.031/2026). O agente de trânsito escolhe os procedimentos da fiscalização na via, como o etilômetro, e reúne as provas.",
+  "pegadinha": "Trocar a autoridade policial pelo agente de trânsito.",
+  "conhecimento": "Exames suplementares do crime: critério da autoridade policial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-09",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Outras substâncias",
+  "subassunto": "Certificação do aparelho",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte de qual aparelho é essa exigência.",
+  "enunciado": "O aparelho destinado a detectar substância psicoativa diversa do álcool deve ter modelo aprovado pelo Inmetro e passar pelas verificações inicial, eventual, em serviço e periódica, sob pena de não servir à autuação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Modelo aprovado pelo Inmetro e quatro verificações são exigências do etilômetro (art. 5º). O aparelho de outras substâncias precisa de certificação no sistema de avaliação da conformidade, feita por organismo acreditado pelo Inmetro (art. 6º da Resolução Contran nº 1.031/2026).",
+  "pegadinha": "Passar para um aparelho a exigência que é do outro.",
+  "conhecimento": "Etilômetro: modelo aprovado e quatro verificações. Outro aparelho: certificação por organismo acreditado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-10",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Recusa",
+  "subassunto": "Recusa com dois sinais",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o crime depende sempre do número do aparelho.",
+  "enunciado": "O condutor que recusa o etilômetro e apresenta, em conjunto, dificuldade de equilíbrio e fala alterada deve ser autuado por dirigir sob a influência de álcool, ficando afastado o crime por falta de medição do teor alcoólico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte segue o art. 8º da Resolução Contran nº 1.031/2026: com dois sinais, a autuação é pelo art. 165. O erro está no fim. O crime também pode ser provado por sinais (art. 306, § 1º, II, do CTB), mesmo sem nenhuma medição.",
+  "pegadinha": "A primeira parte é verdadeira e distrai do erro no final.",
+  "conhecimento": "Dois sinais provam a infração e também podem provar o crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x09-11",
+  "materia": "transito",
+  "aula": "transito-11",
+  "topico": "Auto de infração",
+  "subassunto": "Aparelho descartável",
+  "dificuldade": 5,
+  "raciocinio": "Veja se ser descartável muda os dados do auto.",
+  "enunciado": "No auto de infração lavrado com base em aparelho descartável que detectou substância psicoativa diversa do álcool, devem constar a marca, o modelo e a substância detectada, dispensado o número de identificação do aparelho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 10 da Resolução Contran nº 1.031/2026 pede marca, modelo, número de identificação e tipo de substância detectada. O número é exigido mesmo quando o aparelho é descartável. O que o auto pode deixar de trazer é o limite regulamentado, que é sempre zero.",
+  "pegadinha": "Parece lógico dispensar o número de um aparelho que vai para o lixo.",
+  "conhecimento": "Aparelho descartável também tem número de identificação no auto.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-especial-x09-12",
   "materia": "transito",
   "aula": "transito-11",
@@ -5760,246 +6000,6 @@ export const FX_03: QuestaoCurso[] = [
   "explicacao": "O governo já orientava a expansão dos transportes para as rodovias antes da chegada das grandes montadoras. A instalação delas intensificou os investimentos e consolidou essa escolha.",
   "pegadinha": "O marco da consolidação foi tomado como o da decisão inicial.",
   "conhecimento": "A política rodoviarista antecedeu a expansão da indústria automobilística.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x04-10",
-  "materia": "geopolitica",
-  "aula": "geopolitica-04",
-  "topico": "Logística agrícola",
-  "subassunto": "Intermodalidade e custo do frete",
-  "dificuldade": 5,
-  "raciocinio": "Considere o volume consolidado e a função de cada trecho.",
-  "enunciado": "Em um corredor de exportação de grãos, o baixo custo hidroviário por tonelada-quilômetro pode justificar o transbordo do caminhão para a barcaça mesmo quando a coleta rodoviária alcança diretamente cada produtor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A facilidade de chegar às propriedades favorece o caminhão na coleta. Com grande volume reunido, percurso fluvial longo e prazo folgado, a economia no frete pode compensar a transferência da carga.",
-  "pegadinha": "A vantagem do serviço porta a porta pode se limitar a uma etapa do percurso.",
-  "conhecimento": "A integração modal combina a capilaridade rodoviária com a capacidade hidroviária.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x04-11",
-  "materia": "geopolitica",
-  "aula": "geopolitica-04",
-  "topico": "Transporte dutoviário",
-  "subassunto": "Fluxo e velocidade",
-  "dificuldade": 5,
-  "raciocinio": "Separe a quantidade movimentada da velocidade de deslocamento.",
-  "enunciado": "Em um corredor de exportação de minério, o elevado investimento inicial em dutos pode ser compensado pela operação contínua de baixo custo, mesmo com baixa velocidade de deslocamento da carga.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Um mineroduto pode movimentar grandes volumes ao longo do tempo. O fluxo contínuo e o baixo custo de operação ajudam a recuperar o investimento inicial, ainda que cada parcela avance devagar.",
-  "pegadinha": "A velocidade do produto e o volume total transportado são medidas distintas.",
-  "conhecimento": "Os dutos favorecem fluxos regulares de grande volume entre pontos fixos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x04-12",
-  "materia": "geopolitica",
-  "aula": "geopolitica-04",
-  "topico": "Transporte aéreo",
-  "subassunto": "Distribuição espacial da rede",
-  "dificuldade": 5,
-  "raciocinio": "Diferencie acesso a áreas remotas e concentração do tráfego.",
-  "enunciado": "A capacidade do transporte aéreo de atender localidades isoladas aproxima sua distribuição espacial da observada na navegação interior, com predomínio do fluxo nacional de passageiros na região Norte.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A aviação permite alcançar áreas isoladas, mas o movimento de passageiros se concentra no Centro-Sul. A navegação interior é que se destaca no Norte. Muitas pistas locais têm pouco movimento.",
-  "pegadinha": "A distribuição das pistas pode diferir da distribuição dos passageiros.",
-  "conhecimento": "O alcance territorial da aviação convive com a concentração do tráfego em poucos aeroportos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x05-01",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Fecundidade",
-  "subassunto": "Reposição e crescimento natural",
-  "dificuldade": 5,
-  "raciocinio": "Distinga a média por mulher do total de nascimentos.",
-  "enunciado": "Em uma população com saldo migratório nulo, a fecundidade inferior ao nível de reposição é compatível com aumento do contingente total e estreitamento relativo da base da pirâmide etária.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Se há muitas mulheres em idade fértil, os nascimentos ainda podem superar os óbitos. Com maior longevidade, as crianças podem perder participação no total enquanto a população cresce.",
-  "pegadinha": "Confundir reposição entre gerações com equilíbrio imediato entre nascimentos e mortes.",
-  "conhecimento": "A composição etária influencia o crescimento natural.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x05-02",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Indicadores demográficos",
-  "subassunto": "Mortalidade infantil e natalidade",
-  "dificuldade": 5,
-  "raciocinio": "Compare as bases de cálculo dos indicadores.",
-  "enunciado": "Em uma localidade com população média constante, a queda da natalidade acompanhada de redução proporcionalmente menor nos óbitos de menores de um ano implica queda da taxa de mortalidade infantil.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Com a população média constante, os nascidos vivos diminuíram na mesma proporção que a natalidade. Como os óbitos infantis caíram menos, passaram a representar uma fração maior dos nascidos vivos.",
-  "pegadinha": "Usar a população total como denominador das duas taxas.",
-  "conhecimento": "A mortalidade infantil relaciona os óbitos antes do primeiro aniversário aos nascidos vivos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x05-03",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Estrutura etária",
-  "subassunto": "Variação regional da idade mediana",
-  "dificuldade": 5,
-  "raciocinio": "Separe a posição final de cada região da variação no período.",
-  "enunciado": "Entre os censos de 2010 e 2022, a idade mediana aumentou mais no Nordeste que no Sul, embora a população sulista tenha encerrado o período com idade mediana superior à nordestina.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No Nordeste, a mediana passou de 27 para 33 anos. No Sul, passou de 31 para 36 anos. O Nordeste avançou seis anos e o Sul, cinco.",
-  "pegadinha": "Tomar a região mais envelhecida pela que teve maior avanço da mediana.",
-  "conhecimento": "A idade mediana divide a população ordenada por idade em duas metades.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x05-04",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Envelhecimento",
-  "subassunto": "Razão de dependência",
-  "dificuldade": 5,
-  "raciocinio": "Identifique quem entra no denominador e compare as variações relativas.",
-  "enunciado": "Se a população de 15 a 64 anos crescer à mesma taxa que a população total, a razão de dependência aumentará caso o contingente de idosos cresça mais depressa que o de crianças.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A parcela de pessoas em idade ativa permanece constante. A parcela restante também permanece constante, ainda que os idosos ganhem espaço entre os dependentes. A razão entre as duas parcelas fica igual.",
-  "pegadinha": "Confundir o peso dos idosos entre os dependentes com o peso de todos os dependentes sobre a população em idade ativa.",
-  "conhecimento": "A razão de dependência total reúne os menores de 15 anos e as pessoas de 65 anos ou mais no numerador.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x05-05",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Bônus demográfico",
-  "subassunto": "Produtividade e longevidade",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o mecanismo que compensa a redução da força de trabalho.",
-  "enunciado": "Na distinção entre os bônus demográficos, a manutenção da produção com menos trabalhadores, decorrente de maior rendimento por trabalhador, caracteriza o bônus da longevidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O ganho descrito é de produtividade. O bônus da longevidade decorre da possibilidade de participação ativa das pessoas que vivem mais e envelhecem com saúde.",
-  "pegadinha": "Classificar o ganho pela época em que surge, em vez de identificar sua causa.",
-  "conhecimento": "O aumento da produção por trabalhador pode compensar a redução da força de trabalho.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x05-06",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Políticas públicas",
-  "subassunto": "Envelhecimento e financiamento",
-  "dificuldade": 5,
-  "raciocinio": "Compare o número de alunos e a relação entre contribuintes e aposentados.",
-  "enunciado": "A queda persistente da fecundidade pode ampliar o gasto por aluno sem aumento do orçamento real do ensino e, mais tarde, reduzir o número de novos contribuintes por aposentado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Com menos matrículas e o mesmo orçamento, há mais recursos por aluno. Quando as gerações menores chegam ao mercado de trabalho, há menos contribuintes potenciais para financiar as aposentadorias.",
-  "pegadinha": "Ignorar o intervalo entre a entrada na escola e o ingresso no trabalho.",
-  "conhecimento": "A redução dos nascimentos afeta a demanda escolar antes de afetar a oferta de novos trabalhadores.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x05-07",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Recenseamento",
-  "subassunto": "Identificação de indígenas e quilombolas",
-  "dificuldade": 5,
-  "raciocinio": "Diferencie a ampliação da coleta da estreia de um quesito.",
-  "enunciado": "No censo nacional de 2022, a ampliação da investigação em localidades indígenas coincidiu com a primeira identificação censitária específica da população quilombola.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A população indígena já aparecia em levantamentos anteriores. A coleta passou a alcançar outras localidades indígenas, enquanto a identificação específica dos quilombolas estreou nesse censo.",
-  "pegadinha": "Atribuir a estreia no recenseamento aos dois grupos.",
-  "conhecimento": "Mudanças na cobertura da coleta exigem cautela na comparação dos totais indígenas entre censos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x05-08",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Migrações internas",
-  "subassunto": "Fronteira agrícola e êxodo rural",
-  "dificuldade": 5,
-  "raciocinio": "Distinga a atração regional do destino dos trabalhadores rurais.",
-  "enunciado": "No Centro-Oeste, a expansão da agricultura mecanizada favoreceu a imigração inter-regional e, simultaneamente, o êxodo rural em áreas de substituição de mão de obra por máquinas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A abertura de áreas de produção atraiu migrantes de outras regiões. Nas propriedades mecanizadas, parte dos trabalhadores perdeu ocupação e buscou emprego nas cidades.",
-  "pegadinha": "Supor que a atração de migrantes pela região assegure a permanência da mão de obra no campo.",
-  "conhecimento": "A expansão da fronteira agrícola e a saída de trabalhadores do campo podem coexistir na mesma região.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x05-09",
-  "materia": "geopolitica",
-  "aula": "geopolitica-05",
-  "topico": "Mobilidade populacional",
-  "subassunto": "Sazonalidade e deslocamento pendular",
-  "dificuldade": 5,
-  "raciocinio": "Separe a duração do contrato da frequência do retorno ao domicílio.",
-  "enunciado": "Durante a alta temporada, uma trabalhadora contratada por uma pousada em município vizinho retorna à sua residência após cada jornada. A periodicidade anual da contratação torna sazonal esse deslocamento diário.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O emprego é sazonal. O trajeto é pendular, pois a trabalhadora retorna para casa a cada dia. Na migração sazonal, ela passaria a temporada fora e voltaria ao fim do período.",
-  "pegadinha": "Transferir a periodicidade da contratação para o trajeto.",
-  "conhecimento": "A frequência do retorno à residência distingue a mobilidade pendular da mudança temporária de temporada.",
   "origem": "inedita"
  }
 ];
