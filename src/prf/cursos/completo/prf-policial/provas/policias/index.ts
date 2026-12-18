@@ -218,4 +218,58 @@ export const PROVAS_POLICIAS: ProvaAnterior[] = [
         ),
       ),
   },
+  {
+    id: "pcro22esc",
+    titulo: "PC-RO 2022",
+    subtitulo: "Escrivão de Polícia · prova de 9/10/2022",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Conhecimentos gerais", "total": 0}, {"nome": "Conhecimentos específicos", "total": 67}],
+    nomes: NOMES,
+    linguas: false,
+    formato: "multipla",
+    anulados: "A banca anulou 3 questões, que ficaram fora: 32, 78 e 91. Parte do caderno não está mais no site da banca, por isso faltam questões: 1 a 30.",
+    pagina: "https://www.cebraspe.org.br/concursos/PC_RO_22",
+    carregar: () =>
+      import("./pcro22esc").then((m) =>
+        montarMultipla(
+          {
+            prefixo: "pol-prova-pcro22esc",
+            prova: "PC-RO 2022 — Escrivão de Polícia",
+            banca: "Cebraspe",
+            aplicadaEm: "09/10/2022",
+            fonte: "Cebraspe — 2022 — PC-RO — Escrivão de Polícia — prova de 9/10/2022",
+            cadernos: { comum: "PC_RO_22" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
+  {
+    id: "pmro22",
+    titulo: "PM-RO 2022",
+    subtitulo: "Oficial Combatente · prova de 9/10/2022",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Direito constitucional", "total": 10}, {"nome": "Direito penal", "total": 10}, {"nome": "Direito processual penal", "total": 10}, {"nome": "Legislação penal e processual penal extravagante", "total": 14}, {"nome": "Direito administrativo", "total": 15}, {"nome": "Direito penal militar", "total": 15}, {"nome": "Direito processual penal militar", "total": 10}, {"nome": "História e geografia de Rondônia", "total": 10}, {"nome": "Legislação institucional", "total": 5}],
+    nomes: NOMES,
+    linguas: false,
+    formato: "multipla",
+    anulados: "A banca anulou 1 questão, que ficou fora: 40.",
+    pagina: "https://www.cebraspe.org.br/concursos/PM_RO_22",
+    carregar: () =>
+      import("./pmro22").then((m) =>
+        montarMultipla(
+          {
+            prefixo: "pol-prova-pmro22",
+            prova: "PM-RO 2022 — Oficial Combatente",
+            banca: "Cebraspe",
+            aplicadaEm: "09/10/2022",
+            fonte: "Cebraspe — 2022 — PM-RO — Oficial Combatente — prova de 9/10/2022",
+            cadernos: { comum: "PM_RO_22" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
 ];
