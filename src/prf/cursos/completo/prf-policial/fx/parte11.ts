@@ -3,6 +3,851 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_11: QuestaoCurso[] = [
  {
+  "id": "mn-pt-08-5-02",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações substantivas",
+  "subassunto": "Conjunção integrante se e objeto direto",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o destinatário da pergunta e o conteúdo perguntado.",
+  "enunciado": "“Aos passageiros do último ônibus perguntou o fiscal se o letreiro estava aceso.” A conjunção integrante “se” introduz uma oração substantiva que funciona como objeto indireto de “perguntou”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “perguntou”. O fiscal perguntou o quê? Se o letreiro estava aceso. Essa oração é o objeto direto, o conteúdo da pergunta. O objeto indireto indica a quem ele perguntou, “aos passageiros do último ônibus”.",
+  "pegadinha": "O destinatário aparece antes do verbo e longe da oração que contém a pergunta.",
+  "conhecimento": "A conjunção integrante “se” pode introduzir uma oração que completa diretamente um verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-03",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações substantivas",
+  "subassunto": "Objetiva indireta e completiva nominal encaixada",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a que palavra se liga cada trecho iniciado por “de”.",
+  "enunciado": "“Os moradores desistiram de exigir a garantia de que o poço seria reaberto.” A oração “de que o poço seria reaberto” integra uma oração objetiva indireta e exerce, ela própria, a função de objeto indireto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Comece por “desistiram”. De que os moradores desistiram? De exigir a garantia de que o poço seria reaberto. Dentro dessa resposta, pergunte de que se dá garantia. A última oração completa o nome “garantia” e é completiva nominal.",
+  "pegadinha": "A função do trecho maior foi atribuída também à oração que ele contém.",
+  "conhecimento": "A objetiva indireta completa um verbo com preposição e a completiva nominal completa um nome.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-04",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações substantivas",
+  "subassunto": "Apositiva reduzida de infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Procure o termo que já indica aquilo que restava.",
+  "enunciado": "“Aos restauradores restava uma saída — reconstituir o desenho a partir de fotografias.” A oração de infinitivo exerce função de aposto do sujeito de “restava”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “restava”. O que restava aos restauradores? Uma saída, que é o sujeito. “Reconstituir o desenho a partir de fotografias” especifica essa saída e funciona como aposto, uma explicação do sujeito.",
+  "pegadinha": "O infinitivo aparece depois de um verbo que também admite uma oração como sujeito.",
+  "conhecimento": "Uma oração apositiva pode explicar o sujeito e apresentar o verbo no infinitivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-05",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações substantivas",
+  "subassunto": "Agente da passiva e sujeito oracional",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o conteúdo anunciado de quem fez o anúncio.",
+  "enunciado": "“Foi anunciado por quem coordenava o resgate que a busca prosseguiria durante a noite.” O trecho “por quem coordenava o resgate” exerce a função de agente da passiva da oração principal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Parta de “foi anunciado”. O que foi anunciado? Que a busca prosseguiria durante a noite. Quem fez o anúncio? O trecho “por quem coordenava o resgate” identifica quem praticou a ação, o agente da passiva.",
+  "pegadinha": "Há duas orações depois de “foi anunciado”, mas só uma identifica o autor do anúncio.",
+  "conhecimento": "O agente da passiva pode ser expresso por uma oração iniciada por “por quem”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-06",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações substantivas",
+  "subassunto": "Subjetiva com verbo de reação",
+  "dificuldade": 5,
+  "raciocinio": "Separe quem sente o espanto daquilo que o provoca.",
+  "enunciado": "“Espantou os pesquisadores, já na primeira coleta, que houvesse peixes naquela lagoa.” A oração introduzida por “que” classifica-se como substantiva objetiva direta de “espantou”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Encontre “espantou”. O que espantou os pesquisadores? Que houvesse peixes naquela lagoa. Essa oração é subjetiva, pois ocupa o lugar de sujeito. “Os pesquisadores” é o objeto direto e indica quem sentiu o espanto.",
+  "pegadinha": "O grupo de pessoas aparece antes da oração que indica a causa do espanto.",
+  "conhecimento": "A oração que funciona como sujeito pode vir depois do objeto direto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-07",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Comparativa com verbo subentendido",
+  "dificuldade": 5,
+  "raciocinio": "Recupere o verbo depois de “quanto” e identifique os termos confrontados.",
+  "enunciado": "“No ensaio, a cortina de tecido reteve tanta poeira quanto a tela metálica.” Com a repetição de “reteve” logo após “quanto”, ficaria explícito o verbo de uma oração subordinada adverbial proporcional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “reteve”. Quanta poeira a cortina reteve? Tanta quanto reteve a tela. Comparam-se as quantidades retidas pelos dois materiais, sem indicar que uma varia com a outra. A oração é comparativa.",
+  "pegadinha": "A sequência “tanta... quanto” sugere uma relação entre grandezas que variam juntas.",
+  "conhecimento": "A oração comparativa pode ter o verbo subentendido quando ele já aparece na principal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-08",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Condicional com se e caso",
+  "dificuldade": 5,
+  "raciocinio": "Confira a forma que o verbo assume com cada conector na hipótese futura.",
+  "enunciado": "“O arquivo, se vier a público o diário de bordo, abrirá uma nova sala de consulta.” A substituição de “se vier” por “caso venha” preservaria a correção gramatical e o valor condicional da oração intercalada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “abrirá” e “vier”. Em que hipótese o arquivo abrirá a sala? Na de o diário vir a público. Para expressar essa condição futura, usa-se “se vier” ou “caso venha”.",
+  "pegadinha": "A equivalência de sentido entre os conectores pode levar à manutenção indevida de “vier”.",
+  "conhecimento": "Na hipótese futura, a troca de “se” por “caso” pode exigir a passagem do futuro para o presente do subjuntivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-09",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Final reduzida e sujeito da ação pretendida",
+  "dificuldade": 5,
+  "raciocinio": "Compare quem executa a ação principal com quem deve alcançar o objetivo.",
+  "enunciado": "“Para que os visitantes distingam os relevos, a guia inclina a lanterna.” A reescrita “Para os visitantes distinguirem os relevos, a guia inclina a lanterna” mantém o valor final da oração inicial e o sujeito de “distinguir”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Encontre “inclina”. Para que a guia inclina a lanterna? Para os visitantes distinguirem os relevos. Nas duas versões, os visitantes distinguem os relevos e a guia inclina a lanterna. A oração é final porque indica o objetivo da guia.",
+  "pegadinha": "O sujeito do infinitivo é diferente do sujeito da oração principal.",
+  "conhecimento": "Uma oração final reduzida de infinitivo pode ter sujeito próprio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-10",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Conformativa e comparativa com como",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o segundo verbo apresenta um critério ou uma ação semelhante.",
+  "enunciado": "“As amostras, como prescreve o protocolo, seguem em caixas opacas.” A oração intercalada tem o mesmo valor adverbial de “como treme uma folha ao vento” em “A agulha treme como treme uma folha ao vento”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Observe “seguem” e “treme”. Segundo que orientação seguem as amostras? A do protocolo, o que indica conformidade. A que se compara o tremor da agulha? Ao de uma folha, o que indica comparação.",
+  "pegadinha": "A repetição de “como” encobre a diferença entre seguir um modelo e comparar movimentos.",
+  "conhecimento": "“Como” pode introduzir uma regra seguida na ação ou o segundo termo de uma comparação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-11",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Proporcional com variação inversa",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o que aumenta e o que diminui nas duas partes do período.",
+  "enunciado": "“Quanto mais densa ficava a névoa, menos nítidos pareciam os contornos da serra.” A oração que contém o verbo “ficava” classifica-se como adverbial proporcional, ainda que se omita “tanto” antes de “menos”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “ficava” e “pareciam”. O que acontecia com a nitidez a cada aumento da densidade da névoa? Ela diminuía. Essa variação em sentidos opostos indica proporção mesmo sem a palavra “tanto”.",
+  "pegadinha": "A presença de “mais” e “menos” pode sugerir uma simples comparação.",
+  "conhecimento": "A construção “quanto mais... menos” pode exprimir proporção inversa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-12",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Temporal e condicional com desde que",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o início de um período de uma exigência para obter acesso.",
+  "enunciado": "“Desde que o acervo chegou, a sala permanece aberta. O público pode consultar os mapas desde que use luvas.” A segunda ocorrência de “desde que” conserva o valor temporal da primeira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Observe “permanece” e “pode consultar”. Desde quando a sala permanece aberta? Desde a chegada do acervo, que marca o início de um período. Em que condição o público pode consultar os mapas? O uso de luvas é uma exigência, por isso a segunda oração é condicional.",
+  "pegadinha": "A mesma expressão liga um fato passado e uma exigência a ações no presente.",
+  "conhecimento": "“Desde que” pode marcar um ponto inicial no tempo ou introduzir uma condição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-13",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Causal reduzida de infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a falta de refrigeração explica a perda nas duas versões.",
+  "enunciado": "“Por não dispor de refrigeração, o depósito perdeu parte da colheita.” A relação entre a oração de infinitivo e a principal seria mantida com a redação “Como o depósito não dispunha de refrigeração, perdeu parte da colheita”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Encontre “perdeu”. Por que o depósito perdeu parte da colheita? Faltava refrigeração. A oração com “dispor” e a oração com “dispunha” indicam a mesma causa.",
+  "pegadinha": "A mudança de posição de “o depósito” pode encobrir a relação entre os fatos.",
+  "conhecimento": "Uma oração causal com “por” e infinitivo pode equivaler a uma oração iniciada por “como”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-14",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Consecutiva com intensificador distante",
+  "dificuldade": 5,
+  "raciocinio": "Relacione o primeiro termo do período ao trecho que vem depois de “que”.",
+  "enunciado": "“Tal foi o acúmulo de areia junto aos pilares que o canal mudou de curso.” A oração “que o canal mudou de curso” associa-se a “Tal” e expressa a causa do fato apresentado na oração principal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “foi” e “mudou”. O que ocorreu em consequência do grande acúmulo de areia? O canal mudou de curso. A oração com “que” é consecutiva, pois apresenta esse resultado.",
+  "pegadinha": "A causa e o efeito pertencem ao mesmo período, mas a afirmação inverte a direção da relação.",
+  "conhecimento": "Na construção “tal... que”, a oração introduzida por “que” pode indicar consequência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-15",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Concessiva reduzida de gerúndio",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o fato anterior impediu a realização da ação principal.",
+  "enunciado": "“A peça estreou sem cortes, mesmo tendo recebido duras críticas no ensaio.” A substituição de “mesmo tendo recebido” por “embora tivesse recebido” converte a oração reduzida em desenvolvida sem alterar seu valor concessivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “estreou” e “tendo recebido”. Que fato anterior poderia ter levado a cortes? As críticas no ensaio. Nas duas versões, elas não impediram a apresentação integral. A concessão permanece, e a oração passa a ser desenvolvida, com “embora” e o verbo flexionado “tivesse”.",
+  "pegadinha": "O gerúndio pode sugerir uma circunstância de tempo mesmo quando vem precedido de “mesmo”.",
+  "conhecimento": "A oração concessiva apresenta um obstáculo que não impede o fato principal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-01",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Subjetiva com sujeito posposto",
+  "dificuldade": 5,
+  "raciocinio": "Teste qual trecho pode ocupar o lugar de “isso” antes de “surpreendeu”.",
+  "enunciado": "“Surpreendeu os técnicos do laboratório encontrar vestígios de sal na amostra.” A oração reduzida de infinitivo exerce a função de objeto direto de “surpreendeu”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “surpreendeu” e “encontrar”. O que surpreendeu os técnicos? Encontrar vestígios de sal na amostra. Em “isso surpreendeu os técnicos”, “isso” é o sujeito, daí a classificação da reduzida como substantiva subjetiva.",
+  "pegadinha": "A posição depois do verbo sugere um objeto.",
+  "conhecimento": "A reduzida de infinitivo que funciona como sujeito é substantiva subjetiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-02",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Adjetiva restritiva de particípio",
+  "dificuldade": 5,
+  "raciocinio": "Confira a que grupo se aplica a referência ao plantão.",
+  "enunciado": "“Dos relatos recebidos pelo plantão, só os mais recentes traziam a localização exata do acidente.” Em “que foram recebidos pelo plantão”, o pronome relativo introduz uma possível forma desenvolvida de “recebidos pelo plantão”, com valor restritivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “recebidos”, forma do verbo “receber”. De quais relatos se trata? Dos que foram recebidos pelo plantão. “Que” retoma “relatos”. A oração é adjetiva restritiva porque delimita o grupo de relatos.",
+  "pegadinha": "A seleção dos mais recentes ocorre dentro de um grupo já delimitado.",
+  "conhecimento": "A adjetiva restritiva de particípio delimita o sentido do nome anterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-03",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Concessiva de gerúndio",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a informação intercalada contraria a expectativa criada pelo resultado.",
+  "enunciado": "“A ponte, mesmo suportando o peso dos caminhões, permaneceu interditada por falta de iluminação.” O segmento intercalado é uma oração adverbial reduzida de gerúndio equivalente a “embora suportasse o peso dos caminhões”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “suportando” e “permaneceu”. Que fato poderia favorecer a abertura da ponte? Ela suportava o peso dos caminhões. Como a interdição persistiu apesar disso, a oração é concessiva, valor mantido por “embora”.",
+  "pegadinha": "A proximidade de “ponte” pode sugerir uma simples descrição.",
+  "conhecimento": "A oração concessiva apresenta um fato que poderia impedir o resultado, mas não o impede.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-04",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Completiva nominal e objetiva indireta",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a palavra cujo sentido o infinitivo completa.",
+  "enunciado": "“Persistia entre os moradores o receio de perder o último ônibus da noite.” A oração “de perder o último ônibus da noite” classifica-se como subordinada substantiva objetiva indireta reduzida de infinitivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Encontre “persistia” e “perder”. O que persistia? O receio. Receio de quê? A resposta completa o nome “receio”, por isso a reduzida é completiva nominal.",
+  "pegadinha": "A presença de “de” pode levar à escolha de um complemento verbal.",
+  "conhecimento": "A substantiva completiva nominal completa o sentido de um nome.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-05",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Gerúndio em locução verbal",
+  "dificuldade": 5,
+  "raciocinio": "Veja se há uma ação em curso ou duas ações distintas.",
+  "enunciado": "“Quando soou o alarme, os operadores já estavam acompanhando a trajetória da embarcação.” Além da oração temporal, o período contém uma oração principal e uma reduzida de gerúndio iniciada por “acompanhando”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “soou” e “estavam acompanhando”. Que ação os operadores realizavam? Eles acompanhavam a trajetória. “Estavam acompanhando” forma uma locução verbal, ou seja, um conjunto de verbos que expressa uma só ação. Há duas orações no período.",
+  "pegadinha": "Contar cada forma verbal separadamente cria uma terceira oração.",
+  "conhecimento": "Uma locução verbal conta como uma unidade na identificação das orações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-06",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Predicativa com infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Separe o sujeito já expresso da informação dada sobre ele.",
+  "enunciado": "“O maior desafio da restauração era recuperar os tons originais sem luz natural.” A oração reduzida de infinitivo exerce, em relação a “O maior desafio da restauração”, a função de predicativo do sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “era” e “recuperar”. Qual era o maior desafio da restauração? Recuperar os tons originais sem luz natural. Em “o maior desafio era isso”, “isso” diz em que consiste o desafio e funciona como predicativo, a informação dada sobre o sujeito.",
+  "pegadinha": "O infinitivo também pode ser sujeito em outras construções com “ser”.",
+  "conhecimento": "A reduzida substantiva predicativa identifica ou caracteriza o sujeito por meio de um verbo de ligação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-07",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Consequência e finalidade",
+  "dificuldade": 5,
+  "raciocinio": "Relacione o grau de intensidade ao fato expresso pelo infinitivo.",
+  "enunciado": "“O ruído das turbinas cresceu a ponto de encobrir os avisos do terminal.” A oração reduzida de infinitivo admite desenvolvimento por “para que encobrisse os avisos do terminal”, preservada a relação original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Encontre “cresceu” e “encobrir”. Que resultado teve o aumento do ruído? Os avisos ficaram inaudíveis. A oração é consecutiva, pois indica o resultado, e “para que” introduziria uma finalidade.",
+  "pegadinha": "A reescrita transforma o efeito do ruído em objetivo.",
+  "conhecimento": "A oração consecutiva expressa o resultado de um fato ou de sua intensidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-08",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Causa expressa por gerúndio",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a primeira oração explica a decisão tomada.",
+  "enunciado": "“Desconhecendo a profundidade do canal, o piloto julgou imprudente a travessia.” O desenvolvimento da reduzida por “Como desconhecia a profundidade do canal” preserva o valor adverbial da oração inicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “desconhecendo” e “julgou”. Por que o piloto considerou a travessia imprudente? Porque desconhecia a profundidade do canal. A oração é causal, e “como” no início mantém essa ideia de motivo.",
+  "pegadinha": "“Como” também pode introduzir uma comparação.",
+  "conhecimento": "Uma reduzida de gerúndio com valor de causa pode ser desenvolvida com “como” no início do período.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-09",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Objetiva direta com sujeito próprio",
+  "dificuldade": 5,
+  "raciocinio": "Distinga quem fez a declaração do sujeito da oração que expressa seu conteúdo.",
+  "enunciado": "“Em depoimento, a vigia afirmou ser falsa a assinatura no recibo.” A oração “ser falsa a assinatura no recibo” equivale, na função de objeto direto, a “que a assinatura no recibo era falsa”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “afirmou” e “ser”. A vigia afirmou o quê? Que a assinatura no recibo era falsa. A resposta completa “afirmou” diretamente e é o objeto direto. Na reduzida, “ser” está no infinitivo, com sujeito próprio, “a assinatura no recibo”.",
+  "pegadinha": "“A assinatura no recibo” é sujeito de “ser”, e a oração inteira completa “afirmou”.",
+  "conhecimento": "A substantiva objetiva direta reduzida de infinitivo pode ter sujeito diferente do sujeito da oração principal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-10",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Adjetiva explicativa de particípio",
+  "dificuldade": 5,
+  "raciocinio": "Observe se a informação sobre a origem seleciona parte do conjunto.",
+  "enunciado": "“As duas únicas cartas do acervo, escritas pelo mesmo viajante, descrevem rotas distintas.” Na forma desenvolvida “que foram escritas pelo mesmo viajante”, a oração reduzida de particípio mantém seu caráter restritivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “escritas” e “descrevem”. A informação sobre o viajante separa algumas cartas das demais? Ela vale para as duas únicas cartas do acervo. Entre vírgulas, a oração é explicativa, pois acrescenta um dado sobre ambas.",
+  "pegadinha": "O desenvolvimento é possível, mas a classificação proposta altera o alcance da informação.",
+  "conhecimento": "A adjetiva explicativa acrescenta uma informação sobre todo o conjunto já identificado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-11",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Final de infinitivo com sujeito expresso",
+  "dificuldade": 5,
+  "raciocinio": "Compare quem executa a ação principal com quem deve alcançar o objetivo.",
+  "enunciado": "“Para os visitantes distinguirem as camadas de tinta, a restauradora instalou uma lupa junto ao painel.” A oração inicial conserva sua função adverbial na forma “Para que os visitantes distinguissem as camadas de tinta”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Encontre “distinguirem” e “instalou”. Com que objetivo a restauradora instalou a lupa? Para que os visitantes distinguissem as camadas. A oração é final, pois indica o objetivo, e os visitantes são o sujeito de “distinguissem”.",
+  "pegadinha": "O sujeito expresso antes do infinitivo pode dificultar a identificação da finalidade.",
+  "conhecimento": "Na adverbial final, o desenvolvimento com “para que” conserva a ideia de objetivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-12",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Forma da substantiva reduzida",
+  "dificuldade": 5,
+  "raciocinio": "Identifique qual verbo inicia o trecho que pode ser trocado por “isso”.",
+  "enunciado": "“Decifrar o manuscrito exige paciência, mesmo estando intactas as páginas.” Das duas orações reduzidas do período, exerce função substantiva a de gerúndio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Encontre “decifrar”, “exige” e “estando”. O que exige paciência? Decifrar o manuscrito. Esse trecho é o sujeito e tem verbo no infinitivo. “Mesmo estando” indica uma concessão, algo que não elimina a necessidade de paciência.",
+  "pegadinha": "O sujeito expresso de “estando” pode desviar a atenção do sujeito de “exige”.",
+  "conhecimento": "Entre as formas reduzidas, só a de infinitivo pode constituir oração subordinada substantiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-13",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Particípio com valor condicional",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o cálculo depende de uma hipótese ou de um fato dado como certo.",
+  "enunciado": "“A água do reservatório, mantido o consumo atual, duraria mais um mês.” A oração intercalada, reduzida de particípio, equivale, quanto ao sentido, a “já que o consumo atual foi mantido”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “mantido” e “duraria”. Em que condição a água do reservatório duraria mais um mês? Se o consumo atual fosse mantido. “Já que” apresenta como causa certa o que era uma hipótese.",
+  "pegadinha": "Uma projeção condicionada ao consumo passa a ter como base um fato consumado.",
+  "conhecimento": "A reduzida de particípio com valor condicional apresenta uma hipótese da qual depende o resultado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-14",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Apositiva reduzida de infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o verbo principal já tem um complemento e o que o infinitivo esclarece.",
+  "enunciado": "“Do antigo regulamento os músicos conservaram uma única exigência — afinar os instrumentos antes do ensaio.” A oração reduzida de infinitivo exerce a função de aposto de “uma única exigência”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “conservaram” e “afinar”. Os músicos conservaram o quê? Uma única exigência. Qual era ela? “Afinar os instrumentos antes do ensaio” explica essa exigência e funciona como aposto, termo que esclarece outro.",
+  "pegadinha": "O objeto de “conservaram” já aparece antes do infinitivo.",
+  "conhecimento": "A substantiva apositiva reduzida de infinitivo esclarece um termo anterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-01",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "critério de classificação",
+  "dificuldade": 5,
+  "enunciado": "A transferência de uma rodovia do patrimônio da União para o de um município, mantidas a pavimentação e a utilização da via, não altera a sua classificação para os fins do CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 60 classifica as vias de acordo com a utilização. Quem administra a via não entra na conta. A mudança de administração altera apenas o órgão com circunscrição sobre ela.",
+  "pegadinha": "Achar que via do município é sempre via urbana.",
+  "conhecimento": "Vias são classificadas pela utilização, não por quem as administra (art. 60).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-02",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "via de trânsito rápido",
+  "dificuldade": 5,
+  "enunciado": "A via urbana de trânsito rápido caracteriza-se por acessos especiais com trânsito livre, sem acesso direto aos lotes lindeiros, admitidas interseções em nível desde que controladas por semáforo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A via de trânsito rápido não tem nenhuma interseção em nível, com semáforo ou sem ele. Cruzamento em nível com semáforo é marca da via arterial. O resto da definição está de acordo com o Anexo I.",
+  "pegadinha": "O começo é a definição legal; o erro entra só no final.",
+  "conhecimento": "Trânsito rápido: sem interseção em nível, sem acesso direto aos lotes e sem travessia de pedestres em nível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-03",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "travessia de pedestres em nível",
+  "dificuldade": 5,
+  "enunciado": "Uma via urbana com acessos especiais e sem cruzamentos em nível, mas dotada de faixa para travessia de pedestres no mesmo plano da pista, não atende ao conceito legal de via de trânsito rápido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São três ausências obrigatórias: interseção em nível, acesso direto aos lotes lindeiros e travessia de pedestres em nível. Se existe faixa de pedestres no chão da pista, uma delas falhou e a via não é de trânsito rápido.",
+  "pegadinha": "Olhar só o cruzamento e esquecer a travessia de pedestres.",
+  "conhecimento": "Basta faltar uma das três ausências do Anexo I para a via não ser de trânsito rápido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-04",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "via coletora",
+  "dificuldade": 5,
+  "enunciado": "A via coletora é aquela destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das rodovias e estradas, possibilitando o trânsito dentro das regiões da cidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A coletora recebe e distribui o trânsito das vias de trânsito rápido e das arteriais, que são urbanas. O item trocou essas vias por rodovias e estradas, que são rurais.",
+  "pegadinha": "Só as vias de origem foram trocadas; o final está certo.",
+  "conhecimento": "Coletora: coleta e distribui o trânsito das vias de trânsito rápido ou arteriais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-05",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "arterial e coletora",
+  "dificuldade": 5,
+  "enunciado": "Pela definição legal, a via arterial possibilita o trânsito entre as regiões da cidade, ao passo que a via coletora possibilita o trânsito dentro dessas regiões.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Essa é a diferença que o Anexo I traz entre as duas. A arterial liga uma região à outra. A coletora serve a circulação interna de cada região.",
+  "pegadinha": "A troca de “entre” por “dentro” é a cobrança mais comum.",
+  "conhecimento": "Arterial: entre regiões. Coletora: dentro das regiões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-06",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "via local",
+  "dificuldade": 5,
+  "enunciado": "Considera-se via local aquela caracterizada por interseções em nível semaforizadas, destinada apenas ao acesso local ou a áreas restritas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na via local, as interseções em nível são não semaforizadas. O semáforo aparece na definição da via arterial, e não na da local.",
+  "pegadinha": "Uma única palavra muda a resposta: “semaforizadas”.",
+  "conhecimento": "Via local: interseções em nível não semaforizadas, só para acesso local ou áreas restritas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-07",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "rodovia e estrada",
+  "dificuldade": 5,
+  "enunciado": "Uma estrada que receba pavimentação em toda a sua extensão passa a se enquadrar no conceito de rodovia, ainda que conserve o mesmo traçado, a mesma largura e o mesmo órgão responsável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No CTB, rodovia é a via rural pavimentada e estrada é a via rural não pavimentada. O pavimento é o que separa as duas. Traçado, largura e órgão não entram na definição.",
+  "pegadinha": "Achar que é preciso um ato do órgão ou mais faixas para virar rodovia.",
+  "conhecimento": "Rodovia é via rural pavimentada; estrada é via rural não pavimentada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-08",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "rodovia de pista simples",
+  "dificuldade": 5,
+  "enunciado": "Entre as vias rurais pavimentadas, classifica-se como rodovia a que possui pista dupla e como estrada a que possui pista simples.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Toda via rural pavimentada é rodovia, seja de pista dupla, seja de pista simples. A estrada é a via rural sem pavimento. O número de pistas só muda a velocidade máxima.",
+  "pegadinha": "Misturar a classificação da via com a regra de velocidade.",
+  "conhecimento": "Pista dupla ou simples não altera o tipo da via; o pavimento, sim.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-09",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "acesso aos lotes na arterial",
+  "dificuldade": 5,
+  "enunciado": "Por possibilitar o trânsito entre as regiões da cidade, a via arterial não oferece acessibilidade direta aos lotes lindeiros, reservada às vias coletoras e locais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A definição da arterial inclui acessibilidade aos lotes lindeiros e às vias secundárias e locais. Quem não dá acesso direto aos lotes é a via de trânsito rápido.",
+  "pegadinha": "A finalidade descrita é verdadeira, mas a característica é de outra via.",
+  "conhecimento": "A via arterial tem acesso aos lotes lindeiros; a de trânsito rápido, não.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-10",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "conceito de via urbana",
+  "dificuldade": 5,
+  "enunciado": "O conceito legal de via urbana alcança vielas e caminhos abertos à circulação pública, situados na área urbana e caracterizados principalmente por possuírem imóveis edificados ao longo de sua extensão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Anexo I fala em ruas, avenidas, vielas, ou caminhos e similares abertos à circulação pública, na área urbana. O que marca a via urbana são os imóveis ao longo dela, e não a largura.",
+  "pegadinha": "Pensar que viela e caminho ficam fora por serem estreitos.",
+  "conhecimento": "Via urbana: ruas, avenidas, vielas, caminhos e similares, com imóveis edificados ao longo da extensão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-11",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "caso de via local",
+  "dificuldade": 5,
+  "enunciado": "Uma rua urbana com cruzamentos em nível sem semáforo, usada apenas pelos moradores para chegar às suas casas, classifica-se como via coletora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Cruzamento em nível sem semáforo e uso apenas para acesso local são as marcas da via local. A coletora recolhe e distribui o trânsito que entra ou sai das vias de trânsito rápido e arteriais.",
+  "pegadinha": "O caso descreve uma via e dá o nome de outra.",
+  "conhecimento": "Só acesso local, com interseções não semaforizadas: via local.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-12",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "avenida com canteiro central",
+  "dificuldade": 5,
+  "enunciado": "A existência de canteiro central e de três faixas de rolamento por sentido não é suficiente para enquadrar como via de trânsito rápido uma avenida que possua cruzamentos em nível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Número de faixas e canteiro central não fazem parte da definição. O que decide é não ter interseção em nível, acesso direto aos lotes nem travessia de pedestres em nível. Com cruzamento em nível, não é de trânsito rápido.",
+  "pegadinha": "Aparência de via expressa não é critério legal.",
+  "conhecimento": "Largura, faixas e canteiro não definem a via de trânsito rápido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-13",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "passarela de pedestres",
+  "dificuldade": 5,
+  "enunciado": "A existência de passarela elevada para a travessia de pedestres é compatível com a classificação de uma via urbana como via de trânsito rápido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei afasta apenas a travessia de pedestres em nível, no mesmo plano da pista. Passarela fica acima da via, em desnível, e não impede a classificação.",
+  "pegadinha": "Entender que pedestre não pode cruzar a via de nenhum modo.",
+  "conhecimento": "Na via de trânsito rápido é vedada a travessia em nível, não a travessia em desnível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-14",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "espécies de via urbana",
+  "dificuldade": 5,
+  "enunciado": "O caminho sem pavimentação, aberto à circulação pública, situado na área urbana e com imóveis edificados ao longo de sua extensão, enquadra-se no conceito de estrada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Estrada é a via rural não pavimentada. O caminho descrito está na área urbana e tem imóveis edificados ao longo da extensão, o que corresponde ao conceito de via urbana. A falta de pavimento não muda isso.",
+  "pegadinha": "Ver “sem pavimentação” e concluir logo que é estrada.",
+  "conhecimento": "Pavimentação separa rodovia de estrada, que são vias rurais. Não define a via urbana.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-15",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "via urbana pavimentada",
+  "dificuldade": 5,
+  "enunciado": "Uma avenida de pista dupla e pavimentada, situada em área urbana e margeada por imóveis edificados, não se enquadra no conceito de rodovia, ainda que ligue dois bairros distantes entre si.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Rodovia é via rural pavimentada. A avenida descrita tem as marcas da via urbana: área urbana e imóveis ao longo dela. Pavimento e pista dupla, sozinhos, não a transformam em rodovia.",
+  "pegadinha": "Lembrar só do pavimento e esquecer que a via precisa ser rural.",
+  "conhecimento": "Rodovia é sempre via rural; pavimento sozinho não basta.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-transito-01-1-16",
   "materia": "transito",
   "aula": "transito-01",

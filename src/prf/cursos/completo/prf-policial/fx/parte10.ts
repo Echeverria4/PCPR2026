@@ -3403,6 +3403,866 @@ export const FX_10: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-info-03-1-01",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook e Thunderbird",
+  "subassunto": "Cc e Cco",
+  "dificuldade": 5,
+  "raciocinio": "Siga a resposta: quem envia, para quem vai e o que cada um passa a ver.",
+  "enunciado": "Um servidor envia mensagem a Davi, no campo Para, com Elisa em Cc e Fábio em Cco. Se Fábio usar a opção Responder a todos, a resposta chegará ao remetente, a Davi e a Elisa, que passarão a saber que Fábio também recebeu a mensagem original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Cco esconde o endereço de quem está nele dos outros destinatários, mas quem está em Cco vê a mensagem inteira, inclusive Para e Cc. Ao responder a todos, Fábio manda para o remetente e para todos os que aparecem em Para e Cc. Como a resposta sai em nome dele, Davi e Elisa descobrem a cópia oculta.",
+  "pegadinha": "Supor que o Cco protege o oculto em qualquer situação.",
+  "conhecimento": "Cco esconde o destinatário só até ele mesmo responder a todos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-02",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook e Thunderbird",
+  "subassunto": "Responder e encaminhar",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte quem vai receber: quem já tem o arquivo (responder) ou alguém novo (encaminhar)?",
+  "enunciado": "No Outlook, ao responder a uma mensagem recebida com anexo, o arquivo anexado é mantido automaticamente na resposta, ao passo que o encaminhamento gera mensagem nova sem os anexos originais, que precisam ser juntados de novo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É o contrário: responder não leva os anexos recebidos, porque a resposta volta a quem já tem o arquivo. Encaminhar cria uma mensagem nova com o conteúdo e os anexos, para quem não estava na conversa. A frase acerta que o encaminhamento gera mensagem nova, mas troca o destino dos anexos.",
+  "pegadinha": "Inverter as duas ações mantendo um detalhe verdadeiro.",
+  "conhecimento": "Responder: sem anexo; encaminhar: com anexo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-03",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook e Thunderbird",
+  "subassunto": "Exclusão e bloqueio",
+  "dificuldade": 5,
+  "raciocinio": "Separe o que acontece na sua caixa do que acontece no computador de quem envia.",
+  "enunciado": "No Outlook, a mensagem apagada com Shift+Del não passa pela pasta Itens Excluídos, e o bloqueio de um remetente não o impede de continuar enviando mensagens, apenas desvia as novas mensagens dele para a pasta Lixo Eletrônico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Shift+Del apaga de vez, sem a escala em Itens Excluídos. Já o bloqueio age só do lado de quem recebe: ninguém consegue impedir outra pessoa de enviar e-mail, e o Outlook apenas manda o que chega desse remetente direto ao Lixo Eletrônico. Itens Excluídos guarda o apagado; Lixo Eletrônico guarda o spam.",
+  "pegadinha": "Achar que bloquear corta o envio na origem.",
+  "conhecimento": "Shift+Del pula Itens Excluídos; bloquear desvia, não impede o envio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-04",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook e Thunderbird",
+  "subassunto": "Atalhos do Outlook",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se há convidados: sem convidados é compromisso.",
+  "enunciado": "No Outlook, o atalho Ctrl+Shift+A cria nova reunião, com envio de convite aos participantes, ao passo que Ctrl+Shift+Q cria compromisso individual na agenda, sem convidados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As funções estão trocadas. Ctrl+Shift+A cria compromisso, atividade só sua, sem convidados. Ctrl+Shift+Q cria reunião, que é um compromisso com convidados que recebem o convite por e-mail. Para lembrar: A de agenda pessoal; Q de quem mais vai participar.",
+  "pegadinha": "Trocar os dois atalhos vizinhos da agenda.",
+  "conhecimento": "Ctrl+Shift+A compromisso; Ctrl+Shift+Q reunião.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-05",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook e Thunderbird",
+  "subassunto": "Atalhos do Outlook",
+  "dificuldade": 5,
+  "raciocinio": "Repare no Shift: ele muda a função do atalho.",
+  "enunciado": "No Outlook, o atalho Ctrl+M, assim como a tecla F9, envia o que está na Caixa de Saída e baixa as mensagens novas em todas as contas, enquanto Ctrl+Shift+M abre uma nova mensagem a partir de qualquer pasta do programa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ctrl+M e F9 fazem Enviar/Receber em todas as pastas: mandam o que espera na Caixa de Saída e trazem o que chegou, em todas as contas. Ctrl+Shift+M cria nova mensagem de qualquer lugar, até do Calendário. Já Ctrl+N cria um item novo do tipo da pasta aberta.",
+  "pegadinha": "Confundir Ctrl+M (enviar e receber) com Ctrl+Shift+M (nova mensagem).",
+  "conhecimento": "Ctrl+M ou F9 = enviar e receber; Ctrl+Shift+M = nova mensagem em qualquer pasta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-06",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook e Thunderbird",
+  "subassunto": "Prioridade",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte o que a marcação muda de fato: o aviso ou a posição?",
+  "enunciado": "No Outlook, a marcação de Alta Prioridade faz a mensagem ser exibida acima das demais na Caixa de Entrada do destinatário, independentemente da ordenação por data escolhida por ele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A prioridade só marca a importância, com um ponto de exclamação. Ela não muda a ordem das mensagens nem impede abrir as outras: a mensagem chega à Caixa de Entrada como qualquer outra e segue a ordenação escolhida pelo destinatário. A frase dá à prioridade um efeito que ela não tem.",
+  "pegadinha": "Confundir marcação visual com mudança na ordem.",
+  "conhecimento": "Alta Prioridade = selo de importância; não reordena a caixa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-07",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook e Thunderbird",
+  "subassunto": "Respostas Automáticas",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte o que acontece com a mensagem que chega: ela entra na caixa normalmente.",
+  "enunciado": "No Outlook, as Respostas Automáticas, acessadas em Arquivo, Informações, servem para períodos de ausência: as mensagens continuam chegando normalmente à caixa do usuário, e cada remetente recebe a resposta configurada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As Respostas Automáticas não bloqueiam nem desviam nada. As mensagens chegam normalmente, e o Outlook responde sozinho a quem escreveu, avisando da ausência. O caminho é a guia Arquivo, opção Informações, onde também ficam as configurações de conta e Gerenciar Regras e Alertas.",
+  "pegadinha": "Achar que a resposta automática segura ou devolve as mensagens.",
+  "conhecimento": "Resposta automática avisa a ausência sem barrar a chegada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-08",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook e Thunderbird",
+  "subassunto": "Arquivo .pst",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte o que o arquivo de dados reúne: tudo o que o Outlook guarda.",
+  "enunciado": "No Outlook, o arquivo de dados .pst guarda somente as mensagens de e-mail, motivo pelo qual contatos, calendário e tarefas precisam ser exportados em arquivos separados para que se obtenha cópia de segurança completa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O .pst guarda e-mails, contatos, calendário, tarefas e anexos. Exportar para .pst já gera um backup completo, que pode ser restaurado depois. Arquivos como .ics, para calendário, existem para troca de agenda, mas não são necessários para o backup completo.",
+  "pegadinha": "Limitar o .pst às mensagens.",
+  "conhecimento": ".pst = pacote completo do Outlook: e-mail, contatos, agenda e tarefas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-09",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook e Thunderbird",
+  "subassunto": "Arquivar no Thunderbird",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte onde a mensagem fica depois: fora da Entrada, mas guardada.",
+  "enunciado": "No Thunderbird, arquivar uma mensagem a retira da Caixa de Entrada sem apagá-la, guardando-a na pasta de arquivo, onde a pesquisa ainda a localiza, e essa ação é sempre manual, com local de arquivo próprio para cada conta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Arquivar é tirar da Entrada sem excluir: a mensagem vai para a pasta de arquivo e continua aparecendo nas buscas. O Thunderbird não arquiva sozinho; é preciso mandar. Cada conta tem o seu local. Copiar para outra pasta é diferente: a mensagem fica também na Entrada.",
+  "pegadinha": "Confundir arquivar com apagar ou com cópia.",
+  "conhecimento": "Arquivar = sai da Entrada, não some, a busca acha; sempre manual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-10",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook e Thunderbird",
+  "subassunto": "Filtros do Thunderbird",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se algum programa de quem recebe consegue impedir o envio de outra pessoa.",
+  "enunciado": "No Thunderbird, a opção Bloquear Usuário, disponível no menu de contexto da mensagem, impede que o remetente indesejado consiga enviar novas mensagens à conta, sem necessidade de criar filtro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Thunderbird não tem Bloquear Usuário e não bloqueia remetente nem domínio. O recurso é o filtro de mensagens, que pode mover, apagar ou mandar ao Spam o que vem de certa origem. Mesmo assim, o envio não é impedido: o filtro só trata a mensagem que chega.",
+  "pegadinha": "Atribuir ao Thunderbird um recurso que ele não tem.",
+  "conhecimento": "Thunderbird: filtro trata o que chega; não existe bloquear o envio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-11",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook e Thunderbird",
+  "subassunto": "Ícones do Thunderbird",
+  "dificuldade": 5,
+  "raciocinio": "Pense no caminho: a resposta volta (esquerda), o encaminhamento segue (direita).",
+  "enunciado": "Na lista de mensagens do Thunderbird, a seta voltada para a direita indica mensagem encaminhada e a voltada para a esquerda, mensagem respondida, ao passo que o negrito sinaliza mensagem ainda não lida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A seta para a direita aponta para fora: a mensagem seguiu para outra pessoa (encaminhada). A seta para a esquerda volta a quem enviou (respondida). O negrito marca a não lida, que por isso ainda não foi respondida nem encaminhada. O clipe indica anexo.",
+  "pegadinha": "Inverter o sentido das setas.",
+  "conhecimento": "Direita = encaminhada; esquerda = respondida; negrito = não lida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-12",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook e Thunderbird",
+  "subassunto": "Pastas do Thunderbird",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte o motivo de não ter saído: vontade (Rascunhos) ou falha (Saída)?",
+  "enunciado": "No Thunderbird, a pasta Rascunhos reúne as mensagens que deixaram de ser enviadas por falha de conexão, e a pasta Saída, as que o próprio usuário decidiu guardar sem enviar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As pastas estão trocadas. Rascunhos guarda o que o usuário escolheu não enviar ainda. Saída guarda o que deveria ter saído, mas não saiu por falha, e espera o próximo envio. As demais pastas padrão são Entrada, Enviados e Lixeira.",
+  "pegadinha": "Trocar as duas pastas de mensagens não enviadas.",
+  "conhecimento": "Rascunhos = não enviei por escolha; Saída = não saiu por falha.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-13",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "Incremental: restauração",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte em que mídia está cada alteração e qual delas sumiu.",
+  "enunciado": "Em rotina com backup completo no domingo e incrementais de segunda a quinta, se o disco falhar na sexta, antes da cópia do dia, a perda da mídia do incremental de quarta impede recuperar as alterações feitas na quarta em arquivos que não voltaram a ser modificados na quinta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Cada incremental guarda só o que mudou desde o backup anterior, de qualquer tipo. A restauração usa o completo e todos os incrementais em sequência. O de quinta só tem o que mudou depois de quarta; assim, o arquivo alterado na quarta e não mexido na quinta existia apenas na mídia perdida.",
+  "pegadinha": "Achar que o último incremental basta para restaurar tudo.",
+  "conhecimento": "Incremental = elo de corrente; faltou um, perde o que só ele tinha.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-14",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "Atributo de arquivamento",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o atributo foi limpo: se não foi, o arquivo volta a ser copiado.",
+  "enunciado": "Nos sistemas que usam o atributo de arquivamento, o backup diferencial desmarca esse atributo após a cópia, razão pela qual cada diferencial grava apenas os arquivos alterados desde o diferencial anterior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O diferencial não desmarca o atributo de arquivamento. Por isso cada diferencial recopia tudo o que mudou desde o último completo, e não desde o diferencial anterior. Quem desmarca o atributo são o completo e o incremental. A frase descreve, na verdade, o comportamento do incremental.",
+  "pegadinha": "Dar ao diferencial o comportamento do incremental.",
+  "conhecimento": "Desmarcam: completo e incremental; diferencial não desmarca.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-15",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "RPO e RTO",
+  "dificuldade": 5,
+  "raciocinio": "Para cada número, pergunte: é intervalo entre cópias ou prazo de retorno?",
+  "enunciado": "Em sistema com RPO de 1 hora e RTO de 6 horas, a replicação dos dados a cada 30 minutos atende ao primeiro indicador, mas um procedimento de restauração que leve 8 horas descumpre o segundo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O RPO é a perda máxima de dados aceitável, medida em tempo: com RPO de 1 hora, as cópias não podem ter intervalo maior que 1 hora, e 30 minutos cumpre. O RTO é o tempo máximo para religar o serviço: com RTO de 6 horas, uma restauração de 8 horas estoura o limite.",
+  "pegadinha": "Avaliar os dois indicadores com a mesma medida.",
+  "conhecimento": "RPO olha para trás (quanto dado perco); RTO olha para frente (quanto demoro a voltar).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-16",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "RPO e RTO",
+  "dificuldade": 5,
+  "raciocinio": "Lembre: P de ponto no passado; T de tempo até voltar.",
+  "enunciado": "Na política de backup, o RTO corresponde à perda máxima de dados aceitável, medida em tempo, enquanto o RPO indica o prazo máximo para restabelecer o serviço após a parada, de modo que reduzir o RPO exige ambiente reserva pronto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As definições estão invertidas. RPO é a perda máxima de dados aceitável (até que ponto volto), e diminui com cópias mais frequentes ou replicação. RTO é o prazo para restabelecer o serviço (em quanto tempo volto), e diminui com redundância, ambiente reserva e procedimento treinado.",
+  "pegadinha": "Inverter as siglas e, com isso, as medidas de cada uma.",
+  "conhecimento": "RPO = ponto de recuperação (dados); RTO = tempo de recuperação (serviço).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-17",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "Regra 3-2-1",
+  "dificuldade": 5,
+  "raciocinio": "Confira as três condições uma por uma.",
+  "enunciado": "Mantidos os dados originais no servidor, uma cópia em disco externo no mesmo prédio e outra em fita guardada em unidade diversa, atende-se à regra 3-2-1, que pede três cópias, em pelo menos duas mídias diferentes, sendo uma fora do local.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra 3-2-1 conta três cópias dos dados, duas mídias diferentes e uma cópia fora do local. No caso: original no servidor, disco externo e fita somam três; disco e fita são mídias diferentes; e a fita fica em outra unidade. As três condições estão cumpridas.",
+  "pegadinha": "Esquecer de conferir se uma cópia está realmente em outro lugar.",
+  "conhecimento": "3 cópias, 2 mídias, 1 fora do local.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-18",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "Sincronização não é backup",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte o que acontece na nuvem quando o arquivo local é cifrado.",
+  "enunciado": "A pasta sincronizada automaticamente com serviço de armazenamento em nuvem dispensa outra cópia de segurança contra ransomware, pois a versão íntegra dos arquivos permanece no servidor remoto mesmo após a cifragem local.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A sincronização copia para a nuvem tudo o que muda no computador, inclusive o arquivo cifrado ou apagado. A versão íntegra só sobrevive se houver histórico de versões. Por isso sincronizar não é fazer backup, e a cópia de segurança separada continua necessária.",
+  "pegadinha": "Confiar que a nuvem guarda sozinha a versão boa.",
+  "conhecimento": "Sincronizar replica o erro; só versão guardada permite voltar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-19",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "RAID não é backup",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte o que o espelho faz quando o arquivo é apagado: apaga dos dois.",
+  "enunciado": "O espelhamento de discos em RAID protege os dados contra a falha física de um dos discos e também contra a exclusão acidental de arquivos, o que permite dispensar as rotinas de backup no servidor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O RAID com espelhamento mantém o serviço quando um disco quebra, mas espelha também a exclusão: o arquivo apagado some dos dois discos. Também não protege contra ransomware. Por isso RAID não é backup e não substitui as rotinas de cópia.",
+  "pegadinha": "Estender ao erro humano a proteção que vale só para falha de hardware.",
+  "conhecimento": "RAID protege o disco, não o dado apagado ou cifrado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-20",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "Cópia isolada e imutável",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o atacante alcança a cópia no momento do ataque.",
+  "enunciado": "Disco externo mantido sempre conectado ao servidor tende a ser cifrado junto em ataque de ransomware, razão pela qual se recomendam cópia isolada da rede e cópia imutável, que nem o administrador pode alterar ou apagar durante a retenção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O ransomware atual procura e cifra também as cópias que alcança pela rede ou por conexão direta. A cópia offline (isolada) fica fora do alcance. A cópia imutável (WORM) não pode ser mudada nem apagada durante a retenção, nem por quem tem conta de administrador.",
+  "pegadinha": "Achar que o disco externo resolve só por estar fora do servidor.",
+  "conhecimento": "Cópia ao alcance do ataque cai junto; isolada e imutável resistem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-21",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "Teste de restauração",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se alguém já conseguiu voltar os dados a partir daquela cópia.",
+  "enunciado": "Concluída a gravação da cópia de segurança sem mensagem de erro, a política de backup pode dispensar testes periódicos de restauração, pois a integridade da mídia fica atestada pelo próprio programa de cópia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O backup precisa ser testado de tempos em tempos: cópia nunca restaurada é expectativa, não garantia. Gravar sem erro não prova que a mídia continuará legível nem que a restauração funcionará no prazo. O teste é parte da política de backup.",
+  "pegadinha": "Confundir gravação sem erro com recuperação garantida.",
+  "conhecimento": "Backup só vale depois de restaurado com sucesso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-22",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "Proteção das cópias",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte que risco cada medida resolve: perda da mídia ou invasão de conta.",
+  "enunciado": "Cifrar as cópias de segurança e usar credenciais exclusivas para o sistema de backup são medidas que evitam, respectivamente, que a mídia extraviada se torne fonte de vazamento e que o invasor de uma conta comum alcance as cópias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A cópia guarda os mesmos dados sensíveis do original; se não estiver cifrada, a mídia perdida vira vazamento. Credenciais próprias para o backup separam essa área das contas do dia a dia: quem invade uma conta comum não chega às cópias. As duas medidas atendem a riscos diferentes.",
+  "pegadinha": "Esquecer que a cópia também precisa de sigilo.",
+  "conhecimento": "Backup cifrado e com senha própria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-23",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "Incremental × diferencial",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte quantas mídias a restauração exige em cada caso.",
+  "enunciado": "Em rotinas com backup completo semanal, a opção por diferenciais diários gera cópias diárias menores e mais rápidas que a opção por incrementais, embora a restauração com diferenciais seja mais demorada por exigir todas as mídias da semana.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os papéis estão trocados. O incremental é o de cópia diária menor e mais rápida, mas restaura devagar, com o completo e todos os incrementais. O diferencial cresce a cada dia, porque recopia tudo desde o completo, e restaura mais rápido, com o completo e só o último diferencial.",
+  "pegadinha": "Trocar as vantagens dos dois tipos.",
+  "conhecimento": "Incremental: copia rápido, restaura devagar; diferencial: o inverso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-24",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "Diferencial: tamanho",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte de que ponto parte a cópia: do último completo.",
+  "enunciado": "Com backup completo no domingo e diferenciais diários, o diferencial de quinta tende a ser maior que o de segunda, pois recopia tudo o que mudou desde domingo, inclusive o que já constava dos diferenciais anteriores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O diferencial sempre parte do último completo e não desmarca o atributo de arquivamento. Assim, cada dia acumula as mudanças de todos os dias anteriores desde domingo. Por isso o de quinta tende a ser o maior da semana, e a restauração precisa só do completo e dele.",
+  "pegadinha": "Imaginar que o diferencial copia só o que mudou no dia.",
+  "conhecimento": "Diferencial acumula desde o completo: cresce ao longo da semana.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-03-1-25",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Backup",
+  "subassunto": "Backup completo",
+  "dificuldade": 5,
+  "raciocinio": "Siga a marca: quem limpa e quando ela volta.",
+  "enunciado": "O backup completo, também chamado normal, copia todos os arquivos selecionados e desmarca o atributo de arquivamento, de modo que o incremental do dia seguinte grava somente os arquivos alterados depois dessa cópia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O completo copia tudo e limpa o atributo de arquivamento, sinal de que o arquivo já foi copiado. Quando um arquivo é alterado, o atributo volta a ser marcado. O incremental seguinte copia só os arquivos marcados, isto é, os alterados depois do completo, e depois os desmarca.",
+  "pegadinha": "Achar que o completo deixa a marca ligada.",
+  "conhecimento": "Completo copia tudo e limpa a marca; incremental copia o que voltou a ser marcado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-01",
+  "materia": "info",
+  "aula": "info-01",
+  "topico": "Internet das Coisas (IoT) e transformação digital",
+  "subassunto": "IoT: tecnologias e componentes",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte o que o aparelho precisa: alcance e bateria, ou velocidade? E se ele mede ou se ele age.",
+  "enunciado": "Em sistema de alerta de enchentes com sensores de nível instalados à beira de rios distantes, alimentados por bateria e que transmitem poucas leituras por dia, a tecnologia LPWAN mostra-se mais adequada que o Wi-Fi, e a sirene disparada automaticamente pelo sistema desempenha a função de atuador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A LPWAN foi feita para longo alcance, baixa taxa de dados e pouco consumo de energia, o perfil exato de sensores à bateria em locais remotos. O Wi-Fi entrega banda alta, mas gasta mais energia e alcança pouco. Na IoT, o sensor coleta o dado (os olhos) e o atuador age sobre o mundo físico (as mãos); a sirene que toca sozinha é, portanto, atuador.",
+  "pegadinha": "Trocar sensor por atuador ou supor que banda alta é sempre a melhor escolha.",
+  "conhecimento": "LPWAN = longe, pouco dado, pouca bateria; sensor coleta, atuador age.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-02",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "DHCP",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem dá o endereço (o servidor) e a que ele se prende na reserva (o MAC).",
+  "enunciado": "Em um posto com dezenas de estações, o servidor DHCP pode entregar automaticamente a cada máquina o endereço IP, a máscara de sub-rede, o gateway padrão e o endereço do servidor DNS, e a reserva vinculada ao endereço MAC da impressora faz que ela receba sempre o mesmo IP sem configuração manual no próprio equipamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O DHCP não entrega só o IP: entrega o pacote completo de configuração (IP, máscara, gateway e DNS). Na alocação por reserva, o administrador liga um IP certo ao MAC do aparelho, e o servidor sempre devolve aquele endereço. Funciona porque o MAC, endereço físico, não muda, enquanto o IP, endereço lógico, é atribuído pela rede.",
+  "pegadinha": "Achar que o DHCP só distribui IP ou que IP fixo exige sempre configuração à mão na máquina.",
+  "conhecimento": "DHCP = IP + máscara + gateway + DNS; reserva = IP fixo amarrado ao MAC.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-03",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "DNS",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte: há nome para traduzir? Se a entrada já é o IP, o DNS não participa.",
+  "enunciado": "Se o servidor DNS configurado em uma estação ficar indisponível, o usuário não conseguirá abrir o sítio desejado nem mesmo digitando diretamente no navegador o endereço IP do servidor web, pois toda conexão HTTP depende da prévia resolução de nome pelo serviço responsável por traduzir endereços léxicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O DNS só traduz nomes em endereços IP; ele existe porque decorar números seria impraticável. Quando o próprio IP é digitado, não há nome a traduzir, e o navegador conecta direto ao servidor. Sem DNS, cai o acesso por nome, mas o acesso pelo IP continua possível. A frase erra ao tornar a resolução obrigatória em todos os casos.",
+  "pegadinha": "Confundir o serviço de tradução com a própria conexão ao servidor.",
+  "conhecimento": "DNS traduz nome em IP; quem digita o IP dispensa a tradução.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-04",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "URL",
+  "dificuldade": 5,
+  "raciocinio": "Recorte a URL peça por peça e veja qual parte mudou.",
+  "enunciado": "Na URL https://portal.exemplo.org:8443/consulta/autos.html?placa=AB12C34&pg=2#lista, a porta precisa constar do endereço por não ser a padrão do HTTPS, a query reúne dois pares chave=valor separados por &, o trecho após # é o fragmento, e a troca de autos.html por multas.html altera a URL sem alterar o domínio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A porta padrão do HTTPS é a 443 e pode ser omitida; qualquer outra, como 8443, tem de aparecer depois dos dois-pontos. A query começa em ? e separa os pares com &. O fragmento vem depois de #. O domínio é só o nome do servidor (portal.exemplo.org): mudar caminho ou recurso muda a URL, mas o domínio continua o mesmo.",
+  "pegadinha": "Tratar URL e domínio como sinônimos ou achar que toda porta pode ser omitida.",
+  "conhecimento": "URL = protocolo://domínio:porta/caminho/recurso?query#fragmento; domínio é só o servidor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-05",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "Domínios .br",
+  "dificuldade": 5,
+  "raciocinio": "Confira as regras uma a uma: tamanho, letra obrigatória e hífen.",
+  "enunciado": "No registro .br, o nome de domínio formado apenas por algarismos, como 1590.com.br, é aceito, desde que tenha de 2 a 26 caracteres, contados sem a categoria, e não comece nem termine com hífen, regra que vale também para os nomes com acento ou cedilha.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As regras do registro .br pedem de 2 a 26 caracteres sem contar a categoria, mas exigem também pelo menos uma letra: nome só com números é inválido. Além disso, não pode começar nem terminar com hífen, e acento e cedilha são aceitos. O limite de tamanho está certo; o erro está em aceitar nome só numérico.",
+  "pegadinha": "Acertar o tamanho para esconder a exigência de letra.",
+  "conhecimento": "Nome .br: 2 a 26 caracteres, ao menos uma letra, sem hífen nas pontas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-06",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "HTTP: códigos de status",
+  "dificuldade": 5,
+  "raciocinio": "Olhe o primeiro dígito: ele decide a classe.",
+  "enunciado": "A resposta HTTP 304 informa que a cópia guardada no cache do navegador continua válida, ao passo que a 301 indica que o recurso passou a outro endereço, e ambas pertencem à classe de redirecionamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os códigos 3XX são de redirecionamento. O 301 avisa que a página mudou de lugar de forma permanente. O 304 diz que o conteúdo não mudou e que o navegador pode usar a cópia que já tem em cache. Os dois começam com 3, por isso estão na mesma classe, ainda que o 304 não leve o usuário a outro endereço.",
+  "pegadinha": "Supor que o 304 é erro por não trazer a página de novo.",
+  "conhecimento": "1XX informação, 2XX sucesso, 3XX redirecionamento, 4XX cliente, 5XX servidor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-07",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "HTTP: códigos de status",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte de quem é a culpa: do pedido (4) ou de quem responde (5)?",
+  "enunciado": "Quando um grande serviço on-line sai do ar por pane em seus próprios servidores, o navegador do usuário exibe, em regra, o código 403, que pertence à classe dos erros atribuídos ao servidor, diferentemente do código 404, que sinaliza recurso inexistente no endereço pedido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O 403 significa proibido e é da classe 4XX, a dos erros do lado do cliente, como pedir recurso sem permissão ou inexistente (404). Falha nos servidores do próprio serviço gera código da classe 5XX. A frase acerta a situação, mas troca a classe e o código.",
+  "pegadinha": "Associar o 403 a pane do servidor porque o acesso falhou.",
+  "conhecimento": "4XX = problema no pedido do cliente; 5XX = falha no servidor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-08",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "HTTPS e certificado",
+  "dificuldade": 5,
+  "raciocinio": "Separe o que o certificado prova (identidade e sigilo do canal) do que não prova.",
+  "enunciado": "O cadeado exibido ao lado de endereço iniciado por https:// indica que o certificado digital do servidor foi recebido e validado pelo navegador, o que não equivale a garantia absoluta de que o sítio seja confiável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O HTTPS acrescenta SSL/TLS ao HTTP, com criptografia, integridade e autenticação do servidor. O cadeado mostra que o certificado chegou, foi conferido e está válido. Isso prova a identidade técnica do servidor e protege o trajeto, mas não atesta a honestidade de quem mantém o sítio. Por isso o cadeado não é garantia absoluta.",
+  "pegadinha": "Transformar o cadeado em garantia total de segurança.",
+  "conhecimento": "Cadeado = certificado válido e canal cifrado; não é atestado de idoneidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-09",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "FTP",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte quantos canais o FTP usa e o que passa por cada um.",
+  "enunciado": "Para transferir arquivos entre a estação e o servidor, o FTP mantém uma única conexão TCP, na porta 21, pela qual trafegam alternadamente os comandos de controle, como listar, renomear e apagar pastas, e o conteúdo dos arquivos enviados ou baixados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O FTP abre duas conexões TCP: a de controle, na porta 21, para comandos como listar, renomear e apagar; e a de dados, na porta 20, para o conteúdo dos arquivos. Essa separação torna a transferência mais eficiente. A porta 21 está certa, mas só para o controle.",
+  "pegadinha": "Citar a porta certa para esconder a segunda conexão.",
+  "conhecimento": "FTP: 21 controle, 20 dados; duas conexões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-10",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "Webmail",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte qual programa o usuário abre: navegador (HTTP) ou cliente de e-mail (POP3 ou IMAP).",
+  "enunciado": "O usuário que consulta a caixa postal pelo navegador, em serviço de webmail, comunica-se com o servidor por HTTP ou HTTPS, e não por IMAP, ainda que as mensagens permaneçam armazenadas no servidor do provedor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O navegador não fala IMAP nem POP3: o webmail é uma página web, acessada por HTTP ou HTTPS. Do lado do provedor, as mensagens continuam guardadas no servidor, como no IMAP, o que permite abrir a caixa de qualquer aparelho. O que muda é o protocolo entre o usuário e o servidor web.",
+  "pegadinha": "Concluir que é IMAP só porque as mensagens ficam no servidor.",
+  "conhecimento": "Webmail = HTTP ou HTTPS; IMAP e POP3 são de programas de e-mail.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-11",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "SMTP",
+  "dificuldade": 5,
+  "raciocinio": "Localize o trecho: entre servidores (SMTP) ou do servidor ao usuário (POP3 ou IMAP)?",
+  "enunciado": "No trajeto de uma mensagem do servidor de correio do remetente até o servidor do destinatário, o SMTP atua apenas na saída, cabendo ao POP3 ou ao IMAP receber a mensagem no servidor de destino.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Entre servidores, o SMTP faz as duas pontas: o servidor de origem envia e o de destino recebe pelo próprio SMTP. POP3 e IMAP entram só depois, quando o destinatário, com seu programa, busca a mensagem na caixa postal. Logo, eles não fazem a recepção entre servidores.",
+  "pegadinha": "Aplicar ao trecho entre servidores a regra de que POP3 e IMAP recebem.",
+  "conhecimento": "SMTP: cliente→servidor e servidor→servidor; POP3 e IMAP: caixa→usuário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-12",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "NAT e IP privado",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte em que rede o endereço vale: só na local ou na internet?",
+  "enunciado": "Duas estações situadas em redes domésticas distintas, ambas com o endereço privado 192.168.0.10, podem navegar ao mesmo tempo na internet sem conflito, pois o NAT de cada roteador substitui esse endereço pelo IP público do próprio roteador e guarda uma tabela para devolver as respostas à máquina certa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O IP privado vale só dentro da rede local e não circula na internet; por isso o mesmo número pode se repetir em redes diferentes. O NAT troca o endereço privado pelo IP público do roteador no cabeçalho e registra a correspondência; na volta, consulta a tabela e entrega à estação. Na internet, aparecem dois IPs públicos distintos.",
+  "pegadinha": "Achar que dois IPs iguais sempre geram conflito, mesmo em redes separadas.",
+  "conhecimento": "IP privado repete-se entre redes; na internet só circula o público, via NAT.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-13",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "IPv6",
+  "dificuldade": 5,
+  "raciocinio": "Conte quantas vezes aparece o :: e veja se o total de grupos ainda pode ser recuperado.",
+  "enunciado": "O endereço IPv6 2001:0DB8:0000:0000:0008:0000:0000:0417 pode ser abreviado como 2001:DB8::8::417, com a supressão dos zeros à esquerda e a substituição das duas sequências de grupos zerados por dois-pontos duplos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os zeros à esquerda podem sair, mas o :: só pode aparecer uma vez no endereço; com dois, não se sabe quantos grupos zerados há em cada trecho. Formas válidas seriam 2001:DB8::8:0:0:417 ou 2001:DB8:0:0:8::417. A primeira parte da regra está certa; o erro está no uso duplo do ::.",
+  "pegadinha": "Aplicar corretamente a primeira regra para esconder a violação da segunda.",
+  "conhecimento": "IPv6: corta zeros à esquerda à vontade; :: só uma vez.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-14",
+  "materia": "info",
+  "aula": "info-03",
+  "topico": "Intranet, extranet e VPN",
+  "subassunto": "Tipos de VPN",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte o que está em cada ponta do túnel: um aparelho ou uma rede?",
+  "enunciado": "Na VPN do tipo client-to-site, o canal criptografado estabelece-se entre dois gateways, um em cada extremidade do trajeto pela internet, razão pela qual essa modalidade também é denominada roteador a roteador ou gateway a gateway.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Canal entre dois gateways, chamado gateway a gateway ou roteador a roteador, é a VPN site-to-site, que liga duas redes inteiras, como duas unidades. A client-to-site, ou de acesso remoto, liga um único aparelho a uma rede remota, como o servidor que usa o programa de VPN no notebook. A frase descreve o tipo vizinho.",
+  "pegadinha": "Trocar a descrição de um tipo de VPN pela do outro.",
+  "conhecimento": "Client-to-site: aparelho com rede; site-to-site: rede com rede.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-15",
+  "materia": "info",
+  "aula": "info-03",
+  "topico": "Intranet, extranet e VPN",
+  "subassunto": "VPN: funcionamento",
+  "dificuldade": 5,
+  "raciocinio": "Siga o pacote: cifra, encapsula, viaja, desencapsula, decifra.",
+  "enunciado": "Na VPN, o pacote é criptografado e encapsulado com um cabeçalho adicional antes de atravessar a internet, sendo desencapsulado e descriptografado no destino, e a rede é chamada virtual porque se apoia em infraestrutura pública, e não em enlaces próprios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O passo a passo é: criptografar (o pacote fica ilegível se interceptado), encapsular (ganha cabeçalho extra), atravessar a internet e, no destino, desencapsular e descriptografar. O termo virtual vem de o túnel ser lógico, montado sobre a rede pública. O caminho é público, mas o conteúdo segue protegido.",
+  "pegadinha": "Achar que virtual significa sem criptografia ou que a VPN usa linha dedicada.",
+  "conhecimento": "VPN = túnel lógico cifrado sobre a internet; virtual porque não usa cabo próprio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-13-1-01",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Antivírus e proteção do computador",
+  "subassunto": "Dois antimalwares ao mesmo tempo",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se os dois ficam ativos em tempo real; se ficam, há conflito, lentidão e desacordo, e a segurança cai.",
+  "enunciado": "Para reforçar a proteção de uma estação que trata dados sigilosos, um técnico instalou um segundo antimalware com proteção residente, ao lado do primeiro; o procedimento eleva a segurança, pois bases diferentes cobrem as lacunas uma da outra e reduzem os falsos negativos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Dois antimalwares residentes juntos diminuem a segurança: brigam pelos mesmos arquivos (conflito), varrem tudo em tempo real ao mesmo tempo (concorrência), discordam entre si e geram falsos positivos e negativos (desacordo) e gastam mais memória e processador. Para uma segunda opinião, usa-se uma ferramenta sob demanda, acionada de forma pontual e manual.",
+  "pegadinha": "A ideia de que duas bases somam proteção parece lógica, mas o desacordo entre elas aumenta justamente os falsos negativos e positivos.",
+  "conhecimento": "Um antimalware residente só; o segundo, se houver, roda sob demanda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-13-1-02",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Antivírus e proteção do computador",
+  "subassunto": "Interceptação de comportamento",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o que dispara o bloqueio: se é a ação suspeita em curso, e não o nome do arquivo, trata-se de interceptação.",
+  "enunciado": "Um programa ausente de qualquer base de assinaturas começa a cifrar dezenas de arquivos do usuário em poucos segundos; uma proteção que vigia em tempo real chamadas sensíveis ao sistema pode interromper o processo mesmo sem reconhecer o programa, ao custo de mais recursos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A proteção de terceira geração não depende de saber quem é o programa: intercepta em tempo real ações suspeitas, como cifrar muitos arquivos de uma vez, e barra o processo pelo que ele faz. É útil contra ameaças novas, como o sequestro de dados, mas pesa mais no sistema e pode acusar falsos positivos.",
+  "pegadinha": "O fato de o programa não estar em nenhuma base induz a pensar que nada o detecta, mas a vigilância de ações não precisa de assinatura.",
+  "conhecimento": "Assinatura reconhece o conhecido; interceptação barra pelo comportamento, mesmo o desconhecido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-13-1-03",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Firewall e redes seguras",
+  "subassunto": "NGFW e inspeção profunda",
+  "dificuldade": 5,
+  "raciocinio": "Separe as duas partes: ver o conteúdo explica barrar ataque em porta aberta; ser equipamento de rede explica não substituir o antivírus local.",
+  "enunciado": "Um firewall de próxima geração pode barrar um ataque que chega por uma porta liberada, pois analisa o conteúdo do tráfego e reconhece o aplicativo em uso mesmo em conexão segura; ainda assim, não dispensa o antivírus instalado em cada máquina da rede.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O NGFW vai além de porta e protocolo: faz inspeção profunda do conteúdo, controla aplicações, previne intrusões e usa bases atualizadas de ameaças. Por isso pega ataque escondido em porta permitida. Mesmo trazendo antimalware voltado para a rede, ele complementa, e não substitui, o antivírus de cada estação.",
+  "pegadinha": "A ressalva final parece contradizer a força do NGFW, mas é exatamente a regra: ele complementa a proteção das máquinas.",
+  "conhecimento": "NGFW inspeciona conteúdo e aplicação; o antivírus da estação continua necessário.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-08-1-01",
   "materia": "pt",
   "aula": "pt-08",
@@ -5140,851 +6000,6 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "Localize “é” e “ficou”. O que ficou claro? Que o alerta chegou tarde. Essa oração é o sujeito de “ficou claro”. O trecho inteiro a partir do primeiro “que” diz o que é “o certo” e funciona como predicativo desse sujeito.",
   "pegadinha": "A oração mais curta faz parte de outra com função diferente.",
   "conhecimento": "A subjetiva exerce a função de sujeito e pode integrar uma predicativa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-02",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Conjunção integrante se e objeto direto",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o destinatário da pergunta e o conteúdo perguntado.",
-  "enunciado": "“Aos passageiros do último ônibus perguntou o fiscal se o letreiro estava aceso.” A conjunção integrante “se” introduz uma oração substantiva que funciona como objeto indireto de “perguntou”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “perguntou”. O fiscal perguntou o quê? Se o letreiro estava aceso. Essa oração é o objeto direto, o conteúdo da pergunta. O objeto indireto indica a quem ele perguntou, “aos passageiros do último ônibus”.",
-  "pegadinha": "O destinatário aparece antes do verbo e longe da oração que contém a pergunta.",
-  "conhecimento": "A conjunção integrante “se” pode introduzir uma oração que completa diretamente um verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-03",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Objetiva indireta e completiva nominal encaixada",
-  "dificuldade": 5,
-  "raciocinio": "Verifique a que palavra se liga cada trecho iniciado por “de”.",
-  "enunciado": "“Os moradores desistiram de exigir a garantia de que o poço seria reaberto.” A oração “de que o poço seria reaberto” integra uma oração objetiva indireta e exerce, ela própria, a função de objeto indireto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Comece por “desistiram”. De que os moradores desistiram? De exigir a garantia de que o poço seria reaberto. Dentro dessa resposta, pergunte de que se dá garantia. A última oração completa o nome “garantia” e é completiva nominal.",
-  "pegadinha": "A função do trecho maior foi atribuída também à oração que ele contém.",
-  "conhecimento": "A objetiva indireta completa um verbo com preposição e a completiva nominal completa um nome.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-04",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Apositiva reduzida de infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Procure o termo que já indica aquilo que restava.",
-  "enunciado": "“Aos restauradores restava uma saída — reconstituir o desenho a partir de fotografias.” A oração de infinitivo exerce função de aposto do sujeito de “restava”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “restava”. O que restava aos restauradores? Uma saída, que é o sujeito. “Reconstituir o desenho a partir de fotografias” especifica essa saída e funciona como aposto, uma explicação do sujeito.",
-  "pegadinha": "O infinitivo aparece depois de um verbo que também admite uma oração como sujeito.",
-  "conhecimento": "Uma oração apositiva pode explicar o sujeito e apresentar o verbo no infinitivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-05",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Agente da passiva e sujeito oracional",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o conteúdo anunciado de quem fez o anúncio.",
-  "enunciado": "“Foi anunciado por quem coordenava o resgate que a busca prosseguiria durante a noite.” O trecho “por quem coordenava o resgate” exerce a função de agente da passiva da oração principal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Parta de “foi anunciado”. O que foi anunciado? Que a busca prosseguiria durante a noite. Quem fez o anúncio? O trecho “por quem coordenava o resgate” identifica quem praticou a ação, o agente da passiva.",
-  "pegadinha": "Há duas orações depois de “foi anunciado”, mas só uma identifica o autor do anúncio.",
-  "conhecimento": "O agente da passiva pode ser expresso por uma oração iniciada por “por quem”.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-06",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Subjetiva com verbo de reação",
-  "dificuldade": 5,
-  "raciocinio": "Separe quem sente o espanto daquilo que o provoca.",
-  "enunciado": "“Espantou os pesquisadores, já na primeira coleta, que houvesse peixes naquela lagoa.” A oração introduzida por “que” classifica-se como substantiva objetiva direta de “espantou”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “espantou”. O que espantou os pesquisadores? Que houvesse peixes naquela lagoa. Essa oração é subjetiva, pois ocupa o lugar de sujeito. “Os pesquisadores” é o objeto direto e indica quem sentiu o espanto.",
-  "pegadinha": "O grupo de pessoas aparece antes da oração que indica a causa do espanto.",
-  "conhecimento": "A oração que funciona como sujeito pode vir depois do objeto direto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-07",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Comparativa com verbo subentendido",
-  "dificuldade": 5,
-  "raciocinio": "Recupere o verbo depois de “quanto” e identifique os termos confrontados.",
-  "enunciado": "“No ensaio, a cortina de tecido reteve tanta poeira quanto a tela metálica.” Com a repetição de “reteve” logo após “quanto”, ficaria explícito o verbo de uma oração subordinada adverbial proporcional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “reteve”. Quanta poeira a cortina reteve? Tanta quanto reteve a tela. Comparam-se as quantidades retidas pelos dois materiais, sem indicar que uma varia com a outra. A oração é comparativa.",
-  "pegadinha": "A sequência “tanta... quanto” sugere uma relação entre grandezas que variam juntas.",
-  "conhecimento": "A oração comparativa pode ter o verbo subentendido quando ele já aparece na principal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-08",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Condicional com se e caso",
-  "dificuldade": 5,
-  "raciocinio": "Confira a forma que o verbo assume com cada conector na hipótese futura.",
-  "enunciado": "“O arquivo, se vier a público o diário de bordo, abrirá uma nova sala de consulta.” A substituição de “se vier” por “caso venha” preservaria a correção gramatical e o valor condicional da oração intercalada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “abrirá” e “vier”. Em que hipótese o arquivo abrirá a sala? Na de o diário vir a público. Para expressar essa condição futura, usa-se “se vier” ou “caso venha”.",
-  "pegadinha": "A equivalência de sentido entre os conectores pode levar à manutenção indevida de “vier”.",
-  "conhecimento": "Na hipótese futura, a troca de “se” por “caso” pode exigir a passagem do futuro para o presente do subjuntivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-09",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Final reduzida e sujeito da ação pretendida",
-  "dificuldade": 5,
-  "raciocinio": "Compare quem executa a ação principal com quem deve alcançar o objetivo.",
-  "enunciado": "“Para que os visitantes distingam os relevos, a guia inclina a lanterna.” A reescrita “Para os visitantes distinguirem os relevos, a guia inclina a lanterna” mantém o valor final da oração inicial e o sujeito de “distinguir”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “inclina”. Para que a guia inclina a lanterna? Para os visitantes distinguirem os relevos. Nas duas versões, os visitantes distinguem os relevos e a guia inclina a lanterna. A oração é final porque indica o objetivo da guia.",
-  "pegadinha": "O sujeito do infinitivo é diferente do sujeito da oração principal.",
-  "conhecimento": "Uma oração final reduzida de infinitivo pode ter sujeito próprio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-10",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Conformativa e comparativa com como",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se o segundo verbo apresenta um critério ou uma ação semelhante.",
-  "enunciado": "“As amostras, como prescreve o protocolo, seguem em caixas opacas.” A oração intercalada tem o mesmo valor adverbial de “como treme uma folha ao vento” em “A agulha treme como treme uma folha ao vento”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “seguem” e “treme”. Segundo que orientação seguem as amostras? A do protocolo, o que indica conformidade. A que se compara o tremor da agulha? Ao de uma folha, o que indica comparação.",
-  "pegadinha": "A repetição de “como” encobre a diferença entre seguir um modelo e comparar movimentos.",
-  "conhecimento": "“Como” pode introduzir uma regra seguida na ação ou o segundo termo de uma comparação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-11",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Proporcional com variação inversa",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o que aumenta e o que diminui nas duas partes do período.",
-  "enunciado": "“Quanto mais densa ficava a névoa, menos nítidos pareciam os contornos da serra.” A oração que contém o verbo “ficava” classifica-se como adverbial proporcional, ainda que se omita “tanto” antes de “menos”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “ficava” e “pareciam”. O que acontecia com a nitidez a cada aumento da densidade da névoa? Ela diminuía. Essa variação em sentidos opostos indica proporção mesmo sem a palavra “tanto”.",
-  "pegadinha": "A presença de “mais” e “menos” pode sugerir uma simples comparação.",
-  "conhecimento": "A construção “quanto mais... menos” pode exprimir proporção inversa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-12",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Temporal e condicional com desde que",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o início de um período de uma exigência para obter acesso.",
-  "enunciado": "“Desde que o acervo chegou, a sala permanece aberta. O público pode consultar os mapas desde que use luvas.” A segunda ocorrência de “desde que” conserva o valor temporal da primeira.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “permanece” e “pode consultar”. Desde quando a sala permanece aberta? Desde a chegada do acervo, que marca o início de um período. Em que condição o público pode consultar os mapas? O uso de luvas é uma exigência, por isso a segunda oração é condicional.",
-  "pegadinha": "A mesma expressão liga um fato passado e uma exigência a ações no presente.",
-  "conhecimento": "“Desde que” pode marcar um ponto inicial no tempo ou introduzir uma condição.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-13",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Causal reduzida de infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se a falta de refrigeração explica a perda nas duas versões.",
-  "enunciado": "“Por não dispor de refrigeração, o depósito perdeu parte da colheita.” A relação entre a oração de infinitivo e a principal seria mantida com a redação “Como o depósito não dispunha de refrigeração, perdeu parte da colheita”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “perdeu”. Por que o depósito perdeu parte da colheita? Faltava refrigeração. A oração com “dispor” e a oração com “dispunha” indicam a mesma causa.",
-  "pegadinha": "A mudança de posição de “o depósito” pode encobrir a relação entre os fatos.",
-  "conhecimento": "Uma oração causal com “por” e infinitivo pode equivaler a uma oração iniciada por “como”.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-14",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Consecutiva com intensificador distante",
-  "dificuldade": 5,
-  "raciocinio": "Relacione o primeiro termo do período ao trecho que vem depois de “que”.",
-  "enunciado": "“Tal foi o acúmulo de areia junto aos pilares que o canal mudou de curso.” A oração “que o canal mudou de curso” associa-se a “Tal” e expressa a causa do fato apresentado na oração principal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “foi” e “mudou”. O que ocorreu em consequência do grande acúmulo de areia? O canal mudou de curso. A oração com “que” é consecutiva, pois apresenta esse resultado.",
-  "pegadinha": "A causa e o efeito pertencem ao mesmo período, mas a afirmação inverte a direção da relação.",
-  "conhecimento": "Na construção “tal... que”, a oração introduzida por “que” pode indicar consequência.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-15",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Concessiva reduzida de gerúndio",
-  "dificuldade": 5,
-  "raciocinio": "Confira se o fato anterior impediu a realização da ação principal.",
-  "enunciado": "“A peça estreou sem cortes, mesmo tendo recebido duras críticas no ensaio.” A substituição de “mesmo tendo recebido” por “embora tivesse recebido” converte a oração reduzida em desenvolvida sem alterar seu valor concessivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “estreou” e “tendo recebido”. Que fato anterior poderia ter levado a cortes? As críticas no ensaio. Nas duas versões, elas não impediram a apresentação integral. A concessão permanece, e a oração passa a ser desenvolvida, com “embora” e o verbo flexionado “tivesse”.",
-  "pegadinha": "O gerúndio pode sugerir uma circunstância de tempo mesmo quando vem precedido de “mesmo”.",
-  "conhecimento": "A oração concessiva apresenta um obstáculo que não impede o fato principal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-01",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Subjetiva com sujeito posposto",
-  "dificuldade": 5,
-  "raciocinio": "Teste qual trecho pode ocupar o lugar de “isso” antes de “surpreendeu”.",
-  "enunciado": "“Surpreendeu os técnicos do laboratório encontrar vestígios de sal na amostra.” A oração reduzida de infinitivo exerce a função de objeto direto de “surpreendeu”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “surpreendeu” e “encontrar”. O que surpreendeu os técnicos? Encontrar vestígios de sal na amostra. Em “isso surpreendeu os técnicos”, “isso” é o sujeito, daí a classificação da reduzida como substantiva subjetiva.",
-  "pegadinha": "A posição depois do verbo sugere um objeto.",
-  "conhecimento": "A reduzida de infinitivo que funciona como sujeito é substantiva subjetiva.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-02",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Adjetiva restritiva de particípio",
-  "dificuldade": 5,
-  "raciocinio": "Confira a que grupo se aplica a referência ao plantão.",
-  "enunciado": "“Dos relatos recebidos pelo plantão, só os mais recentes traziam a localização exata do acidente.” Em “que foram recebidos pelo plantão”, o pronome relativo introduz uma possível forma desenvolvida de “recebidos pelo plantão”, com valor restritivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “recebidos”, forma do verbo “receber”. De quais relatos se trata? Dos que foram recebidos pelo plantão. “Que” retoma “relatos”. A oração é adjetiva restritiva porque delimita o grupo de relatos.",
-  "pegadinha": "A seleção dos mais recentes ocorre dentro de um grupo já delimitado.",
-  "conhecimento": "A adjetiva restritiva de particípio delimita o sentido do nome anterior.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-03",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Concessiva de gerúndio",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se a informação intercalada contraria a expectativa criada pelo resultado.",
-  "enunciado": "“A ponte, mesmo suportando o peso dos caminhões, permaneceu interditada por falta de iluminação.” O segmento intercalado é uma oração adverbial reduzida de gerúndio equivalente a “embora suportasse o peso dos caminhões”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “suportando” e “permaneceu”. Que fato poderia favorecer a abertura da ponte? Ela suportava o peso dos caminhões. Como a interdição persistiu apesar disso, a oração é concessiva, valor mantido por “embora”.",
-  "pegadinha": "A proximidade de “ponte” pode sugerir uma simples descrição.",
-  "conhecimento": "A oração concessiva apresenta um fato que poderia impedir o resultado, mas não o impede.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-04",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Completiva nominal e objetiva indireta",
-  "dificuldade": 5,
-  "raciocinio": "Identifique a palavra cujo sentido o infinitivo completa.",
-  "enunciado": "“Persistia entre os moradores o receio de perder o último ônibus da noite.” A oração “de perder o último ônibus da noite” classifica-se como subordinada substantiva objetiva indireta reduzida de infinitivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “persistia” e “perder”. O que persistia? O receio. Receio de quê? A resposta completa o nome “receio”, por isso a reduzida é completiva nominal.",
-  "pegadinha": "A presença de “de” pode levar à escolha de um complemento verbal.",
-  "conhecimento": "A substantiva completiva nominal completa o sentido de um nome.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-05",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Gerúndio em locução verbal",
-  "dificuldade": 5,
-  "raciocinio": "Veja se há uma ação em curso ou duas ações distintas.",
-  "enunciado": "“Quando soou o alarme, os operadores já estavam acompanhando a trajetória da embarcação.” Além da oração temporal, o período contém uma oração principal e uma reduzida de gerúndio iniciada por “acompanhando”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “soou” e “estavam acompanhando”. Que ação os operadores realizavam? Eles acompanhavam a trajetória. “Estavam acompanhando” forma uma locução verbal, ou seja, um conjunto de verbos que expressa uma só ação. Há duas orações no período.",
-  "pegadinha": "Contar cada forma verbal separadamente cria uma terceira oração.",
-  "conhecimento": "Uma locução verbal conta como uma unidade na identificação das orações.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-06",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Predicativa com infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Separe o sujeito já expresso da informação dada sobre ele.",
-  "enunciado": "“O maior desafio da restauração era recuperar os tons originais sem luz natural.” A oração reduzida de infinitivo exerce, em relação a “O maior desafio da restauração”, a função de predicativo do sujeito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “era” e “recuperar”. Qual era o maior desafio da restauração? Recuperar os tons originais sem luz natural. Em “o maior desafio era isso”, “isso” diz em que consiste o desafio e funciona como predicativo, a informação dada sobre o sujeito.",
-  "pegadinha": "O infinitivo também pode ser sujeito em outras construções com “ser”.",
-  "conhecimento": "A reduzida substantiva predicativa identifica ou caracteriza o sujeito por meio de um verbo de ligação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-07",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Consequência e finalidade",
-  "dificuldade": 5,
-  "raciocinio": "Relacione o grau de intensidade ao fato expresso pelo infinitivo.",
-  "enunciado": "“O ruído das turbinas cresceu a ponto de encobrir os avisos do terminal.” A oração reduzida de infinitivo admite desenvolvimento por “para que encobrisse os avisos do terminal”, preservada a relação original.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “cresceu” e “encobrir”. Que resultado teve o aumento do ruído? Os avisos ficaram inaudíveis. A oração é consecutiva, pois indica o resultado, e “para que” introduziria uma finalidade.",
-  "pegadinha": "A reescrita transforma o efeito do ruído em objetivo.",
-  "conhecimento": "A oração consecutiva expressa o resultado de um fato ou de sua intensidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-08",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Causa expressa por gerúndio",
-  "dificuldade": 5,
-  "raciocinio": "Confira se a primeira oração explica a decisão tomada.",
-  "enunciado": "“Desconhecendo a profundidade do canal, o piloto julgou imprudente a travessia.” O desenvolvimento da reduzida por “Como desconhecia a profundidade do canal” preserva o valor adverbial da oração inicial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “desconhecendo” e “julgou”. Por que o piloto considerou a travessia imprudente? Porque desconhecia a profundidade do canal. A oração é causal, e “como” no início mantém essa ideia de motivo.",
-  "pegadinha": "“Como” também pode introduzir uma comparação.",
-  "conhecimento": "Uma reduzida de gerúndio com valor de causa pode ser desenvolvida com “como” no início do período.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-09",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Objetiva direta com sujeito próprio",
-  "dificuldade": 5,
-  "raciocinio": "Distinga quem fez a declaração do sujeito da oração que expressa seu conteúdo.",
-  "enunciado": "“Em depoimento, a vigia afirmou ser falsa a assinatura no recibo.” A oração “ser falsa a assinatura no recibo” equivale, na função de objeto direto, a “que a assinatura no recibo era falsa”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “afirmou” e “ser”. A vigia afirmou o quê? Que a assinatura no recibo era falsa. A resposta completa “afirmou” diretamente e é o objeto direto. Na reduzida, “ser” está no infinitivo, com sujeito próprio, “a assinatura no recibo”.",
-  "pegadinha": "“A assinatura no recibo” é sujeito de “ser”, e a oração inteira completa “afirmou”.",
-  "conhecimento": "A substantiva objetiva direta reduzida de infinitivo pode ter sujeito diferente do sujeito da oração principal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-10",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Adjetiva explicativa de particípio",
-  "dificuldade": 5,
-  "raciocinio": "Observe se a informação sobre a origem seleciona parte do conjunto.",
-  "enunciado": "“As duas únicas cartas do acervo, escritas pelo mesmo viajante, descrevem rotas distintas.” Na forma desenvolvida “que foram escritas pelo mesmo viajante”, a oração reduzida de particípio mantém seu caráter restritivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “escritas” e “descrevem”. A informação sobre o viajante separa algumas cartas das demais? Ela vale para as duas únicas cartas do acervo. Entre vírgulas, a oração é explicativa, pois acrescenta um dado sobre ambas.",
-  "pegadinha": "O desenvolvimento é possível, mas a classificação proposta altera o alcance da informação.",
-  "conhecimento": "A adjetiva explicativa acrescenta uma informação sobre todo o conjunto já identificado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-11",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Final de infinitivo com sujeito expresso",
-  "dificuldade": 5,
-  "raciocinio": "Compare quem executa a ação principal com quem deve alcançar o objetivo.",
-  "enunciado": "“Para os visitantes distinguirem as camadas de tinta, a restauradora instalou uma lupa junto ao painel.” A oração inicial conserva sua função adverbial na forma “Para que os visitantes distinguissem as camadas de tinta”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “distinguirem” e “instalou”. Com que objetivo a restauradora instalou a lupa? Para que os visitantes distinguissem as camadas. A oração é final, pois indica o objetivo, e os visitantes são o sujeito de “distinguissem”.",
-  "pegadinha": "O sujeito expresso antes do infinitivo pode dificultar a identificação da finalidade.",
-  "conhecimento": "Na adverbial final, o desenvolvimento com “para que” conserva a ideia de objetivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-12",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Forma da substantiva reduzida",
-  "dificuldade": 5,
-  "raciocinio": "Identifique qual verbo inicia o trecho que pode ser trocado por “isso”.",
-  "enunciado": "“Decifrar o manuscrito exige paciência, mesmo estando intactas as páginas.” Das duas orações reduzidas do período, exerce função substantiva a de gerúndio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “decifrar”, “exige” e “estando”. O que exige paciência? Decifrar o manuscrito. Esse trecho é o sujeito e tem verbo no infinitivo. “Mesmo estando” indica uma concessão, algo que não elimina a necessidade de paciência.",
-  "pegadinha": "O sujeito expresso de “estando” pode desviar a atenção do sujeito de “exige”.",
-  "conhecimento": "Entre as formas reduzidas, só a de infinitivo pode constituir oração subordinada substantiva.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-13",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Particípio com valor condicional",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se o cálculo depende de uma hipótese ou de um fato dado como certo.",
-  "enunciado": "“A água do reservatório, mantido o consumo atual, duraria mais um mês.” A oração intercalada, reduzida de particípio, equivale, quanto ao sentido, a “já que o consumo atual foi mantido”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “mantido” e “duraria”. Em que condição a água do reservatório duraria mais um mês? Se o consumo atual fosse mantido. “Já que” apresenta como causa certa o que era uma hipótese.",
-  "pegadinha": "Uma projeção condicionada ao consumo passa a ter como base um fato consumado.",
-  "conhecimento": "A reduzida de particípio com valor condicional apresenta uma hipótese da qual depende o resultado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-14",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Apositiva reduzida de infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Veja se o verbo principal já tem um complemento e o que o infinitivo esclarece.",
-  "enunciado": "“Do antigo regulamento os músicos conservaram uma única exigência — afinar os instrumentos antes do ensaio.” A oração reduzida de infinitivo exerce a função de aposto de “uma única exigência”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “conservaram” e “afinar”. Os músicos conservaram o quê? Uma única exigência. Qual era ela? “Afinar os instrumentos antes do ensaio” explica essa exigência e funciona como aposto, termo que esclarece outro.",
-  "pegadinha": "O objeto de “conservaram” já aparece antes do infinitivo.",
-  "conhecimento": "A substantiva apositiva reduzida de infinitivo esclarece um termo anterior.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-01",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "critério de classificação",
-  "dificuldade": 5,
-  "enunciado": "A transferência de uma rodovia do patrimônio da União para o de um município, mantidas a pavimentação e a utilização da via, não altera a sua classificação para os fins do CTB.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 60 classifica as vias de acordo com a utilização. Quem administra a via não entra na conta. A mudança de administração altera apenas o órgão com circunscrição sobre ela.",
-  "pegadinha": "Achar que via do município é sempre via urbana.",
-  "conhecimento": "Vias são classificadas pela utilização, não por quem as administra (art. 60).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-02",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "via de trânsito rápido",
-  "dificuldade": 5,
-  "enunciado": "A via urbana de trânsito rápido caracteriza-se por acessos especiais com trânsito livre, sem acesso direto aos lotes lindeiros, admitidas interseções em nível desde que controladas por semáforo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A via de trânsito rápido não tem nenhuma interseção em nível, com semáforo ou sem ele. Cruzamento em nível com semáforo é marca da via arterial. O resto da definição está de acordo com o Anexo I.",
-  "pegadinha": "O começo é a definição legal; o erro entra só no final.",
-  "conhecimento": "Trânsito rápido: sem interseção em nível, sem acesso direto aos lotes e sem travessia de pedestres em nível.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-03",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "travessia de pedestres em nível",
-  "dificuldade": 5,
-  "enunciado": "Uma via urbana com acessos especiais e sem cruzamentos em nível, mas dotada de faixa para travessia de pedestres no mesmo plano da pista, não atende ao conceito legal de via de trânsito rápido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "São três ausências obrigatórias: interseção em nível, acesso direto aos lotes lindeiros e travessia de pedestres em nível. Se existe faixa de pedestres no chão da pista, uma delas falhou e a via não é de trânsito rápido.",
-  "pegadinha": "Olhar só o cruzamento e esquecer a travessia de pedestres.",
-  "conhecimento": "Basta faltar uma das três ausências do Anexo I para a via não ser de trânsito rápido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-04",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "via coletora",
-  "dificuldade": 5,
-  "enunciado": "A via coletora é aquela destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das rodovias e estradas, possibilitando o trânsito dentro das regiões da cidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A coletora recebe e distribui o trânsito das vias de trânsito rápido e das arteriais, que são urbanas. O item trocou essas vias por rodovias e estradas, que são rurais.",
-  "pegadinha": "Só as vias de origem foram trocadas; o final está certo.",
-  "conhecimento": "Coletora: coleta e distribui o trânsito das vias de trânsito rápido ou arteriais.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-05",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "arterial e coletora",
-  "dificuldade": 5,
-  "enunciado": "Pela definição legal, a via arterial possibilita o trânsito entre as regiões da cidade, ao passo que a via coletora possibilita o trânsito dentro dessas regiões.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Essa é a diferença que o Anexo I traz entre as duas. A arterial liga uma região à outra. A coletora serve a circulação interna de cada região.",
-  "pegadinha": "A troca de “entre” por “dentro” é a cobrança mais comum.",
-  "conhecimento": "Arterial: entre regiões. Coletora: dentro das regiões.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-06",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "via local",
-  "dificuldade": 5,
-  "enunciado": "Considera-se via local aquela caracterizada por interseções em nível semaforizadas, destinada apenas ao acesso local ou a áreas restritas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na via local, as interseções em nível são não semaforizadas. O semáforo aparece na definição da via arterial, e não na da local.",
-  "pegadinha": "Uma única palavra muda a resposta: “semaforizadas”.",
-  "conhecimento": "Via local: interseções em nível não semaforizadas, só para acesso local ou áreas restritas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-07",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "rodovia e estrada",
-  "dificuldade": 5,
-  "enunciado": "Uma estrada que receba pavimentação em toda a sua extensão passa a se enquadrar no conceito de rodovia, ainda que conserve o mesmo traçado, a mesma largura e o mesmo órgão responsável.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No CTB, rodovia é a via rural pavimentada e estrada é a via rural não pavimentada. O pavimento é o que separa as duas. Traçado, largura e órgão não entram na definição.",
-  "pegadinha": "Achar que é preciso um ato do órgão ou mais faixas para virar rodovia.",
-  "conhecimento": "Rodovia é via rural pavimentada; estrada é via rural não pavimentada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-08",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "rodovia de pista simples",
-  "dificuldade": 5,
-  "enunciado": "Entre as vias rurais pavimentadas, classifica-se como rodovia a que possui pista dupla e como estrada a que possui pista simples.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Toda via rural pavimentada é rodovia, seja de pista dupla, seja de pista simples. A estrada é a via rural sem pavimento. O número de pistas só muda a velocidade máxima.",
-  "pegadinha": "Misturar a classificação da via com a regra de velocidade.",
-  "conhecimento": "Pista dupla ou simples não altera o tipo da via; o pavimento, sim.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-09",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "acesso aos lotes na arterial",
-  "dificuldade": 5,
-  "enunciado": "Por possibilitar o trânsito entre as regiões da cidade, a via arterial não oferece acessibilidade direta aos lotes lindeiros, reservada às vias coletoras e locais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A definição da arterial inclui acessibilidade aos lotes lindeiros e às vias secundárias e locais. Quem não dá acesso direto aos lotes é a via de trânsito rápido.",
-  "pegadinha": "A finalidade descrita é verdadeira, mas a característica é de outra via.",
-  "conhecimento": "A via arterial tem acesso aos lotes lindeiros; a de trânsito rápido, não.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-10",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "conceito de via urbana",
-  "dificuldade": 5,
-  "enunciado": "O conceito legal de via urbana alcança vielas e caminhos abertos à circulação pública, situados na área urbana e caracterizados principalmente por possuírem imóveis edificados ao longo de sua extensão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Anexo I fala em ruas, avenidas, vielas, ou caminhos e similares abertos à circulação pública, na área urbana. O que marca a via urbana são os imóveis ao longo dela, e não a largura.",
-  "pegadinha": "Pensar que viela e caminho ficam fora por serem estreitos.",
-  "conhecimento": "Via urbana: ruas, avenidas, vielas, caminhos e similares, com imóveis edificados ao longo da extensão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-11",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "caso de via local",
-  "dificuldade": 5,
-  "enunciado": "Uma rua urbana com cruzamentos em nível sem semáforo, usada apenas pelos moradores para chegar às suas casas, classifica-se como via coletora.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Cruzamento em nível sem semáforo e uso apenas para acesso local são as marcas da via local. A coletora recolhe e distribui o trânsito que entra ou sai das vias de trânsito rápido e arteriais.",
-  "pegadinha": "O caso descreve uma via e dá o nome de outra.",
-  "conhecimento": "Só acesso local, com interseções não semaforizadas: via local.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-12",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "avenida com canteiro central",
-  "dificuldade": 5,
-  "enunciado": "A existência de canteiro central e de três faixas de rolamento por sentido não é suficiente para enquadrar como via de trânsito rápido uma avenida que possua cruzamentos em nível.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Número de faixas e canteiro central não fazem parte da definição. O que decide é não ter interseção em nível, acesso direto aos lotes nem travessia de pedestres em nível. Com cruzamento em nível, não é de trânsito rápido.",
-  "pegadinha": "Aparência de via expressa não é critério legal.",
-  "conhecimento": "Largura, faixas e canteiro não definem a via de trânsito rápido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-13",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "passarela de pedestres",
-  "dificuldade": 5,
-  "enunciado": "A existência de passarela elevada para a travessia de pedestres é compatível com a classificação de uma via urbana como via de trânsito rápido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei afasta apenas a travessia de pedestres em nível, no mesmo plano da pista. Passarela fica acima da via, em desnível, e não impede a classificação.",
-  "pegadinha": "Entender que pedestre não pode cruzar a via de nenhum modo.",
-  "conhecimento": "Na via de trânsito rápido é vedada a travessia em nível, não a travessia em desnível.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-14",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "espécies de via urbana",
-  "dificuldade": 5,
-  "enunciado": "O caminho sem pavimentação, aberto à circulação pública, situado na área urbana e com imóveis edificados ao longo de sua extensão, enquadra-se no conceito de estrada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Estrada é a via rural não pavimentada. O caminho descrito está na área urbana e tem imóveis edificados ao longo da extensão, o que corresponde ao conceito de via urbana. A falta de pavimento não muda isso.",
-  "pegadinha": "Ver “sem pavimentação” e concluir logo que é estrada.",
-  "conhecimento": "Pavimentação separa rodovia de estrada, que são vias rurais. Não define a via urbana.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-15",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "via urbana pavimentada",
-  "dificuldade": 5,
-  "enunciado": "Uma avenida de pista dupla e pavimentada, situada em área urbana e margeada por imóveis edificados, não se enquadra no conceito de rodovia, ainda que ligue dois bairros distantes entre si.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Rodovia é via rural pavimentada. A avenida descrita tem as marcas da via urbana: área urbana e imóveis ao longo dela. Pavimento e pista dupla, sozinhos, não a transformam em rodovia.",
-  "pegadinha": "Lembrar só do pavimento e esquecer que a via precisa ser rural.",
-  "conhecimento": "Rodovia é sempre via rural; pavimento sozinho não basta.",
   "origem": "inedita"
  }
 ];
