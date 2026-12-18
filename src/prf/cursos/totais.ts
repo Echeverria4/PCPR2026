@@ -479,8 +479,8 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
       {
         "nome": "Espanhol",
         "cor": "#F2C14E",
-        "videos": 2,
-        "pdfs": 1
+        "videos": 60,
+        "pdfs": 49
       },
       {
         "nome": "Direito Administrativo e Carreira de PRF",
@@ -543,9 +543,9 @@ export const TOTAIS_CURSOS: Record<string, TotaisCurso> = {
         "pdfs": 6
       }
     ],
-    "aulas": 182,
-    "videos": 554,
-    "pdfs": 301,
-    "blocos": 633
+    "aulas": 198,
+    "videos": 612,
+    "pdfs": 349,
+    "blocos": 710
   }
 };
