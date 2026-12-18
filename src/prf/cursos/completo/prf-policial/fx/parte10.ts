@@ -2743,6 +2743,666 @@ export const FX_10: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-fisica-04-1-01",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Trabalho, potência e rendimento",
+  "subassunto": "Trabalho do atrito na frenagem",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a energia cinética inicial, igualar ao trabalho e testar a nova velocidade.",
+  "enunciado": "Um veículo de 1.200 kg, a 72 km/h, freia em pista horizontal até parar. O trabalho realizado pela força de atrito nessa frenagem é de −240 kJ, e, se a velocidade inicial fosse de 36 km/h, esse trabalho teria módulo quatro vezes menor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o freio “gasta” toda a energia de movimento do carro. O trabalho do atrito é exatamente essa energia, com sinal negativo, porque ele age contra o movimento.\nFórmula: teorema da energia cinética: τ total = Ec final − Ec inicial; Ec = m·v² ÷ 2 (m em kg, v em m/s, Ec em J).\nPasso 1: 72 ÷ 3,6 = 20 m/s; Ec = 1.200 × 400 ÷ 2 = 240.000 J = 240 kJ.\nPasso 2: parou: Ec final = 0; τ atrito = 0 − 240 kJ = −240 kJ.\nPasso 3: a 36 km/h (10 m/s): Ec = 1.200 × 100 ÷ 2 = 60 kJ, que é 240 ÷ 4.\nConclusão: os dois valores conferem: metade da velocidade, um quarto da energia.\nRegra rápida: trabalho para parar = −Ec inicial; a energia cresce com o quadrado da velocidade.",
+  "pegadinha": "Achar que metade da velocidade dá metade do trabalho.",
+  "conhecimento": "O trabalho da resultante é igual à variação da energia cinética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-02",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Trabalho, potência e rendimento",
+  "subassunto": "Trabalho do peso e trajetória",
+  "dificuldade": 5,
+  "raciocinio": "Identificar a altura vencida e aplicar m·g·h nos dois caminhos.",
+  "enunciado": "Uma caixa de 20 kg é levada do solo a uma plataforma 1,5 m acima: uma vez erguida na vertical e outra vez empurrada por uma rampa de 3 m, sem atrito. Considerado g = 10 m/s², o trabalho do peso é de −300 J no primeiro caso e de −600 J no segundo, pois a rampa tem o dobro do comprimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: para o peso, só interessa quanto a caixa subiu, e não o caminho. É como uma escada e uma rampa até o mesmo andar: a subida é a mesma.\nFórmula: τ peso = − m × g × h quando o corpo sobe (m em kg, g em m/s², h em m).\nPasso 1: na vertical: τ = −20 × 10 × 1,5 = −300 J (certo).\nPasso 2: na rampa: a altura vencida continua sendo 1,5 m.\nPasso 3: τ = −20 × 10 × 1,5 = −300 J. Os −600 J saem de usar os 3 m da rampa como se fossem altura.\nConclusão: o trabalho do peso é −300 J nos dois casos. A rampa só diminui a força necessária, não o trabalho.\nRegra rápida: o peso é força conservativa: seu trabalho depende só da diferença de altura.",
+  "pegadinha": "Usar o comprimento da rampa no lugar da altura.",
+  "conhecimento": "O trabalho do peso não depende da trajetória, só do desnível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-03",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Trabalho, potência e rendimento",
+  "subassunto": "Potência nas rodas",
+  "dificuldade": 5,
+  "raciocinio": "Converter a velocidade, multiplicar pela força e passar para cv.",
+  "enunciado": "Um caminhão sobe uma serra a 54 km/h constantes, e a força total que as rodas motrizes aplicam no sentido do movimento é de 12.000 N. Considerado 1 cv = 735 W, a potência desenvolvida nas rodas é de 180 kW, o equivalente a aproximadamente 245 cv.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: potência é o “ritmo” do trabalho. Empurrar com força grande e ainda andar rápido exige muita potência.\nFórmula: P = F × v (P em W, F em N, v em m/s); cv = W ÷ 735.\nPasso 1: 54 ÷ 3,6 = 15 m/s.\nPasso 2: P = 12.000 × 15 = 180.000 W = 180 kW.\nPasso 3: 180.000 ÷ 735 ≈ 244,9 cv, ou seja, cerca de 245 cv.\nConclusão: os dois valores conferem com o item.\nRegra rápida: com força na direção do movimento, P = F·v, sempre com v em m/s.",
+  "pegadinha": "Multiplicar a força por 54, sem converter km/h para m/s.",
+  "conhecimento": "A potência instantânea, com força na direção do movimento, é P = F·v.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-04",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Trabalho, potência e rendimento",
+  "subassunto": "Rendimento em cadeia",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o útil de cada etapa e subtrair do total.",
+  "enunciado": "Um motor com rendimento de 40% aciona uma transmissão com rendimento de 90%. Se o combustível fornece 100 kW ao motor, chegam às rodas 36 kW, e a potência perdida no conjunto é de 70 kW, soma das perdas de 60% do motor e de 10% da transmissão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: cada etapa perde uma parte do que recebe, como uma mangueira com dois furos. A segunda etapa perde 10% do que sobrou, e não 10% do total.\nFórmula: P útil = η × P recebida; rendimento total = η1 × η2; perda = P total − P útil.\nPasso 1: motor: 0,4 × 100 = 40 kW úteis; perde 60 kW.\nPasso 2: transmissão: 0,9 × 40 = 36 kW nas rodas (certo); perde 4 kW.\nPasso 3: perda total = 60 + 4 = 64 kW (ou 100 − 36 = 64 kW).\nConclusão: a perda é 64 kW. Os 70 kW somam os percentuais como se os dois incidissem sobre os 100 kW; note que 36 + 70 passaria de 100.\nRegra rápida: rendimentos em sequência se multiplicam; perdas = total − útil.",
+  "pegadinha": "Somar as porcentagens de perda sobre a potência inicial.",
+  "conhecimento": "Em etapas sucessivas, o rendimento total é o produto dos rendimentos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-05",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Trabalho, potência e rendimento",
+  "subassunto": "Energia elétrica em kWh",
+  "dificuldade": 5,
+  "raciocinio": "Calcular em kWh e converter para joule com notação científica.",
+  "enunciado": "Um carregador de 7 kW recarrega a bateria de uma viatura elétrica durante 6 h. A energia transferida nesse intervalo é de 42 kWh, o que equivale a aproximadamente 1,5 × 10⁸ J.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: kWh é a energia de algo com 1 kW ligado por 1 hora. É a mesma conta da conta de luz.\nFórmula: E = P × t (kW × h = kWh); 1 kWh = 1.000 W × 3.600 s = 3,6 × 10⁶ J.\nPasso 1: E = 7 × 6 = 42 kWh.\nPasso 2: 42 × 3,6 × 10⁶ = 151,2 × 10⁶ J.\nPasso 3: 151,2 × 10⁶ = 1,512 × 10⁸ J ≈ 1,5 × 10⁸ J.\nConclusão: os dois valores conferem com o item.\nRegra rápida: energia = potência × tempo; para passar kWh a joule, multiplique por 3,6 milhões.",
+  "pegadinha": "Multiplicar por 3.600 e esquecer que 1 kW são 1.000 W.",
+  "conhecimento": "1 kWh equivale a 3,6 × 10⁶ J.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-06",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Trabalho, potência e rendimento",
+  "subassunto": "Trabalho no gráfico força × deslocamento",
+  "dificuldade": 5,
+  "raciocinio": "Calcular cada área com seu sinal e somar.",
+  "enunciado": "Em um gráfico força × deslocamento, a força, sempre na direção do movimento, vale 300 N de 0 a 4 m e −100 N de 4 m a 10 m. O trabalho total dessa força no deslocamento de 0 a 10 m é de 1.800 J.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a área do gráfico é o trabalho. A parte acima do eixo ajuda o movimento; a parte abaixo atrapalha e entra descontando.\nFórmula: τ = área do gráfico F × d; área acima do eixo é positiva, abaixo é negativa (F em N, d em m, τ em J).\nPasso 1: de 0 a 4 m: 300 × 4 = +1.200 J.\nPasso 2: de 4 a 10 m: −100 × 6 = −600 J.\nPasso 3: total = 1.200 − 600 = 600 J.\nConclusão: o trabalho total é 600 J. Os 1.800 J saem de somar as duas áreas como se ambas fossem positivas.\nRegra rápida: no gráfico F × d, área abaixo do eixo é trabalho resistente e se subtrai.",
+  "pegadinha": "Somar as áreas em módulo, ignorando o sinal.",
+  "conhecimento": "No gráfico força × deslocamento, a área abaixo do eixo representa trabalho negativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-07",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Trabalho, potência e rendimento",
+  "subassunto": "Trabalho nulo ao carregar na horizontal",
+  "dificuldade": 5,
+  "raciocinio": "Ver o ângulo entre a força e o deslocamento e aplicar o cosseno.",
+  "enunciado": "Um agente carrega uma caixa de 15 kg por 20 m em linha reta, em piso horizontal e com velocidade constante, sem erguê-la nem abaixá-la. Considerado g = 10 m/s², o trabalho da força vertical que ele aplica na caixa é nulo, embora essa força tenha módulo de 150 N.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: trabalho só existe quando a força ajuda ou atrapalha o caminho. Segurar para cima enquanto anda para o lado não empurra a caixa para a frente.\nFórmula: τ = F × d × cos θ, com θ = ângulo entre força e deslocamento; cos 90° = 0.\nPasso 1: a força para segurar a caixa iguala o peso: F = 15 × 10 = 150 N, para cima.\nPasso 2: o deslocamento é horizontal; o ângulo entre força e deslocamento é 90°.\nPasso 3: τ = 150 × 20 × 0 = 0 J.\nConclusão: a força existe e é grande, mas não realiza trabalho sobre a caixa nesse trajeto.\nRegra rápida: força perpendicular ao deslocamento não realiza trabalho.",
+  "pegadinha": "Achar que esforço físico sempre significa trabalho no sentido da Física.",
+  "conhecimento": "Força perpendicular ao deslocamento tem trabalho nulo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-08",
+  "materia": "fisica",
+  "aula": "fisica-07",
+  "topico": "Trabalho, potência e rendimento",
+  "subassunto": "Força média do cinto de segurança",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a energia cinética e dividir pela distância nos dois casos.",
+  "enunciado": "Em uma colisão a 54 km/h, o cinto de segurança detém um ocupante de 80 kg ao longo de 0,5 m de deslocamento. A força média do cinto é de 18.000 N e cairia à metade se o ocupante parasse em apenas 0,25 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o cinto precisa “tirar” toda a energia do ocupante. Se tiver menos espaço para isso, precisa puxar com mais força, e não com menos.\nFórmula: F média × d = Ec = m·v² ÷ 2 (F em N, d em m, m em kg, v em m/s).\nPasso 1: 54 ÷ 3,6 = 15 m/s; Ec = 80 × 225 ÷ 2 = 9.000 J.\nPasso 2: F = 9.000 ÷ 0,5 = 18.000 N (certo).\nPasso 3: em 0,25 m: F = 9.000 ÷ 0,25 = 36.000 N, o dobro.\nConclusão: com metade da distância de parada, a força dobra. Por isso o cinto que estica um pouco protege mais.\nRegra rápida: mesma energia, distância menor → força maior (F = Ec ÷ d).",
+  "pegadinha": "Inverter a proporção e achar que menos distância exige menos força.",
+  "conhecimento": "Para a mesma energia dissipada, a força média é inversamente proporcional à distância de parada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-09",
+  "materia": "fisica",
+  "aula": "fisica-09",
+  "topico": "Grandezas, unidades e vetores",
+  "subassunto": "Soma e subtração por componentes",
+  "dificuldade": 5,
+  "raciocinio": "Somar e subtrair componentes e calcular os dois módulos.",
+  "enunciado": "Dados os vetores a = 6i + 2j e b = −2i + j, a soma a + b é 4i + 3j, cujo módulo é 5, e o vetor diferença a − b tem módulo maior que o da soma.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: com i e j, cada vetor vira dois números: um para o lado (i) e outro para cima (j). Soma-se cada parte com sua parceira.\nFórmula: soma: i com i e j com j; módulo de x·i + y·j = √(x² + y²); a − b = a + (−b).\nPasso 1: a + b = (6 − 2)i + (2 + 1)j = 4i + 3j; módulo = √(16 + 9) = √25 = 5.\nPasso 2: a − b = (6 + 2)i + (2 − 1)j = 8i + 1j.\nPasso 3: módulo = √(64 + 1) = √65 ≈ 8,1, maior que 5.\nConclusão: soma, módulo e comparação conferem com o item.\nRegra rápida: some por componentes e use Pitágoras para o módulo.",
+  "pegadinha": "Errar o sinal ao subtrair a componente negativa de b.",
+  "conhecimento": "Vetores em i e j se somam componente a componente; o módulo sai por Pitágoras.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-10",
+  "materia": "fisica",
+  "aula": "fisica-09",
+  "topico": "Grandezas, unidades e vetores",
+  "subassunto": "Distância percorrida e deslocamento",
+  "dificuldade": 5,
+  "raciocinio": "Somar cada direção com sinal e só então calcular o módulo.",
+  "enunciado": "Uma viatura percorre 6 km para o norte, depois 8 km para o leste e, por fim, 2 km para o sul. A distância percorrida é de 16 km, e o módulo do deslocamento vetorial é de 10 km.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a distância é tudo o que o hodômetro marcou. O deslocamento é a seta reta do ponto de saída ao de chegada, e idas e voltas se descontam.\nFórmula: distância = soma dos trechos; deslocamento: some norte e sul (com sinal) e leste e oeste, depois use Pitágoras.\nPasso 1: distância = 6 + 8 + 2 = 16 km (certo).\nPasso 2: norte-sul: 6 − 2 = 4 km para o norte; leste: 8 km.\nPasso 3: deslocamento = √(4² + 8²) = √80 ≈ 8,9 km.\nConclusão: os 10 km saem de usar só os dois primeiros trechos (6 e 8), esquecendo a volta de 2 km para o sul.\nRegra rápida: desconte os trechos opostos antes de aplicar Pitágoras.",
+  "pegadinha": "Ignorar o último trecho e aplicar o triângulo 6-8-10.",
+  "conhecimento": "Deslocamento é vetor: trechos em sentidos opostos se descontam.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-11",
+  "materia": "fisica",
+  "aula": "fisica-09",
+  "topico": "Grandezas, unidades e vetores",
+  "subassunto": "Resultante de forças iguais a 120 graus",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar a lei dos cossenos com o sinal correto do cosseno.",
+  "enunciado": "Dois cabos puxam um veículo com forças de 800 N cada, formando 120° entre si. A resultante das duas forças tem módulo de 800 N e aponta na direção da bissetriz do ângulo formado pelos cabos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: quanto mais abertos os cabos, mais um “briga” com o outro. A 120°, a briga é tanta que dois cabos juntos valem só um.\nFórmula: R² = a² + b² + 2·a·b·cos θ; cos 120° = −0,5.\nPasso 1: R² = 800² + 800² + 2 × 800 × 800 × (−0,5).\nPasso 2: R² = 640.000 + 640.000 − 640.000 = 640.000.\nPasso 3: R = 800 N; como as forças são iguais, a resultante fica no meio, na bissetriz.\nConclusão: módulo e direção conferem com o item.\nRegra rápida: duas forças iguais a F: a 120°, R = F; a 60°, R = F·√3; a 90°, R = F·√2.",
+  "pegadinha": "Usar cos 120° positivo e achar R = 800·√3.",
+  "conhecimento": "Duas forças iguais formando 120° têm resultante de mesmo módulo de cada uma.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-12",
+  "materia": "fisica",
+  "aula": "fisica-09",
+  "topico": "Grandezas, unidades e vetores",
+  "subassunto": "Ordem de grandeza",
+  "dificuldade": 5,
+  "raciocinio": "Escrever cada número em notação científica e aplicar o corte.",
+  "enunciado": "A ordem de grandeza de 2.900.000 é 10⁶, e a ordem de grandeza de 0,00038 é 10⁻⁴.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: ordem de grandeza é a potência de 10 mais próxima. O número de corte é 3,16 (√10): abaixo dele fica a potência menor; acima, sobe uma.\nFórmula: escreva N = a × 10ⁿ, com 1 ≤ a < 10. Se a < 3,16, ordem 10ⁿ; se a ≥ 3,16, ordem 10ⁿ⁺¹.\nPasso 1: 2.900.000 = 2,9 × 10⁶; 2,9 < 3,16 → ordem 10⁶ (certo).\nPasso 2: 0,00038 = 3,8 × 10⁻⁴.\nPasso 3: 3,8 ≥ 3,16 → sobe uma potência: 10⁻⁴⁺¹ = 10⁻³.\nConclusão: a ordem de 0,00038 é 10⁻³. O item só copiou o expoente, sem aplicar o corte de 3,16.\nRegra rápida: notação científica primeiro; depois compare o número da frente com 3,16.",
+  "pegadinha": "Copiar o expoente da notação científica sem comparar com 3,16.",
+  "conhecimento": "A ordem de grandeza usa o corte de 3,16 sobre o número em notação científica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-13",
+  "materia": "fisica",
+  "aula": "fisica-09",
+  "topico": "Grandezas, unidades e vetores",
+  "subassunto": "Algarismos significativos",
+  "dificuldade": 5,
+  "raciocinio": "Contar significativos de cada medida e arredondar o produto.",
+  "enunciado": "A medida 0,04050 m tem quatro algarismos significativos, e o produto 2,5 m × 3,142 m deve ser expresso com dois algarismos significativos, ou seja, 7,9 m².",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: zeros à esquerda só marcam a vírgula e não contam; zeros depois do primeiro número diferente de zero contam. No produto, quem manda é a medida mais “pobre”.\nFórmula: multiplicação: o resultado fica com o menor número de significativos entre os fatores.\nPasso 1: 0,04050: os zeros iniciais não contam; contam 4, 0, 5, 0 → quatro significativos.\nPasso 2: 2,5 × 3,142 = 7,855; o fator 2,5 tem dois significativos.\nPasso 3: arredondando para dois: 7,855 → 7,9 m².\nConclusão: as duas partes conferem com o item.\nRegra rápida: zero à esquerda não conta; zero no fim, após a vírgula, conta; no produto, vale o menor número de significativos.",
+  "pegadinha": "Contar os zeros iniciais ou desprezar o zero final da medida.",
+  "conhecimento": "Zeros à esquerda não são significativos; no produto, prevalece o menor número de significativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-14",
+  "materia": "fisica",
+  "aula": "fisica-09",
+  "topico": "Grandezas, unidades e vetores",
+  "subassunto": "Análise dimensional",
+  "dificuldade": 5,
+  "raciocinio": "Montar cada grandeza a partir da fórmula de definição.",
+  "enunciado": "Em análise dimensional, a pressão tem dimensão ML⁻¹T⁻², e a quantidade de movimento tem dimensão MLT⁻², a mesma da força.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: análise dimensional é desmontar a grandeza em massa (M), comprimento (L) e tempo (T), como ver de que peças ela é feita.\nFórmula: força F = m·a → MLT⁻²; pressão = F ÷ área → MLT⁻² ÷ L²; quantidade de movimento Q = m·v → M × LT⁻¹.\nPasso 1: pressão: MLT⁻² ÷ L² = ML⁻¹T⁻² (certo).\nPasso 2: quantidade de movimento: M × LT⁻¹ = MLT⁻¹.\nPasso 3: força tem MLT⁻²; a diferença é um T: força = quantidade de movimento ÷ tempo.\nConclusão: a quantidade de movimento é MLT⁻¹ (kg·m/s), igual à do impulso, e não à da força.\nRegra rápida: Q e impulso: MLT⁻¹; força: MLT⁻²; energia: ML²T⁻²; potência: ML²T⁻³.",
+  "pegadinha": "Confundir a dimensão da quantidade de movimento com a da força.",
+  "conhecimento": "A quantidade de movimento tem dimensão MLT⁻¹, igual à do impulso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-15",
+  "materia": "fisica",
+  "aula": "fisica-09",
+  "topico": "Grandezas, unidades e vetores",
+  "subassunto": "Decomposição com ângulo medido da vertical",
+  "dificuldade": 5,
+  "raciocinio": "Ver de qual eixo o ângulo parte e atribuir seno e cosseno.",
+  "enunciado": "Uma força de 500 N, aplicada a um bloco, forma 37° com a direção vertical, com sen 37° = 0,6 e cos 37° = 0,8. Sua componente horizontal vale 300 N, e a vertical, 400 N, porque, com o ângulo medido a partir da vertical, seno e cosseno trocam de papel.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o cosseno sempre fica com o lado “colado” ao ângulo. Se o ângulo é medido da vertical, o lado colado é o vertical.\nFórmula: componente junto ao ângulo = F × cos θ; componente oposta = F × sen θ.\nPasso 1: ângulo medido a partir da vertical: vertical = 500 × cos 37° = 500 × 0,8 = 400 N.\nPasso 2: horizontal = 500 × sen 37° = 500 × 0,6 = 300 N.\nPasso 3: conferência: √(300² + 400²) = √250.000 = 500 N.\nConclusão: as componentes e a justificativa conferem com o item.\nRegra rápida: cosseno no eixo do qual o ângulo é medido; seno no outro.",
+  "pegadinha": "Usar Fx = F·cos θ de modo automático, mesmo com o ângulo medido da vertical.",
+  "conhecimento": "Na decomposição, o cosseno vai para o eixo a partir do qual o ângulo é medido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-16",
+  "materia": "fisica",
+  "aula": "fisica-09",
+  "topico": "Grandezas, unidades e vetores",
+  "subassunto": "Multiplicação de vetor por número negativo",
+  "dificuldade": 5,
+  "raciocinio": "Separar módulo, direção e sentido e checar cada um.",
+  "enunciado": "Multiplicar um vetor de módulo 4 pelo número −2,5 gera um vetor de módulo 10, com a mesma direção e o mesmo sentido do vetor original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o número multiplica o tamanho; o sinal de menos “vira a seta” ao contrário, mas mantém a mesma reta.\nFórmula: |k·a| = |k| × |a|; k > 0 mantém o sentido; k < 0 inverte o sentido; a direção não muda.\nPasso 1: módulo: |−2,5| × 4 = 2,5 × 4 = 10 (certo).\nPasso 2: direção: a mesma reta do vetor original (certo).\nPasso 3: sentido: como −2,5 é negativo, a seta aponta para o lado oposto.\nConclusão: o vetor resultante tem módulo 10 e mesma direção, mas sentido oposto. O erro está só no sentido.\nRegra rápida: número negativo: módulo multiplica pelo valor absoluto e o sentido se inverte.",
+  "pegadinha": "Confundir direção (a reta) com sentido (para onde a seta aponta).",
+  "conhecimento": "Multiplicar vetor por número negativo inverte o sentido e mantém a direção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-17",
+  "materia": "fisica",
+  "aula": "fisica-09",
+  "topico": "Grandezas, unidades e vetores",
+  "subassunto": "Variação de velocidade vetorial na curva",
+  "dificuldade": 5,
+  "raciocinio": "Subtrair os vetores (somar o oposto) e usar Pitágoras.",
+  "enunciado": "Uma viatura faz uma curva de 90° mantendo velocidade escalar de 20 m/s. A variação da velocidade vetorial entre a entrada e a saída da curva tem módulo de aproximadamente 28 m/s, embora a velocidade escalar não tenha variado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: o velocímetro não mudou, mas a seta da velocidade girou. Mudar a direção já é mudar o vetor.\nFórmula: Δv = v final − v inicial = v final + (−v inicial); com vetores perpendiculares, |Δv| = √(v1² + v2²).\nPasso 1: v inicial e v final têm 20 m/s cada e formam 90°.\nPasso 2: |Δv| = √(20² + 20²) = √800.\nPasso 3: √800 = 20 × √2 ≈ 20 × 1,41 ≈ 28 m/s.\nConclusão: valor e justificativa conferem com o item.\nRegra rápida: velocidade escalar constante não impede variação da velocidade vetorial, porque a direção conta.",
+  "pegadinha": "Concluir que Δv = 0 porque o velocímetro marca sempre 20 m/s.",
+  "conhecimento": "A velocidade vetorial varia quando muda a direção, mesmo com o módulo constante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-fisica-04-1-18",
+  "materia": "fisica",
+  "aula": "fisica-09",
+  "topico": "Grandezas, unidades e vetores",
+  "subassunto": "Equilíbrio de três forças",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o intervalo da resultante das duas menores e comparar com a maior.",
+  "enunciado": "Três forças de 30 N, 40 N e 80 N, aplicadas em um mesmo ponto, podem mantê-lo em equilíbrio, desde que sejam dispostas segundo ângulos adequados entre si.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: para haver equilíbrio, duas forças precisam conseguir “anular” a terceira. Se a terceira é forte demais, nem juntas no mesmo sentido elas dão conta.\nFórmula: a resultante de duas forças fica entre |a − b| e a + b; no equilíbrio, essa resultante deve ter o módulo da terceira força.\nPasso 1: resultante de 30 N e 40 N: mínima |40 − 30| = 10 N; máxima 30 + 40 = 70 N.\nPasso 2: a terceira força vale 80 N.\nPasso 3: 80 N está fora do intervalo de 10 N a 70 N.\nConclusão: não há arranjo que produza equilíbrio. Com 50 N no lugar de 80 N, seria possível (a 90°: √(30² + 40²) = 50).\nRegra rápida: três forças equilibram só se a maior não passar da soma das outras duas.",
+  "pegadinha": "Achar que sempre existe algum ângulo que equilibra três forças quaisquer.",
+  "conhecimento": "A resultante de duas forças fica entre a diferença e a soma de seus módulos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-geopolitica-x02-1-01",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Problemas urbanos e mobilidade",
+  "subassunto": "Aterro controlado",
+  "dificuldade": 5,
+  "raciocinio": "Verificar cobertura, impermeabilização e tratamento do chorume.",
+  "enunciado": "Em um município, os resíduos sólidos recebem cobertura periódica de terra, mas são depositados sobre solo não impermeabilizado e sem coleta do chorume. Essa forma de disposição caracteriza aterro controlado, menos danosa que o lixão, porém ainda inadequada em comparação com o aterro sanitário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A cobertura com terra afasta o caso do lixão, que é a céu aberto e sem controle. Mas, sem impermeabilização do solo e sem tratamento do chorume e dos gases, não há aterro sanitário. A situação intermediária é o aterro controlado, que reduz o impacto visual e sanitário, sem proteger por completo o solo e a água subterrânea.",
+  "pegadinha": "Achar que a simples cobertura com terra já configura aterro sanitário.",
+  "conhecimento": "Lixão: céu aberto; aterro controlado: cobertura com terra sem proteção completa; aterro sanitário: solo impermeabilizado e chorume e gases tratados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-geopolitica-x02-1-02",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Problemas urbanos e mobilidade",
+  "subassunto": "Aterro sanitário",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o que o aterro sanitário tem a mais: proteção do solo e tratamento de chorume e gases.",
+  "enunciado": "A cobertura dos resíduos com camadas de terra é o que distingue o aterro sanitário do aterro controlado, já que ambas as formas de disposição dispensam a impermeabilização do solo quando há drenagem superficial das águas da chuva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A cobertura com terra existe nas duas formas e, por isso, não é o traço que as separa. O que define o aterro sanitário é a engenharia de proteção: solo impermeabilizado, coleta e tratamento do chorume e captação dos gases. O aterro controlado não tem essa proteção completa, e a impermeabilização não é dispensável no aterro sanitário.",
+  "pegadinha": "Tratar a cobertura com terra como diferença entre aterro controlado e sanitário.",
+  "conhecimento": "O aterro sanitário exige impermeabilização do solo e tratamento do chorume e dos gases.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-geopolitica-x02-1-03",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Problemas urbanos e mobilidade",
+  "subassunto": "Ilha de calor",
+  "dificuldade": 5,
+  "raciocinio": "Ligar materiais urbanos e falta de vegetação ao aquecimento do centro.",
+  "enunciado": "Em uma metrópole, o centro, densamente edificado e asfaltado, registra temperaturas mais altas que bairros arborizados da periferia, e a ampliação de parques e o plantio de árvores ao longo das vias atuam contra esse fenômeno, conhecido como ilha de calor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Asfalto e concreto absorvem e retêm calor, e a pouca vegetação reduz a evaporação que refresca o ar. Por isso o centro fica mais quente que a periferia e o campo vizinho. Áreas verdes sombreiam o solo e devolvem umidade ao ar, o que atenua a ilha de calor. Não se confunde com a inversão térmica, que é fenômeno atmosférico de retenção de ar frio junto ao solo.",
+  "pegadinha": "Confundir ilha de calor com inversão térmica.",
+  "conhecimento": "Ilha de calor: centro urbano mais quente que periferia e campo, por asfalto, concreto e pouca vegetação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-geopolitica-x02-1-04",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Problemas urbanos e mobilidade",
+  "subassunto": "Rodízio de placas",
+  "dificuldade": 5,
+  "raciocinio": "Separar medidas que restringem o carro das que ampliam o coletivo.",
+  "enunciado": "O rodízio de placas, adotado em grandes cidades contra congestionamentos e poluição do ar, é medida de ampliação da oferta de transporte coletivo, ao lado da construção de metrô e da implantação de corredores exclusivos de ônibus.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Metrô e corredores exclusivos ampliam ou melhoram o transporte coletivo. O rodízio é outra coisa: restringe, em certos dias e horários, a circulação de automóveis conforme o final da placa. Ele age sobre a demanda pelo carro particular, sem criar nenhuma oferta de transporte coletivo. O erro está em classificar o rodízio junto das medidas de oferta.",
+  "pegadinha": "Colocar o rodízio na mesma categoria do metrô e dos corredores de ônibus.",
+  "conhecimento": "O rodízio restringe a circulação de automóveis; não amplia o transporte coletivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-geopolitica-x02-1-05",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Problemas urbanos e mobilidade",
+  "subassunto": "Mobilidade e poluição",
+  "dificuldade": 5,
+  "raciocinio": "Ligar a causa do congestionamento à fonte da poluição do ar.",
+  "enunciado": "Em uma metrópole marcada pela dependência do automóvel e por transporte coletivo defasado, a implantação de corredores exclusivos de ônibus e de ciclovias tende a reduzir congestionamentos e, ao mesmo tempo, a poluição do ar, porque os veículos automotores estão entre as principais fontes de poluentes urbanos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O congestionamento nasce do excesso de carros e da falta de alternativas de qualidade. Corredores de ônibus e ciclovias oferecem essas alternativas e tiram parte dos carros das vias. Como carros e indústrias são os grandes poluidores do ar urbano, menos veículos circulando significa também menos emissões. Uma medida atinge os dois problemas.",
+  "pegadinha": "Achar que medidas de mobilidade não têm efeito ambiental.",
+  "conhecimento": "Dependência do carro e coletivo defasado geram congestionamento, horas perdidas e poluição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-geopolitica-x02-1-06",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Problemas urbanos e mobilidade",
+  "subassunto": "Migração pendular",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se há retorno diário à cidade de moradia.",
+  "enunciado": "Uma trabalhadora que se muda em definitivo de um município da periferia metropolitana para o município-núcleo, onde passa a morar e a trabalhar, realiza migração pendular, já que o deslocamento ocorre dentro da mesma região metropolitana.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Migração pendular é o deslocamento diário de ida e volta entre a cidade onde a pessoa mora e a cidade onde trabalha ou estuda. Quem muda de moradia em definitivo não faz esse vaivém diário; faz uma migração comum, ainda que dentro da região metropolitana. O que define a pendular é o retorno diário, e não o fato de ocorrer na mesma região.",
+  "pegadinha": "Usar a região metropolitana como critério, em vez do deslocamento diário de ida e volta.",
+  "conhecimento": "Migração pendular é o vaivém diário entre o município de moradia e o de trabalho ou estudo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-geopolitica-x02-1-07",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Problemas urbanos e mobilidade",
+  "subassunto": "Especulação imobiliária e periferização",
+  "dificuldade": 5,
+  "raciocinio": "Seguir a cadeia: terra retida, preço alto, moradia distante ou em risco.",
+  "enunciado": "A especulação imobiliária, ao reter terrenos bem localizados à espera de valorização, contribui para empurrar famílias de baixa renda para a periferia distante e para áreas de risco, como encostas e margens de rios, processo associado à periferização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando terrenos com infraestrutura ficam parados à espera de preço maior, a terra urbana encarece. Quem tem renda baixa não consegue pagar e vai morar cada vez mais longe ou em áreas impróprias, como encostas e beiras de rio. Esse afastamento dos pobres para as bordas da cidade é a periferização, uma das causas do déficit habitacional e das ocupações de risco.",
+  "pegadinha": "Confundir periferização com gentrificação, que é a valorização de área antiga com expulsão dos moradores.",
+  "conhecimento": "A especulação imobiliária encarece a terra e empurra os pobres para a periferia e para áreas de risco.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-geopolitica-x02-1-08",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Problemas urbanos e mobilidade",
+  "subassunto": "Agenda Nacional de Qualidade Ambiental Urbana",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a lista dos seis eixos, um a um.",
+  "enunciado": "A Agenda Nacional de Qualidade Ambiental Urbana, programa federal, organiza-se em eixos como Lixão Zero, Combate ao Lixo no Mar, Cidades+Verdes e Qualidade do Ar, aos quais se somam Saneamento e Qualidade das Águas e Eficiência Energética.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Agenda tem seis eixos: Combate ao Lixo no Mar, Lixão Zero, Cidades+Verdes, Qualidade do Ar, Saneamento e Qualidade das Águas e Áreas Contaminadas. Os cinco primeiros citados no item estão certos, mas o sexto eixo é Áreas Contaminadas, e não Eficiência Energética. Energia não figura entre os eixos do programa.",
+  "pegadinha": "Trocar o eixo Áreas Contaminadas por um tema plausível, como energia.",
+  "conhecimento": "Os seis eixos da Agenda incluem Áreas Contaminadas; energia não é eixo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-geopolitica-x02-1-09",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Problemas urbanos e mobilidade",
+  "subassunto": "Áreas Contaminadas na Agenda",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar os seis eixos e o alcance de cada um.",
+  "enunciado": "Entre os seis eixos da Agenda Nacional de Qualidade Ambiental Urbana estão Áreas Contaminadas e Combate ao Lixo no Mar, o que mostra que o programa trata também de passivos ambientais do solo e da poluição que chega ao oceano a partir das cidades.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os eixos da Agenda são: Combate ao Lixo no Mar, Lixão Zero, Cidades+Verdes, Qualidade do Ar, Saneamento e Qualidade das Águas e Áreas Contaminadas. O eixo de áreas contaminadas cuida de terrenos poluídos por atividades antigas, e o de lixo no mar cuida dos resíduos que saem das cidades e chegam ao litoral. Ambos estão no programa.",
+  "pegadinha": "Achar que a Agenda se limita a problemas dentro do perímetro urbano, sem tratar do mar.",
+  "conhecimento": "A Agenda trata de lixo, verde urbano, ar, água e saneamento e de áreas contaminadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-geopolitica-x02-1-10",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Problemas urbanos e mobilidade",
+  "subassunto": "Saneamento urbano",
+  "dificuldade": 5,
+  "raciocinio": "Comparar as carências de água e de esgoto e lembrar a parcela tratada.",
+  "enunciado": "No saneamento urbano do País, a coleta de esgoto é mais deficiente que o abastecimento de água tratada, e menos da metade do esgoto gerado recebe tratamento, o que contribui para a poluição de rios urbanos e para doenças de veiculação hídrica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Cerca de 16% da população ainda não recebe água tratada, mas quase metade não tem coleta de esgoto. Ou seja, falta mais esgoto que água. Além disso, menos da metade do esgoto é tratada, e o restante vai para rios e córregos sem tratamento, o que degrada a água e favorece doenças transmitidas por ela.",
+  "pegadinha": "Inverter a situação e achar que a maior carência é de água tratada.",
+  "conhecimento": "No saneamento, falta mais esgoto que água; menos da metade do esgoto é tratada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-geopolitica-x02-1-11",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Problemas urbanos e mobilidade",
+  "subassunto": "Urbanização e origem dos problemas urbanos",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o ritmo: de rural em 1950 a urbano por volta de 1965.",
+  "enunciado": "Periferias precárias e falta de infraestrutura nas cidades do País decorrem de uma urbanização concentradora, porém gradual, distribuída ao longo de mais de um século, em ritmo semelhante ao das sociedades europeias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A urbanização do País foi concentradora e sem planejamento, como afirma a primeira parte. Mas não foi gradual: em 1950 cerca de dois terços da população eram rurais, e a população urbana superou a rural por volta de 1965. Em poucas décadas, o País fez o que as sociedades europeias levaram mais de um século para fazer. Essa rapidez, sem planejamento, explica periferias precárias.",
+  "pegadinha": "Trocar o ritmo acelerado da urbanização por um processo lento, como o europeu.",
+  "conhecimento": "A urbanização do País foi rápida, concentradora e sem planejamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-geopolitica-x02-1-12",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Globalização e economia internacional",
+  "subassunto": "Mercosul como união aduaneira",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se há tarifa comum para quem é de fora do bloco.",
+  "enunciado": "Por adotar, além do livre comércio na maior parte das mercadorias, uma Tarifa Externa Comum para produtos vindos de fora do bloco, o Mercosul classifica-se como união aduaneira, ainda incompleta, e não apenas como zona de livre comércio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Zona de livre comércio só elimina tarifas entre os membros. A união aduaneira vai além: os membros cobram a mesma tarifa de quem é de fora, a Tarifa Externa Comum. O Mercosul tem essa tarifa, por isso é união aduaneira. É incompleta porque ainda há exceções, tanto no comércio interno quanto na tarifa comum.",
+  "pegadinha": "Classificar o Mercosul como simples zona de livre comércio ou como mercado comum pleno.",
+  "conhecimento": "Mercosul: livre comércio interno na maior parte dos produtos e Tarifa Externa Comum; união aduaneira incompleta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-geopolitica-x02-1-13",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Globalização e economia internacional",
+  "subassunto": "Estados Associados ao Mercosul",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que vale para Estados Partes do que vale para Associados.",
+  "enunciado": "Os Estados Associados ao Mercosul participam da área de livre comércio do bloco e, por essa razão, são obrigados a adotar a Tarifa Externa Comum, embora não tenham direito a voto nas decisões.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os Associados ficam na área de livre comércio e não votam, como diz o item. Mas eles não adotam a Tarifa Externa Comum. A tarifa comum é obrigação dos Estados Partes, que formam a união aduaneira. Participar do livre comércio não obriga a cobrar a mesma tarifa de terceiros países.",
+  "pegadinha": "Atribuir aos Associados a obrigação de adotar a Tarifa Externa Comum.",
+  "conhecimento": "Estados Associados: livre comércio, sem Tarifa Externa Comum e sem voto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-geopolitica-x02-1-14",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Globalização e economia internacional",
+  "subassunto": "Suspensão de Estado Parte",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir suspensão de direitos de saída do bloco.",
+  "enunciado": "Um Estado Parte suspenso do Mercosul com base na cláusula democrática perde o direito de voto e de exercer a presidência rotativa, mas não deixa de integrar o bloco, já que a suspensão não equivale a exclusão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A cláusula democrática permite suspender o membro que rompe a ordem democrática. A suspensão retira direitos, como votar e assumir a presidência rotativa, mas o Estado continua formalmente no bloco. Exclusão seria a saída definitiva, que a suspensão não produz.",
+  "pegadinha": "Tratar a suspensão como expulsão definitiva do bloco.",
+  "conhecimento": "Suspensão no Mercosul retira voto e presidência rotativa, sem excluir o Estado do bloco.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-geopolitica-x02-1-15",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Globalização e economia internacional",
+  "subassunto": "Maior parceiro comercial",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o papel do País na divisão internacional do trabalho e aplicar à troca.",
+  "enunciado": "Desde 2009, o maior parceiro comercial do País é uma potência asiática, para a qual o País vende sobretudo produtos industrializados de alta tecnologia e da qual compra principalmente commodities agrícolas e minerais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O maior parceiro comercial desde 2009 é, de fato, uma potência asiática. Mas o fluxo é o inverso do descrito: o País vende a ela commodities, como minério de ferro, soja e celulose, e compra produtos industrializados. Essa troca reflete o papel do País na divisão internacional do trabalho, como exportador de bens primários e de baixa tecnologia.",
+  "pegadinha": "Inverter o sentido da troca comercial.",
+  "conhecimento": "O País exporta commodities ao maior parceiro comercial e importa dele produtos industrializados.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-08-1-01",
   "materia": "pt",
   "aula": "pt-08",
@@ -5325,633 +5985,6 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "Rodovia é via rural pavimentada. A avenida descrita tem as marcas da via urbana: área urbana e imóveis ao longo dela. Pavimento e pista dupla, sozinhos, não a transformam em rodovia.",
   "pegadinha": "Lembrar só do pavimento e esquecer que a via precisa ser rural.",
   "conhecimento": "Rodovia é sempre via rural; pavimento sozinho não basta.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-16",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "mínima da via de trânsito rápido",
-  "dificuldade": 5,
-  "enunciado": "Na ausência de sinalização e em condições normais de trânsito, a velocidade mínima em uma via de trânsito rápido coincide com a velocidade máxima de uma via coletora.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Sem placa, a via de trânsito rápido tem máxima de 80 km/h. A mínima é a metade: 40 km/h. Esse é o limite máximo da via coletora sem placa.",
-  "pegadinha": "É preciso lembrar os dois limites e ainda fazer a metade.",
-  "conhecimento": "Mínima = metade da máxima; trânsito rápido 80 km/h, coletora 40 km/h.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-17",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "base de cálculo da mínima",
-  "dificuldade": 5,
-  "enunciado": "Em trecho de rodovia de pista simples com placa de máxima de 80 km/h, tempo bom e pista livre, o automóvel que segue a 45 km/h transita abaixo da velocidade mínima, calculada sobre o limite legal de 100 km/h.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A metade é calculada sobre a máxima estabelecida para a via. Havendo placa de 80 km/h, a mínima é 40 km/h. A 45 km/h, o automóvel está acima da mínima.",
-  "pegadinha": "Calcular a metade sobre a tabela do Código, e não sobre a placa.",
-  "conhecimento": "A mínima é a metade da máxima que vale no local, inclusive a da placa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-18",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "limite nas estradas",
-  "dificuldade": 5,
-  "enunciado": "Nas estradas sem sinalização regulamentadora, o limite máximo de velocidade é o mesmo para uma motocicleta, um automóvel e um caminhão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na estrada, que é via rural sem pavimento, o limite é de 60 km/h para todos. A diferença por tipo de veículo só existe nas rodovias.",
-  "pegadinha": "Levar para a estrada a divisão por veículos das rodovias.",
-  "conhecimento": "Estrada sem placa: 60 km/h para qualquer veículo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-19",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "limite de ônibus nas rodovias",
-  "dificuldade": 5,
-  "enunciado": "Sem sinalização regulamentadora, a velocidade máxima de um ônibus é de 100 km/h nas rodovias de pista dupla e de 90 km/h nas rodovias de pista simples.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O ônibus está entre os “demais veículos”, com limite de 90 km/h nas rodovias, tanto de pista dupla quanto de pista simples. O limite de 100 km/h é o dos veículos leves na pista simples.",
-  "pegadinha": "A mudança de pista só altera o limite dos veículos leves.",
-  "conhecimento": "Demais veículos: 90 km/h nas rodovias, com pista dupla ou simples.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-20",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "limite maior por sinalização",
-  "dificuldade": 5,
-  "enunciado": "É lícito ao órgão com circunscrição sobre uma rodovia de pista dupla regulamentar, por meio de sinalização, velocidade máxima de 120 km/h para automóveis.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 61, § 2º, permite ao órgão fixar, por sinalização, velocidades superiores ou inferiores às do Código. Os 110 km/h valem só onde não há placa.",
-  "pegadinha": "Achar que o órgão só pode reduzir a velocidade.",
-  "conhecimento": "A sinalização pode fixar limite maior ou menor que o da tabela (art. 61, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-21",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "quem regulamenta a velocidade",
-  "dificuldade": 5,
-  "enunciado": "A fixação, por sinalização, de velocidade máxima superior à prevista no CTB para a ausência de placas depende de autorização do Contran, enquanto a fixação de velocidade inferior cabe ao órgão com circunscrição sobre a via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O mesmo órgão, aquele com circunscrição sobre a via, pode fixar limites superiores ou inferiores. O CTB não exige autorização do Contran em nenhum dos casos.",
-  "pegadinha": "A segunda parte é verdadeira e dá confiança à primeira.",
-  "conhecimento": "O órgão com circunscrição sobre a via regulamenta velocidades superiores ou inferiores.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-22",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "mudança de pista dupla para simples",
-  "dificuldade": 5,
-  "enunciado": "Em rodovia sem placas de velocidade, a passagem de um trecho de pista dupla para um de pista simples reduz o limite máximo do automóvel em 10 km/h, mas não altera o do caminhão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O automóvel passa de 110 para 100 km/h. O caminhão continua com 90 km/h, porque esse limite é igual nos dois tipos de pista.",
-  "pegadinha": "Pensar que todos os veículos têm o limite reduzido.",
-  "conhecimento": "Leves: 110 (dupla) e 100 (simples). Demais: 90 nas duas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-23",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "mínima do caminhão",
-  "dificuldade": 5,
-  "enunciado": "Em rodovia de pista dupla sem sinalização, com tempo bom e trânsito livre, a velocidade mínima para um caminhão é de 55 km/h, metade do limite previsto para a via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para o caminhão, a máxima nessa rodovia é de 90 km/h. A metade é 45 km/h. O valor de 55 km/h é a mínima do automóvel, cujo limite é de 110 km/h.",
-  "pegadinha": "Usar a máxima do automóvel para calcular a mínima do caminhão.",
-  "conhecimento": "Mínima do caminhão em rodovia sem placa: 45 km/h.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-01",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "prioridade das ações dos órgãos",
-  "dificuldade": 5,
-  "enunciado": "Os órgãos e entidades do Sistema Nacional de Trânsito darão prioridade, em suas ações, à preservação da saúde e do meio ambiente, nela incluída a defesa da vida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A ordem está invertida. O art. 1º, § 5º, dá prioridade à defesa da vida, e é dentro dela que entram a preservação da saúde e a do meio ambiente.",
-  "pegadinha": "As palavras são as da lei, mas trocadas de lugar.",
-  "conhecimento": "Prioridade à defesa da vida, nela incluídas a saúde e o meio ambiente (art. 1º, § 5º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-02",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "a quem o Código se aplica",
-  "dificuldade": 5,
-  "enunciado": "As disposições do CTB aplicam-se aos condutores de veículos estrangeiros em circulação no País e alcançam também veículos sem motor, como as bicicletas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 3º manda aplicar o Código a qualquer veículo e aos proprietários e condutores de veículos nacionais ou estrangeiros. “Qualquer veículo” inclui os que não têm motor.",
-  "pegadinha": "Pensar que só veículo automotor segue o Código.",
-  "conhecimento": "O CTB vale para qualquer veículo e para veículos nacionais ou estrangeiros (art. 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-03",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "regulamentação do uso das vias",
-  "dificuldade": 5,
-  "enunciado": "Compete ao órgão ou entidade com circunscrição sobre a via regulamentar o seu uso, podendo considerar as peculiaridades locais e as circunstâncias especiais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o que diz o art. 2º. Circunscrição é a área em que o órgão tem poder. Por isso uma rua pode ter regra de uso diferente da de outra cidade, sempre dentro do CTB.",
-  "pegadinha": "Atribuir essa tarefa sempre ao Detran.",
-  "conhecimento": "O uso da via é regulamentado por quem tem circunscrição sobre ela (art. 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-04",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "dever de garantir o trânsito seguro",
-  "dificuldade": 5,
-  "enunciado": "O trânsito em condições seguras é direito de todos e dever dos condutores e dos pedestres, cabendo aos órgãos do Sistema Nacional de Trânsito atuação apenas subsidiária.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º, § 2º, diz que o trânsito seguro é direito de todos e dever dos órgãos e entidades do Sistema Nacional de Trânsito. O dever é direto, e não subsidiário, ou seja, não fica só para quando os outros falham.",
-  "pegadinha": "Condutores também têm deveres, mas não é isso que diz o § 2º.",
-  "conhecimento": "Trânsito seguro: direito de todos e dever dos órgãos do SNT (art. 1º, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-05",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "competência para legislar",
-  "dificuldade": 5,
-  "enunciado": "Nas rodovias mantidas pelo estado, a criação de infrações de trânsito diversas das previstas no CTB cabe à lei estadual, independentemente de autorização em lei complementar federal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Legislar sobre trânsito é competência privativa da União (Constituição, art. 22, XI). O estado só pode tratar de questões específicas se uma lei complementar federal autorizar. Cuidar da rodovia não dá poder de criar infração.",
-  "pegadinha": "Confundir administrar a via com legislar sobre trânsito.",
-  "conhecimento": "Só a União legisla sobre trânsito; o estado depende de lei complementar (art. 22, XI e parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-06",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "prova do nexo",
-  "dificuldade": 5,
-  "enunciado": "Embora respondam objetivamente pelos danos, os órgãos do Sistema Nacional de Trânsito não são obrigados a indenizar quando ausente o nexo entre o serviço prestado e o dano sofrido pelo cidadão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Responsabilidade objetiva dispensa a prova de culpa, mas não dispensa a ligação entre a conduta do órgão e o dano. Essa ligação se chama nexo. Sem nexo, não há indenização.",
-  "pegadinha": "Achar que “objetiva” significa pagar em qualquer caso.",
-  "conhecimento": "Responsabilidade objetiva: dispensa culpa, exige conduta, dano e nexo (art. 1º, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-07",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "área particular fechada",
-  "dificuldade": 5,
-  "enunciado": "As normas administrativas do CTB não regem o deslocamento de um trator dentro de uma fazenda fechada à circulação pública, ainda que o condutor não possua habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º alcança as vias terrestres abertas à circulação. Uma área particular fechada ao público não é via aberta. Se o trator sair para a via pública, o Código passa a valer.",
-  "pegadinha": "A falta de habilitação desvia a atenção do ponto principal: o lugar.",
-  "conhecimento": "O CTB rege o trânsito nas vias terrestres abertas à circulação (art. 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-08",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "cruzamento de duas rodovias",
-  "dificuldade": 5,
-  "enunciado": "Em local não sinalizado em que se cruzam duas rodovias, a preferência de passagem é do veículo que vier pela direita do condutor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A preferência da rodovia só vale quando apenas um dos fluxos vem de rodovia. Se os dois vêm de rodovia, sobra a regra geral: passa quem vem pela direita (art. 29, III, c).",
-  "pegadinha": "Parar na ideia de que rodovia sempre tem preferência.",
-  "conhecimento": "Dois fluxos de rodovia: vale a regra da direita.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-09",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "serviço de utilidade pública",
-  "dificuldade": 5,
-  "enunciado": "Os veículos prestadores de serviços de utilidade pública, quando em atendimento na via e devidamente sinalizados, gozam de livre parada e estacionamento e de prioridade de passagem nos cruzamentos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 29, VIII, dá a esses veículos só a livre parada e o livre estacionamento no local do serviço. A prioridade de passagem é dos veículos de emergência, como ambulância e viatura em urgência.",
-  "pegadinha": "Um benefício verdadeiro é somado a outro, que é de veículos diferentes.",
-  "conhecimento": "Utilidade pública: livre parada e estacionamento. Emergência: também prioridade de passagem.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-10",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "prudência especial",
-  "dificuldade": 5,
-  "enunciado": "Ao aproximar-se de qualquer tipo de cruzamento, inclusive o sinalizado a seu favor, o condutor deve transitar em velocidade moderada, de forma que possa deter o veículo com segurança.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 44 fala em qualquer tipo de cruzamento. O dever de prudência especial vale também para quem tem a preferência, pois pode ser preciso parar para pedestre ou veículo.",
-  "pegadinha": "A palavra “qualquer” leva a marcar Errado, mas está na lei.",
-  "conhecimento": "Prudência especial e velocidade moderada em qualquer tipo de cruzamento (art. 44).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-11",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "saída de lote lindeiro",
-  "dificuldade": 5,
-  "enunciado": "João sai da garagem de casa e ingressa na rua no momento em que um automóvel se aproxima pela esquerda dele. Como João vem pela direita do outro condutor, a preferência de passagem é de João.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem entra na via vindo de um lote lindeiro deve dar preferência aos veículos e pedestres que já transitam por ela (art. 36). A regra da direita vale para o cruzamento de vias, e não para a saída de garagem.",
-  "pegadinha": "Aplicar a regra da direita a quem nem estava na via.",
-  "conhecimento": "Quem sai de lote lindeiro dá preferência a quem já está na via (art. 36).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-12",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "infração por não dar preferência",
-  "dificuldade": 5,
-  "enunciado": "Deixar de dar preferência ao veículo que vem da direita, em interseção não sinalizada, é infração da mesma natureza que a cometida por quem desrespeita a placa “dê a preferência”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 215 reúne as duas situações e prevê, para ambas, infração grave e multa. Não é preciso haver placa para existir a infração.",
-  "pegadinha": "Achar que sem placa a falta é mais leve.",
-  "conhecimento": "Deixar de dar preferência (art. 215): infração grave, com ou sem placa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-13",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "mudança de direção",
-  "dificuldade": 5,
-  "enunciado": "Durante a conversão, o condutor deve ceder passagem aos pedestres e ciclistas e aos veículos que transitem em sentido contrário pela pista da via da qual vai sair.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a regra do art. 38, parágrafo único. Quem muda de direção corta o caminho dos outros. Por isso espera os que seguem em sentido contrário, os pedestres e os ciclistas.",
-  "pegadinha": "Esquecer que o ciclista também está na regra.",
-  "conhecimento": "Quem converte cede passagem a pedestres, ciclistas e veículos em sentido contrário (art. 38, parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-14",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "conversão à direita com sinal vermelho",
-  "dificuldade": 5,
-  "enunciado": "Diante do semáforo vermelho, a conversão à direita é permitida somente onde houver sinalização indicativa que a autorize, mantidos os deveres de prudência e de respeito à travessia de pedestres.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 44-A criou essa permissão, mas só onde uma placa autoriza. Mesmo assim, o condutor continua obrigado a cumprir os arts. 44, 45 e 70, que tratam de prudência, de não bloquear o cruzamento e de pedestres.",
-  "pegadinha": "Entender que a permissão vale em todo semáforo.",
-  "conhecimento": "Direita livre no vermelho só com sinalização que permita (art. 44-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-15",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "semáforo apagado",
-  "dificuldade": 5,
-  "enunciado": "No cruzamento de duas vias arteriais com o semáforo apagado por falta de energia e sem outra sinalização, comete infração média o condutor que não dá passagem ao veículo que vem pela direita.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Com o semáforo apagado, a interseção fica não sinalizada e vale a preferência de quem vem pela direita. Não respeitá-la é infração grave, e não média (art. 215, I, b).",
-  "pegadinha": "A conduta está certa; o erro está só na natureza da infração.",
-  "conhecimento": "Não dar preferência a quem vem da direita em local não sinalizado: infração grave.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-16",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "veículos sobre trilhos",
-  "dificuldade": 5,
-  "enunciado": "A preferência de passagem dos veículos que se deslocam sobre trilhos é absoluta e prescinde da observância das normas de circulação por parte de seus condutores.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 29, XII, dá preferência aos veículos sobre trilhos, mas respeitadas as normas de circulação. A preferência existe; o caráter absoluto, não.",
-  "pegadinha": "Só a palavra “absoluta” e o seu complemento tornam o item errado.",
-  "conhecimento": "Veículo sobre trilhos: preferência, respeitadas as normas de circulação (art. 29, XII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-17",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "placa contra a regra da direita",
-  "dificuldade": 5,
-  "enunciado": "Na aproximação de um cruzamento, João encontra uma placa “dê a preferência” voltada para a sua via. Se o outro veículo vier pela sua esquerda, a preferência será de João.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A placa manda João ceder a passagem a quem circula pela outra via, venha da direita ou da esquerda. A regra da direita só vale em local não sinalizado.",
-  "pegadinha": "Continuar aplicando a regra da direita onde já existe placa.",
-  "conhecimento": "Havendo placa, ela prevalece sobre a regra da direita.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-18",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "alcance das regras legais de preferência",
-  "dificuldade": 5,
-  "enunciado": "As regras de preferência fundadas na circulação por rodovia, na circulação em rotatória e na aproximação pela direita aplicam-se somente aos locais não sinalizados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 29, III, começa exatamente assim: “se aproximarem de local não sinalizado”. Se há semáforo ou placa, é a sinalização que diz quem passa.",
-  "pegadinha": "Desconfiar do “somente”, que aqui é fiel à lei.",
-  "conhecimento": "Art. 29, III: regras para local não sinalizado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-19",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "parada na área do cruzamento",
-  "dificuldade": 5,
-  "enunciado": "O condutor que para o veículo na área do cruzamento de vias, prejudicando a circulação de veículos e pedestres, comete infração grave, sujeita a multa e remoção do veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Parar na área de cruzamento, prejudicando a circulação, é infração média, punida com multa (art. 182, VII). Não há previsão de remoção para essa parada.",
-  "pegadinha": "Trocar a parada (média) pelo estacionamento, que tem regra mais severa.",
-  "conhecimento": "Parar na área de cruzamento: infração média e multa (art. 182, VII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-20",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "cruzamento de estradas",
-  "dificuldade": 5,
-  "enunciado": "No cruzamento não sinalizado de duas estradas, tem preferência o veículo que vem pela direita, ainda que o outro circule pela via mais larga e de maior movimento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Estrada não é rodovia, e não há rotatória no caso. Resta a regra da direita. Largura e movimento da via não contam para a preferência.",
-  "pegadinha": "Dar preferência à via que “parece” principal.",
-  "conhecimento": "Sem rodovia e sem rotatória, a preferência é de quem vem pela direita.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-01",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "recurso contra inaptidão permanente",
-  "dificuldade": 5,
-  "enunciado": "Compete ao Cetran julgar o recurso contra decisão do órgão executivo estadual que reconhece a inaptidão permanente do candidato, constatada em exame de aptidão física, mental ou psicológica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 14, V, dá ao Cetran dois grupos de recursos: os contra decisões das Jari e os contra decisões do órgão executivo estadual nos casos de inaptidão permanente. Este segundo não passa pela Jari.",
-  "pegadinha": "Pensar que todo recurso começa na Jari.",
-  "conhecimento": "Inaptidão permanente: o recurso vai ao Cetran (CTB, art. 14, V, b).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-02",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "conflito de circunscrição entre municípios",
-  "dificuldade": 5,
-  "enunciado": "Cabe ao Contran, e não ao Cetran, dirimir conflitos sobre circunscrição e competência de trânsito surgidos entre dois municípios do mesmo estado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No âmbito dos municípios, quem resolve esse conflito é o Cetran (art. 14, IX). O Contran cuida dos conflitos no âmbito da União, dos estados e do ente distrital.",
-  "pegadinha": "O nome do Contran parece mais importante e atrai o erro.",
-  "conhecimento": "Conflito entre municípios: Cetran (art. 14, IX).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-03",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "apoio da Jari",
-  "dificuldade": 5,
-  "enunciado": "A Jari possui regimento próprio, mas recebe apoio administrativo e financeiro do órgão ou entidade de trânsito junto ao qual funciona.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o que prevê o art. 16, parágrafo único. Ela julga com regras próprias, embora use a estrutura e o dinheiro do órgão em que está instalada.",
-  "pegadinha": "Supor que ter apoio do órgão tira da Jari o regimento próprio.",
-  "conhecimento": "Jari: regimento próprio e apoio do órgão junto ao qual funciona (art. 16, parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-04",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "onde se apresenta o recurso",
-  "dificuldade": 5,
-  "enunciado": "O recurso contra a penalidade é interposto diretamente perante a Jari, que deve comunicar a autoridade de trânsito no prazo de dez dias para que se manifeste.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O recurso é apresentado à autoridade que aplicou a penalidade. É ela que remete o recurso tempestivo à Jari, em dez dias contados da interposição (art. 285, caput e § 2º).",
-  "pegadinha": "O prazo está certo; o caminho foi invertido.",
-  "conhecimento": "Recurso: entregue à autoridade que puniu, que o envia à Jari em 10 dias (art. 285).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-05",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "efeito suspensivo",
-  "dificuldade": 5,
-  "enunciado": "O recurso apresentado à Jari fora do prazo legal é arquivado e não possui efeito suspensivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O recurso no prazo suspende os efeitos da penalidade. O intempestivo, isto é, fora do prazo, não tem esse efeito e deve ser arquivado (art. 285, §§ 1º e 5º).",
-  "pegadinha": "Achar que todo recurso suspende a multa.",
-  "conhecimento": "Recurso intempestivo: sem efeito suspensivo e arquivado (art. 285, §§ 1º e 5º).",
   "origem": "inedita"
  }
 ];
