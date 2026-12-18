@@ -3,6 +3,1756 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_09: QuestaoCurso[] = [
  {
+  "id": "mn-eca-03-1-04",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Justiça da Infância e acesso à Justiça",
+  "subassunto": "coautoria com adulto",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a proteção do adolescente define o primeiro atendimento.",
+  "enunciado": "Em ato praticado por adolescente em coautoria com adulto, havendo repartição policial especializada no atendimento de adolescentes, prevalece a atribuição dela, que depois encaminha o adulto à repartição própria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 172, parágrafo único, fixa a prevalência da repartição especializada para adolescentes quando há coautoria com maior. Feitas as providências necessárias, o adulto é encaminhado à repartição policial própria.",
+  "pegadinha": "Mandar todos para a delegacia comum por causa do adulto.",
+  "conhecimento": "Coautoria adolescente + adulto: prevalece a delegacia especializada do adolescente, que encaminha o adulto depois.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-03-1-05",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Justiça da Infância e acesso à Justiça",
+  "subassunto": "oitiva informal",
+  "dificuldade": 5,
+  "raciocinio": "Ver em que fase está: antes da representação ainda não há processo.",
+  "enunciado": "A oitiva informal do adolescente pelo promotor de justiça é nula se feita sem a presença de defensor, por ser o primeiro ato em que o adolescente fala sobre o fato depois de apresentado ao Ministério Público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na oitiva informal (art. 179), o defensor não é indispensável e sua ausência não gera nulidade, segundo a jurisprudência. É procedimento pré-processual, que serve para o MP decidir entre arquivar, conceder remissão ou representar.",
+  "pegadinha": "Aplicar à oitiva informal as garantias da fase judicial.",
+  "conhecimento": "Oitiva informal: ato pré-processual do MP; a falta de defensor não gera nulidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-03-1-06",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Justiça da Infância e acesso à Justiça",
+  "subassunto": "discordância do juiz com a remissão",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a palavra final sobre a ação socioeducativa é do Ministério Público.",
+  "enunciado": "Se o juiz discorda da remissão concedida pelo promotor, remete os autos ao Procurador-Geral de Justiça; caso este ratifique a remissão, o juiz fica obrigado a homologá-la.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 181, § 2º, o juiz que discorda do arquivamento ou da remissão manda os autos ao Procurador-Geral de Justiça, que pode oferecer representação, designar outro membro do MP para fazê-lo ou ratificar a decisão. Ratificada, a homologação é obrigatória.",
+  "pegadinha": "Achar que o juiz pode recusar a remissão e aplicar medida por conta própria.",
+  "conhecimento": "Juiz discorda de arquivamento ou remissão: autos ao Procurador-Geral, cuja ratificação vincula o juiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-03-1-07",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Justiça da Infância e acesso à Justiça",
+  "subassunto": "intimação da sentença",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que as duas medidas restritivas de liberdade exigem intimação do próprio adolescente.",
+  "enunciado": "A sentença que aplica semiliberdade é intimada apenas ao defensor, já que a intimação pessoal do adolescente só é exigida quando a medida aplicada for a internação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 190, a sentença que aplica internação ou semiliberdade é intimada ao adolescente e ao defensor. Só nas demais medidas basta a intimação do defensor.",
+  "pegadinha": "Tirar a semiliberdade do grupo que exige intimação pessoal.",
+  "conhecimento": "Internação ou semiliberdade: intima o adolescente e o defensor. Demais medidas: só o defensor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-03-1-08",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Crimes e infrações administrativas do ECA",
+  "subassunto": "Lei 9.099 nos crimes contra criança",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem é a vítima antes de olhar a pena.",
+  "enunciado": "Aos crimes cometidos contra criança ou adolescente não se aplica a lei dos juizados especiais criminais, qualquer que seja a pena prevista, de modo que não cabe transação penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 226, § 1º, incluído pela Lei 14.344/2022, afasta a Lei 9.099/1995 dos crimes cometidos contra criança e adolescente, independentemente da pena. Sem a lei dos juizados, não há transação penal nem suspensão condicional do processo por ela.",
+  "pegadinha": "Aplicar os juizados só porque a pena máxima é baixa.",
+  "conhecimento": "Crime contra criança ou adolescente: sem Lei 9.099, seja qual for a pena.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-03-1-09",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Crimes e infrações administrativas do ECA",
+  "subassunto": "corrupção de menores",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que basta praticar a infração com o menor ou induzi-lo a ela.",
+  "enunciado": "O adulto que pratica roubo em companhia de dois adolescentes comete dois crimes de corrupção de menores, ainda que ambos já tivessem envolvimento anterior com atos infracionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A corrupção de menores (art. 244-B) é crime formal (Súmula 500 do STJ): não precisa provar a efetiva corrupção, e o envolvimento anterior do adolescente não afasta o crime. Cada adolescente envolvido gera um crime.",
+  "pegadinha": "Exigir prova de que o adolescente era “puro” ou contar um único crime.",
+  "conhecimento": "Art. 244-B: crime formal; um crime por adolescente envolvido, mesmo com passagens anteriores.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-eca-03-1-10",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Crimes e infrações administrativas do ECA",
+  "subassunto": "perda do cargo nos crimes do ECA",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o servidor é reincidente: sem isso, não há perda do cargo.",
+  "enunciado": "O servidor público que comete crime do ECA com abuso de autoridade perde o cargo como efeito da condenação, ainda que primário, desde que a pena aplicada supere um ano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 227-A, a perda do cargo, do mandato ou da função nesses casos depende de reincidência. Havendo reincidência, a perda independe da pena aplicada.",
+  "pegadinha": "Usar o critério de pena do Código Penal no lugar da reincidência exigida pelo ECA.",
+  "conhecimento": "Crime do ECA com abuso de autoridade: perda do cargo só na reincidência, seja qual for a pena.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-01",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Ortografia, acentuação e pontuação",
+  "subassunto": "vírgula entre sujeito e verbo",
+  "dificuldade": 5,
+  "raciocinio": "Achar o verbo e ver se a vírgula o separa do sujeito.",
+  "enunciado": "En “Los conductores que no respetaron la señal de alto, fueron multados en el puesto.”, la coma tras “alto” es obligatoria por la extensión del sujeto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em espanhol, não se separa o sujeito do verbo com vírgula, mesmo quando o sujeito é longo. O certo é: Los conductores que no respetaron la señal de alto fueron multados.",
+  "pegadinha": "Achar que o sujeito comprido justifica a vírgula.",
+  "conhecimento": "Sujeito e verbo: nunca separados por vírgula, por maior que seja o sujeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-02",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Ortografia, acentuação e pontuação",
+  "subassunto": "vírgula no lugar do verbo",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar qual palavra falta depois da vírgula.",
+  "enunciado": "En “La primera patrulla vigiló el puente; la segunda, el túnel.”, la coma ocupa el lugar del verbo “vigiló”, que no se repite en la segunda parte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a vírgula que marca a omissão de um verbo já dito antes. A segunda parte significa: la segunda (vigiló) el túnel.",
+  "pegadinha": "Ler a vírgula como simples pausa sem função.",
+  "conhecimento": "Vírgula elíptica: substitui o verbo já mencionado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-03",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Ortografia, acentuação e pontuação",
+  "subassunto": "reticências no fim da frase",
+  "dificuldade": 5,
+  "raciocinio": "Contar os pontos: mais de três é erro.",
+  "enunciado": "En “En el maletero había cascos, chalecos, linternas....”, el cuarto punto se justifica porque los puntos suspensivos coinciden con el final de la oración.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Reticências são sempre três pontos. Quando a frase termina com elas, não se acrescenta outro ponto: ficam só os três.",
+  "pegadinha": "Somar o ponto final às reticências.",
+  "conhecimento": "Reticências no fim da frase: três pontos, nunca quatro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-04",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Ortografia, acentuação e pontuação",
+  "subassunto": "dois pontos na carta",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que depois dos dois pontos a maiúscula aparece na carta e na citação literal.",
+  "enunciado": "En una carta formal, tras el saludo “Estimado señor:”, la norma prefiere los dos puntos a la coma, y el texto que sigue, escrito en otra línea, empieza con mayúscula.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em espanhol, a saudação de carta leva dois pontos, não vírgula. O texto começa na linha de baixo e com letra maiúscula, uma das exceções à minúscula depois dos dois pontos.",
+  "pegadinha": "Copiar a vírgula usada em português depois da saudação.",
+  "conhecimento": "Saudação de carta: dois pontos; o texto seguinte, em outra linha, começa com maiúscula.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-05",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Ortografia, acentuação e pontuação",
+  "subassunto": "ordem das aspas",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que as angulares abrem a hierarquia.",
+  "enunciado": "La norma académica recomienda emplear primero las comillas simples y, dentro de ellas, las angulares, reservando las inglesas para un tercer nivel de cita.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A ordem recomendada é a inversa: primeiro as angulares (« »), depois as duplas (“ ”) e, por último, as simples (‘ ’).",
+  "pegadinha": "Inverter a ordem e começar pelas simples.",
+  "conhecimento": "Aspas em espanhol: angulares, depois duplas, depois simples.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-06",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Ortografia, acentuação e pontuação",
+  "subassunto": "ponto depois de ? e !",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pergunta encerra o enunciado.",
+  "enunciado": "En “¿Quién dejó el camión aquí? Nadie lo sabe.”, no se escribe punto tras el signo de cierre, y “Nadie” va con mayúscula porque la pregunta cierra el enunciado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O sinal de fechamento já vale como ponto. Se a pergunta termina o enunciado, a palavra seguinte começa com maiúscula, sem outro ponto.",
+  "pegadinha": "Pôr um ponto depois do sinal de interrogação.",
+  "conhecimento": "? e ! de fechamento valem como ponto; depois, maiúscula se a frase acabou.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-07",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Ortografia, acentuação e pontuação",
+  "subassunto": "pergunta indireta",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pergunta está encaixada em verbo como preguntar ou saber.",
+  "enunciado": "En “El agente preguntó adónde iba el camión”, la parte interrogativa debería ir entre los signos “¿” y “?”, porque el enunciado reproduce una pregunta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É pergunta indireta, embutida na frase, e por isso não leva sinais de interrogação. O que continua é o acento de “adónde”.",
+  "pegadinha": "Confundir pergunta reproduzida de forma indireta com pergunta direta.",
+  "conhecimento": "Pergunta indireta: sem ¿ e ?, mas o interrogativo mantém o acento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-08",
+  "materia": "espanhol",
+  "aula": "espanhol-01",
+  "topico": "Ortografia, acentuação e pontuação",
+  "subassunto": "guion × raya",
+  "dificuldade": 5,
+  "raciocinio": "Olhar o tamanho do traço e se ele une ou separa.",
+  "enunciado": "En “un informe teórico-práctico” y en “El jefe —sin perder la calma— leyó la multa.”, el signo corto une dos adjetivos, y el largo aísla un inciso, con función semejante a la de los paréntesis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O guion (traço curto) une palavras compostas, como teórico-práctico. A raya (traço longo), usada em par, isola um comentário no meio da frase, como os parênteses.",
+  "pegadinha": "Trocar os nomes ou as funções dos dois traços.",
+  "conhecimento": "Guion: curto, une. Raya: longa, separa ou isola.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-09",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Artigos, contrações e preposições",
+  "subassunto": "artigo com dia da semana",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a frase diz quando o fato ocorre.",
+  "enunciado": "En “El control empieza el jueves, y los sábados se refuerza la vigilancia.”, el artículo sin la preposición “en” sitúa los hechos en el tiempo conforme a la norma.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para dizer quando algo acontece, o espanhol usa el ou los antes do dia da semana, sem en: el jueves (na quinta), los sábados (aos sábados).",
+  "pegadinha": "Copiar o português e escrever en el jueves.",
+  "conhecimento": "Quando acontece: el/los + dia da semana, sem en.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-10",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Artigos, contrações e preposições",
+  "subassunto": "dia da semana com ser",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o dia só é informado (sem artigo) ou se situa um fato (com artigo).",
+  "enunciado": "En “Hoy es el martes, y el relevo llega a las seis.”, el artículo ante “martes” es obligatorio, del mismo modo que ante la indicación de la hora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando a frase só informa que dia é hoje, com o verbo ser, não se usa artigo: Hoy es martes. Já na indicação da hora o artigo feminino é obrigatório: a las seis.",
+  "pegadinha": "Igualar a regra do dia da semana com ser à regra das horas.",
+  "conhecimento": "Hoy es martes: sem artigo. Horas: artigo feminino obrigatório.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-11",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Artigos, contrações e preposições",
+  "subassunto": "ningún antes de a tônico",
+  "dificuldade": 5,
+  "raciocinio": "Olhar o adjetivo: ele mostra que a palavra segue feminina.",
+  "enunciado": "En “No se halló ningún arma oculta en el maletero.”, la forma “ningún” es la usual en la norma actual, y el adjetivo permanece en femenino.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Antes de substantivo feminino singular com a- tônico, a norma atual usa un, algún e ningún. A palavra continua feminina, por isso o adjetivo fica no feminino: oculta.",
+  "pegadinha": "Achar que ningún torna o substantivo masculino.",
+  "conhecimento": "Ningún/algún/un + feminino com a- tônico; adjetivo segue feminino.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-12",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Artigos, contrações e preposições",
+  "subassunto": "y × e",
+  "dificuldade": 5,
+  "raciocinio": "Ouvir o som inicial: “ie” de hielo é ditongo, e o y fica.",
+  "enunciado": "La conjunción “y” se convierte en “e” ante palabras iniciadas por “i” o “hi”, de ahí que la norma exija “agua e hielo”, como exige “padres e hijos”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A troca de y por e acontece antes de i- ou hi- sem ditongo, como em padres e hijos. Antes de hie-, que forma ditongo, o y se mantém: agua y hielo.",
+  "pegadinha": "Aplicar a troca também antes de hie-.",
+  "conhecimento": "Y vira e antes de i-/hi-, menos antes do ditongo hie-.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-13",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Artigos, contrações e preposições",
+  "subassunto": "artigo em título de obra",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o El pertence ao nome próprio.",
+  "enunciado": "Si el artículo forma parte del título de una obra, como en la novela «El Camino Viejo», la norma actual recomienda escribir “un capítulo de El Camino Viejo”, sin contracción.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando El faz parte de nome próprio de lugar ou de título de obra, a norma atual mantém a preposição separada na escrita, sem formar del ou al.",
+  "pegadinha": "Contrair automaticamente de + El em del.",
+  "conhecimento": "Artigo de nome próprio ou título: sem contração (de El…, a El…).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-14",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Artigos, contrações e preposições",
+  "subassunto": "lo artigo × lo pronome",
+  "dificuldade": 5,
+  "raciocinio": "Olhar a palavra que vem depois de lo.",
+  "enunciado": "En “Lo urgente es avisar al puesto, y el jefe ya lo sabe.”, las dos apariciones de “lo” son artículos neutros que sustantivan la palabra siguiente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Só o primeiro lo é artigo neutro (lo + adjetivo urgente). O segundo vem antes do verbo sabe e é pronome complemento direto, que retoma a ideia de avisar.",
+  "pegadinha": "Classificar todo lo como artigo.",
+  "conhecimento": "Lo + adjetivo, advérbio ou que: artigo neutro. Lo + verbo: pronome.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-15",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Substantivos e adjetivos",
+  "subassunto": "concordância com gêneros misturados",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há ao menos um masculino entre os nomes.",
+  "enunciado": "En “Encontraron motos y camiones abandonados en el arcén.”, el masculino plural del adjetivo se ajusta a la norma, y esa forma se mantendría con el orden “camiones y motos”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando o adjetivo qualifica nomes de gêneros diferentes, vai para o masculino plural, em qualquer ordem. Basta um masculino no grupo.",
+  "pegadinha": "Concordar com o substantivo mais próximo depois dele.",
+  "conhecimento": "Nomes de gêneros misturados: adjetivo no masculino plural, seja qual for a ordem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-16",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Substantivos e adjetivos",
+  "subassunto": "superior a",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o comparativo é orgânico (superior) ou com más.",
+  "enunciado": "En “El camión circulaba a una velocidad superior que la permitida.”, la construcción comparativa es adecuada, del mismo modo que en “más rápido que el autobús”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Superior e inferior pedem a preposição a, não que: una velocidad superior a la permitida. O que vale para más … que e menos … que.",
+  "pegadinha": "Usar que depois de superior por analogia com más … que.",
+  "conhecimento": "Superior/inferior + a. Más/menos + que.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-17",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Substantivos e adjetivos",
+  "subassunto": "simple antes do nome",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o adjetivo vem antes ou depois do nome.",
+  "enunciado": "La expresión “un simple aviso” equivale a “un aviso fácil de entender”, ya que el adjetivo “simple” conserva el mismo sentido antes o después del sustantivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Simple muda de sentido conforme a posição. Antes do nome significa mero: un simple aviso. Depois significa fácil: una norma simple.",
+  "pegadinha": "Achar que a posição do adjetivo nunca muda o sentido.",
+  "conhecimento": "Simple antes = mero; depois = fácil.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-18",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Substantivos e adjetivos",
+  "subassunto": "plural de adjetivo em -s",
+  "dificuldade": 5,
+  "raciocinio": "Ver onde está a sílaba forte antes do -s.",
+  "enunciado": "Al pasar al plural “un servicio gratis” y “un traje gris”, ambos adjetivos reciben “-es”, lo que da “servicios gratises” y “trajes grises”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Gris, monossílabo, recebe -es: grises. Gratis tem o -s em sílaba átona e não muda no plural: servicios gratis.",
+  "pegadinha": "Aplicar -es a todo adjetivo terminado em -s.",
+  "conhecimento": "Adjetivo em -s átono: invariável. Monossílabo ou oxítono em -s: + es.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-19",
+  "materia": "espanhol",
+  "aula": "espanhol-08",
+  "topico": "Substantivos e adjetivos",
+  "subassunto": "calidad × cualidad",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se se fala do padrão de algo ou de um traço de alguém.",
+  "enunciado": "En “El casco es de buena calidad, y la agente tiene cualidades de líder.”, los dos sustantivos, que el portugués traduce por “qualidade”, expresan nivel de valor y rasgo distintivo, respectivamente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Calidad é o nível ou padrão de valor de algo. Cualidad é o traço que distingue uma pessoa ou coisa. As duas viram qualidade em português.",
+  "pegadinha": "Tratar as duas palavras como sinônimas perfeitas.",
+  "conhecimento": "Calidad: nível de valor. Cualidad: característica de alguém.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-20",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Pronomes e numerais",
+  "subassunto": "complemento direto × indireto",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a pessoa sofre a ação ou recebe algo.",
+  "enunciado": "En “A los conductores los vi en el puesto y les entregué las multas.”, “los” funciona como complemento directo y “les”, como complemento indirecto, ambos referidos a los conductores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Vi a quem? Os condutores: complemento direto (los). Entreguei as multas a quem? Aos condutores: complemento indireto (les). O objeto direto do segundo verbo é las multas.",
+  "pegadinha": "Usar les em todos os casos por causa da preposição a.",
+  "conhecimento": "Lo/la/los/las: complemento direto. Le/les: complemento indireto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-espanhol-01-1-21",
+  "materia": "espanhol",
+  "aula": "espanhol-09",
+  "topico": "Pronomes e numerais",
+  "subassunto": "tratamento ustedes",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o tratamento formal sempre vai para a terceira pessoa.",
+  "enunciado": "En el plural, el tratamiento formal “ustedes” se construye con el verbo en segunda persona, como en “Ustedes debéis mostrar los documentos”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ustedes, como usted, leva o verbo na terceira pessoa: Ustedes deben mostrar los documentos. A segunda pessoa do plural é a de vosotros.",
+  "pegadinha": "Concordar ustedes com a forma de vosotros.",
+  "conhecimento": "Usted/ustedes: verbo na terceira pessoa. Vosotros: segunda pessoa do plural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-01",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Luzes e buzina",
+  "subassunto": "coletivo em faixa própria",
+  "dificuldade": 5,
+  "enunciado": "O ônibus urbano que circula de dia por faixa destinada ao transporte coletivo deve manter acesa a luz baixa, exigência que, em razão da categoria, não se repete quando ele trafega em faixa comum de via urbana com tempo bom.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei exige luz baixa dia e noite do coletivo que usa faixa ou pista própria. Fora dela, o ônibus segue a regra geral dos demais veículos, e de dia, em via urbana com tempo bom, a luz baixa não é obrigatória.",
+  "pegadinha": "O dever depende da faixa usada, e não apenas do tipo de veículo.",
+  "conhecimento": "Coletivo em faixa ou pista própria: luz baixa de dia e de noite.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-02",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Luzes e buzina",
+  "subassunto": "luz alta atrás de outro veículo",
+  "dificuldade": 5,
+  "enunciado": "Em rodovia não iluminada, o condutor deve usar luz alta, sendo obrigado a baixá-la ao cruzar com veículo em sentido contrário e tendo a faculdade de mantê-la ao seguir outro no mesmo sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei traz duas exceções à luz alta em via não iluminada: cruzar com outro veículo e segui-lo. Nas duas, o condutor precisa usar a luz baixa. A luz alta atrás ofusca pelos retrovisores.",
+  "pegadinha": "O item cita as duas situações, mas transforma a segunda em escolha do condutor.",
+  "conhecimento": "Via não iluminada: luz alta, exceto ao cruzar com outro veículo ou ao segui-lo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-03",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Luzes e buzina",
+  "subassunto": "descarga à noite",
+  "dificuldade": 5,
+  "enunciado": "O caminhão parado à noite para descarga de mercadorias deve manter acesas as luzes de posição, e o descumprimento desse dever constitui infração média, sem previsão de medida administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Parado para carga, descarga, embarque ou desembarque à noite, o veículo precisa das luzes de posição acesas. O CTB prevê infração média e apenas multa. Não há retenção nem remoção.",
+  "pegadinha": "O veículo está parado, mas o dever de se mostrar aos outros continua.",
+  "conhecimento": "Luzes de posição apagadas na carga ou descarga noturna: infração média, só multa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-04",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Luzes e buzina",
+  "subassunto": "pisca-alerta em chuva",
+  "dificuldade": 5,
+  "enunciado": "O condutor que reduz a velocidade na rodovia por causa da chuva, sem imobilização nem emergência, deve manter acesa a luz baixa e pode somar a ela o pisca-alerta, para tornar o veículo mais visível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A luz baixa na chuva está certa. O pisca-alerta, porém, só cabe em imobilização, em emergência ou onde a sinalização da via mandar. Fora disso, o uso é infração média.",
+  "pegadinha": "É um hábito muito comum nas estradas, e por isso parece permitido.",
+  "conhecimento": "Pisca-alerta: imobilização, emergência ou determinação da regulamentação da via.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-05",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Luzes e buzina",
+  "subassunto": "buzina para cumprimentar",
+  "dificuldade": 5,
+  "enunciado": "O condutor que, às 15 horas, em via urbana, dá um toque breve de buzina para cumprimentar um conhecido comete infração leve, ainda que tenha respeitado a duração e o horário exigidos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Não basta o toque ser breve. A buzina serve para advertir pedestre ou condutor. Usada para cumprimentar, cai na infração leve de uso indevido.",
+  "pegadinha": "O item mostra dois requisitos cumpridos e esconde que falta a finalidade.",
+  "conhecimento": "Buzina: toque breve e com finalidade de advertência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-06",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Luzes e buzina",
+  "subassunto": "alcance do horário da buzina",
+  "dificuldade": 5,
+  "enunciado": "A vedação ao uso da buzina entre as vinte e duas e as seis horas restringe-se às áreas residenciais e às imediações de hospitais, e sua inobservância constitui infração leve, punida com multa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O horário e a natureza leve estão certos. O erro é limitar a vedação a certas áreas: o CTB fala apenas no período, sem distinguir o tipo de região.",
+  "pegadinha": "A restrição por área parece lógica, mas foi inventada pelo item.",
+  "conhecimento": "Buzina entre 22h e 6h: infração leve, sem distinção de área.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-07",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Luzes e buzina",
+  "subassunto": "motocicleta com luz diurna",
+  "dificuldade": 5,
+  "enunciado": "A motocicleta dotada de luz de rodagem diurna está dispensada do farol baixo durante o dia em via urbana, hipótese em que a luz baixa só lhe será exigida em túneis e sob chuva, neblina ou cerração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Motocicletas, motonetas e ciclomotores devem usar farol baixo de dia e de noite, em qualquer via. A luz de rodagem diurna só interessa à regra das rodovias de pista simples, aplicável aos demais veículos.",
+  "pegadinha": "O item aplica às motos uma dispensa que não foi feita para elas.",
+  "conhecimento": "Motos, motonetas e ciclomotores: farol baixo de dia e de noite, sempre.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-08",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Luzes e buzina",
+  "subassunto": "farol alto: duas infrações",
+  "dificuldade": 5,
+  "enunciado": "A conduta de perturbar a visão de outro condutor com o facho de luz alta é mais grave que a de usar a luz alta em via dotada de iluminação pública, e a retenção do veículo é prevista para a primeira, mas não para a segunda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Perturbar a visão de outro com a luz alta é infração grave, com retenção para regularização. Usar luz alta em via iluminada é infração leve, só com multa.",
+  "pegadinha": "As duas condutas são parecidas, e a banca troca a natureza e a medida.",
+  "conhecimento": "Luz alta que perturba: grave, com retenção. Luz alta em via iluminada: leve, só multa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-09",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Luzes e buzina",
+  "subassunto": "alerta sobre fiscalização",
+  "dificuldade": 5,
+  "enunciado": "Constitui uso regular das luzes a troca breve entre luz baixa e alta feita para alertar os veículos do sentido contrário sobre a existência de fiscalização adiante, dado o caráter de advertência a outros motoristas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A troca rápida de luzes só serve para avisar que se quer ultrapassar ou que há risco à segurança de quem vem em sentido contrário. Fiscalização não é risco. O uso é infração média.",
+  "pegadinha": "O item usa a palavra advertência, mas a finalidade não está na lei.",
+  "conhecimento": "Troca de luz baixa e alta: intenção de ultrapassar ou risco para quem vem no sentido contrário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-10",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Luzes e buzina",
+  "subassunto": "placa sem iluminação",
+  "dificuldade": 5,
+  "enunciado": "Cometem infração de mesma natureza o condutor que circula à noite com a placa traseira sem iluminação e o que, de dia, atravessa um túnel iluminado com a luz baixa apagada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas condutas estão no mesmo artigo e são infrações médias. No túnel, a luz baixa é exigida mesmo de dia, e a lei não dispensa os túneis iluminados.",
+  "pegadinha": "A iluminação do túnel não afasta o dever de usar a luz baixa.",
+  "conhecimento": "Luz baixa apagada no túnel e placa traseira apagada à noite: infrações médias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-11",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Luzes e buzina",
+  "subassunto": "pisca-alerta por regulamentação",
+  "dificuldade": 5,
+  "enunciado": "Não comete infração o condutor que circula com o pisca-alerta ligado, sem imobilização nem emergência, em trecho no qual a sinalização de regulamentação determine o uso desse dispositivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Há três situações para o pisca-alerta: imobilização, emergência e determinação da regulamentação da via. A terceira permite o uso com o veículo em movimento normal.",
+  "pegadinha": "Quem decora só imobilização e emergência erra este item.",
+  "conhecimento": "O pisca-alerta também é usado quando a regulamentação da via determinar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-12",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Luzes e buzina",
+  "subassunto": "trecho urbano da rodovia",
+  "dificuldade": 5,
+  "enunciado": "Em rodovia de pista simples, no trecho que atravessa perímetro urbano, o veículo desprovido de luzes de rodagem diurna deve manter o farol baixo aceso durante o dia, sob pena de infração média.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A exigência reúne três condições: veículo sem luz de rodagem diurna, rodovia de pista simples e trecho fora do perímetro urbano. No trecho urbano falta a última.",
+  "pegadinha": "A pista simples está lá, mas o trecho urbano derruba a obrigação.",
+  "conhecimento": "Farol de dia sem luz diurna: rodovia de pista simples e fora do perímetro urbano.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-13",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Luzes e buzina",
+  "subassunto": "toque para ultrapassar",
+  "dificuldade": 5,
+  "enunciado": "Fora das áreas urbanas, é lícito usar a buzina para advertir o condutor da frente da intenção de ultrapassá-lo, hipótese em que a lei dispensa o toque breve exigido nas demais situações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A buzina para avisar ultrapassagem é permitida fora da área urbana. O toque breve, porém, é condição geral e vale também nesse caso.",
+  "pegadinha": "A primeira parte está certa, e o erro aparece só no fim.",
+  "conhecimento": "Toda buzina permitida é em toque breve, inclusive a que avisa a ultrapassagem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-14",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Normas gerais de circulação e ultrapassagem",
+  "subassunto": "faixa central",
+  "dificuldade": 5,
+  "enunciado": "Em pista com três faixas no mesmo sentido, o condutor que está na faixa central e percebe que outro pretende ultrapassá-lo não tem o dever de se deslocar para a direita, mas não pode acelerar a marcha.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O dever de ir para a direita é de quem está na faixa da esquerda. Quem está nas demais faixas deve permanecer onde está. Nos dois casos, é proibido acelerar.",
+  "pegadinha": "Muita gente estende a todas as faixas o dever de dar passagem pela direita.",
+  "conhecimento": "Faixa da esquerda: ir para a direita. Demais faixas: manter-se. Sempre sem acelerar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-15",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Normas gerais de circulação e ultrapassagem",
+  "subassunto": "uso do acostamento",
+  "dificuldade": 5,
+  "enunciado": "O trânsito no acostamento é admitido para entrar em imóveis e em áreas especiais de estacionamento, ou deles sair, bem como para contornar, em velocidade reduzida, congestionamento na pista de rolamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei só admite o trânsito no acostamento para entrar ou sair de imóveis e áreas especiais de estacionamento. Congestionamento não autoriza, mesmo devagar.",
+  "pegadinha": "A exceção falsa vem junto da verdadeira, com a ressalva da velocidade reduzida.",
+  "conhecimento": "Acostamento, passeio e calçada: trânsito só para entrar ou sair de imóvel ou área de estacionamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-16",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Normas gerais de circulação e ultrapassagem",
+  "subassunto": "porte e faixa",
+  "dificuldade": 5,
+  "enunciado": "As faixas da direita destinam-se aos veículos mais lentos e de maior porte quando não houver faixa especial a eles destinada, o que não impede o caminhão de usar a faixa da esquerda para realizar ultrapassagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As faixas da direita são dos veículos lentos e de maior porte, se não houver faixa especial. As da esquerda servem à ultrapassagem e aos mais velozes. O caminhão pode ultrapassar por elas, salvo sinalização contrária.",
+  "pegadinha": "A lei destina as faixas, mas não proíbe o veículo pesado de ultrapassar.",
+  "conhecimento": "Esquerda: ultrapassagem e maior velocidade. Direita: lentos e maior porte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-17",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Normas gerais de circulação e ultrapassagem",
+  "subassunto": "coletivo em desembarque",
+  "dificuldade": 5,
+  "enunciado": "O condutor que pretenda ultrapassar ônibus parado para desembarque de passageiros deve parar o veículo e aguardar a saída do coletivo, não lhe sendo permitido prosseguir com velocidade reduzida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei dá duas opções: reduzir a velocidade, com atenção redobrada, ou parar, conforme a segurança dos pedestres. Não há obrigação de sempre parar e esperar.",
+  "pegadinha": "O item escolhe a opção mais cautelosa e a apresenta como a única.",
+  "conhecimento": "Coletivo em embarque ou desembarque: reduzir com atenção redobrada ou parar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-18",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Normas gerais de circulação e ultrapassagem",
+  "subassunto": "ultrapassagem em interseção",
+  "dificuldade": 5,
+  "enunciado": "Em via de pista única com duplo sentido, a sinalização pode autorizar a ultrapassagem em ponte ou em curva sem visibilidade suficiente, ressalva que o CTB não repete ao vedar a ultrapassagem nas interseções.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para curvas, aclives, pontes, viadutos, passagens de nível e travessias de pedestres, a lei abre exceção para a sinalização. No artigo das interseções e proximidades, a proibição vem sem essa exceção.",
+  "pegadinha": "São dois artigos vizinhos, e só um deles traz a exceção.",
+  "conhecimento": "Interseções e proximidades: ultrapassagem proibida, sem ressalva de sinalização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-19",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Normas gerais de circulação e ultrapassagem",
+  "subassunto": "conversão em sentido único",
+  "dificuldade": 5,
+  "enunciado": "Em via de sentido único, o condutor que vai entrar à esquerda deve aproximar-se o máximo possível do eixo da pista, tal como faria em via de mão dupla, e executar a manobra cedendo passagem aos pedestres.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O eixo é a referência da pista com dois sentidos. Na pista de um só sentido, o condutor deve aproximar-se do bordo esquerdo.",
+  "pegadinha": "O dever de ceder passagem está certo e distrai do erro sobre a posição.",
+  "conhecimento": "Entrar à esquerda: eixo na mão dupla; bordo esquerdo no sentido único.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-20",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Normas gerais de circulação e ultrapassagem",
+  "subassunto": "transposição de faixas",
+  "dificuldade": 5,
+  "enunciado": "A transposição de faixas pode ser feita tanto pela esquerda quanto pela direita, sujeitando-se o condutor, nos dois casos, ao dever de verificar se quem vem atrás já iniciou manobra para ultrapassá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O CTB aplica à mudança de faixa algumas cautelas da ultrapassagem, como observar quem vem atrás e sinalizar. E deixa claro que ela pode ser feita para qualquer dos lados.",
+  "pegadinha": "Não se confunde com a ultrapassagem, que em regra é feita pela esquerda.",
+  "conhecimento": "Mudar de faixa: pela direita ou pela esquerda, com cautelas próprias da ultrapassagem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-21",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Normas gerais de circulação e ultrapassagem",
+  "subassunto": "retorno em via urbana",
+  "dificuldade": 5,
+  "enunciado": "Nas vias urbanas, a operação de retorno é restrita aos locais determinados por sinalização, sendo vedada nos demais, ainda que ofereçam condições de segurança e fluidez.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Além dos locais sinalizados ou apropriados, a lei admite o retorno em outros pontos que ofereçam segurança e fluidez, observadas as condições da via, do veículo, do clima e dos pedestres.",
+  "pegadinha": "O item nega justamente a possibilidade que a lei abriu.",
+  "conhecimento": "Retorno urbano: local determinado ou outro que ofereça segurança e fluidez.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-22",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Normas gerais de circulação e ultrapassagem",
+  "subassunto": "distância de segurança",
+  "dificuldade": 5,
+  "enunciado": "O CTB não fixa em metros a distância frontal a ser mantida entre veículos em movimento, que varia com a velocidade e as condições do local e do clima, e exige distância de segurança também em relação ao bordo da pista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A distância frontal e lateral depende da situação do momento. A lei inclui o bordo da pista nesse dever. O número de 1,5 metro vale para o caso específico de passar por bicicleta.",
+  "pegadinha": "Quem lembra de 1,5 metro estende às demais situações a regra das bicicletas.",
+  "conhecimento": "Distância de segurança: lateral, frontal e do bordo da pista, conforme as condições.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-23",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Normas gerais de circulação e ultrapassagem",
+  "subassunto": "lentos em fila",
+  "dificuldade": 5,
+  "enunciado": "Os veículos mais lentos que seguem em fila devem manter entre si a menor distância que a segurança permitir, de modo a encurtar o trecho a ser percorrido por quem os ultrapassa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É o contrário. Eles devem deixar espaço suficiente para que o veículo que ultrapassa possa entrar no meio da fila com segurança.",
+  "pegadinha": "Encurtar a fila parece ajudar, mas deixa quem ultrapassa sem lugar para voltar.",
+  "conhecimento": "Lentos em fila: espaço suficiente para que outro veículo se intercale.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-24",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Normas gerais de circulação e ultrapassagem",
+  "subassunto": "gesto de braço",
+  "dificuldade": 5,
+  "enunciado": "Antes de mudar de faixa, o condutor deve indicar seu propósito com antecedência por meio da luz indicadora de direção, reservado o gesto convencional de braço à indicação de parada ou de redução da marcha.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei aceita as duas formas para indicar o deslocamento lateral: a luz de direção ou o gesto convencional de braço. Elas são alternativas.",
+  "pegadinha": "O gesto caiu em desuso, mas continua previsto para mudar de faixa e converter.",
+  "conhecimento": "Deslocamento lateral: luz indicadora de direção ou gesto convencional de braço.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-1-25",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Normas gerais de circulação e ultrapassagem",
+  "subassunto": "veículo da frente sinalizou",
+  "dificuldade": 5,
+  "enunciado": "Ainda que a faixa do sentido contrário esteja livre, o condutor não deve iniciar a ultrapassagem se o veículo que o precede na mesma faixa já tiver indicado o propósito de ultrapassar um terceiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Antes de ultrapassar, é preciso conferir três coisas: ninguém atrás começou a manobra, quem está à frente não sinalizou que vai ultrapassar e a faixa está livre em extensão suficiente. Faltou a segunda.",
+  "pegadinha": "A faixa livre é só um dos requisitos, e não autoriza sozinha a manobra.",
+  "conhecimento": "Três verificações: quem vem atrás, quem vai à frente e a faixa livre.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-01",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Veículos de emergência e prioridade",
+  "subassunto": "requisitos do estacionamento",
+  "dificuldade": 5,
+  "enunciado": "Para gozar de livre estacionamento no local da ocorrência, o veículo de socorro deve manter acionados o alarme sonoro e a iluminação intermitente, requisitos que também se exigem para a livre circulação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para circular e parar livremente, a lei exige som e luz. Para estacionar, basta a iluminação intermitente. O item igualou as duas situações.",
+  "pegadinha": "A segunda parte está certa e faz a primeira parecer correta.",
+  "conhecimento": "Circulação e parada: som e luz. Estacionamento: só a luz intermitente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-02",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Veículos de emergência e prioridade",
+  "subassunto": "pedestre e luz intermitente",
+  "dificuldade": 5,
+  "enunciado": "O pedestre que avista a luz intermitente de ambulância em serviço de urgência deve aguardar no passeio até que ela passe pelo local, mesmo que esteja diante de faixa própria e não ouça o alarme sonoro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O dever nasce ao ouvir o alarme ou ao avistar a luz. Um dos dois basta. A faixa de pedestres não afasta essa regra.",
+  "pegadinha": "A lei usa a palavra ou, e não exige os dois sinais juntos.",
+  "conhecimento": "Pedestre: ouviu o alarme ou viu a luz, aguarda no passeio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-03",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Veículos de emergência e prioridade",
+  "subassunto": "batedores e emergência",
+  "dificuldade": 5,
+  "enunciado": "Os veículos precedidos de batedores têm prioridade de passagem, mas o CTB não lhes assegura a livre circulação, a parada e o estacionamento que confere aos veículos de socorro em serviço de urgência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para os batedores, a lei prevê só a prioridade de passagem, respeitadas as demais normas. Já os veículos de emergência têm prioridade e também livre circulação, parada e estacionamento.",
+  "pegadinha": "Os dois têm prioridade, e daí vem a ideia de que têm os mesmos direitos.",
+  "conhecimento": "Batedores: prioridade de passagem. Emergência: prioridade e livre circulação, parada e estacionamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-04",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Veículos de emergência e prioridade",
+  "subassunto": "seguir veículo de urgência",
+  "dificuldade": 5,
+  "enunciado": "Seguir veículo em serviço de urgência, identificado por alarme sonoro e iluminação intermitente, constitui infração de mesma natureza da cometida por quem deixa de lhe dar passagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As naturezas são diferentes. Deixar de dar passagem é infração gravíssima. Seguir o veículo de urgência é infração grave.",
+  "pegadinha": "São artigos vizinhos e com os mesmos veículos, mas com gravidade diferente.",
+  "conhecimento": "Não dar passagem: gravíssima. Seguir veículo em urgência: grave.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-05",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Veículos de emergência e prioridade",
+  "subassunto": "luz apagada no atendimento",
+  "dificuldade": 5,
+  "enunciado": "Deixar de manter ligada a iluminação intermitente da viatura nas situações de atendimento de emergência constitui infração média, salvo se o veículo já estiver parado no local da ocorrência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A infração é média, mas a lei diz que o dever vale ainda que o veículo esteja parado. A luz protege a equipe e avisa os outros condutores.",
+  "pegadinha": "O item cria uma exceção exatamente onde a lei reforçou o dever.",
+  "conhecimento": "Luz intermitente no atendimento: obrigatória mesmo com o veículo parado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-06",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Veículos de emergência e prioridade",
+  "subassunto": "utilidade pública",
+  "dificuldade": 5,
+  "enunciado": "O caminhão de manutenção da rede elétrica, identificado na forma regulamentar, goza de livre parada e estacionamento no local do serviço, independentemente de sinalização dirigida aos demais condutores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A livre parada existe, mas com duas condições: estar devidamente sinalizado e estar identificado. O item dispensou a sinalização.",
+  "pegadinha": "Identificação e sinalização são exigências diferentes e somadas.",
+  "conhecimento": "Utilidade pública em atendimento: sinalizado e identificado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-07",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Veículos de emergência e prioridade",
+  "subassunto": "dar passagem sem urgência",
+  "dificuldade": 5,
+  "enunciado": "Não comete a infração de deixar de dar passagem o condutor que não abre caminho a veículo de polícia em deslocamento comum, sem urgência e com os dispositivos de alarme desligados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A infração exige veículo em serviço de urgência e identificado pelos dispositivos de som e de luz. Sem isso, a viatura segue as normas comuns de passagem.",
+  "pegadinha": "O que gera o dever é o serviço de urgência, e não o simples fato de ser viatura.",
+  "conhecimento": "Deixar de dar passagem: urgência mais identificação por som e luz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-08",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Veículos de emergência e prioridade",
+  "subassunto": "veículos descaracterizados",
+  "dificuldade": 5,
+  "enunciado": "Em situações especiais, ato da autoridade máxima federal de segurança pública poderá dispor sobre a aplicação, a veículos oficiais descaracterizados, das prerrogativas de circulação dos veículos de emergência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É regra expressa do CTB. O carro oficial sem caracterização não fica excluído para sempre: um ato da autoridade máxima federal de segurança pública pode tratar do tema.",
+  "pegadinha": "Já os dispositivos de som e luz são regulamentados pelo Contran.",
+  "conhecimento": "Descaracterizados: ato da autoridade máxima federal de segurança pública, em situações especiais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-09",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Veículos de emergência e prioridade",
+  "subassunto": "recusa a batedores",
+  "dificuldade": 5,
+  "enunciado": "Deixar de dar passagem à ambulância em serviço de urgência constitui infração gravíssima, ao passo que a mesma conduta em relação a veículo precedido de batedores configura infração grave.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O mesmo artigo reúne os veículos precedidos de batedores e os de emergência. Para todos, a infração é gravíssima, com multa.",
+  "pegadinha": "A diferença de prerrogativas não gera diferença de natureza da infração.",
+  "conhecimento": "Não dar passagem a batedores, polícia, socorro, fiscalização ou ambulância: gravíssima.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-10",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Veículos de emergência e prioridade",
+  "subassunto": "seguir sem atrapalhar",
+  "dificuldade": 5,
+  "enunciado": "O condutor que aproveita a passagem aberta por viatura de incêndio em urgência, com os dispositivos acionados, e segue logo atrás dela comete infração grave, ainda que não prejudique o atendimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Basta seguir o veículo em serviço de urgência, devidamente identificado, com prioridade de passagem. A lei não exige dano nem atraso no socorro.",
+  "pegadinha": "O item sugere que sem prejuízo não há infração, mas a lei não pede isso.",
+  "conhecimento": "Seguir veículo em urgência: infração grave, sem exigir prejuízo ao socorro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-11",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Veículos de emergência e prioridade",
+  "subassunto": "particular com vítima",
+  "dificuldade": 5,
+  "enunciado": "O particular que transporta vítima em estado grave goza de prioridade de passagem enquanto mantiver ligado o pisca-alerta, sem fazer jus à livre parada e ao livre estacionamento próprios das ambulâncias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lista da lei alcança veículos de socorro de incêndio e salvamento, de polícia, de fiscalização e operação de trânsito e ambulâncias. O carro particular não recebe nenhuma das prerrogativas, nem a prioridade.",
+  "pegadinha": "Negar parte dos direitos faz parecer verdadeira a parte concedida.",
+  "conhecimento": "Veículo particular não tem prerrogativa de emergência, mesmo levando vítima.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-12",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "trailer e motor-casa",
+  "dificuldade": 5,
+  "enunciado": "O trailer e o motor-casa podem destinar-se a alojamento ou a atividade comercial, distinguindo-se porque o primeiro dispõe de motor próprio, enquanto o segundo depende de unidade que o tracione.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os usos estão certos, mas o motor está invertido. O motor-casa é veículo automotor. O trailer é um reboque ou semirreboque tipo casa, puxado por outro veículo.",
+  "pegadinha": "O nome motor-casa já indica qual deles tem motor.",
+  "conhecimento": "Motor-casa: automotor. Trailer: reboque ou semirreboque tipo casa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-13",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "acostamento e pista",
+  "dificuldade": 5,
+  "enunciado": "O acostamento integra a via, mas é diferenciado da pista de rolamento, e pode servir à circulação de bicicletas quando não houver local apropriado para esse fim.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O acostamento é parte da via, separada da pista de rolamento. Serve à parada ou ao estacionamento em emergência e à circulação de pedestres e bicicletas quando não há local próprio.",
+  "pegadinha": "Via é o todo. Pista de rolamento é só a parte onde os veículos circulam.",
+  "conhecimento": "Acostamento: parte da via, diferente da pista de rolamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-14",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "lotação",
+  "dificuldade": 5,
+  "enunciado": "Nos veículos de carga, a lotação é expressa em quilogramas e corresponde à carga útil máxima, nela não computado o peso do condutor e dos passageiros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A medida em quilogramas está certa para os veículos de carga. O conceito, porém, inclui o condutor e os passageiros na carga útil máxima.",
+  "pegadinha": "Nos veículos de passageiros, a lotação é dada em número de pessoas.",
+  "conhecimento": "Lotação: carga útil máxima, incluindo condutor e passageiros.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-15",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "semirreboque",
+  "dificuldade": 5,
+  "enunciado": "Classifica-se como semirreboque, e não como reboque, o veículo de um ou mais eixos que se apoia na unidade tratora, ainda que também seja desprovido de tração própria e engatado atrás de veículo automotor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nem o reboque nem o semirreboque andam sozinhos. A diferença é o apoio: o semirreboque se apoia na unidade tratora ou se liga a ela por articulação. O reboque é apenas engatado atrás.",
+  "pegadinha": "O que os dois têm em comum aparece no item para confundir.",
+  "conhecimento": "Semirreboque apoia-se na unidade tratora. Reboque só é engatado atrás.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-16",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Transporte de crianças",
+  "subassunto": "banco da frente",
+  "dificuldade": 5,
+  "enunciado": "Comete infração gravíssima o condutor de automóvel com banco traseiro livre e cintos de três pontos que transporta no banco da frente criança de seis anos e 1,20 m, ainda que presa em dispositivo de retenção adequado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com menos de 10 anos e menos de 1,45 m, a criança vai no banco traseiro. O caso não tem nenhuma das exceções, como a lotação do banco de trás. O dispositivo correto não corrige o lugar errado.",
+  "pegadinha": "O dispositivo adequado parece regularizar a conduta, mas é só um dos deveres.",
+  "conhecimento": "Menor de 10 anos e de 1,45 m: banco traseiro e dispositivo adequado, os dois juntos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-17",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Transporte de crianças",
+  "subassunto": "infração e medida",
+  "dificuldade": 5,
+  "enunciado": "O transporte de criança sem observância das normas de segurança constitui infração gravíssima, e o veículo fica retido até o pagamento da multa ou até que a irregularidade seja sanada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A natureza gravíssima e a retenção estão certas. A retenção, porém, dura até que a irregularidade seja sanada. O pagamento da multa não é condição para liberar o veículo.",
+  "pegadinha": "O pagamento da multa foi posto ao lado da condição verdadeira.",
+  "conhecimento": "Criança transportada de forma irregular: gravíssima, multa e retenção até sanar a irregularidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-18",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Exame toxicológico",
+  "subassunto": "primeira habilitação",
+  "dificuldade": 5,
+  "enunciado": "A exigência de resultado negativo em exame toxicológico alcança também o candidato à primeira habilitação na categoria B, ainda que ele não pretenda exercer atividade remunerada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Desde 2025, o CTB exige o exame também para a primeira habilitação nas categorias A e B. A lei não faz diferença entre quem vai ou não trabalhar como motorista.",
+  "pegadinha": "A versão antiga da lei só alcançava as categorias C, D e E.",
+  "conhecimento": "Primeira habilitação em A ou B: exame toxicológico negativo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-19",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Exame toxicológico",
+  "subassunto": "setenta anos",
+  "dificuldade": 5,
+  "enunciado": "O condutor da categoria D com setenta e dois anos deve submeter-se a novo exame toxicológico a cada dois anos e seis meses, contados da obtenção ou da renovação da habilitação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O exame periódico de dois anos e seis meses vale para quem tem menos de setenta anos. Com setenta e dois, o condutor faz o exame na renovação da habilitação.",
+  "pegadinha": "O prazo está certo, e o erro está escondido na idade.",
+  "conhecimento": "Exame periódico de 2 anos e 6 meses: categorias C, D e E, com menos de 70 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-20",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Exame toxicológico",
+  "subassunto": "janela de detecção",
+  "dificuldade": 5,
+  "enunciado": "Não atende à exigência do CTB exame toxicológico com janela de detecção de sessenta dias, ainda que o resultado seja negativo e o laboratório esteja credenciado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A janela de detecção mínima é de noventa dias. O exame com alcance menor não serve, mesmo com resultado negativo.",
+  "pegadinha": "O resultado negativo e o credenciamento não corrigem a janela menor.",
+  "conhecimento": "Janela de detecção mínima: 90 dias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-21",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Exame toxicológico",
+  "subassunto": "preço e concorrência",
+  "dificuldade": 5,
+  "enunciado": "O exame toxicológico é realizado por laboratórios credenciados em regime de livre concorrência, podendo o poder público fixar preço máximo, vedada a exclusividade territorial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A livre concorrência e a proibição de exclusividade territorial estão certas. Mas a lei também proíbe os entes públicos de fixar preços para o exame.",
+  "pegadinha": "O item acerta duas regras e troca uma terceira proibição por permissão.",
+  "conhecimento": "Entes públicos não podem fixar preço, limitar empresas ou locais nem criar exclusividade territorial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-22",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Exame toxicológico",
+  "subassunto": "uso do resultado",
+  "dificuldade": 5,
+  "enunciado": "Não encontra amparo no CTB a divulgação, ao dono da frota, do resultado do exame feito pelo condutor para renovar a habilitação, com a finalidade de orientar promoções internas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O resultado só é divulgado ao interessado e não pode ser usado para fins estranhos aos previstos em lei. Definir promoção na empresa é uma finalidade estranha.",
+  "pegadinha": "A ligação com o trabalho de motorista dá aparência de legitimidade ao pedido.",
+  "conhecimento": "Resultado: só para o interessado e só para os fins da lei.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-23",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Exame toxicológico",
+  "subassunto": "valor da multa",
+  "dificuldade": 5,
+  "enunciado": "Dirigir veículo depois de obter resultado positivo no exame exigido para renovar a habilitação constitui infração gravíssima, com multa multiplicada por dez e suspensão do direito de dirigir já na primeira ocorrência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira vez, a multa é multiplicada por cinco. A multa de dez vezes e a suspensão ficam para a reincidência em até doze meses.",
+  "pegadinha": "O item usa valores verdadeiros, mas antecipa os da reincidência.",
+  "conhecimento": "Primeira vez: multa 5 vezes. Reincidência em 12 meses: 10 vezes e suspensão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-24",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Exame toxicológico",
+  "subassunto": "posto de coleta",
+  "dificuldade": 5,
+  "enunciado": "A clínica que realiza exames de aptidão física e mental pode abrigar posto de coleta para o exame toxicológico, desde que em ambiente próprio e separado e por contratação de laboratório credenciado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei permite que a clínica agregue o posto de coleta. O espaço deve ser próprio e segregado, e a atividade precisa ser contratada por laboratório credenciado pelo órgão máximo executivo da União.",
+  "pegadinha": "A clínica colhe o material, mas a análise é do laboratório credenciado.",
+  "conhecimento": "Clínica pode ter posto de coleta: ambiente segregado e laboratório credenciado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-2-25",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Exame toxicológico",
+  "subassunto": "competência para a multa",
+  "dificuldade": 5,
+  "enunciado": "A multa por deixar de realizar o exame periódico no prazo é aplicada pelo órgão de trânsito com circunscrição sobre a via em que o condutor for fiscalizado, e independe de ele estar dirigindo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Essa infração não exige que o condutor esteja dirigindo. Mas a competência para aplicar a multa é do órgão executivo de trânsito de registro da habilitação.",
+  "pegadinha": "Se não depende de dirigir, não há via fiscalizada que defina a competência.",
+  "conhecimento": "Não fazer o exame periódico: multa pelo órgão de registro da habilitação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-01",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Pedestres e ciclistas",
+  "subassunto": "falta de passeio em área urbana",
+  "dificuldade": 5,
+  "raciocinio": "Separar a regra da área urbana da regra da via rural.",
+  "enunciado": "Em área urbana sem passeio, o pedestre circula pelo bordo da pista, em fila única e com prioridade sobre os veículos, sem que o CTB lhe imponha o sentido contrário ao do fluxo, exigência que aparece na regra das vias rurais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 68 tem duas regras parecidas. Na área urbana sem passeio, a lei pede bordo da pista, fila única e prioridade do pedestre. Na via rural sem acostamento, ela acrescenta o sentido contrário ao dos veículos. Por isso a exigência de andar de frente para os carros só está na regra rural.",
+  "pegadinha": "Achar que o sentido contrário vale para qualquer via sem calçada.",
+  "conhecimento": "Sem passeio: na área urbana, bordo e fila única; na via rural, também em sentido contrário (art. 68, §§ 2º e 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-02",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Pedestres e ciclistas",
+  "subassunto": "ciclista desmontado",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a equiparação do CTB é total ou parcial.",
+  "enunciado": "O ciclista que desmonta e atravessa a calçada empurrando a bicicleta equipara-se ao pedestre quanto aos direitos, mas permanece submetido aos deveres impostos aos condutores de veículos não motorizados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 68, § 1º, equipara o ciclista desmontado ao pedestre em direitos e também em deveres. Enquanto empurra a bicicleta, ele segue as regras de quem anda a pé. Só volta às regras do ciclista quando monta de novo.",
+  "pegadinha": "A frase acerta nos direitos e erra ao separar os deveres.",
+  "conhecimento": "Ciclista desmontado, empurrando a bicicleta, é pedestre em direitos e deveres (art. 68, § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-03",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Pedestres e ciclistas",
+  "subassunto": "trecho urbano de via rural",
+  "dificuldade": 5,
+  "raciocinio": "Notar que o trecho é urbano, embora a via seja rural.",
+  "enunciado": "No trecho urbano de via rural, deve ser previsto passeio destinado aos pedestres, que, uma vez existente esse passeio, não devem usar o acostamento para circular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 68, § 5º, trata dos trechos urbanos de vias rurais e das pontes e viadutos a construir. Nesses lugares deve haver passeio próprio para o pedestre. Com o passeio disponível, o acostamento deixa de ser caminho para quem anda a pé.",
+  "pegadinha": "Achar que em toda via rural o pedestre pode escolher o acostamento.",
+  "conhecimento": "Trecho urbano de via rural: passeio para o pedestre, sem uso do acostamento (art. 68, § 5º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-04",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Pedestres e ciclistas",
+  "subassunto": "prioridade na faixa com semáforo",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a exceção do art. 70.",
+  "enunciado": "O pedestre que atravessa sobre a faixa a ele destinada tem prioridade de passagem, inclusive nos locais com sinalização semafórica, nos quais essa prioridade prevalece sobre as indicações luminosas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 70 dá prioridade ao pedestre na faixa, mas abre exceção para os locais com semáforo. Ali todos obedecem às luzes. O que o pedestre mantém é a preferência para concluir a travessia que já começou, mesmo que o sinal abra para os veículos.",
+  "pegadinha": "A primeira metade repete a regra, e o erro está na exceção trocada por “inclusive”.",
+  "conhecimento": "Na faixa sem semáforo, o pedestre tem prioridade; com semáforo, valem as luzes (art. 70).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-05",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Contran: composição e competências",
+  "subassunto": "avocação de processos",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o Contran é também o coordenador do sistema.",
+  "enunciado": "Se dois órgãos do Sistema Nacional de Trânsito divergirem sobre qual deles tem circunscrição em determinado trecho, o Contran poderá avocar o processo para análise e solução, medida também cabível quando for preciso unificar decisões administrativas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Avocar é chamar o processo para si. O art. 12 permite que o Contran faça isso em conflitos de competência ou de circunscrição. A mesma regra vale quando há decisões administrativas diferentes e é preciso unificá-las.",
+  "pegadinha": "Achar que o Contran só edita normas e nunca examina processo concreto.",
+  "conhecimento": "Contran avoca processo sobre conflito de competência ou circunscrição e para unificar decisões (art. 12).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-06",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Contran: composição e competências",
+  "subassunto": "formação das Câmaras Temáticas",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o critério: igualdade ou proporção.",
+  "enunciado": "As Câmaras Temáticas são órgãos técnicos vinculados ao Contran e contam com representantes de órgãos executivos da União, dos Estados e dos Municípios, em número proporcional à frota registrada em cada esfera.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 13 diz que as Câmaras Temáticas são mesmo órgãos técnicos ligados ao Contran. Só que os representantes dos três níveis de governo entram em igual número. A frota não serve de critério para dividir as vagas.",
+  "pegadinha": "O começo está na lei, e a troca fica no critério de divisão das vagas.",
+  "conhecimento": "Câmaras Temáticas: União, Estados e Municípios representados em igual número (art. 13).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-07",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Contran: composição e competências",
+  "subassunto": "contribuições da consulta pública",
+  "dificuldade": 5,
+  "raciocinio": "Ver de que data o prazo começa a correr.",
+  "enunciado": "As contribuições recebidas na consulta pública sobre proposta de norma do Contran ficam à disposição do público por dois anos, prazo contado do encerramento da consulta, e não da publicação da norma aprovada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12, § 2º, garante a transparência da consulta pública. As contribuições ficam disponíveis por dois anos. A contagem começa quando a consulta termina, mesmo que a norma demore a sair ou nem seja aprovada.",
+  "pegadinha": "Trocar o início do prazo pela data da resolução.",
+  "conhecimento": "Contribuições da consulta pública: 2 anos, contados do encerramento da consulta (art. 12, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-08",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "linha branca contínua",
+  "dificuldade": 5,
+  "raciocinio": "Ler primeiro a cor e depois o traço.",
+  "enunciado": "Se a linha que separa a faixa ocupada pelo condutor da faixa ao lado é branca, simples e contínua, conclui-se que as duas faixas seguem no mesmo sentido e que é proibido passar de uma para a outra naquele trecho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São duas informações em uma só marca. A cor branca mostra que os fluxos têm o mesmo sentido. O traço contínuo proíbe cruzar a linha. Juntas, elas dizem que ali não se muda de faixa.",
+  "pegadinha": "Achar que linha branca sempre permite mudar de faixa.",
+  "conhecimento": "A cor da linha indica o sentido dos fluxos; o traço indica se pode cruzar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-09",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "linha dupla contínua e tracejada",
+  "dificuldade": 5,
+  "raciocinio": "Olhar o traço mais próximo do condutor.",
+  "enunciado": "Em pista de sentidos opostos dividida por linha dupla amarela, formada por um traço contínuo e outro seccionado, pode cruzar a marca para ultrapassar o condutor que tem junto à sua faixa o traço contínuo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Cada condutor obedece ao traço que está do seu lado. Quem tem o traço contínuo mais perto não pode cruzar. Quem tem o traço tracejado pode ultrapassar, se houver segurança. O item trocou os dois lados.",
+  "pegadinha": "A descrição da marca está perfeita, e o erro está em qual lado pode passar.",
+  "conhecimento": "Na linha dupla mista, só cruza quem está do lado da tracejada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-10",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "função da cor preta",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a cor comunica algo ou se apenas destaca a marca.",
+  "enunciado": "Na sinalização horizontal, a cor preta não transmite, sozinha, ordem nem informação ao condutor, pois é empregada para dar contraste entre a marca viária e o pavimento claro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As cores com mensagem própria são a branca, a amarela, a vermelha e a azul. A preta entra como fundo, para a marca aparecer no concreto, que é claro. Ela ajuda a enxergar o sinal, mas não é o sinal.",
+  "pegadinha": "Procurar um significado de proibição para a cor preta.",
+  "conhecimento": "Cor preta: só contraste com o pavimento claro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-11",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "faixa de pedestres no grupo errado",
+  "dificuldade": 5,
+  "raciocinio": "Ver quais marcas cortam a pista.",
+  "enunciado": "As linhas de retenção, as de “dê a preferência” e as de estímulo à redução de velocidade são marcas transversais, ao passo que a faixa de travessia de pedestres pertence ao grupo das inscrições no pavimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Marca transversal é a que corta a pista. A faixa de pedestres corta a pista e está nesse mesmo grupo, com a linha de retenção. Inscrições no pavimento são setas, símbolos e legendas, como a palavra “PARE”.",
+  "pegadinha": "Os três primeiros exemplos estão certos, e só o último foi para o grupo errado.",
+  "conhecimento": "Transversais: retenção, faixa de pedestres, “dê a preferência” e redução de velocidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-12",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "canalização em duas cores",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar à canalização a mesma regra de cores das linhas.",
+  "enunciado": "As marcas de canalização podem ser brancas ou amarelas conforme o sentido dos fluxos que separam, e, nas duas cores, servem também para indicar áreas do pavimento que não devem ser utilizadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A canalização orienta os fluxos e desenha as áreas zebradas, por onde não se circula. É branca quando os fluxos seguem no mesmo sentido. É amarela quando os fluxos são opostos.",
+  "pegadinha": "Achar que área zebrada é sempre amarela.",
+  "conhecimento": "Canalização: branca no mesmo sentido, amarela em sentidos opostos; a área marcada não é utilizável.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-especial-09-1-13",
   "materia": "transito",
   "aula": "transito-05",
@@ -4200,1716 +5950,6 @@ export const FX_09: QuestaoCurso[] = [
   "explicacao": "Localize “conservaram” e “afinar”. Os músicos conservaram o quê? Uma única exigência. Qual era ela? “Afinar os instrumentos antes do ensaio” explica essa exigência e funciona como aposto, termo que esclarece outro.",
   "pegadinha": "O objeto de “conservaram” já aparece antes do infinitivo.",
   "conhecimento": "A substantiva apositiva reduzida de infinitivo esclarece um termo anterior.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-01",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "critério de classificação",
-  "dificuldade": 5,
-  "enunciado": "A transferência de uma rodovia do patrimônio da União para o de um município, mantidas a pavimentação e a utilização da via, não altera a sua classificação para os fins do CTB.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 60 classifica as vias de acordo com a utilização. Quem administra a via não entra na conta. A mudança de administração altera apenas o órgão com circunscrição sobre ela.",
-  "pegadinha": "Achar que via do município é sempre via urbana.",
-  "conhecimento": "Vias são classificadas pela utilização, não por quem as administra (art. 60).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-02",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "via de trânsito rápido",
-  "dificuldade": 5,
-  "enunciado": "A via urbana de trânsito rápido caracteriza-se por acessos especiais com trânsito livre, sem acesso direto aos lotes lindeiros, admitidas interseções em nível desde que controladas por semáforo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A via de trânsito rápido não tem nenhuma interseção em nível, com semáforo ou sem ele. Cruzamento em nível com semáforo é marca da via arterial. O resto da definição está de acordo com o Anexo I.",
-  "pegadinha": "O começo é a definição legal; o erro entra só no final.",
-  "conhecimento": "Trânsito rápido: sem interseção em nível, sem acesso direto aos lotes e sem travessia de pedestres em nível.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-03",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "travessia de pedestres em nível",
-  "dificuldade": 5,
-  "enunciado": "Uma via urbana com acessos especiais e sem cruzamentos em nível, mas dotada de faixa para travessia de pedestres no mesmo plano da pista, não atende ao conceito legal de via de trânsito rápido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "São três ausências obrigatórias: interseção em nível, acesso direto aos lotes lindeiros e travessia de pedestres em nível. Se existe faixa de pedestres no chão da pista, uma delas falhou e a via não é de trânsito rápido.",
-  "pegadinha": "Olhar só o cruzamento e esquecer a travessia de pedestres.",
-  "conhecimento": "Basta faltar uma das três ausências do Anexo I para a via não ser de trânsito rápido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-04",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "via coletora",
-  "dificuldade": 5,
-  "enunciado": "A via coletora é aquela destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das rodovias e estradas, possibilitando o trânsito dentro das regiões da cidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A coletora recebe e distribui o trânsito das vias de trânsito rápido e das arteriais, que são urbanas. O item trocou essas vias por rodovias e estradas, que são rurais.",
-  "pegadinha": "Só as vias de origem foram trocadas; o final está certo.",
-  "conhecimento": "Coletora: coleta e distribui o trânsito das vias de trânsito rápido ou arteriais.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-05",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "arterial e coletora",
-  "dificuldade": 5,
-  "enunciado": "Pela definição legal, a via arterial possibilita o trânsito entre as regiões da cidade, ao passo que a via coletora possibilita o trânsito dentro dessas regiões.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Essa é a diferença que o Anexo I traz entre as duas. A arterial liga uma região à outra. A coletora serve a circulação interna de cada região.",
-  "pegadinha": "A troca de “entre” por “dentro” é a cobrança mais comum.",
-  "conhecimento": "Arterial: entre regiões. Coletora: dentro das regiões.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-06",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "via local",
-  "dificuldade": 5,
-  "enunciado": "Considera-se via local aquela caracterizada por interseções em nível semaforizadas, destinada apenas ao acesso local ou a áreas restritas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na via local, as interseções em nível são não semaforizadas. O semáforo aparece na definição da via arterial, e não na da local.",
-  "pegadinha": "Uma única palavra muda a resposta: “semaforizadas”.",
-  "conhecimento": "Via local: interseções em nível não semaforizadas, só para acesso local ou áreas restritas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-07",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "rodovia e estrada",
-  "dificuldade": 5,
-  "enunciado": "Uma estrada que receba pavimentação em toda a sua extensão passa a se enquadrar no conceito de rodovia, ainda que conserve o mesmo traçado, a mesma largura e o mesmo órgão responsável.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No CTB, rodovia é a via rural pavimentada e estrada é a via rural não pavimentada. O pavimento é o que separa as duas. Traçado, largura e órgão não entram na definição.",
-  "pegadinha": "Achar que é preciso um ato do órgão ou mais faixas para virar rodovia.",
-  "conhecimento": "Rodovia é via rural pavimentada; estrada é via rural não pavimentada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-08",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "rodovia de pista simples",
-  "dificuldade": 5,
-  "enunciado": "Entre as vias rurais pavimentadas, classifica-se como rodovia a que possui pista dupla e como estrada a que possui pista simples.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Toda via rural pavimentada é rodovia, seja de pista dupla, seja de pista simples. A estrada é a via rural sem pavimento. O número de pistas só muda a velocidade máxima.",
-  "pegadinha": "Misturar a classificação da via com a regra de velocidade.",
-  "conhecimento": "Pista dupla ou simples não altera o tipo da via; o pavimento, sim.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-09",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "acesso aos lotes na arterial",
-  "dificuldade": 5,
-  "enunciado": "Por possibilitar o trânsito entre as regiões da cidade, a via arterial não oferece acessibilidade direta aos lotes lindeiros, reservada às vias coletoras e locais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A definição da arterial inclui acessibilidade aos lotes lindeiros e às vias secundárias e locais. Quem não dá acesso direto aos lotes é a via de trânsito rápido.",
-  "pegadinha": "A finalidade descrita é verdadeira, mas a característica é de outra via.",
-  "conhecimento": "A via arterial tem acesso aos lotes lindeiros; a de trânsito rápido, não.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-10",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "conceito de via urbana",
-  "dificuldade": 5,
-  "enunciado": "O conceito legal de via urbana alcança vielas e caminhos abertos à circulação pública, situados na área urbana e caracterizados principalmente por possuírem imóveis edificados ao longo de sua extensão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Anexo I fala em ruas, avenidas, vielas, ou caminhos e similares abertos à circulação pública, na área urbana. O que marca a via urbana são os imóveis ao longo dela, e não a largura.",
-  "pegadinha": "Pensar que viela e caminho ficam fora por serem estreitos.",
-  "conhecimento": "Via urbana: ruas, avenidas, vielas, caminhos e similares, com imóveis edificados ao longo da extensão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-11",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "caso de via local",
-  "dificuldade": 5,
-  "enunciado": "Uma rua urbana com cruzamentos em nível sem semáforo, usada apenas pelos moradores para chegar às suas casas, classifica-se como via coletora.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Cruzamento em nível sem semáforo e uso apenas para acesso local são as marcas da via local. A coletora recolhe e distribui o trânsito que entra ou sai das vias de trânsito rápido e arteriais.",
-  "pegadinha": "O caso descreve uma via e dá o nome de outra.",
-  "conhecimento": "Só acesso local, com interseções não semaforizadas: via local.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-12",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "avenida com canteiro central",
-  "dificuldade": 5,
-  "enunciado": "A existência de canteiro central e de três faixas de rolamento por sentido não é suficiente para enquadrar como via de trânsito rápido uma avenida que possua cruzamentos em nível.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Número de faixas e canteiro central não fazem parte da definição. O que decide é não ter interseção em nível, acesso direto aos lotes nem travessia de pedestres em nível. Com cruzamento em nível, não é de trânsito rápido.",
-  "pegadinha": "Aparência de via expressa não é critério legal.",
-  "conhecimento": "Largura, faixas e canteiro não definem a via de trânsito rápido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-13",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "passarela de pedestres",
-  "dificuldade": 5,
-  "enunciado": "A existência de passarela elevada para a travessia de pedestres é compatível com a classificação de uma via urbana como via de trânsito rápido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei afasta apenas a travessia de pedestres em nível, no mesmo plano da pista. Passarela fica acima da via, em desnível, e não impede a classificação.",
-  "pegadinha": "Entender que pedestre não pode cruzar a via de nenhum modo.",
-  "conhecimento": "Na via de trânsito rápido é vedada a travessia em nível, não a travessia em desnível.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-14",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "espécies de via urbana",
-  "dificuldade": 5,
-  "enunciado": "O caminho sem pavimentação, aberto à circulação pública, situado na área urbana e com imóveis edificados ao longo de sua extensão, enquadra-se no conceito de estrada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Estrada é a via rural não pavimentada. O caminho descrito está na área urbana e tem imóveis edificados ao longo da extensão, o que corresponde ao conceito de via urbana. A falta de pavimento não muda isso.",
-  "pegadinha": "Ver “sem pavimentação” e concluir logo que é estrada.",
-  "conhecimento": "Pavimentação separa rodovia de estrada, que são vias rurais. Não define a via urbana.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-15",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "via urbana pavimentada",
-  "dificuldade": 5,
-  "enunciado": "Uma avenida de pista dupla e pavimentada, situada em área urbana e margeada por imóveis edificados, não se enquadra no conceito de rodovia, ainda que ligue dois bairros distantes entre si.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Rodovia é via rural pavimentada. A avenida descrita tem as marcas da via urbana: área urbana e imóveis ao longo dela. Pavimento e pista dupla, sozinhos, não a transformam em rodovia.",
-  "pegadinha": "Lembrar só do pavimento e esquecer que a via precisa ser rural.",
-  "conhecimento": "Rodovia é sempre via rural; pavimento sozinho não basta.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-16",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "mínima da via de trânsito rápido",
-  "dificuldade": 5,
-  "enunciado": "Na ausência de sinalização e em condições normais de trânsito, a velocidade mínima em uma via de trânsito rápido coincide com a velocidade máxima de uma via coletora.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Sem placa, a via de trânsito rápido tem máxima de 80 km/h. A mínima é a metade: 40 km/h. Esse é o limite máximo da via coletora sem placa.",
-  "pegadinha": "É preciso lembrar os dois limites e ainda fazer a metade.",
-  "conhecimento": "Mínima = metade da máxima; trânsito rápido 80 km/h, coletora 40 km/h.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-17",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "base de cálculo da mínima",
-  "dificuldade": 5,
-  "enunciado": "Em trecho de rodovia de pista simples com placa de máxima de 80 km/h, tempo bom e pista livre, o automóvel que segue a 45 km/h transita abaixo da velocidade mínima, calculada sobre o limite legal de 100 km/h.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A metade é calculada sobre a máxima estabelecida para a via. Havendo placa de 80 km/h, a mínima é 40 km/h. A 45 km/h, o automóvel está acima da mínima.",
-  "pegadinha": "Calcular a metade sobre a tabela do Código, e não sobre a placa.",
-  "conhecimento": "A mínima é a metade da máxima que vale no local, inclusive a da placa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-18",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "limite nas estradas",
-  "dificuldade": 5,
-  "enunciado": "Nas estradas sem sinalização regulamentadora, o limite máximo de velocidade é o mesmo para uma motocicleta, um automóvel e um caminhão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na estrada, que é via rural sem pavimento, o limite é de 60 km/h para todos. A diferença por tipo de veículo só existe nas rodovias.",
-  "pegadinha": "Levar para a estrada a divisão por veículos das rodovias.",
-  "conhecimento": "Estrada sem placa: 60 km/h para qualquer veículo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-19",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "limite de ônibus nas rodovias",
-  "dificuldade": 5,
-  "enunciado": "Sem sinalização regulamentadora, a velocidade máxima de um ônibus é de 100 km/h nas rodovias de pista dupla e de 90 km/h nas rodovias de pista simples.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O ônibus está entre os “demais veículos”, com limite de 90 km/h nas rodovias, tanto de pista dupla quanto de pista simples. O limite de 100 km/h é o dos veículos leves na pista simples.",
-  "pegadinha": "A mudança de pista só altera o limite dos veículos leves.",
-  "conhecimento": "Demais veículos: 90 km/h nas rodovias, com pista dupla ou simples.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-20",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "limite maior por sinalização",
-  "dificuldade": 5,
-  "enunciado": "É lícito ao órgão com circunscrição sobre uma rodovia de pista dupla regulamentar, por meio de sinalização, velocidade máxima de 120 km/h para automóveis.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 61, § 2º, permite ao órgão fixar, por sinalização, velocidades superiores ou inferiores às do Código. Os 110 km/h valem só onde não há placa.",
-  "pegadinha": "Achar que o órgão só pode reduzir a velocidade.",
-  "conhecimento": "A sinalização pode fixar limite maior ou menor que o da tabela (art. 61, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-21",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "quem regulamenta a velocidade",
-  "dificuldade": 5,
-  "enunciado": "A fixação, por sinalização, de velocidade máxima superior à prevista no CTB para a ausência de placas depende de autorização do Contran, enquanto a fixação de velocidade inferior cabe ao órgão com circunscrição sobre a via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O mesmo órgão, aquele com circunscrição sobre a via, pode fixar limites superiores ou inferiores. O CTB não exige autorização do Contran em nenhum dos casos.",
-  "pegadinha": "A segunda parte é verdadeira e dá confiança à primeira.",
-  "conhecimento": "O órgão com circunscrição sobre a via regulamenta velocidades superiores ou inferiores.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-22",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "mudança de pista dupla para simples",
-  "dificuldade": 5,
-  "enunciado": "Em rodovia sem placas de velocidade, a passagem de um trecho de pista dupla para um de pista simples reduz o limite máximo do automóvel em 10 km/h, mas não altera o do caminhão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O automóvel passa de 110 para 100 km/h. O caminhão continua com 90 km/h, porque esse limite é igual nos dois tipos de pista.",
-  "pegadinha": "Pensar que todos os veículos têm o limite reduzido.",
-  "conhecimento": "Leves: 110 (dupla) e 100 (simples). Demais: 90 nas duas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-23",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "mínima do caminhão",
-  "dificuldade": 5,
-  "enunciado": "Em rodovia de pista dupla sem sinalização, com tempo bom e trânsito livre, a velocidade mínima para um caminhão é de 55 km/h, metade do limite previsto para a via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para o caminhão, a máxima nessa rodovia é de 90 km/h. A metade é 45 km/h. O valor de 55 km/h é a mínima do automóvel, cujo limite é de 110 km/h.",
-  "pegadinha": "Usar a máxima do automóvel para calcular a mínima do caminhão.",
-  "conhecimento": "Mínima do caminhão em rodovia sem placa: 45 km/h.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-01",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "prioridade das ações dos órgãos",
-  "dificuldade": 5,
-  "enunciado": "Os órgãos e entidades do Sistema Nacional de Trânsito darão prioridade, em suas ações, à preservação da saúde e do meio ambiente, nela incluída a defesa da vida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A ordem está invertida. O art. 1º, § 5º, dá prioridade à defesa da vida, e é dentro dela que entram a preservação da saúde e a do meio ambiente.",
-  "pegadinha": "As palavras são as da lei, mas trocadas de lugar.",
-  "conhecimento": "Prioridade à defesa da vida, nela incluídas a saúde e o meio ambiente (art. 1º, § 5º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-02",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "a quem o Código se aplica",
-  "dificuldade": 5,
-  "enunciado": "As disposições do CTB aplicam-se aos condutores de veículos estrangeiros em circulação no País e alcançam também veículos sem motor, como as bicicletas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 3º manda aplicar o Código a qualquer veículo e aos proprietários e condutores de veículos nacionais ou estrangeiros. “Qualquer veículo” inclui os que não têm motor.",
-  "pegadinha": "Pensar que só veículo automotor segue o Código.",
-  "conhecimento": "O CTB vale para qualquer veículo e para veículos nacionais ou estrangeiros (art. 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-03",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "regulamentação do uso das vias",
-  "dificuldade": 5,
-  "enunciado": "Compete ao órgão ou entidade com circunscrição sobre a via regulamentar o seu uso, podendo considerar as peculiaridades locais e as circunstâncias especiais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o que diz o art. 2º. Circunscrição é a área em que o órgão tem poder. Por isso uma rua pode ter regra de uso diferente da de outra cidade, sempre dentro do CTB.",
-  "pegadinha": "Atribuir essa tarefa sempre ao Detran.",
-  "conhecimento": "O uso da via é regulamentado por quem tem circunscrição sobre ela (art. 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-04",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "dever de garantir o trânsito seguro",
-  "dificuldade": 5,
-  "enunciado": "O trânsito em condições seguras é direito de todos e dever dos condutores e dos pedestres, cabendo aos órgãos do Sistema Nacional de Trânsito atuação apenas subsidiária.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º, § 2º, diz que o trânsito seguro é direito de todos e dever dos órgãos e entidades do Sistema Nacional de Trânsito. O dever é direto, e não subsidiário, ou seja, não fica só para quando os outros falham.",
-  "pegadinha": "Condutores também têm deveres, mas não é isso que diz o § 2º.",
-  "conhecimento": "Trânsito seguro: direito de todos e dever dos órgãos do SNT (art. 1º, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-05",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "competência para legislar",
-  "dificuldade": 5,
-  "enunciado": "Nas rodovias mantidas pelo estado, a criação de infrações de trânsito diversas das previstas no CTB cabe à lei estadual, independentemente de autorização em lei complementar federal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Legislar sobre trânsito é competência privativa da União (Constituição, art. 22, XI). O estado só pode tratar de questões específicas se uma lei complementar federal autorizar. Cuidar da rodovia não dá poder de criar infração.",
-  "pegadinha": "Confundir administrar a via com legislar sobre trânsito.",
-  "conhecimento": "Só a União legisla sobre trânsito; o estado depende de lei complementar (art. 22, XI e parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-06",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "prova do nexo",
-  "dificuldade": 5,
-  "enunciado": "Embora respondam objetivamente pelos danos, os órgãos do Sistema Nacional de Trânsito não são obrigados a indenizar quando ausente o nexo entre o serviço prestado e o dano sofrido pelo cidadão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Responsabilidade objetiva dispensa a prova de culpa, mas não dispensa a ligação entre a conduta do órgão e o dano. Essa ligação se chama nexo. Sem nexo, não há indenização.",
-  "pegadinha": "Achar que “objetiva” significa pagar em qualquer caso.",
-  "conhecimento": "Responsabilidade objetiva: dispensa culpa, exige conduta, dano e nexo (art. 1º, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-07",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "área particular fechada",
-  "dificuldade": 5,
-  "enunciado": "As normas administrativas do CTB não regem o deslocamento de um trator dentro de uma fazenda fechada à circulação pública, ainda que o condutor não possua habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º alcança as vias terrestres abertas à circulação. Uma área particular fechada ao público não é via aberta. Se o trator sair para a via pública, o Código passa a valer.",
-  "pegadinha": "A falta de habilitação desvia a atenção do ponto principal: o lugar.",
-  "conhecimento": "O CTB rege o trânsito nas vias terrestres abertas à circulação (art. 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-08",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "cruzamento de duas rodovias",
-  "dificuldade": 5,
-  "enunciado": "Em local não sinalizado em que se cruzam duas rodovias, a preferência de passagem é do veículo que vier pela direita do condutor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A preferência da rodovia só vale quando apenas um dos fluxos vem de rodovia. Se os dois vêm de rodovia, sobra a regra geral: passa quem vem pela direita (art. 29, III, c).",
-  "pegadinha": "Parar na ideia de que rodovia sempre tem preferência.",
-  "conhecimento": "Dois fluxos de rodovia: vale a regra da direita.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-09",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "serviço de utilidade pública",
-  "dificuldade": 5,
-  "enunciado": "Os veículos prestadores de serviços de utilidade pública, quando em atendimento na via e devidamente sinalizados, gozam de livre parada e estacionamento e de prioridade de passagem nos cruzamentos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 29, VIII, dá a esses veículos só a livre parada e o livre estacionamento no local do serviço. A prioridade de passagem é dos veículos de emergência, como ambulância e viatura em urgência.",
-  "pegadinha": "Um benefício verdadeiro é somado a outro, que é de veículos diferentes.",
-  "conhecimento": "Utilidade pública: livre parada e estacionamento. Emergência: também prioridade de passagem.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-10",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "prudência especial",
-  "dificuldade": 5,
-  "enunciado": "Ao aproximar-se de qualquer tipo de cruzamento, inclusive o sinalizado a seu favor, o condutor deve transitar em velocidade moderada, de forma que possa deter o veículo com segurança.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 44 fala em qualquer tipo de cruzamento. O dever de prudência especial vale também para quem tem a preferência, pois pode ser preciso parar para pedestre ou veículo.",
-  "pegadinha": "A palavra “qualquer” leva a marcar Errado, mas está na lei.",
-  "conhecimento": "Prudência especial e velocidade moderada em qualquer tipo de cruzamento (art. 44).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-11",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "saída de lote lindeiro",
-  "dificuldade": 5,
-  "enunciado": "João sai da garagem de casa e ingressa na rua no momento em que um automóvel se aproxima pela esquerda dele. Como João vem pela direita do outro condutor, a preferência de passagem é de João.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem entra na via vindo de um lote lindeiro deve dar preferência aos veículos e pedestres que já transitam por ela (art. 36). A regra da direita vale para o cruzamento de vias, e não para a saída de garagem.",
-  "pegadinha": "Aplicar a regra da direita a quem nem estava na via.",
-  "conhecimento": "Quem sai de lote lindeiro dá preferência a quem já está na via (art. 36).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-12",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "infração por não dar preferência",
-  "dificuldade": 5,
-  "enunciado": "Deixar de dar preferência ao veículo que vem da direita, em interseção não sinalizada, é infração da mesma natureza que a cometida por quem desrespeita a placa “dê a preferência”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 215 reúne as duas situações e prevê, para ambas, infração grave e multa. Não é preciso haver placa para existir a infração.",
-  "pegadinha": "Achar que sem placa a falta é mais leve.",
-  "conhecimento": "Deixar de dar preferência (art. 215): infração grave, com ou sem placa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-13",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "mudança de direção",
-  "dificuldade": 5,
-  "enunciado": "Durante a conversão, o condutor deve ceder passagem aos pedestres e ciclistas e aos veículos que transitem em sentido contrário pela pista da via da qual vai sair.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a regra do art. 38, parágrafo único. Quem muda de direção corta o caminho dos outros. Por isso espera os que seguem em sentido contrário, os pedestres e os ciclistas.",
-  "pegadinha": "Esquecer que o ciclista também está na regra.",
-  "conhecimento": "Quem converte cede passagem a pedestres, ciclistas e veículos em sentido contrário (art. 38, parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-14",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "conversão à direita com sinal vermelho",
-  "dificuldade": 5,
-  "enunciado": "Diante do semáforo vermelho, a conversão à direita é permitida somente onde houver sinalização indicativa que a autorize, mantidos os deveres de prudência e de respeito à travessia de pedestres.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 44-A criou essa permissão, mas só onde uma placa autoriza. Mesmo assim, o condutor continua obrigado a cumprir os arts. 44, 45 e 70, que tratam de prudência, de não bloquear o cruzamento e de pedestres.",
-  "pegadinha": "Entender que a permissão vale em todo semáforo.",
-  "conhecimento": "Direita livre no vermelho só com sinalização que permita (art. 44-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-15",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "semáforo apagado",
-  "dificuldade": 5,
-  "enunciado": "No cruzamento de duas vias arteriais com o semáforo apagado por falta de energia e sem outra sinalização, comete infração média o condutor que não dá passagem ao veículo que vem pela direita.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Com o semáforo apagado, a interseção fica não sinalizada e vale a preferência de quem vem pela direita. Não respeitá-la é infração grave, e não média (art. 215, I, b).",
-  "pegadinha": "A conduta está certa; o erro está só na natureza da infração.",
-  "conhecimento": "Não dar preferência a quem vem da direita em local não sinalizado: infração grave.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-16",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "veículos sobre trilhos",
-  "dificuldade": 5,
-  "enunciado": "A preferência de passagem dos veículos que se deslocam sobre trilhos é absoluta e prescinde da observância das normas de circulação por parte de seus condutores.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 29, XII, dá preferência aos veículos sobre trilhos, mas respeitadas as normas de circulação. A preferência existe; o caráter absoluto, não.",
-  "pegadinha": "Só a palavra “absoluta” e o seu complemento tornam o item errado.",
-  "conhecimento": "Veículo sobre trilhos: preferência, respeitadas as normas de circulação (art. 29, XII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-17",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "placa contra a regra da direita",
-  "dificuldade": 5,
-  "enunciado": "Na aproximação de um cruzamento, João encontra uma placa “dê a preferência” voltada para a sua via. Se o outro veículo vier pela sua esquerda, a preferência será de João.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A placa manda João ceder a passagem a quem circula pela outra via, venha da direita ou da esquerda. A regra da direita só vale em local não sinalizado.",
-  "pegadinha": "Continuar aplicando a regra da direita onde já existe placa.",
-  "conhecimento": "Havendo placa, ela prevalece sobre a regra da direita.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-18",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "alcance das regras legais de preferência",
-  "dificuldade": 5,
-  "enunciado": "As regras de preferência fundadas na circulação por rodovia, na circulação em rotatória e na aproximação pela direita aplicam-se somente aos locais não sinalizados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 29, III, começa exatamente assim: “se aproximarem de local não sinalizado”. Se há semáforo ou placa, é a sinalização que diz quem passa.",
-  "pegadinha": "Desconfiar do “somente”, que aqui é fiel à lei.",
-  "conhecimento": "Art. 29, III: regras para local não sinalizado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-19",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "parada na área do cruzamento",
-  "dificuldade": 5,
-  "enunciado": "O condutor que para o veículo na área do cruzamento de vias, prejudicando a circulação de veículos e pedestres, comete infração grave, sujeita a multa e remoção do veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Parar na área de cruzamento, prejudicando a circulação, é infração média, punida com multa (art. 182, VII). Não há previsão de remoção para essa parada.",
-  "pegadinha": "Trocar a parada (média) pelo estacionamento, que tem regra mais severa.",
-  "conhecimento": "Parar na área de cruzamento: infração média e multa (art. 182, VII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-20",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "cruzamento de estradas",
-  "dificuldade": 5,
-  "enunciado": "No cruzamento não sinalizado de duas estradas, tem preferência o veículo que vem pela direita, ainda que o outro circule pela via mais larga e de maior movimento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Estrada não é rodovia, e não há rotatória no caso. Resta a regra da direita. Largura e movimento da via não contam para a preferência.",
-  "pegadinha": "Dar preferência à via que “parece” principal.",
-  "conhecimento": "Sem rodovia e sem rotatória, a preferência é de quem vem pela direita.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-01",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "recurso contra inaptidão permanente",
-  "dificuldade": 5,
-  "enunciado": "Compete ao Cetran julgar o recurso contra decisão do órgão executivo estadual que reconhece a inaptidão permanente do candidato, constatada em exame de aptidão física, mental ou psicológica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 14, V, dá ao Cetran dois grupos de recursos: os contra decisões das Jari e os contra decisões do órgão executivo estadual nos casos de inaptidão permanente. Este segundo não passa pela Jari.",
-  "pegadinha": "Pensar que todo recurso começa na Jari.",
-  "conhecimento": "Inaptidão permanente: o recurso vai ao Cetran (CTB, art. 14, V, b).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-02",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "conflito de circunscrição entre municípios",
-  "dificuldade": 5,
-  "enunciado": "Cabe ao Contran, e não ao Cetran, dirimir conflitos sobre circunscrição e competência de trânsito surgidos entre dois municípios do mesmo estado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No âmbito dos municípios, quem resolve esse conflito é o Cetran (art. 14, IX). O Contran cuida dos conflitos no âmbito da União, dos estados e do ente distrital.",
-  "pegadinha": "O nome do Contran parece mais importante e atrai o erro.",
-  "conhecimento": "Conflito entre municípios: Cetran (art. 14, IX).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-03",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "apoio da Jari",
-  "dificuldade": 5,
-  "enunciado": "A Jari possui regimento próprio, mas recebe apoio administrativo e financeiro do órgão ou entidade de trânsito junto ao qual funciona.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o que prevê o art. 16, parágrafo único. Ela julga com regras próprias, embora use a estrutura e o dinheiro do órgão em que está instalada.",
-  "pegadinha": "Supor que ter apoio do órgão tira da Jari o regimento próprio.",
-  "conhecimento": "Jari: regimento próprio e apoio do órgão junto ao qual funciona (art. 16, parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-04",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "onde se apresenta o recurso",
-  "dificuldade": 5,
-  "enunciado": "O recurso contra a penalidade é interposto diretamente perante a Jari, que deve comunicar a autoridade de trânsito no prazo de dez dias para que se manifeste.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O recurso é apresentado à autoridade que aplicou a penalidade. É ela que remete o recurso tempestivo à Jari, em dez dias contados da interposição (art. 285, caput e § 2º).",
-  "pegadinha": "O prazo está certo; o caminho foi invertido.",
-  "conhecimento": "Recurso: entregue à autoridade que puniu, que o envia à Jari em 10 dias (art. 285).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-05",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "efeito suspensivo",
-  "dificuldade": 5,
-  "enunciado": "O recurso apresentado à Jari fora do prazo legal é arquivado e não possui efeito suspensivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O recurso no prazo suspende os efeitos da penalidade. O intempestivo, isto é, fora do prazo, não tem esse efeito e deve ser arquivado (art. 285, §§ 1º e 5º).",
-  "pegadinha": "Achar que todo recurso suspende a multa.",
-  "conhecimento": "Recurso intempestivo: sem efeito suspensivo e arquivado (art. 285, §§ 1º e 5º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-06",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "prazo para julgar o recurso",
-  "dificuldade": 5,
-  "enunciado": "A Jari dispõe de doze meses, contados do recebimento do recurso, para julgá-lo, sob pena de prescrição da pretensão punitiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo é de 24 meses, contado do recebimento do recurso pelo órgão julgador (art. 285, § 6º). A consequência está certa: passar do prazo leva à prescrição da pretensão punitiva (art. 289-A).",
-  "pegadinha": "A consequência verdadeira faz aceitar o prazo errado.",
-  "conhecimento": "Jari: 24 meses para julgar; depois, prescrição (arts. 285, § 6º, e 289-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-07",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "recurso pela autoridade",
-  "dificuldade": 5,
-  "enunciado": "Provido pela Jari o recurso do condutor, a autoridade que impôs a penalidade pode recorrer dessa decisão no prazo de trinta dias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 288, § 1º, permite recurso dos dois lados. Se a Jari nega, recorre o responsável pela infração. Se a Jari aceita o recurso, quem pode recorrer é a autoridade que aplicou a penalidade.",
-  "pegadinha": "Pensar que só o condutor recorre.",
-  "conhecimento": "Decisão da Jari a favor do condutor: a autoridade pode recorrer em 30 dias (art. 288, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-08",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "segunda instância de multa da União",
-  "dificuldade": 5,
-  "enunciado": "O recurso contra decisão da Jari em multa aplicada por órgão da União é julgado pelo Cetran do estado em que a infração foi cometida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quando a penalidade é de órgão da União, quem julga é um colegiado especial, formado pelo Coordenador-Geral da Jari, pelo Presidente da Junta que apreciou o recurso e por mais um Presidente de Junta (art. 289, I). O Cetran julga as penalidades de órgãos estaduais e municipais.",
-  "pegadinha": "Aplicar a regra dos órgãos estaduais à multa federal.",
-  "conhecimento": "Multa de órgão da União: colegiado especial; de estado ou município: Cetran (art. 289).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-09",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "quem nomeia os membros do Cetran",
-  "dificuldade": 5,
-  "enunciado": "Os membros do Cetran são nomeados pelo Governador do estado, devem ter reconhecida experiência em trânsito e cumprem mandato de dois anos, admitida a recondução.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 15 traz essas três regras. Presidente e membros são nomeados pelo Governador, e a lei admite que sejam reconduzidos.",
-  "pegadinha": "Trocar a recondução admitida por recondução vedada.",
-  "conhecimento": "Cetran: nomeação pelo Governador, mandato de 2 anos, com recondução (art. 15).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-10",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "recurso sem pagamento da multa",
-  "dificuldade": 5,
-  "enunciado": "O recurso do infrator à Jari prescinde do pagamento prévio da multa, exigência que o CTB mantém para o recurso em segunda instância.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nenhum dos dois recursos depende do pagamento da multa. A exigência para a segunda instância já existiu no art. 288, mas foi revogada.",
-  "pegadinha": "A exigência aparece em materiais antigos, anteriores à revogação.",
-  "conhecimento": "Recorrer, nas duas instâncias, independe do pagamento da multa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-11",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "recurso apresentado no domicílio",
-  "dificuldade": 5,
-  "enunciado": "Se a infração for cometida em localidade diversa daquela do licenciamento do veículo, o recurso poderá ser apresentado ao órgão de trânsito da residência do infrator, que o remeterá à autoridade que impôs a penalidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 287 facilita a defesa de quem mora longe do lugar da infração. O órgão da residência só recebe e encaminha. Quem puniu continua sendo o responsável pelo processo.",
-  "pegadinha": "Achar que o órgão do domicílio passa a julgar o recurso.",
-  "conhecimento": "Infração em outra localidade: o recurso pode ser entregue no órgão do domicílio (art. 287).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-12",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "informações pedidas pela Jari",
-  "dificuldade": 5,
-  "enunciado": "Entre as competências da Jari está a de anular de ofício as autuações em que observar problemas que se repitam sistematicamente, ainda que não tenha havido recurso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Jari julga recursos. Quando percebe problemas que se repetem nas autuações, ela encaminha a informação aos órgãos de trânsito (art. 17, III). Não há previsão de anular autuação sem recurso.",
-  "pegadinha": "O começo lembra o texto da lei, mas a providência é outra.",
-  "conhecimento": "Jari: julga recursos, pede informações e comunica problemas repetidos (art. 17).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-13",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "encerramento da instância administrativa",
-  "dificuldade": 5,
-  "enunciado": "A falta de interposição de recurso no prazo legal encerra a instância administrativa de julgamento da penalidade, assim como a encerra o julgamento do recurso contra a decisão da Jari.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 290 lista os casos de encerramento. Entre eles estão o julgamento do recurso contra a decisão da Jari e a falta de recurso no prazo. Também encerra o pagamento com reconhecimento da infração, sem defesa nem recurso.",
-  "pegadinha": "Supor que só o julgamento final encerra o processo.",
-  "conhecimento": "Encerram a via administrativa: julgamento em 2ª instância, falta de recurso no prazo ou pagamento com reconhecimento (art. 290).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-14",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "credenciamento de escolta",
-  "dificuldade": 5,
-  "enunciado": "No âmbito das rodovias e estradas federais, compete à PRF credenciar os serviços de escolta, bem como fiscalizar e adotar medidas de segurança relativas à remoção de veículos, à escolta e ao transporte de carga indivisível.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a competência do art. 20, V. Além de fiscalizar, a PRF credencia quem presta o serviço de escolta de cargas.",
-  "pegadinha": "Atribuir o credenciamento ao órgão rodoviário.",
-  "conhecimento": "A PRF credencia os serviços de escolta (CTB, art. 20, V).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-15",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "suspensão e comunicação",
-  "dificuldade": 5,
-  "enunciado": "Aplicada pela PRF a suspensão do direito de dirigir prevista de forma específica para a infração, a penalidade deve ser comunicada ao Contran.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A PRF pode aplicar essa suspensão, mas a comunicação é feita ao órgão máximo executivo de trânsito da União (art. 20, XII), e não ao Contran, que é o órgão normativo.",
-  "pegadinha": "Só o destinatário da comunicação foi trocado.",
-  "conhecimento": "Suspensão aplicada pela PRF: comunicar ao órgão máximo executivo de trânsito da União (art. 20, XII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-16",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "patrimônio protegido pelo patrulhamento",
-  "dificuldade": 5,
-  "enunciado": "O patrulhamento ostensivo realizado pela PRF tem por objetivo preservar a ordem, a incolumidade das pessoas, o patrimônio da União e o de terceiros.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 20, II, inclui os dois patrimônios, o da União e o de terceiros. Terceiros são as outras pessoas, físicas ou jurídicas.",
-  "pegadinha": "Achar que a PRF protege só o patrimônio da União.",
-  "conhecimento": "Patrulhamento: ordem, incolumidade das pessoas, patrimônio da União e de terceiros (art. 20, II).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-17",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "estudos sobre sinistros",
-  "dificuldade": 5,
-  "enunciado": "Compete à PRF coletar dados estatísticos e elaborar estudos sobre sinistros de trânsito e suas causas, cabendo ao órgão rodoviário federal, com exclusividade, adotar medidas operacionais preventivas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A própria PRF adota ou indica as medidas operacionais preventivas e depois as encaminha ao órgão rodoviário federal (art. 20, VII). Não existe a exclusividade citada.",
-  "pegadinha": "A primeira parte é cópia da lei; o erro vem na divisão de tarefas.",
-  "conhecimento": "A PRF coleta dados, faz estudos e adota ou indica medidas preventivas (art. 20, VII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-18",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "poluentes e ruído",
-  "dificuldade": 5,
-  "enunciado": "Compete à PRF fiscalizar o nível de emissão de poluentes e ruído produzidos pelos veículos automotores ou pela sua carga e prestar apoio, quando solicitado, às ações específicas dos órgãos ambientais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o art. 20, XI. A fiscalização de poluentes e ruído nas rodovias federais é da PRF. Já o apoio às ações próprias dos órgãos ambientais depende de pedido.",
-  "pegadinha": "Pensar que o tema é só dos órgãos ambientais.",
-  "conhecimento": "Poluentes e ruído: fiscalização da PRF, com apoio aos órgãos ambientais quando solicitado (art. 20, XI).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-19",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "arrecadação de estadia e remoção",
-  "dificuldade": 5,
-  "enunciado": "Nas rodovias federais, a PRF arrecada as multas que aplica, mas os valores de estadia e remoção de veículos são arrecadados pelo órgão executivo rodoviário da União.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 20, III, dá à PRF a arrecadação das multas e também dos valores de estadia e remoção de veículos, objetos e animais, além dos de escolta de cargas superdimensionadas ou perigosas.",
-  "pegadinha": "Reconhecer a multa e duvidar do resto.",
-  "conhecimento": "A PRF arrecada multas e valores de estadia, remoção e escolta (art. 20, III).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-20",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "educação para o trânsito",
-  "dificuldade": 5,
-  "enunciado": "A participação da PRF em projetos e programas de educação e segurança deve seguir as diretrizes estabelecidas pelo Contran.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 20, IX, manda a PRF promover e participar desses projetos e programas de acordo com as diretrizes do Contran, que é o órgão normativo do sistema.",
-  "pegadinha": "Trocar o Contran pelo órgão máximo executivo.",
-  "conhecimento": "Programas de educação da PRF seguem as diretrizes do Contran (art. 20, IX).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-21",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "direito de vizinhança",
-  "dificuldade": 5,
-  "enunciado": "Constatada construção não autorizada na faixa da rodovia federal, cabe à PRF comunicar o fato ao órgão rodoviário, único competente para promover a interdição da obra.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A PRF deve zelar pelas normas do direito de vizinhança e promover ela mesma a interdição de construções e instalações não autorizadas (art. 20, VI). O que ela pede ao órgão rodoviário são medidas emergenciais.",
-  "pegadinha": "Confundir a interdição com o pedido de medidas emergenciais.",
-  "conhecimento": "A PRF promove a interdição de construções não autorizadas (art. 20, VI).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-22",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "integração para compensação de multas",
-  "dificuldade": 5,
-  "enunciado": "A integração da PRF a outros órgãos do Sistema Nacional de Trânsito, para arrecadação e compensação das multas que impõe, visa, entre outros fins, à unificação do licenciamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 20, X, aponta como finalidades a unificação do licenciamento e a simplificação e a rapidez das transferências de veículos e de prontuários entre as unidades da Federação.",
-  "pegadinha": "Achar que licenciamento não tem relação com a PRF.",
-  "conhecimento": "Integração da PRF: arrecadar e compensar multas, com vistas à unificação do licenciamento (art. 20, X).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-23",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "âmbito de atuação",
-  "dificuldade": 5,
-  "enunciado": "As competências atribuídas à PRF pelo CTB são exercidas nas rodovias federais, ao passo que nas estradas federais, por não serem pavimentadas, a fiscalização cabe à polícia militar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 20 fala em rodovias e estradas federais. O pavimento diferencia uma da outra, mas não muda a competência da PRF.",
-  "pegadinha": "A diferença entre estrada e rodovia é verdadeira, mas não serve para isso.",
-  "conhecimento": "A PRF atua nas rodovias e nas estradas federais (art. 20, caput).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-24",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "suspensão por pontos",
-  "dificuldade": 5,
-  "enunciado": "Não se inclui entre as competências da PRF a aplicação da suspensão do direito de dirigir decorrente da soma de pontos do condutor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A PRF só aplica a suspensão prevista de forma específica para a infração, como nas infrações autossuspensivas (art. 20, XII). A suspensão por pontos é do órgão executivo de trânsito que mantém o registro da habilitação.",
-  "pegadinha": "Saber que a PRF suspende e esquecer em que casos.",
-  "conhecimento": "PRF: suspensão específica da infração, não a decorrente de pontos (art. 20, XII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-01",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "parada obrigatória à frente",
-  "dificuldade": 5,
-  "enunciado": "A placa que avisa “parada obrigatória à frente” classifica-se como de advertência e, por si só, não obriga o condutor a parar no ponto em que ela está instalada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Essa placa avisa que adiante existe uma parada obrigatória. Quem manda parar é a outra, a octogonal com a palavra “PARE”, que é de regulamentação e vale no local onde está.",
-  "pegadinha": "O nome “parada obrigatória” leva a pensar em placa de regulamentação.",
-  "conhecimento": "Advertência avisa do que vem à frente; regulamentação manda.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-02",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "placas sobre ciclistas",
-  "dificuldade": 5,
-  "enunciado": "As placas “passagem sinalizada de ciclistas” e “circulação exclusiva de ciclistas” classificam-se, ambas, como placas de advertência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira avisa que há ciclistas atravessando e é de advertência. A segunda impõe quem pode circular ali e, por isso, é de regulamentação.",
-  "pegadinha": "O mesmo assunto, ciclistas, aparece em dois tipos de placa.",
-  "conhecimento": "Passagem sinalizada: advertência. Circulação exclusiva: regulamentação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-03",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "duplo sentido de circulação",
-  "dificuldade": 5,
-  "enunciado": "As placas que informam o sentido de circulação da via e o duplo sentido de circulação são de regulamentação, ainda que pareçam ter caráter apenas informativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Elas dizem em que sentido se pode circular. Quem anda no sentido contrário descumpre uma ordem. Por isso são de regulamentação, e não de indicação.",
-  "pegadinha": "Confundir informar a regra com apenas orientar o caminho.",
-  "conhecimento": "Placas de sentido de circulação são de regulamentação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-04",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "cores das placas de indicação",
-  "dificuldade": 5,
-  "enunciado": "Nas placas de indicação, o fundo marrom identifica os serviços auxiliares, como posto de abastecimento e hospital, e o fundo azul identifica os atrativos turísticos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As cores foram trocadas. O azul é dos serviços auxiliares, e o marrom é dos atrativos turísticos. O verde costuma ser usado na orientação de destino nas rodovias.",
-  "pegadinha": "As duas cores existem; só mudaram de lugar.",
-  "conhecimento": "Azul: serviços auxiliares. Marrom: atrativos turísticos. Verde: destino.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-05",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "Cruz de Santo André",
-  "dificuldade": 5,
-  "enunciado": "A Cruz de Santo André, utilizada em passagem de nível, é sinal de advertência que não segue a forma padrão desse tipo de placa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A forma padrão da advertência é a quadrada, com uma diagonal na vertical. A Cruz de Santo André tem forma de X e, mesmo assim, é de advertência.",
-  "pegadinha": "Excluir a cruz da advertência por não ter a forma de losango.",
-  "conhecimento": "Cruz de Santo André: advertência com forma própria, em X.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-06",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "placas educativas",
-  "dificuldade": 5,
-  "enunciado": "As placas que indicam atrativos turísticos e as placas educativas classificam-se como de indicação, ao passo que as de identificação de rodovia classificam-se como de regulamentação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As três são placas de indicação. Identificar a rodovia é orientar o usuário, e não impor uma ordem. A regulamentação traz obrigações, proibições e restrições.",
-  "pegadinha": "Duas das três classificações estão certas; o erro está na última.",
-  "conhecimento": "Identificação de rodovia, atrativos turísticos e educativas: todas de indicação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-07",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "advertência em obras",
-  "dificuldade": 5,
-  "enunciado": "Na sinalização temporária de obras, as placas de advertência utilizam fundo laranja, em lugar do amarelo da sinalização permanente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A cor laranja avisa que a situação é temporária. A advertência comum, permanente, continua com fundo amarelo e símbolo preto.",
-  "pegadinha": "Lembrar só do amarelo como cor da advertência.",
-  "conhecimento": "Advertência temporária de obras: fundo laranja.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-08",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "tarja vermelha",
-  "dificuldade": 5,
-  "enunciado": "Excetuadas as placas de parada obrigatória e de dê a preferência, as placas de regulamentação têm forma circular, fundo branco, orla vermelha e tarja vermelha na diagonal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A forma circular, o fundo branco e a orla vermelha são a regra. A tarja na diagonal aparece só nas placas que proíbem. As de obrigação, como a de sentido obrigatório, não têm tarja.",
-  "pegadinha": "Três características corretas escondem a quarta, que não é geral.",
-  "conhecimento": "Tarja vermelha: só nas placas de proibição.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-09",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "mensagens variáveis",
-  "dificuldade": 5,
-  "enunciado": "Um painel eletrônico que informa ao condutor, por mensagens que se alteram conforme as condições do trânsito, pode integrar a sinalização vertical.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A sinalização vertical transmite mensagens de caráter permanente e, eventualmente, variável. O que a define é a posição vertical, ao lado da pista ou suspenso sobre ela, e não a placa fixa.",
-  "pegadinha": "Achar que painel eletrônico é sempre sinalização luminosa.",
-  "conhecimento": "Sinalização vertical: mensagem permanente e, eventualmente, variável.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-10",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "estacionamento de uso coletivo",
-  "dificuldade": 5,
-  "enunciado": "A instalação da sinalização de trânsito no estacionamento de um supermercado aberto ao público cabe ao órgão municipal de trânsito, por se tratar de via terrestre para os efeitos do CTB.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O estacionamento de uso coletivo é mesmo tratado como via terrestre. Porém a responsabilidade pela instalação da sinalização ali é do proprietário (art. 80, § 3º).",
-  "pegadinha": "O motivo apresentado é verdadeiro, mas não muda o responsável.",
-  "conhecimento": "Estacionamento privado de uso coletivo e condomínio: sinaliza o proprietário (art. 80, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-11",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "publicidade ao longo da via",
-  "dificuldade": 5,
-  "enunciado": "A instalação de painel publicitário ao longo da via, sem contato com a sinalização, depende de prévia aprovação do órgão com circunscrição sobre a via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 83 não proíbe a publicidade ao longo da via. Ele exige aprovação prévia. O que é proibido é colocar publicidade sobre o sinal ou junto dele (art. 82).",
-  "pegadinha": "Confundir com a proibição total de publicidade na própria placa.",
-  "conhecimento": "Publicidade ao longo da via: permitida com aprovação prévia (art. 83).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-12",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "quem autoriza a sinalização experimental",
-  "dificuldade": 5,
-  "enunciado": "Cabe ao Contran autorizar, em caráter experimental e por período prefixado, a utilização de sinalização não prevista no CTB.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem autoriza é o órgão máximo executivo de trânsito da União (art. 80, § 2º). O caráter experimental e o período prefixado estão de acordo com a lei.",
-  "pegadinha": "O texto antigo da lei citava o Contran, e muitos materiais ainda repetem isso.",
-  "conhecimento": "Sinalização experimental: autoriza o órgão máximo executivo de trânsito da União.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-13",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "sinalização de vagas reservadas",
-  "dificuldade": 5,
-  "enunciado": "As vagas de estacionamento regulamentado devem ter, além da placa que indica a sua destinação, placa com os dados sobre a infração por estacionamento indevido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a exigência do art. 86-A, que vale, por exemplo, para vagas de pessoa idosa e de pessoa com deficiência. São duas informações: para quem é a vaga e qual a infração de quem a usa sem direito.",
-  "pegadinha": "Achar que basta a placa com o símbolo da vaga.",
-  "conhecimento": "Vaga regulamentada: placa da destinação e placa com os dados da infração (art. 86-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-14",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "efeito da sinalização insuficiente",
-  "dificuldade": 5,
-  "enunciado": "Constatada a insuficiência da sinalização no local da infração, a multa aplicada deve ser convertida em advertência por escrito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Com sinalização insuficiente ou incorreta, nenhuma sanção é aplicada (art. 90). A advertência por escrito também é penalidade e, por isso, não pode substituir a multa nesse caso.",
-  "pegadinha": "A conversão parece uma solução justa, mas não existe na lei.",
-  "conhecimento": "Sinalização insuficiente ou incorreta: não se aplica sanção alguma (art. 90).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-15",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "decisão sobre o pedido experimental",
-  "dificuldade": 5,
-  "enunciado": "Diante do pedido de uso de sinalização experimental, o órgão máximo executivo de trânsito da União pode autorizar o uso, autorizar somente testes ou proibir a sinalização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A regulamentação dá essas três saídas. Autorizar testes é um passo menor do que autorizar o uso na via pelo prazo pedido.",
-  "pegadinha": "Pensar que a resposta só pode ser sim ou não.",
-  "conhecimento": "Pedido experimental: autorizar o uso, autorizar testes ou proibir.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-16",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "obstáculo na calçada",
-  "dificuldade": 5,
-  "enunciado": "O obstáculo à livre circulação que não possa ser retirado deve ser devida e imediatamente sinalizado, ainda que esteja na calçada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 94 trata da via e também da calçada. Primeiro se retira o obstáculo. Se isso não for possível, ele precisa ser sinalizado na hora.",
-  "pegadinha": "Achar que a regra só protege os veículos.",
-  "conhecimento": "Obstáculo na via ou na calçada: retirar ou, se impossível, sinalizar de imediato (art. 94).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-17",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "multa e responsabilidade civil e penal",
-  "dificuldade": 5,
-  "enunciado": "A multa aplicada a quem inicia evento na via sem a permissão prévia exclui a responsabilização civil pelos mesmos fatos, mas não a penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A multa é aplicada independentemente das cominações cíveis e penais (art. 95, § 3º). Assim, o responsável pode pagar a multa, indenizar os danos e ainda responder pelo crime, se houver.",
-  "pegadinha": "Só metade da afirmação é verdadeira.",
-  "conhecimento": "Multa do art. 95 não afasta responsabilidade civil nem penal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-18",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "multa diária até regularizar",
-  "dificuldade": 5,
-  "enunciado": "Além da multa pelo descumprimento das regras sobre obras na via, incide multa diária no mesmo valor, contada a partir do prazo final concedido pela autoridade de trânsito, até a regularização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 95, § 3º, prevê as duas. A multa diária não corre desde o primeiro dia da obra. Ela começa quando termina o prazo dado pela autoridade para regularizar.",
-  "pegadinha": "Contar a multa diária desde o início da obra.",
-  "conhecimento": "Multa diária: começa após o prazo final concedido pela autoridade (art. 95, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-19",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "projeto de polo atrativo de trânsito",
-  "dificuldade": 5,
-  "enunciado": "O projeto de edificação que possa transformar-se em polo atrativo de trânsito pode ser aprovado sem previsão de área para estacionamento, desde que indique as vias de acesso e conte com a anuência do órgão de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 93 exige três coisas juntas: anuência prévia do órgão com circunscrição sobre a via, área para estacionamento e indicação das vias de acesso adequadas. Uma não substitui a outra.",
-  "pegadinha": "Dois requisitos verdadeiros são usados para dispensar o terceiro.",
-  "conhecimento": "Polo atrativo: anuência prévia, estacionamento e vias de acesso (art. 93).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-20",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "normas de engenharia de tráfego",
-  "dificuldade": 5,
-  "enunciado": "As normas e os regulamentos adotados em todo o território nacional na implementação das soluções de Engenharia de Tráfego são estabelecidos pelo Contran.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a regra do art. 91. O órgão local escolhe e executa a solução na sua via, mas segue os padrões fixados pelo Contran.",
-  "pegadinha": "Atribuir a norma ao órgão rodoviário, que só a executa.",
-  "conhecimento": "Padrões nacionais de Engenharia de Tráfego: Contran (art. 91).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-21",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "multa ao servidor",
-  "dificuldade": 5,
-  "enunciado": "O servidor público responsável pela aprovação de projeto de polo atrativo de trânsito em desacordo com o CTB não se sujeita à multa diária, prevista apenas para as irregularidades em obras e eventos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 95, § 4º, alcança quem descumpre o próprio art. 95 e também os arts. 93 e 94. Como o polo atrativo está no art. 93, o servidor responsável paga multa diária de 50% do dia de vencimento ou remuneração.",
-  "pegadinha": "A multa fica no artigo das obras, mas alcança os dois anteriores.",
-  "conhecimento": "Servidor: multa diária de 50% do dia de remuneração, nos casos dos arts. 93, 94 e 95.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-22",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "fixação do valor da multa",
-  "dificuldade": 5,
-  "enunciado": "Na fixação da multa pelo descumprimento das regras sobre obras e eventos na via, consideram-se a dimensão da obra ou do evento e o prejuízo causado ao trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O CTB dá um valor mínimo e um máximo. Para escolher o valor, a autoridade olha o tamanho da obra ou do evento e quanto o trânsito foi prejudicado (art. 95, § 3º).",
-  "pegadinha": "Procurar critérios como reincidência ou renda, que não estão na regra.",
-  "conhecimento": "Critérios da multa: dimensão da obra ou evento e prejuízo ao trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-23",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "quem avisa a comunidade",
-  "dificuldade": 5,
-  "enunciado": "Em caso de interdição programada da via, cabe ao responsável pela obra avisar a comunidade, pelos meios de comunicação social, com quarenta e oito horas de antecedência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo e o meio estão certos, mas o aviso é dever da autoridade de trânsito com circunscrição sobre a via (art. 95, § 2º). O responsável pela obra tem o dever de sinalizar.",
-  "pegadinha": "Passar ao executor da obra uma tarefa da autoridade.",
-  "conhecimento": "Sinaliza: o responsável pela obra. Avisa a comunidade: a autoridade de trânsito.",
   "origem": "inedita"
  }
 ];

@@ -3,6 +3,926 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_06: QuestaoCurso[] = [
  {
+  "id": "fx-proc-04-03",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Medidas cautelares",
+  "subassunto": "Contraditório prévio",
+  "dificuldade": 5,
+  "raciocinio": "Separar a regra (ouvir antes) da exceção (urgência ou ineficácia).",
+  "enunciado": "Recebido o pedido de medida cautelar, o juiz, ressalvados os casos de urgência ou de perigo de ineficácia da medida, determinará a intimação da parte contrária, para se manifestar no prazo de cinco dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra do art. 282, § 3º, do CPP é ouvir a outra parte antes de decidir, em cinco dias. Há casos em que avisar estraga a medida: a pessoa poderia fugir ou esconder provas. Por isso, a urgência e o perigo de ineficácia dispensam o aviso, e o juiz precisa justificar essa escolha na decisão.",
+  "pegadinha": "Pensar que toda cautelar é decidida em segredo.",
+  "conhecimento": "A urgência ou o perigo deve ser fundamentado com elementos do caso concreto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-04",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Descumprimento de cautelar",
+  "subassunto": "Providências do juiz",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o que o juiz pode fazer e também quem precisa pedir.",
+  "enunciado": "Descumprida a obrigação imposta, o juiz poderá, de ofício, substituir a medida cautelar, impor outra em cumulação ou, em último caso, decretar a prisão preventiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As três saídas estão certas e aparecem nessa ordem no art. 282, § 4º, do CPP. O erro é o “de ofício”. Desde o Pacote Anticrime, o juiz precisa de pedido do MP, do assistente ou do querelante para agravar a situação de quem descumpriu a medida.",
+  "pegadinha": "Conferir só a lista de providências e deixar passar o “de ofício”.",
+  "conhecimento": "A preventiva vem em último caso: o descumprimento não leva à prisão automática.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-05",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Recolhimento domiciliar noturno",
+  "subassunto": "Requisito",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o horário da medida e os dois requisitos.",
+  "enunciado": "O recolhimento domiciliar no período noturno e nos dias de folga constitui medida cautelar diversa da prisão, aplicável quando o investigado ou acusado tenha residência e trabalho fixos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Essa medida está no art. 319, V, do CPP. A pessoa trabalha de dia e fica em casa à noite e nas folgas. Por isso, a lei pede residência e trabalho fixos, os dois. Ela é diferente da prisão domiciliar, em que a pessoa fica o tempo todo em casa e só sai com autorização do juiz.",
+  "pegadinha": "Confundir o recolhimento noturno com a prisão domiciliar.",
+  "conhecimento": "A prisão domiciliar (arts. 317 e 318) substitui a preventiva. O recolhimento noturno é cautelar mais leve.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-06",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Suspensão de função ou atividade",
+  "subassunto": "Alcance",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o motivo (receio de novos crimes) e os dois alvos da medida.",
+  "enunciado": "Havendo justo receio de sua utilização para a prática de infrações penais, o juiz poderá suspender, como medida cautelar, o exercício de função pública ou de atividade de natureza econômica ou financeira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 319, VI, do CPP quer evitar que a pessoa use o cargo ou o negócio para cometer novos crimes. A medida alcança a função pública e também a atividade privada, econômica ou financeira. Não é preciso esperar a condenação: trata-se de cautela, e não de pena.",
+  "pegadinha": "Achar que a suspensão só atinge servidor público.",
+  "conhecimento": "A perda do cargo é outra coisa: é efeito da condenação (CP, art. 92).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-07",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Internação provisória",
+  "subassunto": "Requisitos",
+  "dificuldade": 5,
+  "raciocinio": "Contar os três requisitos e marcar os que aparecem.",
+  "enunciado": "A internação provisória do acusado cabe nos crimes praticados com violência ou grave ameaça, quando os peritos concluírem ser ele inimputável ou semi-imputável, dispensada a verificação de risco de reiteração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 319, VII, do CPP pede três coisas juntas: crime com violência ou grave ameaça, conclusão dos peritos pela inimputabilidade ou semi-imputabilidade, e risco de repetir o crime. O item acertou as duas primeiras e dispensou a terceira, que a lei exige.",
+  "pegadinha": "Parar a leitura na lista de requisitos conhecidos e não ver a dispensa no fim.",
+  "conhecimento": "Semi-imputável é quem entendia só em parte o que fazia. A medida também vale para ele.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-08",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Proibição de ausentar-se do País",
+  "subassunto": "Entrega do passaporte",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o número no fim do item.",
+  "enunciado": "A proibição de ausentar-se do País será comunicada pelo juiz às autoridades encarregadas de fiscalizar as saídas do território nacional, intimando-se o indiciado ou acusado para entregar o passaporte no prazo de quarenta e oito horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 320 do CPP prevê as duas providências: avisar quem controla as fronteiras e recolher o passaporte. O prazo para a entrega é de 24 horas, e não de 48. Um prazo curto diminui a chance de fuga.",
+  "pegadinha": "Passar pelo prazo sem conferir, porque o resto do item está certo.",
+  "conhecimento": "O “prazo de 48 horas” aparece no CPP em outros pontos, como na decisão do juiz sobre a fiança (art. 322).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-09",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Proibição de ausentar-se da comarca",
+  "subassunto": "Finalidade",
+  "dificuldade": 5,
+  "raciocinio": "Ligar cada medida do art. 319 à sua finalidade.",
+  "enunciado": "A proibição de ausentar-se da comarca pode ser imposta, como cautelar diversa da prisão, quando a permanência do investigado for conveniente ou necessária para a investigação ou a instrução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Essa medida está no art. 319, IV, do CPP. O objetivo é manter a pessoa por perto, para que os atos da investigação ou do processo possam acontecer. A lei aceita tanto a necessidade quanto a conveniência. Não é preciso que a pessoa já tenha tentado fugir.",
+  "pegadinha": "Exigir prova de tentativa de fuga, que a lei não pede.",
+  "conhecimento": "Para evitar contato com a vítima ou com alguém ligado ao fato, a medida é outra: a do art. 319, III.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-10",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Medidas cautelares",
+  "subassunto": "Infração sem pena de prisão",
+  "dificuldade": 5,
+  "raciocinio": "Olhar a pena prevista para a infração antes de pensar na medida.",
+  "enunciado": "As medidas cautelares pessoais, inclusive as diversas da prisão, não se aplicam à infração a que não for isolada, cumulativa ou alternativamente cominada pena privativa de liberdade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Se a infração nunca leva à prisão, nem no fim do processo, não faz sentido limitar a liberdade da pessoa no começo. É o que diz o art. 283, § 1º, do CPP. Um exemplo é ter droga para consumo pessoal, que não tem pena de prisão. É a ideia de proporcionalidade.",
+  "pegadinha": "Achar que a proibição vale só para a prisão preventiva.",
+  "conhecimento": "Basta haver prisão prevista, mesmo como alternativa à multa, para que a cautelar seja possível em tese.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-11",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Fiança como cautelar",
+  "subassunto": "Cumulação",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as finalidades e depois a possibilidade de somar medidas.",
+  "enunciado": "A fiança pode ser imposta, nas infrações que a admitem, para assegurar o comparecimento do acusado a atos do processo e evitar a obstrução do seu andamento, vedada a cumulação com outras medidas cautelares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As finalidades estão certas: são as do art. 319, VIII, do CPP. O fim contraria o § 4º do mesmo artigo, que permite somar a fiança a outras medidas cautelares. O juiz pode, por exemplo, fixar fiança e também proibir contato com a vítima.",
+  "pegadinha": "Achar que o pagamento da fiança libera a pessoa de qualquer outra obrigação.",
+  "conhecimento": "A fiança também serve quando há resistência injustificada à ordem do juiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-04-12",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Medidas cautelares reais",
+  "subassunto": "Sequestro e hipoteca legal",
+  "dificuldade": 5,
+  "raciocinio": "Testar a ressalva: ela facilitaria a fraude?",
+  "enunciado": "O sequestro recai sobre os bens imóveis adquiridos pelo indiciado com os proventos da infração, salvo se já transferidos a terceiro, ao passo que a hipoteca legal pode alcançar imóveis de origem lícita.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A diferença entre as duas medidas está certa: o sequestro mira o que veio do crime, e a hipoteca legal garante a indenização com bens lícitos. O erro está na ressalva. O art. 125 do CPP diz que o sequestro cabe ainda que os bens já tenham sido transferidos a terceiro. Sem isso, bastaria passar o imóvel para outra pessoa.",
+  "pegadinha": "Aceitar a ressalva porque o restante do item está certo.",
+  "conhecimento": "O terceiro de boa-fé pode se defender por embargos (CPP, arts. 129 e 130).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-01",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Infração de menor potencial ofensivo",
+  "subassunto": "Conceito",
+  "dificuldade": 5,
+  "raciocinio": "Testar as duas partes: contravenção (todas) e crime (até dois anos).",
+  "enunciado": "Consideram-se infrações penais de menor potencial ofensivo todas as contravenções penais, independentemente da pena cominada, e os crimes a que a lei comine pena máxima não superior a dois anos, cumulada ou não com multa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o conceito do art. 61 da Lei 9.099/1995. O limite de dois anos só vale para os crimes. As contravenções entram todas, mesmo que a pena passe disso. A multa junto com a prisão não muda nada. E “não superior a dois anos” inclui o crime com pena de exatos dois anos.",
+  "pegadinha": "Aplicar o limite de dois anos também às contravenções.",
+  "conhecimento": "Nessas infrações, o termo circunstanciado substitui, em regra, o inquérito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-02",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Compromisso de comparecer ao juizado",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as duas consequências do compromisso.",
+  "enunciado": "Lavrado o termo circunstanciado, se o autor do fato não puder ser imediatamente encaminhado ao juizado, mas assumir o compromisso de a ele comparecer, não se imporá prisão em flagrante, embora possa ser exigida fiança.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei dá duas saídas: ir na hora ao juizado ou assumir o compromisso de comparecer. Uma delas basta. Cumprida qualquer uma, não há prisão em flagrante e também não se exige fiança (Lei 9.099/1995, art. 69, parágrafo único). O item acertou a primeira consequência e errou a segunda.",
+  "pegadinha": "Ver a fiança como troca pelo não encaminhamento imediato.",
+  "conhecimento": "Se o autor se recusar a ir e a se comprometer, o flagrante pode ser lavrado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-03",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Natureza e lei estadual",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o ato apura o crime ou só registra a ocorrência.",
+  "enunciado": "Para o STF, a lavratura de termo circunstanciado não configura atividade investigativa, razão pela qual é válida lei estadual que atribua essa competência também à polícia militar e ao corpo de bombeiros militar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O termo circunstanciado só registra o fato: quem são os envolvidos, o que houve e quais provas existem. Para o STF, isso não é investigar, e por isso não é ato exclusivo da polícia judiciária. Com essa ideia, o Tribunal manteve lei estadual que dava a tarefa também a militares (ADI 5.637).",
+  "pegadinha": "Tratar o termo circunstanciado como um pequeno inquérito.",
+  "conhecimento": "Inquérito policial continua sendo presidido por delegado de polícia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-04",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Lavratura pela PRF",
+  "dificuldade": 5,
+  "raciocinio": "Ligar a validade do decreto à natureza do termo circunstanciado.",
+  "enunciado": "O STF reconheceu a constitucionalidade de decreto federal que autoriza a Polícia Rodoviária Federal a lavrar termo circunstanciado de ocorrência, por entender que esse ato não é próprio das funções de polícia judiciária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A questão chegou ao STF nas ADIs 6.245 e 6.264, contra o decreto que deu essa tarefa à PRF. O Tribunal manteve a regra, pelo mesmo motivo usado para a polícia militar: o termo registra o fato, mas não investiga. Na prática, isso evita levar uma ocorrência simples de rodovia até a delegacia.",
+  "pegadinha": "Concluir que a autorização dá à PRF poder de presidir inquérito.",
+  "conhecimento": "A PRF faz policiamento ostensivo. Investigar crimes federais cabe à Polícia Federal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-05",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Posse de droga para consumo pessoal",
+  "subassunto": "Recusa de comparecer",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei especial afasta a regra geral.",
+  "enunciado": "Surpreendido com droga para consumo pessoal, o agente será encaminhado ao juízo competente ou assumirá o compromisso de a ele comparecer e, caso se recuse, será autuado em flagrante, na forma da Lei dos Juizados Especiais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nas outras infrações de menor potencial ofensivo, a recusa pode levar ao flagrante. Aqui, não. A Lei de Drogas proíbe a prisão em flagrante de quem tem droga para uso próprio (Lei 11.343/2006, art. 48, § 2º). Como não existe pena de prisão para esse caso, não há flagrante nem diante da recusa.",
+  "pegadinha": "Aplicar a regra geral da Lei 9.099/1995 a um caso com regra própria.",
+  "conhecimento": "Na falta do juiz, a autoridade policial toma as providências no local, vedada a detenção do agente (art. 48, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-06",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Violência doméstica contra a mulher",
+  "dificuldade": 5,
+  "raciocinio": "Antes da pena, verificar se há violência doméstica contra a mulher.",
+  "enunciado": "A ameaça praticada pelo marido contra a esposa, no contexto de violência doméstica, por ter pena máxima inferior a dois anos, enseja a lavratura de termo circunstanciado, vedada apenas a aplicação da transação penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A pena baixa engana. O art. 41 da Lei Maria da Penha afasta toda a Lei 9.099/1995 nos crimes com violência doméstica contra a mulher, qualquer que seja a pena. Por isso, não cabe termo circunstanciado nem transação. O caminho é o auto de prisão em flagrante ou o inquérito.",
+  "pegadinha": "Olhar só para a pena máxima e esquecer o contexto do crime.",
+  "conhecimento": "Também não cabem a suspensão condicional do processo nem a composição civil dos danos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-07",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Afastamento do lar na Lei 9.099/1995",
+  "subassunto": "Quem decide",
+  "dificuldade": 5,
+  "raciocinio": "Conferir em qual lei o item se apoia e quem ela autoriza.",
+  "enunciado": "Nos termos da Lei dos Juizados Especiais, em caso de violência doméstica, a autoridade policial que lavrar o termo circunstanciado poderá determinar, como medida de cautela, o afastamento do autor do fato do lar ou local de convivência com a vítima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O afastamento do lar existe no art. 69, parágrafo único, da Lei 9.099/1995, mas quem o determina é o juiz. A autoridade policial registra o fato e encaminha o caso. Na Lei Maria da Penha, há uma regra própria que permite, em situações limitadas, o afastamento por delegado ou policial.",
+  "pegadinha": "Transferir para a polícia uma decisão que essa lei deu ao juiz.",
+  "conhecimento": "Na Lei Maria da Penha, o art. 12-C autoriza o delegado onde não há juiz na sede, e o policial quando também não há delegado disponível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-08",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Juizado especial criminal",
+  "subassunto": "Causa complexa",
+  "dificuldade": 5,
+  "raciocinio": "Separar o tipo da infração (pena) da complexidade do caso.",
+  "enunciado": "Se a complexidade ou as circunstâncias do caso não permitirem a formulação da denúncia oral, o Ministério Público poderá requerer ao juiz o encaminhamento das peças existentes ao juízo comum, ainda que se trate de infração de menor potencial ofensivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O juizado foi feito para casos simples e rápidos. Se for preciso perícia difícil ou muita apuração, o rito curto não serve. O art. 77, § 2º, da Lei 9.099/1995 permite, então, mandar o caso ao juízo comum. A infração continua sendo de menor potencial ofensivo, mas segue outro caminho.",
+  "pegadinha": "Achar que a pena baixa prende o caso ao juizado.",
+  "conhecimento": "No juízo comum, o processo segue o procedimento sumário (CPP, art. 538).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-09",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Acidente de trânsito com vítima",
+  "subassunto": "Socorro e flagrante",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o art. 301 limita a regra pela pena do crime.",
+  "enunciado": "Ao condutor de veículo, no caso de acidente de trânsito de que resulte vítima, não se imporá a prisão em flagrante nem se exigirá fiança se prestar pronto e integral socorro, ainda que o crime não seja de menor potencial ofensivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra está no art. 301 do CTB e vale também para o homicídio culposo na direção, que tem pena maior que dois anos. O objetivo é incentivar o motorista a ficar e ajudar. Para isso, o socorro deve ser imediato e completo. O caso continua a ser investigado: só não há flagrante nem fiança.",
+  "pegadinha": "Ligar esse benefício apenas às infrações de menor potencial ofensivo.",
+  "conhecimento": "Deixar de prestar socorro, quando era possível, aumenta a pena do homicídio culposo no trânsito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-10",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Transação penal",
+  "subassunto": "Efeitos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os três dados: reincidência, finalidade do registro e prazo.",
+  "enunciado": "A aceitação da proposta de transação penal, uma vez acolhida pelo juiz, não importa em reincidência, sendo registrada apenas para impedir novamente o mesmo benefício no prazo de cinco anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na transação, a pessoa aceita cumprir uma pena de multa ou restritiva de direitos e o processo nem começa. Como não há condenação, não há reincidência nem maus antecedentes. O registro tem uma só função: evitar que ela use o mesmo benefício de novo em cinco anos (Lei 9.099/1995, art. 76, § 4º).",
+  "pegadinha": "Confundir aceitar a proposta com confessar ou ser condenado.",
+  "conhecimento": "A sanção também não gera efeitos civis. Quem quiser indenização deve propor ação própria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-11",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Composição dos danos civis",
+  "subassunto": "Efeito sobre a ação penal",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se, naquela ação, existe queixa ou representação a renunciar.",
+  "enunciado": "Homologada pelo juiz, a composição dos danos civis terá eficácia de título executivo e, qualquer que seja a espécie de ação penal, acarretará a renúncia ao direito de queixa ou de representação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O acordo homologado vale mesmo como título, que pode ser executado no juízo cível. Mas a renúncia só ocorre na ação privada e na pública condicionada, em que a vítima tem algo a renunciar (Lei 9.099/1995, art. 74, parágrafo único). Na ação pública incondicionada, o acordo não impede o MP de agir.",
+  "pegadinha": "Estender o efeito a toda ação por causa do “qualquer que seja”.",
+  "conhecimento": "A sentença que homologa o acordo civil é irrecorrível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-05-12",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Juizado especial criminal",
+  "subassunto": "Conexão com outro crime",
+  "dificuldade": 5,
+  "raciocinio": "Separar mudança de competência de perda de benefício.",
+  "enunciado": "Reunidos os processos no tribunal do júri em decorrência de conexão entre um crime doloso contra a vida e uma infração de menor potencial ofensivo, fica afastada, quanto a esta, a aplicação da transação penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A infração menor sai do juizado e segue com o crime mais grave. Mas a pessoa não perde os benefícios por causa dessa reunião. O art. 60, parágrafo único, da Lei 9.099/1995 manda observar, no juízo comum ou no júri, a transação penal e a composição dos danos civis.",
+  "pegadinha": "Achar que os benefícios só existem dentro do juizado.",
+  "conhecimento": "O que muda é o lugar do julgamento, e não os direitos ligados à infração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-01",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Contagem de prazos",
+  "subassunto": "Prazo penal e prazo processual",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o prazo atinge o direito de punir ou só o andamento do processo.",
+  "enunciado": "No prazo decadencial para a queixa, inclui-se o dia do começo, por se tratar de prazo de natureza penal; no prazo para recorrer, ao contrário, não se computa o dia do começo, incluindo-se o do vencimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Prazo penal mexe com o direito de punir, como a decadência e a prescrição. Nele, o dia do começo já conta (CP, art. 10). Prazo processual regula atos do processo, como o recurso. Nele, o primeiro dia fica de fora e o último entra (CPP, art. 798, § 1º).",
+  "pegadinha": "Tratar a decadência como prazo processual porque a queixa inicia um processo.",
+  "conhecimento": "O prazo penal não é prorrogado quando termina em domingo ou feriado. O processual, sim.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-02",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Contagem de prazos",
+  "subassunto": "Início com a intimação",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a Súmula 710: vale o dia em que a pessoa foi intimada.",
+  "enunciado": "No processo penal, os prazos são contínuos e peremptórios e contam-se, quando a intimação é feita por oficial de justiça, da data da juntada aos autos do mandado devidamente cumprido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Contínuos e peremptórios” está certo: é o art. 798 do CPP. O começo da contagem está errado. A Súmula 710 do STF diz que, no processo penal, o prazo conta da data da intimação, e não da juntada do mandado ou da carta precatória. Contar da juntada é regra do processo civil.",
+  "pegadinha": "Usar no processo penal o marco do processo civil.",
+  "conhecimento": "Peremptório é o prazo que não pode ser aumentado por acordo das partes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-03",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Suspensão dos prazos no fim do ano",
+  "subassunto": "Réu preso",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as exceções: réu preso, Lei Maria da Penha e urgência.",
+  "enunciado": "Suspende-se o curso do prazo processual penal nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive nos processos que envolvam réus presos, quanto às prisões a eles vinculadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A suspensão existe e foi criada pela Lei 14.365/2022, no art. 798-A do CPP. Mas o próprio artigo traz exceções, e o réu preso é a primeira delas. Quem está preso não pode esperar um mês parado. Também correm normalmente os prazos da Lei Maria da Penha e das medidas urgentes.",
+  "pegadinha": "Ler “inclusive” como parte do período e não perceber que ele inclui o réu preso.",
+  "conhecimento": "Nesse período, também não se fazem audiências, com as mesmas exceções.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-04",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Decisões judiciais",
+  "subassunto": "Pronúncia",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se, depois da decisão, o processo acaba ou segue.",
+  "enunciado": "A decisão de pronúncia, que encerra a primeira fase do procedimento do júri e submete o acusado a julgamento pelos jurados, classifica-se como interlocutória mista terminativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A pronúncia encerra uma fase, mas o processo continua. Por isso, é interlocutória mista não terminativa. A terminativa encerra o processo sem julgar se o réu é culpado, como a decisão que rejeita a denúncia. O item descreveu bem a pronúncia e errou só a classificação.",
+  "pegadinha": "Confundir fim de uma fase com fim do processo.",
+  "conhecimento": "Interlocutória simples resolve uma questão sem encerrar fase nem processo, como a que recebe a denúncia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-05",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Decisões judiciais",
+  "subassunto": "Órgão que decide",
+  "dificuldade": 5,
+  "raciocinio": "Contar os órgãos, e não as pessoas.",
+  "enunciado": "A sentença proferida no tribunal do júri é subjetivamente complexa, pois resulta da decisão de mais de um órgão: aos jurados cabe decidir sobre o crime e a autoria, e ao juiz presidente, fixar a pena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A classificação olha para quem decide. Simples é a decisão de um só juiz. Plúrima é a de um órgão colegiado, como uma turma de tribunal. Complexa é a que junta órgãos diferentes. No júri, os jurados dizem se houve crime e se o réu deve ser absolvido, e o juiz aplica a pena.",
+  "pegadinha": "Chamar de plúrima, por haver sete jurados.",
+  "conhecimento": "Plúrima: várias pessoas do mesmo órgão. Complexa: órgãos diferentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-06",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Atos do juiz",
+  "subassunto": "Despacho de mero expediente",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se o ato decidiu alguma coisa.",
+  "enunciado": "Os despachos de mero expediente, que apenas impulsionam o processo sem resolver questão controvertida, são em regra irrecorríveis, ao contrário das decisões interlocutórias, que podem ser impugnadas nos casos previstos em lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Despacho de mero expediente só faz o processo andar, como “dê-se vista ao MP”. Ele não decide nada contra ninguém, então não há o que recorrer. A decisão interlocutória resolve uma questão no meio do processo. No processo penal, ela só admite recurso quando a lei prevê, como nos casos do art. 581 do CPP.",
+  "pegadinha": "Achar que toda interlocutória tem recurso ou que todo despacho tem.",
+  "conhecimento": "Se o despacho causar tumulto no processo, pode caber correição parcial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-07",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Procedimentos comuns",
+  "subassunto": "Pena máxima de quatro anos",
+  "dificuldade": 5,
+  "raciocinio": "Testar o caso de exatos quatro anos.",
+  "enunciado": "O procedimento comum será ordinário quando o crime tiver sanção máxima cominada superior a quatro anos de pena privativa de liberdade e sumário quando for igual ou inferior a esse limite, ressalvadas as infrações de menor potencial ofensivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A linha divisória está no lugar errado. Pelo art. 394, § 1º, do CPP, o ordinário vale para pena máxima igual ou superior a quatro anos, e o sumário, para pena inferior a quatro. Então, o crime com pena de exatos quatro anos segue o ordinário. O juizado fica com as infrações de até dois anos.",
+  "pegadinha": "Trocar “igual ou superior” por “superior”, que é o limite da prisão preventiva.",
+  "conhecimento": "O critério é a pena máxima prevista, e não o tipo de pena (reclusão ou detenção).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-08",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Lugar dos atos processuais",
+  "subassunto": "Residência do juiz",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a lei admite a exceção e exige necessidade.",
+  "enunciado": "Em caso de necessidade, as audiências, as sessões e os atos processuais poderão realizar-se na residência do juiz ou em outra casa por ele especialmente designada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra é fazer os atos na sede do juízo ou do tribunal. O art. 792, § 2º, do CPP abre uma exceção para os casos de necessidade. Parece estranho, mas está na lei. Um exemplo seria um prédio interditado quando há um ato urgente a praticar.",
+  "pegadinha": "Marcar errado porque a situação parece absurda.",
+  "conhecimento": "Testemunha doente ou idosa, que não pode se deslocar, é ouvida onde estiver (CPP, art. 220).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-09",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Publicidade dos atos",
+  "subassunto": "Portas fechadas",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a causa e depois quem pode tomar a iniciativa.",
+  "enunciado": "Se da publicidade da audiência puder resultar escândalo, inconveniente grave ou perigo de perturbação da ordem, o ato poderá ser realizado a portas fechadas, desde que haja requerimento da parte ou do Ministério Público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As causas estão certas e vêm do art. 792, § 1º, do CPP. O erro é exigir pedido. O juiz, o tribunal, a câmara ou a turma também podem decidir de ofício, limitando o número de pessoas presentes. A publicidade é a regra, e essa é uma das suas exceções.",
+  "pegadinha": "Achar que o juiz só restringe a publicidade quando alguém pede.",
+  "conhecimento": "A Constituição permite limitar a publicidade para proteger a intimidade ou o interesse social.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-10",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Carta precatória",
+  "subassunto": "Efeito sobre a instrução",
+  "dificuldade": 5,
+  "raciocinio": "Separar três momentos: expedição, fim do prazo e devolução.",
+  "enunciado": "A expedição de carta precatória para a oitiva de testemunha que more fora da jurisdição do juiz não suspende a instrução criminal, e, findo o prazo marcado, poderá realizar-se o julgamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A testemunha que mora em outra comarca é ouvida pelo juiz de lá, por carta precatória. Enquanto isso, o processo principal continua andando. Passado o prazo, o juiz pode julgar mesmo sem a resposta. Quando a carta voltar, ela é juntada aos autos, a todo tempo (CPP, art. 222, §§ 1º e 2º).",
+  "pegadinha": "Achar que o processo para até a devolução da carta.",
+  "conhecimento": "A defesa deve ser intimada da expedição da carta. Não é obrigatório intimá-la da data da audiência no outro juízo (Súmula 273 do STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-11",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Preclusão",
+  "subassunto": "Espécies",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar por que a parte não pode mais agir.",
+  "enunciado": "Interposto recurso dentro do prazo, a parte fica impedida de apresentar outro, mais completo, contra a mesma decisão, ainda que o prazo não se tenha esgotado, por força da preclusão lógica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O impedimento existe, mas o nome é outro. Quem já praticou o ato gastou a sua chance: é a preclusão consumativa. A lógica ocorre quando a parte faz algo que não combina com o ato seguinte, como aceitar a decisão e depois recorrer. A temporal é a perda pelo fim do prazo.",
+  "pegadinha": "Guardar o efeito e não conferir o nome da preclusão.",
+  "conhecimento": "Temporal: perdeu o prazo. Lógica: agiu de modo contrário. Consumativa: já praticou o ato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-06-12",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Termos do processo",
+  "subassunto": "Conclusão e vista",
+  "dificuldade": 5,
+  "raciocinio": "Ver para quem os autos vão: juiz ou parte.",
+  "enunciado": "O escrivão faz o termo de conclusão quando remete os autos ao juiz para que profira despacho ou decisão, e o termo de vista, quando os coloca à disposição do Ministério Público ou do advogado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Termo é o registro escrito de um ato do processo. “Autos conclusos” quer dizer que o processo está com o juiz, esperando uma decisão. “Vista” é a entrega para a parte ler e se manifestar. Já a juntada registra a entrada de um documento, e o desentranhamento, a sua retirada.",
+  "pegadinha": "Ler “conclusão” como fim do processo.",
+  "conhecimento": "Autuação é o termo que forma o processo, com capa e número.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-01",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal",
+  "subassunto": "Quem decide quando é essencial à investigação",
+  "dificuldade": 5,
+  "raciocinio": "Nas hipóteses do art. 3º, pergunte se é caso de “essencial às investigações”. Se for, só o juiz autoriza.",
+  "enunciado": "Ainda que o indiciado apresente documento civil íntegro, a identificação criminal será possível se for essencial às investigações policiais, caso em que o delegado a determinará por despacho próprio, com comunicação ao juiz em até vinte e quatro horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está certa: o documento íntegro não impede a identificação criminal quando ela for essencial às investigações. O erro está em quem decide. Nessa hipótese, a lei exige despacho da autoridade judiciária competente (Lei 12.037/2009, art. 3º, IV). O juiz decide de ofício ou a pedido do delegado, do Ministério Público ou da defesa. O delegado não determina primeiro para comunicar depois.",
+  "pegadinha": "Trocar a decisão prévia do juiz por uma simples comunicação em 24 horas.",
+  "conhecimento": "Art. 3º, IV, da Lei 12.037/2009: hipótese que depende de despacho judicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-02",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal",
+  "subassunto": "Documentos que provam a identificação civil",
+  "dificuldade": 5,
+  "raciocinio": "A lista termina com “outro documento público que permita a identificação”. Ela é aberta, não fechada.",
+  "enunciado": "A carteira funcional é documento apto a atestar a identificação civil do abordado, e, para os fins da lei que trata da identificação criminal do civilmente identificado, os documentos de identificação militares equiparam-se aos documentos civis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lista da lei inclui carteira de identidade, carteira de trabalho, carteira profissional, passaporte, carteira de identificação funcional e outro documento público que permita identificar a pessoa (Lei 12.037/2009, art. 2º). O parágrafo único do mesmo artigo equipara os documentos militares aos civis. Assim, as duas afirmações do item estão na lei.",
+  "pegadinha": "Achar que só a carteira de identidade serve como prova de identificação civil.",
+  "conhecimento": "Art. 2º, V e parágrafo único, da Lei 12.037/2009.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-03",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal",
+  "subassunto": "Documento com rasura",
+  "dificuldade": 5,
+  "raciocinio": "A primeira parte é verdadeira e dá confiança. Confira sempre a consequência colocada no fim do item.",
+  "enunciado": "Apresentado documento de identidade com rasura, a autoridade policial poderá proceder à identificação criminal do indiciado, hipótese em que fica dispensada a juntada de cópia desse documento aos autos do inquérito, por ser ele insuficiente para identificá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A rasura ou o indício de falsificação autoriza a identificação criminal (Lei 12.037/2009, art. 3º, I). Mas a lei manda juntar as cópias dos documentos apresentados aos autos do inquérito, ainda que sejam consideradas insuficientes para identificar o indiciado (art. 3º, parágrafo único). O documento defeituoso continua registrado, e isso permite conferir depois por que houve a identificação criminal.",
+  "pegadinha": "Concluir que documento insuficiente não precisa constar dos autos.",
+  "conhecimento": "Art. 3º, I e parágrafo único, da Lei 12.037/2009.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-04",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal",
+  "subassunto": "Outros nomes nos registros policiais",
+  "dificuldade": 5,
+  "raciocinio": "Separe os incisos: “outros nomes” é dado objetivo, o delegado decide. “Essencial às investigações” é avaliação, o juiz decide.",
+  "enunciado": "Se constar de registros policiais o uso de outros nomes ou de diferentes qualificações pelo indiciado, a autoridade policial poderá proceder à sua identificação criminal, independentemente de despacho judicial e da apresentação de documento civil.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O uso de outros nomes ou de diferentes qualificações em registros policiais é uma das hipóteses que autorizam a identificação criminal mesmo com documento (Lei 12.037/2009, art. 3º, V). Só a hipótese do inciso IV, quando a medida é essencial às investigações, depende de despacho do juiz. Nas demais, a própria autoridade policial decide.",
+  "pegadinha": "Estender a todas as hipóteses a exigência de ordem judicial, que vale só para o inciso IV.",
+  "conhecimento": "Art. 3º, IV e V, da Lei 12.037/2009.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-05",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Banco de perfis genéticos",
+  "subassunto": "Conteúdo permitido",
+  "dificuldade": 5,
+  "raciocinio": "Regra: só identificar. Exceção única: gênero.",
+  "enunciado": "As informações genéticas contidas nos bancos de dados de perfis genéticos não poderão revelar traços somáticos ou comportamentais das pessoas, salvo a determinação genética de gênero, e os dados neles armazenados têm caráter sigiloso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O perfil genético serve para comparar e identificar, não para descrever a pessoa. Por isso a lei proíbe revelar traços físicos ou de comportamento, com uma única exceção: a determinação genética de gênero (Lei 12.037/2009, art. 5º-A, § 1º). O § 2º do mesmo artigo completa a proteção e dá caráter sigiloso aos dados. Quem usa os dados para fim diferente do previsto responde civil, penal e administrativamente.",
+  "pegadinha": "Desconfiar da ressalva do gênero, que está mesmo na lei.",
+  "conhecimento": "Art. 5º-A, §§ 1º e 2º, da Lei 12.037/2009.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-06",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal",
+  "subassunto": "Menção em atestado de antecedentes",
+  "dificuldade": 5,
+  "raciocinio": "Ligue a regra à presunção de inocência. Ela só termina com a condenação definitiva.",
+  "enunciado": "É vedado mencionar a identificação criminal do indiciado em atestado de antecedentes ou em informação não destinada ao juízo criminal, proibição que cessa com o recebimento da denúncia, momento em que o indiciado passa à condição de réu.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A proibição existe, mas dura mais tempo do que o item diz. Ela vale até o trânsito em julgado da sentença condenatória (Lei 12.037/2009, art. 6º). O recebimento da denúncia só abre o processo e não derruba a presunção de inocência. Enquanto houver recurso possível, a menção continua vedada.",
+  "pegadinha": "Trocar o marco final: a lei usa o trânsito em julgado da condenação, não o recebimento da denúncia.",
+  "conhecimento": "Art. 6º da Lei 12.037/2009.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-07",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal",
+  "subassunto": "Retirada do material após absolvição",
+  "dificuldade": 5,
+  "raciocinio": "Identificação criminal = digitais + foto. Retirada a pedido = só a foto.",
+  "enunciado": "Transitada em julgado a absolvição, o réu que provar a sua identificação civil poderá requerer que sejam retirados do inquérito ou do processo os materiais da identificação criminal, o que abrange tanto a fotografia quanto as impressões digitais colhidas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei dá esse direito de forma limitada. O absolvido pode pedir a retirada da identificação fotográfica, desde que apresente prova da identificação civil (Lei 12.037/2009, art. 7º). As impressões digitais não entram nessa regra. O mesmo pedido cabe quando a denúncia não é oferecida ou é rejeitada, depois do arquivamento definitivo do inquérito.",
+  "pegadinha": "Ampliar o direito para as impressões digitais, que o artigo não menciona.",
+  "conhecimento": "Art. 7º da Lei 12.037/2009: só a identificação fotográfica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-08",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Banco de perfis genéticos",
+  "subassunto": "Exclusão do perfil",
+  "dificuldade": 5,
+  "raciocinio": "Guarde as três peças da segunda hipótese: requerimento, vinte anos e cumprimento da pena.",
+  "enunciado": "A exclusão do perfil genético dos bancos de dados ocorrerá no caso de absolvição do acusado ou, havendo condenação, mediante requerimento, depois de decorridos vinte anos do cumprimento da pena.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei prevê duas portas de saída do banco (Lei 12.037/2009, art. 7º-A). A primeira é a absolvição do acusado. A segunda vale para o condenado: ele precisa pedir, e só depois de vinte anos contados do cumprimento da pena. Na condenação, portanto, não há exclusão automática.",
+  "pegadinha": "Contar os vinte anos da condenação ou do fato. O marco é o cumprimento da pena.",
+  "conhecimento": "Art. 7º-A, I e II, da Lei 12.037/2009.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-09",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Banco Nacional Multibiométrico",
+  "subassunto": "Acesso aos dados",
+  "dificuldade": 5,
+  "raciocinio": "O verbo da lei é “requerer”. Quem requer depende da decisão de outra autoridade.",
+  "enunciado": "O Banco Nacional Multibiométrico e de Impressões Digitais tem caráter sigiloso, mas a autoridade policial e o Ministério Público, instaurado o inquérito ou a ação penal, têm acesso direto aos seus registros, independentemente de autorização judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O banco é mesmo sigiloso. Porém, o acesso passa pelo juiz: a autoridade policial e o Ministério Público podem requerer ao juiz competente o acesso aos dados, quando já houver inquérito ou ação penal (Lei 12.037/2009, art. 7º-C, § 11). Não existe acesso direto por decisão própria desses órgãos.",
+  "pegadinha": "Confundir poder de requerer ao juiz com poder de acessar sem autorização.",
+  "conhecimento": "Art. 7º-C, § 11, da Lei 12.037/2009.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-10",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Banco Nacional Multibiométrico",
+  "subassunto": "Conteúdo e integração",
+  "dificuldade": 5,
+  "raciocinio": "Separe duas perguntas: o que o banco guarda (amplo) e o que ele troca com cadastro civil (restrito).",
+  "enunciado": "O Banco Nacional Multibiométrico pode armazenar, quando possível, registros de íris, face e voz, mas a sua integração com bancos de natureza civil ou eleitoral limita-se às impressões digitais e às informações necessárias à identificação do titular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O banco foi criado para apoiar investigações criminais e guarda impressões digitais e, quando possível, íris, face e voz (Lei 12.037/2009, art. 7º-C, § 2º). Já a troca com bancos civis, administrativos ou eleitorais é mais estreita. Nesse caso, só circulam as impressões digitais e os dados necessários para identificar o titular (§ 6º). Íris, face e voz ficam de fora dessa integração.",
+  "pegadinha": "Imaginar que tudo o que o banco guarda pode ser trocado com os cadastros civis.",
+  "conhecimento": "Art. 7º-C, §§ 2º e 6º, da Lei 12.037/2009.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-11",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal",
+  "subassunto": "Crimes contra a liberdade sexual",
+  "dificuldade": 5,
+  "raciocinio": "Lei mais nova e crime grave: a tendência é ampliar a coleta, não proibir. Desconfie do “vedada”.",
+  "enunciado": "Recebida a denúncia por crime contra a liberdade sexual, o acusado civilmente identificado será submetido à identificação criminal, com os processos datiloscópico e fotográfico, vedada, nessa hipótese, a coleta de material biológico para a obtenção do perfil genético.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 15.295/2025 criou essa hipótese: com a denúncia recebida por crime contra a liberdade sexual, há identificação criminal mesmo que a pessoa tenha documento (Lei 12.037/2009, art. 3º, VII). A mesma mudança determinou que, nesse caso, a identificação inclua a coleta de material biológico para obter o perfil genético (art. 5º, § 1º). O item inverte essa parte ao falar em vedação.",
+  "pegadinha": "A regra antiga ligava a coleta só aos casos essenciais à investigação. A lei nova ampliou.",
+  "conhecimento": "Art. 3º, VII, e art. 5º, § 1º, da Lei 12.037/2009, com a Lei 15.295/2025.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-proc-07-12",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação da pessoa",
+  "subassunto": "Falsa identidade e recusa de dados",
+  "dificuldade": 5,
+  "raciocinio": "Mentiu a identidade = crime. Recusou os dados = contravenção.",
+  "enunciado": "Comete crime de falsa identidade quem, abordado em flagrante, atribui a si nome diverso do verdadeiro, ainda que alegue autodefesa; já a simples recusa em fornecer à autoridade dados sobre a própria identidade configura contravenção penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O direito ao silêncio não autoriza mentir sobre quem a pessoa é. A Súmula 522 do STJ diz que atribuir-se falsa identidade perante a autoridade policial é fato típico, mesmo em situação de alegada autodefesa. Apenas se recusar a informar os próprios dados, quando a autoridade pede com justificativa, é a contravenção do art. 68 da Lei das Contravenções Penais. Mentir pesa mais do que calar.",
+  "pegadinha": "Aceitar a autodefesa como justificativa para usar nome falso.",
+  "conhecimento": "Súmula 522 do STJ; art. 307 do CP; art. 68 do Decreto-Lei 3.688/1941.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-proc-08-01",
   "materia": "proc",
   "aula": "proc-04",
@@ -5080,926 +6000,6 @@ export const FX_06: QuestaoCurso[] = [
   "explicacao": "Partindo do valor final 11 e invertendo as operações da última para a primeira, primeiro somamos 4 e obtemos 15. Em seguida, multiplicamos 15 por 6, chegando a 90, e subtraímos 18, obtendo 72. Por último, dividimos 72 por 3 e encontramos o número inicial 24, que realmente está entre 23 e 26.",
   "pegadinha": "Exige inverter corretamente todas as quatro operações básicas na ordem reversa e conferir o resultado em um intervalo estreito.",
   "conhecimento": "As operações inversas são adição com subtração e multiplicação com divisão, aplicadas sempre do fim para o começo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-02-03",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Princípio da Regressão",
-  "subassunto": "Metades sucessivas intercaladas com gastos fixos",
-  "dificuldade": 5,
-  "raciocinio": "Devolva cada gasto fixo antes de dobrar o valor, sempre caminhando da última parada para a primeira.",
-  "enunciado": "Um agente levou certa quantia em dinheiro para uma viagem de serviço. Na primeira parada, gastou metade do que possuía e, em seguida, pagou R$ 35,00 por uma refeição; na segunda parada, gastou metade do que ainda lhe restava e pagou R$ 25,00 de pedágio, encerrando a viagem com exatamente R$ 40,00. Nessas condições, a quantia levada inicialmente pelo agente era inferior a R$ 300,00.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Começando pelos R$ 40,00 finais, devolvemos primeiro os R$ 25,00 do pedágio e obtemos R$ 65,00. Como esse valor era a metade que sobrou na segunda parada, multiplicamos por 2 e chegamos a R$ 130,00. Devolvendo os R$ 35,00 da refeição, temos R$ 165,00, e multiplicando novamente por 2 encontramos R$ 330,00, valor superior a R$ 300,00.",
-  "pegadinha": "Quem dobra antes de somar o gasto fixo em cada parada encontra R$ 245,00 e julga a afirmação como verdadeira.",
-  "conhecimento": "Em etapas mistas, a última subtração fixa deve ser desfeita antes da multiplicação que recompõe a metade gasta.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-02-04",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Princípio da Regressão",
-  "subassunto": "Frações unitárias do restante com retiradas fixas",
-  "dificuldade": 5,
-  "raciocinio": "Após devolver cada retirada fixa, associe o saldo à fração que sobrou (3/4 e depois 2/3), e não à fração gasta.",
-  "enunciado": "Um posto de fiscalização iniciou o mês com certo estoque de formulários. Na primeira semana, consumiu um terço do estoque inicial e encaminhou mais 12 formulários a uma equipe de apoio; na segunda semana, consumiu um quarto do que havia sobrado e separou outros 9 formulários para arquivo, restando exatamente 36 formulários no estoque. Com base nesses dados, o estoque inicial contava com 108 formulários.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Partindo dos 36 formulários finais, somamos os 9 separados para arquivo e obtemos 45, que representam os 3/4 que sobraram após o consumo de 1/4 na segunda semana. Dividindo 45 por 3 e multiplicando por 4, chegamos a 60 formulários antes da segunda semana. Somando os 12 encaminhados à equipe de apoio, temos 72, que equivalem a 2/3 do estoque inicial; dividindo 72 por 2 e multiplicando por 3, obtemos exatamente 108 formulários.",
-  "pegadinha": "Induz a multiplicar o saldo diretamente por 4 e por 3, esquecendo que o restante corresponde a 3/4 e a 2/3.",
-  "conhecimento": "Quando se retira 1/n de uma quantia, o que resta equivale a (n − 1)/n, de modo que a volta divide por (n − 1) e multiplica por n.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-02-05",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Princípio da Regressão",
-  "subassunto": "Regressão a partir do valor final zero com acréscimo intermediário",
-  "dificuldade": 5,
-  "raciocinio": "Parta de zero, devolva 28, recomponha os 2/3, subtraia os 6 cones recolhidos e dobre o resultado.",
-  "enunciado": "Uma viatura saiu da base transportando certa quantidade de cones de sinalização. No primeiro trecho, descarregou metade dos cones e, logo depois, recolheu 6 cones extras em um posto avançado; no segundo trecho, descarregou um terço da quantidade que carregava naquele momento; no terceiro trecho, descarregou os últimos 28 cones, ficando sem nenhum cone na carroceria. Nessa situação, a viatura partiu inicialmente com 72 cones.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Mesmo com valor final igual a zero, a regressão começa somando os 28 cones descarregados no terceiro trecho, o que dá 28. Esse total equivale aos 2/3 que restaram após descarregar 1/3 no segundo trecho, logo antes havia 28 ÷ 2 × 3 = 42 cones. Como 6 cones haviam sido recolhidos no posto avançado, a operação inversa é subtrair 6, chegando a 36, e dobrando essa metade obtemos os 72 cones iniciais.",
-  "pegadinha": "Mistura valor final nulo com uma adição intermediária que precisa virar subtração na volta, punindo quem soma todos os valores fixos no automático.",
-  "conhecimento": "O valor final zero serve perfeitamente como ponto de partida da regressão, e cada acréscimo na ida torna-se subtração no retorno.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-02-06",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Princípio da Regressão",
-  "subassunto": "Contraste entre fração do valor inicial e fração do restante",
-  "dificuldade": 5,
-  "raciocinio": "No primeiro servidor, some 1/4 + 1/3 sobre o inicial; no segundo, faça a reversão passo a passo sobre o restante.",
-  "enunciado": "Dois servidores encerraram uma viagem de serviço com exatamente R$ 100,00 restantes cada um. O primeiro gastou um quarto da quantia inicial e, depois, um terço dessa mesma quantia inicial; o segundo gastou um quarto da quantia inicial e, depois, um terço do valor que havia sobrado. Nessas condições, o segundo servidor partiu com R$ 40,00 a mais do que o primeiro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No primeiro caso, as duas frações incidem sobre o valor inicial, somando 1/4 + 1/3 = 7/12 gastos, logo os R$ 100,00 finais equivalem a 5/12 e a quantia inicial era 100 ÷ 5 × 12 = R$ 240,00. No segundo caso, aplicamos a regressão passo a passo: R$ 100,00 correspondem a 2/3 do que sobrou da primeira despesa, dando R$ 150,00, que por sua vez equivalem a 3/4 do início, totalizando R$ 200,00. Portanto, foi o primeiro servidor quem partiu com R$ 40,00 a mais, e não o segundo.",
-  "pegadinha": "Inverte qual dos dois servidores começou com a maior quantia, mantendo exata a diferença numérica de R$ 40,00.",
-  "conhecimento": "Frações aplicadas sobre o valor inicial somam-se diretamente antes da inversão, enquanto frações sucessivas sobre o restante são revertidas uma a uma.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-02-07",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Princípio da Regressão",
-  "subassunto": "Frações sucessivas sobre o restante com numerador maior que um",
-  "dificuldade": 5,
-  "raciocinio": "Se 3/7 foram revisados à tarde, sobraram 4/7 = 48; se 2/5 foram revisados de manhã, sobraram 3/5.",
-  "enunciado": "Durante a conferência de um lote de autos de infração, uma equipe revisou dois quintos do lote pela manhã e três sétimos do que restou à tarde, permanecendo 48 autos sem revisão ao término do expediente. A partir desses dados, conclui-se que o lote original continha mais de 150 autos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ao revisar 3/7 do restante à tarde, sobraram 4/7 sem revisão, que correspondem aos 48 autos finais. Dividindo 48 por 4 e multiplicando por 7, descobrimos que havia 84 autos ao fim da manhã. Como pela manhã foram revisados 2/5 do lote original, esses 84 autos equivalem a 3/5, o que dá 84 ÷ 3 × 5 = 140 autos inicialmente, quantidade inferior a 150.",
-  "pegadinha": "Quem soma 2/5 + 3/7 como se fossem sobre o lote inteiro encontra 280 autos e marca o item como verdadeiro.",
-  "conhecimento": "Com numerador maior que 1, a fração restante é obtida subtraindo o numerador do denominador antes de inverter a operação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-02-08",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Princípio da Regressão",
-  "subassunto": "Três etapas combinando frações do restante e retiradas fixas",
-  "dificuldade": 5,
-  "raciocinio": "Volte da terceira para a primeira equipe: recomponha 4/5, devolva 6, recomponha 2/3, devolva 6 e recomponha 3/4.",
-  "enunciado": "Um inspetor distribuiu um pacote de lacres entre três equipes de vistoria. À primeira equipe entregou um quarto do total inicial e descartou 6 lacres danificados; à segunda entregou um terço do que havia sobrado e mais 6 lacres; à terceira entregou um quinto do que ainda restava, permanecendo ao final com 24 lacres. Nesse caso, o pacote continha inicialmente exatamente 80 lacres.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Partindo dos 24 lacres finais, que equivalem aos 4/5 restantes após a terceira equipe, obtemos 24 ÷ 4 × 5 = 30 lacres antes da última entrega. Devolvendo os 6 lacres extras entregues à segunda equipe, temos 36, valor correspondente aos 2/3 que sobraram após o terço entregue a ela, o que resulta em 36 ÷ 2 × 3 = 54 lacres. Por fim, somando os 6 lacres descartados, chegamos a 60, que representam 3/4 do pacote inicial, totalizando 60 ÷ 3 × 4 = 80 lacres.",
-  "pegadinha": "Exige controlar três etapas sucessivas sem trocar a ordem entre devolver a parcela fixa e recompor a fração complementar.",
-  "conhecimento": "Em cada etapa com fração seguida de retirada fixa, a volta sempre devolve primeiro a retirada fixa e depois recompõe o inteiro pela fração restante.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-02-09",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Princípio da Regressão",
-  "subassunto": "Cálculo de quantidades intermediárias após três frações sucessivas",
-  "dificuldade": 5,
-  "raciocinio": "Regrida até o início (48 → 72 → 120) e calcule separadamente quanto foi feito de manhã (48) e no início da tarde (24).",
-  "enunciado": "Em um mutirão de conferência de processos, um servidor analisou dois quintos do total pela manhã, um terço do que restou no início da tarde e um quarto do que ainda faltava no fim da tarde, encerrando o dia com 36 processos pendentes. Nessa situação, a quantidade de processos analisados pela manhã superou em exatamente 24 unidades a quantidade analisada no início da tarde.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os 36 processos pendentes equivalem aos 3/4 que sobraram no fim da tarde, indicando que havia 36 ÷ 3 × 4 = 48 processos antes desse período. Esses 48 processos correspondem aos 2/3 restantes após o início da tarde, logo havia 48 ÷ 2 × 3 = 72 processos após a manhã, o que significa que 72 − 48 = 24 foram analisados no início da tarde. Por fim, 72 equivalem a 3/5 do total inicial de 120 processos, de modo que 120 − 72 = 48 foram analisados pela manhã, exatamente 24 unidades a mais do que os 24 do início da tarde.",
-  "pegadinha": "Cobra a diferença entre duas etapas intermediárias em vez do total inicial, exigindo atenção ao que cada passo da regressão representa.",
-  "conhecimento": "A regressão fornece não apenas o valor inicial, mas também o saldo exato em cada transição entre etapas do problema.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-02-10",
-  "materia": "rlm",
-  "aula": "rlm-03",
-  "topico": "Princípio da Regressão",
-  "subassunto": "Multiplicação e subtração repetidas em rodadas sucessivas",
-  "dificuldade": 5,
-  "raciocinio": "Desfaça rodada por rodada (soma 16 e divide por 2) três vezes; não junte os descontos em um único bloco.",
-  "enunciado": "Em uma simulação composta por três rodadas consecutivas, a pontuação de um participante sempre dobra no início de cada rodada e, ao final dela, sofre o desconto fixo de 16 pontos. Se o participante concluiu a terceira rodada com exatamente 32 pontos, então sua pontuação antes de iniciar a primeira rodada era igual a 10 pontos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Desfazendo a terceira rodada de trás para frente, somamos 16 a 32 e dividimos 48 por 2, chegando a 24 pontos ao fim da segunda rodada. Repetindo o processo na segunda rodada, somamos 16 a 24 e dividimos 40 por 2, obtendo 20 pontos ao fim da primeira rodada. Por último, na primeira rodada, somamos 16 a 20 e dividimos 36 por 2, encontrando 18 pontos iniciais, e não 10.",
-  "pegadinha": "Tenta induzir o erro de somar os três descontos de 16 ao final (32 + 48 = 80) e dividir por 8, o que gera exatamente 10.",
-  "conhecimento": "Quando uma subtração ocorre antes de novas multiplicações, cada etapa precisa ser revertida individualmente porque os descontos também deixam de ser multiplicados nas rodadas seguintes.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-02-11",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Princípio da Regressão",
-  "subassunto": "Equivalência com a equação do 1º grau e condição de uso direto",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se estão presentes os três sinais da regressão (sem inicial, operações sucessivas sobre o resultado anterior, com final) e a equivalência com a equação do 1º grau.",
-  "enunciado": "Em problemas modeláveis por equação do 1º grau que omitem o valor inicial, informam o valor final e aplicam operações aritméticas sucessivas sempre sobre o resultado imediatamente anterior, o Princípio da Regressão determina o valor inicial mediante a aplicação das operações inversas em ordem reversa, conduzindo exatamente ao mesmo resultado da resolução algébrica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Princípio da Regressão é uma forma prática de resolver de trás para frente problemas clássicos de equação do 1º grau em que não se conhece o valor inicial, mas se conhecem as operações realizadas e o resultado final. Como cada operação incide sobre o resultado imediatamente anterior, desfazer a última operação e recuar até a primeira isola a incógnita exatamente como ocorre na resolução algébrica tradicional. Assim, ambos os métodos conduzem necessariamente ao mesmo valor inicial.",
-  "pegadinha": "A precisão na condição de cada operação agir sobre o resultado imediatamente anterior pode fazer o candidato duvidar de uma regra verdadeira.",
-  "conhecimento": "A regressão direta resolve problemas de equação do 1º grau sempre que as operações formam uma cadeia contínua do valor inicial até o valor final.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-02-12",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Princípio da Regressão",
-  "subassunto": "Combinação de frações do valor inicial, fração do restante e retirada fixa",
-  "dificuldade": 5,
-  "raciocinio": "Regrida o segundo dia (75 + 15 = 90 → 120) e só então use 5/12 = 120, pois as duas frações do primeiro dia incidem sobre o total inicial.",
-  "enunciado": "De um depósito de suprimentos, foram retirados um quarto do total inicial pela manhã e um terço desse mesmo total inicial à tarde; no dia seguinte, retirou-se um quarto do que havia sobrado e descartaram-se 15 unidades avariadas, restando exatamente 75 unidades no depósito. Diante desses dados, o depósito continha inicialmente 240 unidades.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Voltando pelo segundo dia, somamos as 15 unidades descartadas às 75 restantes e obtemos 90, que representam 3/4 do que sobrou do primeiro dia, indicando 90 ÷ 3 × 4 = 120 unidades ao fim do primeiro dia. No primeiro dia, tanto 1/4 quanto 1/3 incidiram sobre o total inicial, somando 1/4 + 1/3 = 7/12 retirados e deixando 5/12 do estoque original. Como 5/12 equivalem a 120 unidades, o depósito tinha inicialmente 120 ÷ 5 × 12 = 288 unidades, e não 240.",
-  "pegadinha": "Apresenta 240, exatamente o valor obtido por quem aplica a regressão cega tratando o terço da tarde como fração do restante em vez de fração do total inicial.",
-  "conhecimento": "Quando um mesmo problema mistura frações do total inicial com frações do restante, a reversão etapa a etapa para no bloco de mesma base inicial, que é somado antes da etapa final.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-03-01",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Equação do 1º grau",
-  "subassunto": "Forma geral ax + b = 0 e condição de existência da raiz única",
-  "dificuldade": 5,
-  "raciocinio": "Reescreva a equação na forma ax + b = 0 e exija a ≠ 0 para haver raiz única.",
-  "enunciado": "Na equação real (2m − 6)x + 15 = 3x + 3, na incógnita x, existe solução real única somente quando o parâmetro real m é diferente de 4,5; além disso, para m = 6, a raiz da equação é igual a −4.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: pense numa balança de dois pratos em que o parâmetro m controla quantos pesos x ficam no prato esquerdo. Se o total de x dos dois lados empatar, o x desaparece e não dá para achar um valor único.\nFórmula: ax + b = 0, em que a é o número que multiplica x e b é o termo fixo. Só existe raiz única x = −b ÷ a quando a ≠ 0.\nPasso 1: juntar x à esquerda e números à direita. (2m − 6)x − 3x = 3 − 15 → (2m − 9)x = −12.\nPasso 2: exigir coeficiente de x diferente de zero. 2m − 9 ≠ 0 → 2m ≠ 9 → m ≠ 4,5. Se m = 4,5, fica 0 × x = −12, impossível.\nPasso 3: substituir m = 6. (2 × 6 − 9)x = −12 → 3x = −12 → x = −12 ÷ 3 = −4.\nConclusão: a solução única só existe para m ≠ 4,5 e, com m = 6, a raiz vale −4, exatamente como afirma o item.\nRegra rápida: agrupe todos os termos com x primeiro; equação de 1º grau exige coeficiente de x diferente de zero.",
-  "pegadinha": "A palavra somente leva quem desconfia de termos restritivos a marcar Errado, e quem não passa 3x para o lado esquerdo acha m ≠ 3.",
-  "conhecimento": "Na equação ax + b = 0, a solução única x = −b/a exige primeiro agrupar os termos em x e garantir a ≠ 0.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-03-02",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Equação do 1º grau",
-  "subassunto": "Propriedade distributiva com sinal negativo fora dos parênteses",
-  "dificuldade": 5,
-  "raciocinio": "Aplique a distributiva levando o sinal negativo de −4 para os dois termos dentro dos parênteses.",
-  "enunciado": "Ao resolver a equação do 1º grau 5(2x − 3) − 4(x − 6) = 3(x + 7) − 18 no conjunto dos números reais, obtém-se como raiz única um número inteiro positivo igual a 14.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: imagine abrir caixas lacradas onde um sinal negativo na frente inverte o sinal de tudo o que está lá dentro, como cancelar uma dívida que vira crédito.\nFórmula: propriedade distributiva c(u − v) = c × u − c × v, multiplicando o número externo (com seu sinal) por cada termo interno.\nPasso 1: abrir todos os parênteses com cuidado no sinal. 10x − 15 − 4x + 24 = 3x + 21 − 18.\nPasso 2: reduzir os termos semelhantes de cada lado. 6x + 9 = 3x + 3.\nPasso 3: isolar x e resolver. 6x − 3x = 3 − 9 → 3x = −6 → x = −6 ÷ 3 = −2.\nConclusão: a raiz real é −2, número negativo, e não 14. O valor 14 surge de quem esquece de inverter o sinal em −4 × (−6) e escreve −24 no lugar de +24, obtendo 6x − 39 = 3x + 3.\nRegra rápida: menos com menos dá mais; ao distribuir fator negativo, inverta o sinal de todos os termos dos parênteses.",
-  "pegadinha": "Quem distribui −4 em (x − 6) sem inverter o segundo sinal obtém −4x − 24 e chega exatamente ao valor falso x = 14.",
-  "conhecimento": "Na propriedade distributiva, o sinal negativo antes dos parênteses multiplica e inverte o sinal de cada termo interno.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-03-03",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Equação do 1º grau",
-  "subassunto": "Equação com frações, MMC e sinal negativo antes de numerador composto",
-  "dificuldade": 5,
-  "raciocinio": "Multiplique todos os termos pelo MMC, mantenha parênteses no numerador após o sinal de menos e depois calcule 3x − 4.",
-  "enunciado": "O valor real de x que satisfaz a equação (2x + 1)/3 − (x − 5)/4 = 2, quando substituído na expressão 3x − 4, resulta em 17.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: para somar ou subtrair pedaços de pizzas cortadas em 3 e em 4 fatias, primeiro cortamos tudo em 12 fatias iguais; o sinal de menos antes da segunda pizza vale para o pedaço inteiro dela.\nFórmula: multiplicar todos os termos pelo MMC dos denominadores elimina as frações sem alterar a igualdade.\nPasso 1: usar MMC(3, 4) = 12 em todos os termos, inclusive no 2. 4(2x + 1) − 3(x − 5) = 24.\nPasso 2: aplicar a distributiva nos parênteses. 8x + 4 − 3x + 15 = 24 → 5x + 19 = 24.\nPasso 3: isolar x. 5x = 24 − 19 → 5x = 5 → x = 1.\nPasso 4: substituir x = 1 em 3x − 4. 3 × 1 − 4 = 3 − 4 = −1.\nConclusão: a expressão vale −1, não 17. O resultado 17 vem do descuido de escrever −3x − 15 em vez de −3x + 15, achando x = 7 e 3 × 7 − 4 = 17.\nRegra rápida: sempre coloque parênteses no numerador quando houver sinal de menos antes da fração.",
-  "pegadinha": "O sinal negativo antes de (x − 5)/4 vale para todo o numerador; quem esquece de inverter −5 acha x = 7 e obtém exatamente 17.",
-  "conhecimento": "Ao eliminar denominadores pelo MMC, todo termo da equação é multiplicado e numeradores precedidos de menos exigem parênteses.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-03-04",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Equação do 1º grau",
-  "subassunto": "Equação na forma de proporção e multiplicação cruzada",
-  "dificuldade": 5,
-  "raciocinio": "Multiplique em cruz mantendo parênteses nos numeradores, isole x e confira o valor dos dois lados.",
-  "enunciado": "A única raiz real da equação (3x − 5)/4 = (5x + 1)/6 é x = −17, valor para o qual cada um dos dois membros da igualdade resulta exatamente em −14.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: uma proporção funciona como duas receitas de cozinha na mesma medida; se o resultado das duas panelas é igual, multiplicar o numerador de uma pelo denominador da outra mantém o equilíbrio.\nFórmula: se A ÷ B = C ÷ D (com B e D diferentes de zero), então A × D = B × C.\nPasso 1: multiplicar em cruz com parênteses. 6(3x − 5) = 4(5x + 1).\nPasso 2: aplicar a distributiva. 18x − 30 = 20x + 4.\nPasso 3: isolar x. −30 − 4 = 20x − 18x → −34 = 2x → x = −34 ÷ 2 = −17.\nPasso 4: conferir os dois lados com x = −17. Esquerdo: (3 × (−17) − 5) ÷ 4 = −56 ÷ 4 = −14. Direito: (5 × (−17) + 1) ÷ 6 = −84 ÷ 6 = −14.\nConclusão: tanto a raiz x = −17 quanto o valor comum −14 nos dois membros coincidem com o que o item afirma.\nRegra rápida: na multiplicação cruzada, cada denominador multiplica o numerador inteiro do outro lado.",
-  "pegadinha": "A raiz negativa grande (−17) leva candidatos a desconfiarem da conta e presumirem erro de sinal, além de exigir a verificação dos dois membros.",
-  "conhecimento": "Na igualdade de frações, a multiplicação cruzada transforma a proporção em equação linear e a substituição confirma os dois lados.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-03-05",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Equação do 1º grau",
-  "subassunto": "Frações com termos inteiros e equações equivalentes",
-  "dificuldade": 5,
-  "raciocinio": "Multiplique todos os termos da primeira equação por 10 para achar x e substitua esse x na segunda para encontrar k.",
-  "enunciado": "Para que as equações 3x/5 − 4 = x/2 − 1 e 4(x − 25) − 3k = −1 admitam a mesma raiz real x, o parâmetro real k deve ser obrigatoriamente igual a 7.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: pense em duas fechaduras que precisam abrir com a mesma chave. Primeiro descobrimos qual chave (valor de x) abre a primeira fechadura e depois ajustamos o pino k da segunda para ela aceitar essa mesma chave.\nFórmula: equações equivalentes têm o mesmo valor de x; para tirar frações, multiplicam-se todos os termos pelo MMC dos denominadores.\nPasso 1: usar MMC(5, 2) = 10 em toda a primeira equação. 6x − 40 = 5x − 10.\nPasso 2: isolar x. 6x − 5x = −10 + 40 → x = 30.\nPasso 3: substituir x = 30 na segunda equação. 4(30 − 25) − 3k = −1 → 4 × 5 − 3k = −1 → 20 − 3k = −1.\nPasso 4: isolar k. 20 + 1 = 3k → 21 = 3k → k = 21 ÷ 3 = 7.\nConclusão: a raiz comum é x = 30 e exige k = 7, confirmando integralmente a afirmação.\nRegra rápida: ao aplicar o MMC, nunca deixe os números inteiros sem fração de fora da multiplicação.",
-  "pegadinha": "O advérbio obrigatoriamente tenta induzir marcação de Errado, e quem esquece de multiplicar −4 e −1 por 10 encontra x = 3 e k = −29.",
-  "conhecimento": "Duas equações são equivalentes quando compartilham a mesma raiz; ao eliminar denominadores, todo termo inteiro também é multiplicado pelo MMC.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-03-06",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Problemas de 1º grau",
-  "subassunto": "Fração de um total com acréscimo ou desconto e restante conhecido",
-  "dificuldade": 5,
-  "raciocinio": "Monte a equação somando a parte da equipe A (3/8 de x menos 10) com os 60 da equipe B e igualando ao total x.",
-  "enunciado": "Na conferência de um lote de autos de infração, a equipe A analisou 10 autos a menos que 3/8 do total do lote, e a equipe B analisou os 60 autos restantes. Nessa situação, o lote possuía exatamente 112 autos de infração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: imagine um tanque dividido entre duas pessoas. Se a primeira pega 10 litros a menos que sua cota, esses 10 litros sobram dentro da parte da segunda pessoa; logo a cota da segunda vale menos que o que ela recebeu.\nFórmula: parte A + parte B = total x, traduzindo “10 a menos que 3/8 do total” como (3 ÷ 8) × x − 10.\nPasso 1: montar a equação. (3x ÷ 8) − 10 + 60 = x → (3x ÷ 8) + 50 = x.\nPasso 2: agrupar os termos com x. 50 = x − (3x ÷ 8) → 50 = 5x ÷ 8.\nPasso 3: resolver para x. 5x = 50 × 8 = 400 → x = 400 ÷ 5 = 80 autos.\nConclusão: o lote tinha 80 autos (20 na equipe A e 60 na B), não 112. O valor 112 vem de quem soma 10 a 60 em vez de subtrair, calculando 5x ÷ 8 = 70.\nRegra rápida: nunca chute se soma ou subtrai o ajuste; escreva a soma das partes igual ao total x.",
-  "pegadinha": "A frase 10 autos a menos faz o aluno somar 10 aos 60 restantes e igualar 5/8 a 70, chegando exatamente ao distrator inteiro 112.",
-  "conhecimento": "Em problemas de fração com acréscimo ou desconto, somar todas as expressões das partes e igualar a x evita inverter o sinal do ajuste.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-03-07",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Problemas de 1º grau",
-  "subassunto": "Frações sucessivas sobre o restante",
-  "dificuldade": 5,
-  "raciocinio": "Multiplique as frações que sobram em cada etapa para igualar ao resto final de 36 cones e depois calcule o segundo bloqueio.",
-  "enunciado": "Uma viatura saiu com um estoque de cones e empregou 1/4 do total no primeiro bloqueio, 2/5 do restante no segundo e 1/3 do que ainda sobrou no terceiro, restando 36 cones. Logo, o estoque inicial era de 120 cones, tendo sido usados exatamente 36 cones no segundo bloqueio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: pense em fazer três compras na viagem usando sempre uma fração do dinheiro que ainda está na carteira. Cada etapa reduz o que sobrou antes, e não o valor inicial.\nFórmula: sobra final = total x × (fração restante 1) × (fração restante 2) × (fração restante 3).\nPasso 1: achar o que sobra em cada etapa. Gastou 1/4, sobram 3/4; gastou 2/5 do resto, sobram 3/5; gastou 1/3 do novo resto, sobram 2/3.\nPasso 2: multiplicar as frações que sobram. (3 ÷ 4) × (3 ÷ 5) × (2 ÷ 3) = 18 ÷ 60 = 3 ÷ 10.\nPasso 3: igualar à sobra de 36 cones. (3 ÷ 10) × x = 36 → 3x = 360 → x = 120 cones.\nPasso 4: conferir o segundo bloqueio. Após usar 1/4 de 120 (30), restaram 90; no segundo usou 2/5 de 90 = 36 cones.\nConclusão: o estoque inicial era 120 e o segundo bloqueio usou 36 cones, exatamente como afirmado.\nRegra rápida: em frações do restante, multiplique as frações complementares (o que sobra) em sequência.",
-  "pegadinha": "Somar as frações 1/4 + 2/5 + 1/3 diretamente sobre o total, sem aplicar sobre o restante, leva a erro imediato na montagem da equação.",
-  "conhecimento": "Quando cada fração incide sobre o restante da etapa anterior, a sobra final corresponde ao produto sucessivo das frações complementares.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-03-08",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Problemas de 1º grau",
-  "subassunto": "Problemas de idades no passado e no futuro",
-  "dificuldade": 5,
-  "raciocinio": "Escreva a idade atual de Bruno como x e a de Carlos como x + 12, ajuste os tempos (+5 e −3) e use parênteses no dobro.",
-  "enunciado": "Atualmente, Carlos é 12 anos mais velho que Bruno, e a idade que Carlos terá daqui a 5 anos corresponde ao dobro da idade que Bruno tinha há 3 anos. Com base nessas informações, a idade atual de Carlos é igual a 32 anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: imagine duas marcas num calendário separadas por 12 anos. Daqui a 5 anos você avança 5 casas na idade de Carlos; há 3 anos você volta 3 casas na de Bruno, e o dobro vale para a idade inteira dele naquele passado.\nFórmula: se Bruno tem x hoje, Carlos tem x + 12; daqui a t anos soma-se t e há t anos subtrai-se t.\nPasso 1: escrever as idades nos tempos pedidos. Carlos daqui a 5 anos = (x + 12) + 5 = x + 17. Bruno há 3 anos = x − 3.\nPasso 2: montar a equação com parênteses no dobro. x + 17 = 2(x − 3).\nPasso 3: distribuir e resolver. x + 17 = 2x − 6 → 17 + 6 = 2x − x → x = 23 anos (Bruno).\nPasso 4: achar Carlos hoje. 23 + 12 = 35 anos.\nConclusão: Carlos tem 35 anos hoje, não 32. O número 32 sai de quem escreve 2x − 3 sem parênteses, achando x = 20 e Carlos = 32.\nRegra rápida: em problemas de idade, sempre coloque entre parênteses a expressão do passado ou futuro antes de multiplicar.",
-  "pegadinha": "Esquecer os parênteses ao dobrar (x − 3) gera 2x − 3 em vez de 2x − 6, produzindo x = 20 e a idade falsa de 32 anos para Carlos.",
-  "conhecimento": "Em problemas de idades, o fator multiplicativo (dobro, triplo) incide sobre toda a expressão temporal entre parênteses.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-03-09",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Problemas de 1º grau",
-  "subassunto": "Distribuição em grupos iguais com relação proporcional",
-  "dificuldade": 5,
-  "raciocinio": "Subtraia os 8 agentes da central, multiplique o número de equipes g por 3g igualando a 147 e depois calcule 3g.",
-  "enunciado": "De um efetivo de 155 agentes, 8 permaneceram na central de comando e os demais foram distribuídos igualmente em equipes de patrulhamento, de modo que cada equipe ficou com o triplo do número total de equipes formadas. Nessa distribuição, cada equipe contou com exatamente 21 agentes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: imagine arrumar cadeiras em fileiras iguais num auditório depois de separar 8 cadeiras para a mesa principal. O total de cadeiras nas fileiras é o número de fileiras vezes quantas cadeiras cabem em cada uma.\nFórmula: total nas equipes = (número de equipes g) × (agentes por equipe), com agentes por equipe = 3g.\nPasso 1: descontar os 8 agentes da central. 155 − 8 = 147 agentes nas equipes.\nPasso 2: montar a equação com g equipes e 3g agentes em cada. g × 3g = 147 → 3g² = 147.\nPasso 3: dividir por 3 e extrair a raiz positiva. g² = 147 ÷ 3 = 49 → g = 7 equipes.\nPasso 4: calcular agentes por equipe. 3 × 7 = 21 agentes.\nConclusão: foram 7 equipes com 21 agentes cada (7 × 21 + 8 = 155), exatamente como o item descreve.\nRegra rápida: após achar g, releia o pedido para não confundir número de grupos com quantidade em cada grupo.",
-  "pegadinha": "O enunciado exige separar primeiro os 8 agentes da central e lembrar ao final que o valor pedido é 3g (21), e não g (7).",
-  "conhecimento": "Na distribuição em grupos iguais com relação de proporcionalidade, o produto do número de grupos pelo tamanho de cada grupo iguala o efetivo distribuído.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-03-10",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Problemas de 1º grau",
-  "subassunto": "Tradução algébrica de relações encadeadas entre três partes",
-  "dificuldade": 5,
-  "raciocinio": "Expresse os três turnos em função da manhã x, dividindo toda a expressão da tarde por 2 ao montar o turno da noite.",
-  "enunciado": "Em três turnos, uma unidade registrou 142 autuações, de modo que a tarde teve 8 autuações a menos que o dobro da manhã e a noite teve 10 autuações a mais que a metade da tarde. Nessa operação, o turno da manhã registrou exatamente 37 autuações.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: pense em dividir uma conta de 142 reais entre três amigos escrevendo o valor de todos a partir do primeiro. Ao calcular metade da parte do segundo amigo, a divisão por 2 vale para tudo o que compõe o valor dele.\nFórmula: manhã + tarde + noite = 142, chamando a manhã de x.\nPasso 1: traduzir cada turno. Manhã = x; tarde = 2x − 8; noite = (2x − 8) ÷ 2 + 10.\nPasso 2: simplificar a noite dividindo os dois termos por 2. (2x − 8) ÷ 2 = x − 4; somando 10, noite = x + 6.\nPasso 3: somar os três turnos. x + (2x − 8) + (x + 6) = 142 → 4x − 2 = 142.\nPasso 4: isolar x. 4x = 144 → x = 144 ÷ 4 = 36 autuações.\nConclusão: a manhã teve 36 autuações (tarde 64 e noite 42), não 37. O valor 37 surge de dividir só 2x por 2 e esquecer de dividir −8 por 2, montando 4x − 6 = 142.\nRegra rápida: metade de uma soma ou diferença divide cada termo dela por 2.",
-  "pegadinha": "Ao calcular metade de (2x − 8), dividir apenas 2x por 2 e manter −8 sem dividir produz a equação falsa 4x − 6 = 142 e x = 37.",
-  "conhecimento": "Na tradução algébrica, dividir uma expressão composta por 2 exige dividir todos os seus termos, nunca apenas o termo com incógnita.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-03-11",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Equação do 1º grau",
-  "subassunto": "Equação fracionária com múltiplos denominadores e raiz racional não inteira",
-  "dificuldade": 5,
-  "raciocinio": "Multiplique toda a equação pelo MMC de 4, 6 e 3 (12), aplique distributiva cuidando do sinal negativo e simplifique.",
-  "enunciado": "A única solução real da equação (3x − 2)/4 − (x + 4)/6 = (x − 1)/3 é uma fração irredutível igual a 10/3, situada estritamente entre os inteiros 3 e 4.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: somar medidas vindas de réguas diferentes fica simples quando convertemos tudo para a mesma unidade. Aqui o 12 serve de régua comum para quartos, sextos e terços.\nFórmula: multiplicar ambos os lados pelo MMC dos denominadores conserva a raiz da equação.\nPasso 1: multiplicar todos os termos por MMC(4, 6, 3) = 12. 3(3x − 2) − 2(x + 4) = 4(x − 1).\nPasso 2: abrir os parênteses com atenção ao sinal de −2. 9x − 6 − 2x − 8 = 4x − 4.\nPasso 3: reduzir e isolar x. 7x − 14 = 4x − 4 → 7x − 4x = −4 + 14 → 3x = 10 → x = 10 ÷ 3.\nPasso 4: conferir o intervalo. 10 ÷ 3 = 3,33..., entre 3 e 4, e 10 e 3 não têm divisor comum além de 1 (fração irredutível).\nConclusão: a raiz é mesmo 10/3, entre 3 e 4. Quem erra o sinal em −2 × (+4) acha o inteiro falso −2 e rejeita 10/3.\nRegra rápida: raiz em fração não indica erro; revise o sinal antes dos parênteses.",
-  "pegadinha": "Quem erra o sinal em −2(x + 4) escrevendo −2x + 8 encontra a solução inteira x = −2 e julga erroneamente que a fração 10/3 está incorreta.",
-  "conhecimento": "Uma equação do 1º grau com coeficientes inteiros pode ter raiz racional não inteira, e o sinal negativo antes da fração afeta todo o numerador.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-03-12",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Equação do 1º grau",
-  "subassunto": "Conceitos de aritmética e álgebra e restrição a ≠ 0 em ax + b = 0",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se a fórmula x = −b/a funciona para todo a real, testando o caso limite a = 0.",
-  "enunciado": "Enquanto a aritmética trata das operações entre números, a álgebra ocupa-se da manipulação formal de equações e estruturas algébricas; nesse contexto, toda expressão da forma ax + b = 0, com a e b reais quaisquer, constitui equação do 1º grau com raiz real única dada por x = −b/a.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: a aritmética é como somar suas compras no caixa com valores conhecidos, enquanto a álgebra cria uma regra com letras para qualquer valor. Mas nenhuma regra permite dividir uma conta por zero pessoas.\nRegra: a forma geral ax + b = 0 só define equação do 1º grau e só admite a fórmula x = −b ÷ a quando o coeficiente a é diferente de zero (a ≠ 0). A primeira parte sobre aritmética e álgebra está correta, mas a segunda falha ao permitir a = 0. Com a = 0 e b ≠ 0 (ex.: 0x + 5 = 0), não existe solução; com a = 0 e b = 0 (0x + 0 = 0), qualquer número real é solução.\nConclusão: nem toda expressão ax + b = 0 com a e b reais quaisquer é equação do 1º grau com raiz única, pois falta a exigência a ≠ 0. O erro comum é memorizar x = −b ÷ a sem conferir se o denominador pode zerar.\nRegra rápida: em ax + b = 0, o coeficiente b pode ser zero, mas o coeficiente a nunca pode ser zero.",
-  "pegadinha": "A primeira metade correta sobre aritmética e álgebra disfarça a generalização indevida de permitir a = 0 em ax + b = 0.",
-  "conhecimento": "Para que ax + b = 0 seja equação do 1º grau com raiz única x = −b/a, é indispensável que a ≠ 0, pois não existe divisão por zero.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-04-01",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Coeficientes da equação do 2º grau",
-  "subassunto": "Forma reduzida fora de ordem e condição a ≠ 0",
-  "dificuldade": 5,
-  "raciocinio": "Juntar todos os termos de um lado só antes de olhar o coeficiente de x².",
-  "enunciado": "Na equação real (k − 3)x² + 2k = 2x² + 4x − 1, o valor k = 3 é o único número real que impede a expressão de ser uma equação do 2º grau.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense numa balança de dois pratos com pesos espalhados dos dois lados; só dá para saber o peso real de cada item depois de juntar tudo no mesmo prato.\nFórmula: Forma reduzida ax² + bx + c = 0, em que a é o número que multiplica x², b multiplica x e c é o termo livre. Para ser do 2º grau, a precisa ser diferente de zero (a ≠ 0).\nPasso 1: Passar todos os termos da direita para a esquerda, trocando os sinais. (k − 3)x² − 2x² − 4x + 2k + 1 = 0.\nPasso 2: Juntar os termos com x². (k − 3 − 2)x² = (k − 5)x², logo a = k − 5.\nPasso 3: Igualar a a zero para achar o valor proibido. k − 5 = 0 dá k = 5.\nConclusão: Quando k = 3, temos a = 3 − 5 = −2, então a equação continua sendo do 2º grau. O item afirma k = 3 porque olhou apenas para (k − 3)x² e esqueceu de subtrair o 2x² do outro lado.\nRegra rápida: Antes de identificar a, b e c, jogue tudo para um lado só e iguale a zero.",
-  "pegadinha": "Olhar só para o parêntese (k − 3)x² e esquecer o 2x² do lado direito da igualdade.",
-  "conhecimento": "Uma expressão só é equação do 2º grau quando o coeficiente de x² na forma reduzida é diferente de zero.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-04-02",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Equação do 2º grau completa",
-  "subassunto": "Fórmula resolutiva com a ≠ 1 e diferença entre raízes de sinais opostos",
-  "dificuldade": 5,
-  "raciocinio": "Reduzir a equação a zero, achar as duas raízes e cuidar do sinal ao subtrair a raiz negativa.",
-  "enunciado": "Considere a equação do 2º grau 6x² − 22x = 8 no conjunto dos números reais. A diferença entre a maior e a menor de suas raízes é igual a 13/3.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Medir a diferença entre um valor positivo e um negativo é como medir a distância entre 4 °C acima de zero e 1/3 °C abaixo de zero no termômetro: os dois trechos se somam.\nFórmula: Δ = b² − 4 × a × c e x = (−b ± √Δ) ÷ (2 × a), em que a, b e c são os coeficientes da forma ax² + bx + c = 0. Ela entrega as duas raízes da equação completa.\nPasso 1: Passar o 8 para a esquerda e simplificar dividindo tudo por 2. 6x² − 22x − 8 = 0 vira 3x² − 11x − 4 = 0 (a = 3, b = −11, c = −4).\nPasso 2: Calcular o discriminante. Δ = (−11)² − 4 × 3 × (−4) = 121 + 48 = 169, e √169 = 13.\nPasso 3: Achar as raízes. x₁ = (11 + 13) ÷ 6 = 4 e x₂ = (11 − 13) ÷ 6 = −2/6 = −1/3.\nPasso 4: Subtrair a menor da maior. 4 − (−1/3) = 4 + 1/3 = 12/3 + 1/3 = 13/3.\nConclusão: A diferença entre a maior e a menor raiz é exatamente 13/3, confirmando a afirmação.\nRegra rápida: Ao subtrair uma raiz negativa, menos com menos vira mais e os valores se somam.",
-  "pegadinha": "Fazer 4 − 1/3 = 11/3 esquecendo que a segunda raiz é negativa, ou dividir por 2 em vez de 2a.",
-  "conhecimento": "Na equação completa ax² + bx + c = 0, as raízes vêm de x = (−b ± √Δ) ÷ (2a), e a diferença entre elas considera seus sinais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-04-03",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Discriminante",
-  "subassunto": "Duas raízes reais e iguais (Δ = 0) com parâmetro no coeficiente b",
-  "dificuldade": 5,
-  "raciocinio": "Igualar Δ a zero e lembrar que k² = 144 gera duas soluções reais, uma positiva e uma negativa.",
-  "enunciado": "Para que a equação 4x² + kx + 9 = 0 admita duas raízes reais e iguais, o coeficiente real k deve assumir um único valor possível, igual a 12.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Dois caminhos opostos a partir do mesmo marco, 12 km ao norte ou 12 km ao sul, têm exatamente a mesma distância ao quadrado.\nFórmula: Δ = b² − 4 × a × c, em que a é o coeficiente de x², b o de x e c o termo livre. Para duas raízes reais e iguais, o discriminante precisa ser zero (Δ = 0).\nPasso 1: Identificar os coeficientes em 4x² + kx + 9 = 0. Temos a = 4, b = k e c = 9.\nPasso 2: Igualar o discriminante a zero. Δ = k² − 4 × 4 × 9 = k² − 144 = 0.\nPasso 3: Isolar k². k² = 144, o que dá dois resultados reais: k = 12 ou k = −12.\nConclusão: Existem dois valores possíveis para k (12 e −12), não um único valor. O erro do item vem do descuido de tirar √144 e lembrar apenas do número positivo.\nRegra rápida: Quando a incógnita está ao quadrado (k² = número positivo), sempre há duas soluções, uma positiva e outra negativa.",
-  "pegadinha": "Extrair √144 = 12 e esquecer que (−12)² também resulta em 144.",
-  "conhecimento": "A condição Δ = 0 com o parâmetro em b produz equação do tipo k² = constante, admitindo valores opostos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-04-04",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Discriminante",
-  "subassunto": "Duas raízes reais e distintas (Δ > 0) com parâmetro no termo independente",
-  "dificuldade": 5,
-  "raciocinio": "Impor Δ > 0 estritamente (sem o igual) e distribuir o sinal de −4 sobre todo o termo c = m + 2.",
-  "enunciado": "Na equação x² − 6x + (m + 2) = 0, em que m é um número inteiro, o maior valor de m para que existam duas raízes reais e distintas é igual a 6.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense numa ponte com limite estritamente abaixo de 7 toneladas: um caminhão de 7 toneladas exatas já não passa, então o maior peso inteiro permitido é 6.\nFórmula: Δ = b² − 4 × a × c, com a = 1, b = −6 e c = m + 2. Para duas raízes reais e distintas, é obrigatório ter Δ > 0 (estritamente maior que zero).\nPasso 1: Substituir os coeficientes na fórmula do discriminante. Δ = (−6)² − 4 × 1 × (m + 2).\nPasso 2: Aplicar a multiplicação nos dois termos dentro dos parênteses. Δ = 36 − 4m − 8 = 28 − 4m.\nPasso 3: Impor Δ > 0. 28 − 4m > 0 dá 28 > 4m, logo m < 7.\nPasso 4: Como m é inteiro e precisa ser menor que 7, o maior valor possível é m = 6.\nConclusão: Para m = 6, Δ = 4 > 0 (raízes 2 e 4); já para m = 7, Δ = 0 e as raízes ficam iguais. A afirmação confere.\nRegra rápida: Raízes distintas exigem Δ > 0 sem incluir o zero; quando m < 7, o maior inteiro é 6.",
-  "pegadinha": "Usar Δ ≥ 0 e aceitar m = 7, caso em que Δ zera e as raízes deixam de ser distintas.",
-  "conhecimento": "Duas raízes reais e distintas exigem Δ > 0 estritamente, excluindo o valor que anula o discriminante.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-04-05",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Discriminante",
-  "subassunto": "Ausência de raízes reais (Δ < 0) com coeficientes negativos",
-  "dificuldade": 5,
-  "raciocinio": "Controlar os três sinais negativos em −4ac para não inverter o sinal de 8k na desigualdade Δ < 0.",
-  "enunciado": "A equação −2x² + 6x − k = 0 não possui nenhuma raiz real somente quando o parâmetro real k é estritamente maior que 4,5.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Imagine uma conta bancária que começa com R$ 36 e perde R$ 8 por tarifa; ela só fica no vermelho quando o total de tarifas passa de 36.\nFórmula: Δ = b² − 4 × a × c, em que a = −2, b = 6 e c = −k. Uma equação do 2º grau não possui raízes reais quando Δ < 0.\nPasso 1: Calcular o produto 4 × a × c com cuidado nos sinais. 4 × (−2) × (−k) = +8k.\nPasso 2: Montar o discriminante subtraindo esse valor de b². Δ = 6² − (+8k) = 36 − 8k.\nPasso 3: Impor Δ < 0. 36 − 8k < 0 dá 36 < 8k, logo k > 36 ÷ 8, ou seja, k > 4,5.\nConclusão: Para k = 4,5, Δ = 0 e existe raiz real; para k < 4,5, Δ > 0 e existem duas raízes reais. Logo, não há raiz real somente quando k > 4,5.\nRegra rápida: Com três sinais de menos em −4ac, o resultado continua negativo; confira cada sinal passo a passo.",
-  "pegadinha": "Errar o jogo de sinais em −4 × (−2) × (−k) e trocar −8k por +8k, além de desconfiar da palavra “somente”.",
-  "conhecimento": "A equação não admite raiz real se, e somente se, Δ < 0, respeitando os sinais de a e c no cálculo de −4ac.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-04-06",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Raiz e coeficiente desconhecido",
-  "subassunto": "Substituição da raiz conhecida e determinação da segunda raiz",
-  "dificuldade": 5,
-  "raciocinio": "Substituir x = −2 para descobrir p e, depois, manter o sinal negativo ao calcular a segunda raiz pelo produto.",
-  "enunciado": "Se −2 é uma das raízes reais da equação 2x² − px + 6 = 0, então o coeficiente real p vale −7 e a outra raiz da equação é igual a 1,5.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Saber uma raiz é ter uma chave que abre a fechadura: ao colocá-la no lugar de x, a equação zera e revela o coeficiente escondido.\nFórmula: Na equação ax² + bx + c = 0, a raiz zera a expressão e o produto das raízes vale x₁ × x₂ = c ÷ a.\nPasso 1: Trocar x por −2 em 2x² − px + 6 = 0. 2 × (−2)² − p × (−2) + 6 = 0.\nPasso 2: Resolver os sinais e achar p. 2 × 4 + 2p + 6 = 0 vira 14 + 2p = 0, logo p = −7.\nPasso 3: Reescrever a equação com p = −7. 2x² − (−7)x + 6 = 0 vira 2x² + 7x + 6 = 0.\nPasso 4: Usar o produto das raízes para achar x₂. (−2) × x₂ = 6 ÷ 2 = 3, logo x₂ = 3 ÷ (−2) = −1,5.\nConclusão: A primeira parte (p = −7) bate, mas a outra raiz é −1,5, e não 1,5. O número 1,5 surge ao dividir 3 por 2 esquecendo o sinal negativo de −2.\nRegra rápida: Quando o produto das raízes é positivo e uma raiz é negativa, a outra raiz também é negativa.",
-  "pegadinha": "Confirmar corretamente que p = −7 e baixar a guarda no sinal da segunda raiz, aceitando 1,5 em vez de −1,5.",
-  "conhecimento": "Substituir uma raiz conhecida determina o coeficiente faltante, e o produto c ÷ a preserva o sinal da segunda raiz.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-04-07",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Equação do 2º grau incompleta",
-  "subassunto": "Equação sem termo independente (c = 0) e perda da raiz nula",
-  "dificuldade": 5,
-  "raciocinio": "Expandir, passar tudo para o mesmo lado e colocar x em evidência, sem dividir os dois lados por x.",
-  "enunciado": "No conjunto dos números reais, a equação 3x(x − 2) = 9x admite como solução exclusivamente o valor x = 5.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Cortar x dos dois lados de uma equação é como fechar uma porta sem conferir se havia alguém atrás dela: você joga fora a resposta x = 0.\nFórmula: Equação incompleta sem termo independente (ax² + bx = 0) se resolve colocando x em evidência: x(ax + b) = 0, dando x = 0 ou x = −b ÷ a.\nPasso 1: Multiplicar o parêntese. 3x(x − 2) = 9x vira 3x² − 6x = 9x.\nPasso 2: Trazer tudo para o lado esquerdo. 3x² − 6x − 9x = 0 vira 3x² − 15x = 0.\nPasso 3: Colocar 3x em evidência. 3x(x − 5) = 0.\nPasso 4: Igualar cada fator a zero. 3x = 0 dá x = 0; x − 5 = 0 dá x = 5.\nConclusão: O conjunto solução real é {0, 5}, não apenas 5. O erro do item ocorre ao dividir os dois lados por x logo no início, apagando a raiz nula.\nRegra rápida: Nunca corte a incógnita x dos dois lados; passe tudo para um lado e fatore.",
-  "pegadinha": "Cancelar o x dos dois lados de 3x(x − 2) = 9x, perdendo a raiz x = 0.",
-  "conhecimento": "Toda equação do 2º grau incompleta com c = 0 possui obrigatoriamente zero como uma de suas raízes.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-04-08",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Equação do 2º grau incompleta",
-  "subassunto": "Equação sem termo em x (b = 0) e simetria das raízes",
-  "dificuldade": 5,
-  "raciocinio": "Verificar que a e c com sinais contrários tornam −c ÷ a sempre positivo, gerando raízes opostas.",
-  "enunciado": "Toda equação do 2º grau incompleta da forma ax² + c = 0, com a e c reais não nulos e de sinais contrários, possui sempre duas raízes reais opostas cuja soma é nula.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense numa gangorra equilibrada bem no centro: dois pesos iguais em lados opostos ficam à mesma distância do meio e, juntos, têm soma zero.\nRegra: Na equação incompleta ax² + c = 0 (onde b = 0), isolar x² resulta em x² = −c ÷ a. Quando a e c são não nulos e têm sinais contrários, a divisão c ÷ a é negativa, então −c ÷ a fica sempre positivo. Ao extrair a raiz quadrada de um número positivo, obtemos exatamente dois valores reais opostos, +√(−c ÷ a) e −√(−c ÷ a), cuja soma é nula.\nConclusão: Como a e c não podem ser zero e têm sinais opostos, não há exceção: as duas raízes reais sempre existem, são simétricas e somam zero.\nRegra rápida: Em ax² + c = 0, a e c com sinais contrários garantem duas raízes opostas; com sinais iguais, não há raiz real.",
-  "pegadinha": "Confundir a condição de sinais contrários com sinais iguais ou desconfiar dos termos “Toda” e “sempre”.",
-  "conhecimento": "Em ax² + c = 0 com a e c não nulos de sinais opostos, x² = −c ÷ a > 0 produz duas raízes simétricas de soma zero.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-04-09",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Equação do 2º grau incompleta",
-  "subassunto": "Equação sem termo em x (b = 0) sem solução real",
-  "dificuldade": 5,
-  "raciocinio": "Isolar x² respeitando a troca de sinais ao mudar de lado e observar que x² negativo não tem raiz real.",
-  "enunciado": "A equação incompleta 5x² + 12 = x² − 4 admite, no conjunto dos números reais, duas raízes simétricas, iguais a −2 e 2.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Imagine tentar montar um piso quadrado com área negativa: no mundo real, multiplicar qualquer número por ele mesmo nunca gera resultado negativo.\nFórmula: Na equação incompleta ax² + c = 0, isolamos x² = −c ÷ a. Só existem raízes reais quando −c ÷ a ≥ 0.\nPasso 1: Juntar os termos com x² à esquerda e os números à direita, trocando o sinal de quem muda de lado. 5x² − x² = −4 − 12.\nPasso 2: Simplificar os dois lados. 4x² = −16.\nPasso 3: Dividir por 4. x² = −16 ÷ 4 = −4.\nConclusão: Nenhum número real ao quadrado vale −4, logo não existe raiz real. As raízes −2 e 2 só aparecem para quem erra o sinal ao passar o 12 ou o −4 de lado e chega em 4x² = 16.\nRegra rápida: Depois de isolar x², olhe o sinal do outro lado: se for negativo, pare, pois não há raiz real.",
-  "pegadinha": "Trocar o sinal de −4 ou esquecer de trocar o de +12 ao isolar x², obtendo x² = 4 em vez de x² = −4.",
-  "conhecimento": "Na equação incompleta ax² + c = 0, se o isolamento resulta em x² < 0, o conjunto solução nos reais é vazio.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-04-10",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Soma e produto das raízes",
-  "subassunto": "Soma dos inversos das raízes em equação fora de ordem",
-  "dificuldade": 5,
-  "raciocinio": "Organizar na forma reduzida, confirmar Δ > 0 e usar S ÷ P para achar 1/x₁ + 1/x₂ sem calcular as raízes.",
-  "enunciado": "Na equação 2x² + 5 = 9x, cujas raízes reais são x₁ e x₂, o valor da soma dos inversos 1/x₁ + 1/x₂ é igual a 1,8.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Somar os inversos de dois valores desconhecidos é como somar duas frações sem abrir o pacote de cada número: o atalho junta a soma em cima e o produto embaixo.\nFórmula: Em ax² + bx + c = 0, a soma é S = −b ÷ a, o produto é P = c ÷ a, e 1/x₁ + 1/x₂ = (x₁ + x₂) ÷ (x₁ × x₂) = S ÷ P.\nPasso 1: Colocar 2x² + 5 = 9x na forma reduzida. 2x² − 9x + 5 = 0 (a = 2, b = −9, c = 5).\nPasso 2: Conferir que as raízes são reais e não nulas. Δ = (−9)² − 4 × 2 × 5 = 41 > 0 e c = 5 ≠ 0.\nPasso 3: Achar soma e produto. S = −(−9) ÷ 2 = 9/2 e P = 5 ÷ 2 = 5/2.\nPasso 4: Dividir S por P. (9/2) ÷ (5/2) = 9/5 = 1,8.\nConclusão: A soma dos inversos resulta exatamente em 1,8, confirmando o enunciado.\nRegra rápida: Para 1/x₁ + 1/x₂, não precisa achar cada raiz: faça S ÷ P, que equivale a −b ÷ c.",
-  "pegadinha": "Usar b = +9 sem passar 9x para o lado esquerdo, chegando ao resultado negativo −1,8.",
-  "conhecimento": "A soma dos inversos das raízes não nulas de ax² + bx + c = 0 vale S ÷ P = −b ÷ c.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-04-11",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Montagem da equação do 2º grau",
-  "subassunto": "Construção de equação com coeficientes inteiros a partir de raízes fracionárias",
-  "dificuldade": 5,
-  "raciocinio": "Calcular S e P das frações, montar x² − Sx + P = 0 sem esquecer o sinal negativo em S, e multiplicar pelo denominador.",
-  "enunciado": "A equação do 2º grau com coeficientes inteiros que tem os números 2/3 e −1/2 como raízes pode ser escrita na forma reduzida 6x² + x − 2 = 0.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Montar a equação a partir das raízes é seguir uma receita de trás para frente: o cuidado está no sinal do termo do meio, que entra invertido.\nFórmula: Conhecendo a soma S = x₁ + x₂ e o produto P = x₁ × x₂, a equação fica x² − Sx + P = 0. Podemos multiplicar tudo pelo mesmo número para tirar frações.\nPasso 1: Somar as raízes 2/3 e −1/2. S = 2/3 − 1/2 = 4/6 − 3/6 = 1/6.\nPasso 2: Multiplicar as raízes. P = (2/3) × (−1/2) = −2/6 = −1/3.\nPasso 3: Montar x² − Sx + P = 0. x² − (1/6)x − 1/3 = 0.\nPasso 4: Multiplicar todos os termos por 6. 6x² − x − 2 = 0.\nConclusão: A equação correta é 6x² − x − 2 = 0, e não 6x² + x − 2 = 0. O sinal de + antes do x surge quando se esquece o sinal de menos da fórmula x² − Sx + P = 0.\nRegra rápida: Na hora de montar a equação pelas raízes, troque o sinal da soma e mantenha o sinal do produto.",
-  "pegadinha": "Escrever x² + Sx + P = 0 em vez de x² − Sx + P = 0, invertendo o sinal do coeficiente b.",
-  "conhecimento": "A equação do 2º grau de raízes conhecidas segue x² − Sx + P = 0, podendo ser multiplicada por constante não nula.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-04-12",
-  "materia": "rlm",
-  "aula": "rlm-08",
-  "topico": "Problemas com equação do 2º grau",
-  "subassunto": "Modelagem de repartição e interpretação da raiz positiva",
-  "dificuldade": 5,
-  "raciocinio": "Equacionar a diferença de cones por posto, resolver a equação do 2º grau e calcular 120 ÷ n ao final.",
-  "enunciado": "Em uma operação rodoviária, 120 cones foram repartidos igualmente entre n postos de fiscalização. Se houvesse 2 postos a mais, cada posto receberia 3 cones a menos. Nessa situação, cada posto recebeu inicialmente 15 cones.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Repartir 120 cones entre postos é como dividir uma pizza: se chegam 2 pessoas a mais, cada uma ganha menos fatias, e essa diferença monta a equação.\nFórmula: No início, cada posto recebe 120 ÷ n cones; com n + 2 postos, recebe 120 ÷ (n + 2). A equação final usa Δ = b² − 4ac e n = (−b ± √Δ) ÷ (2a).\nPasso 1: Escrever a diferença de 3 cones. 120 ÷ n − 120 ÷ (n + 2) = 3.\nPasso 2: Multiplicar tudo por n(n + 2). 120(n + 2) − 120n = 3n(n + 2), logo 3n² + 6n − 240 = 0.\nPasso 3: Dividir por 3. n² + 2n − 80 = 0.\nPasso 4: Achar n. Δ = 4 + 320 = 324 (√324 = 18); n₁ = (−2 + 18) ÷ 2 = 8 e n₂ = −10 (descartado).\nPasso 5: Achar os cones iniciais por posto. 120 ÷ 8 = 15 cones.\nConclusão: Com 8 postos são 15 cones cada e, com 10 postos, 12 cones (3 a menos), confirmando o enunciado.\nRegra rápida: Após achar a raiz positiva, confira se o item pede x ou uma conta feita com x.",
-  "pegadinha": "Parar na raiz n = 8 e achar que o item errou ao dizer 15, ou confundir os 15 cones iniciais com os 12 da hipótese.",
-  "conhecimento": "Problemas modelados por equação do 2º grau exigem descartar raízes incompatíveis com o contexto e retornar à grandeza pedida.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-05-01",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Divisão diretamente proporcional com frações",
-  "subassunto": "Redução ao mesmo denominador para repartição proporcional a três frações",
-  "dificuldade": 5,
-  "raciocinio": "Igualar os denominadores pelo MMC antes de somar os pesos, sem usar apenas os numeradores.",
-  "enunciado": "Um lote de 138 cones de sinalização será distribuído entre três postos rodoviários em partes diretamente proporcionais a 1/2, 2/3 e 3/4. Nessa repartição, o posto correspondente à maior fração receberá exatamente 69 cones.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Somar frações com denominadores diferentes é como juntar fatias de pizzas cortadas em tamanhos distintos; primeiro precisamos cortar tudo em fatias iguais.\nFórmula: Na divisão diretamente proporcional a frações, igualamos os denominadores pelo MMC e usamos a parte de cima como peso: k = Total ÷ soma dos pesos, e cada cota = peso × k.\nPasso 1: igualar os denominadores de 1/2, 2/3 e 3/4 usando o MMC de 2, 3 e 4, que é 12. Obtemos 6/12, 8/12 e 9/12.\nPasso 2: somar os pesos de cima e achar o valor de uma parte. 6 + 8 + 9 = 23; k = 138 ÷ 23 = 6 cones por peso.\nPasso 3: multiplicar o maior peso (9, referente a 3/4) por k. 9 × 6 = 54 cones.\nConclusão: O posto da maior fração recebe 54 cones, e não 69. O número 69 vem do erro de ignorar os denominadores e dividir 138 apenas pelos numeradores 1, 2 e 3 (138 ÷ 6 = 23; 3 × 23 = 69).\nRegra rápida: Frações diferentes na divisão proporcional exigem denominador comum antes de somar os pesos.",
-  "pegadinha": "Usar apenas os numeradores 1, 2 e 3 como pesos leva exatamente a 69 cones.",
-  "conhecimento": "Na divisão diretamente proporcional a frações, os pesos reais surgem após reduzir todas ao mesmo denominador.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-05-02",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Divisão diretamente proporcional com frações",
-  "subassunto": "Repartição com número inteiro e frações combinada com diferença entre cotas",
-  "dificuldade": 5,
-  "raciocinio": "Converter o inteiro para o mesmo denominador das frações, achar as três cotas e comparar a maior com a soma das demais.",
-  "enunciado": "Um total de 390 horas de patrulhamento será repartido entre três equipes em partes diretamente proporcionais a 2, 3/4 e 1/2. Nesse caso, a equipe de maior cota receberá 90 horas a mais que a soma das horas atribuídas às outras duas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Dividir horas usando um número inteiro e frações é como medir ingredientes com xícara inteira, três quartos e meia xícara; tudo fica claro ao passar para a menor medida.\nFórmula: Transformamos todos os índices em frações de mesmo denominador pelo MMC e aplicamos k = Total ÷ soma dos pesos, sendo cada cota = peso × k (em horas).\nPasso 1: escrever 2, 3/4 e 1/2 com denominador 4. Ficam 8/4, 3/4 e 2/4, gerando pesos 8, 3 e 2.\nPasso 2: somar os pesos e calcular k. 8 + 3 + 2 = 13; k = 390 ÷ 13 = 30 horas por peso.\nPasso 3: achar a cota de cada equipe. Maior: 8 × 30 = 240 h; segunda: 3 × 30 = 90 h; menor: 2 × 30 = 60 h.\nPasso 4: comparar a maior cota com a soma das outras duas. 90 + 60 = 150 h; 240 − 150 = 90 h.\nConclusão: A maior cota realmente supera a soma das outras duas em exatamente 90 horas, confirmando a afirmação.\nRegra rápida: Converta inteiros para o mesmo denominador das frações e depois divida o total pela soma dos numeradores.",
-  "pegadinha": "Tratar o inteiro 2 como peso 2 sem convertê-lo para 8/4 distorce completamente todas as cotas.",
-  "conhecimento": "Um número inteiro deve ser escrito sobre o mesmo denominador das frações para manter a proporção correta.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-05-03",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Divisão em duas partes inversamente proporcionais",
-  "subassunto": "Troca de índices e diferença entre as duas cotas",
-  "dificuldade": 5,
-  "raciocinio": "Inverter os dois índices entre os participantes, achar cada cota e calcular a diferença entre elas.",
-  "enunciado": "Uma remessa de 260 processos administrativos será distribuída entre Ana e Bruno em partes inversamente proporcionais às pendências de cada um, que são 5 e 8, respectivamente. Assim, Ana receberá 60 processos a mais que Bruno.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Dividir serviço de forma inversa às pendências é como distribuir caixas entre dois carregadores: quem já carrega mais peso recebe menos caixas novas.\nFórmula: Para duas partes inversamente proporcionais a a e b, trocamos os índices de lugar e dividimos diretamente proporcional a b e a. Assim, k = Total ÷ (a + b).\nPasso 1: trocar os índices 5 (Ana) e 8 (Bruno). Ana fica com peso 8 e Bruno fica com peso 5.\nPasso 2: somar os pesos e achar k. 8 + 5 = 13; k = 260 ÷ 13 = 20 processos por peso.\nPasso 3: calcular cada cota. Ana = 8 × 20 = 160 processos; Bruno = 5 × 20 = 100 processos.\nPasso 4: calcular a diferença entre as duas cotas. 160 − 100 = 60 processos.\nConclusão: Ana recebe 160 processos e Bruno recebe 100, ou seja, Ana fica com exatamente 60 processos a mais que Bruno.\nRegra rápida: Na divisão inversa entre apenas duas pessoas, inverta os dois índices e faça uma divisão direta comum.",
-  "pegadinha": "Atribuir o maior peso a quem tem o maior índice (8) inverte quem recebe mais processos.",
-  "conhecimento": "Em divisão inversamente proporcional a dois valores, a menor referência sempre recebe a maior parcela.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-05-04",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Divisão em duas partes inversamente proporcionais",
-  "subassunto": "Conversão de horas e minutos antes da divisão inversa",
-  "dificuldade": 5,
-  "raciocinio": "Converter 1 h 30 min para 90 minutos (nunca 1,3 h nem 130) antes de inverter os índices.",
-  "enunciado": "Uma verba de R$ 22.100,00 será dividida entre dois postos em partes inversamente proporcionais aos seus tempos médios de atendimento: 1 h 30 min no posto A e 40 min no posto B. Nessa divisão, caberá ao posto B o valor de R$ 16.900,00.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Comparar 1 h 30 min com 40 min sem converter é como somar reais com centavos sem ajustar a vírgula; é preciso colocar ambos na mesma unidade de tempo.\nFórmula: Convertemos os tempos para minutos e, como a divisão é inversa entre dois postos, trocamos os valores de posição: k = Total ÷ (peso A + peso B).\nPasso 1: converter 1 h 30 min para minutos. 60 + 30 = 90 min (posto A), contra 40 min (posto B). Simplificando por 10, os índices são 9 e 4.\nPasso 2: trocar os índices por ser divisão inversa. Posto A fica com peso 4 e posto B fica com peso 9.\nPasso 3: somar os pesos e achar k. 4 + 9 = 13; k = 22.100 ÷ 13 = R$ 1.700,00 por peso.\nPasso 4: achar a parte do posto B. 9 × 1.700 = R$ 15.300,00.\nConclusão: O posto B recebe R$ 15.300,00, e não R$ 16.900,00. O erro de R$ 16.900,00 surge ao ler 1 h 30 min como 130 (ou 1,3 h), somando 13 + 4 = 17 e fazendo 13 × 1.300.\nRegra rápida: Converta horas em minutos (1 h = 60 min) antes de montar qualquer proporção.",
-  "pegadinha": "Ler 1 h 30 min como 130 min (ou 1,3 h) leva exatamente a R$ 16.900,00 para o posto B.",
-  "conhecimento": "Grandezas em unidades mistas precisam ser convertidas para a mesma unidade antes de calcular a divisão proporcional.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-05-05",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Divisão simultaneamente proporcional",
-  "subassunto": "Partes diretamente proporcionais a um critério e inversamente a outro com inteiros",
-  "dificuldade": 5,
-  "raciocinio": "Dividir cada índice direto pelo respectivo índice inverso, igualar denominadores e subtrair a menor cota da maior.",
-  "enunciado": "Uma verba de R$ 33.000,00 será dividida entre três delegacias em partes diretamente proporcionais às extensões de seus trechos (30 km, 40 km e 50 km) e inversamente proporcionais às falhas registradas (2, 3 e 6, respectivamente). A maior parcela superará a menor em R$ 6.000,00.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Repartir verba por dois critérios é como premiar vendas descontando atrasos: o critério direto sobe a cota e o inverso reduz.\nFórmula: Na divisão simultânea, cada grupo recebe o peso (índice direto ÷ índice inverso). Igualamos denominadores e fazemos k = Total ÷ soma dos pesos.\nPasso 1: dividir extensão por falhas. Grupo 1: 30 ÷ 2 = 15; Grupo 2: 40 ÷ 3; Grupo 3: 50 ÷ 6 = 25/3.\nPasso 2: igualar o denominador para 3 e simplificar por 5. 45/3, 40/3 e 25/3 viram pesos 9, 8 e 5.\nPasso 3: somar os pesos e calcular k. 9 + 8 + 5 = 22; k = 33.000 ÷ 22 = R$ 1.500,00.\nPasso 4: achar maior e menor cota e subtrair. 9 × 1.500 = 13.500; 5 × 1.500 = 7.500; 13.500 − 7.500 = R$ 6.000,00.\nConclusão: A maior parcela supera a menor em exatamente R$ 6.000,00, confirmando a afirmação.\nRegra rápida: Em divisão simultânea, divida o índice direto pelo inverso e simplifique os pesos.",
-  "pegadinha": "Supor que o maior trecho (50 km) garante a maior verba ignora o peso penalizador das 6 falhas.",
-  "conhecimento": "Na divisão composta (direta e inversa), o peso final de cada parte resulta do quociente entre o índice direto e o inverso.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-05-06",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Divisão simultaneamente proporcional",
-  "subassunto": "Divisão direta por inteiros e inversa por frações",
-  "dificuldade": 5,
-  "raciocinio": "Dividir cada inteiro pela fração inversa correspondente (multiplicando pelo inverso dela), sem multiplicar direto pela fração.",
-  "enunciado": "Ao repartir 209 relatórios entre três equipes em partes diretamente proporcionais a 2, 3 e 6 e, simultaneamente, inversamente proporcionais a 1/3, 3/5 e 3/4, nessa ordem, a segunda equipe receberá exatamente 54 relatórios.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Quando o segundo critério é inverso, ele atua como divisor; se esse divisor for uma fração menor que 1, dividir por ela faz a cota crescer em vez de encolher.\nFórmula: Na divisão simultânea, peso = índice direto ÷ índice inverso. Dividir por uma fração equivale a multiplicar pela fração invertida. Depois, k = Total ÷ soma dos pesos.\nPasso 1: calcular cada peso invertendo as frações. Equipe 1: 2 × 3/1 = 6; Equipe 2: 3 × 5/3 = 5; Equipe 3: 6 × 4/3 = 8.\nPasso 2: somar os pesos e achar k. 6 + 5 + 8 = 19; k = 209 ÷ 19 = 11 relatórios por peso.\nPasso 3: calcular a cota da segunda equipe. 5 × 11 = 55 relatórios.\nConclusão: A segunda equipe recebe 55 relatórios, e não 54. O valor 54 surge do descuido de multiplicar os índices pelas frações (2/3, 9/5 e 9/2, que dão pesos 20, 54 e 135).\nRegra rápida: Inversamente proporcional a uma fração significa multiplicar o valor direto pela fração virada de ponta-cabeça.",
-  "pegadinha": "Multiplicar diretamente pelos valores fracionários em vez de dividir por eles produz o número enganoso 54.",
-  "conhecimento": "Na divisão simultânea com frações na parte inversa, deve-se multiplicar cada índice direto pelo inverso da fração correspondente.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-05-07",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Trabalho conjunto e torneiras",
-  "subassunto": "Três vazões simultâneas com sinais opostos e conversão em horas e minutos",
-  "dificuldade": 5,
-  "raciocinio": "Somar os inversos das duas bombas, subtrair o inverso do dreno, inverter o resultado e converter os décimos de hora em minutos.",
-  "enunciado": "Um reservatório vazio dispõe de duas bombas, que o enchem isoladamente em 6 horas e 8 horas, e de um dreno, que o esvazia em 12 horas. Acionados os três simultaneamente, o reservatório ficará cheio em exatamente 4 horas e 48 minutos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Encher um reservatório com duas bombas ligadas e um dreno aberto é como depositar água com dois baldes enquanto um furo no fundo deixa parte dela escorrer.\nFórmula: Somamos o que cada bomba enche em 1 hora e subtraímos o que o dreno retira: 1/T = 1/t1 + 1/t2 − 1/t3, onde T é o tempo total em horas.\nPasso 1: montar a fração preenchida por hora com MMC de 6, 8 e 12, que é 24. 1/6 + 1/8 − 1/12 = (4 + 3 − 2) ÷ 24 = 5/24 por hora.\nPasso 2: inverter a fração para achar o tempo total T em horas. T = 24 ÷ 5 = 4,8 horas.\nPasso 3: transformar a parte decimal (0,8 hora) em minutos multiplicando por 60. 0,8 × 60 = 48 minutos.\nConclusão: O reservatório enche em 4 horas e 48 minutos, exatamente como afirma o enunciado.\nRegra rápida: Em torneiras simultâneas, some as frações de quem enche, subtraia quem esvazia e inverta o resultado.",
-  "pegadinha": "Confundir 4,8 horas com 4 horas e 80 minutos (ou 4 horas e 8 minutos) ou somar o dreno em vez de subtrair.",
-  "conhecimento": "Vazões que enchem somam taxas positivas e vazões que esvaziam entram com sinal negativo na fórmula dos inversos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-05-08",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Trabalho conjunto e torneiras",
-  "subassunto": "Três agentes trabalhando juntos e conversão de fração decimal de hora",
-  "dificuldade": 5,
-  "raciocinio": "Somar as três taxas por hora, inverter para achar 2,4 horas e converter 0,4 hora em 24 minutos (não 40).",
-  "enunciado": "Três servidores conferem um lote de documentos em 4 horas, 10 horas e 15 horas, respectivamente, quando atuam sozinhos. Trabalhando juntos e mantendo seus ritmos constantes, os três concluirão a conferência desse lote em 2 horas e 40 minutos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Quando três pessoas fazem o mesmo serviço juntas, cada uma conclui uma fatia em 1 hora; somamos essas fatias para descobrir quanto tempo leva para completar o todo.\nFórmula: Para três agentes trabalhando juntos, 1/T = 1/t1 + 1/t2 + 1/t3, onde t1, t2 e t3 são os tempos individuais em horas e T é o tempo conjunto em horas.\nPasso 1: somar o trabalho feito em 1 hora usando MMC de 4, 10 e 15, que é 60. 1/4 + 1/10 + 1/15 = (15 + 6 + 4) ÷ 60 = 25/60 = 5/12 por hora.\nPasso 2: inverter o resultado para achar o tempo total em horas. T = 12 ÷ 5 = 2,4 horas.\nPasso 3: converter 0,4 hora em minutos multiplicando por 60. 0,4 × 60 = 24 minutos.\nConclusão: O tempo real é 2 horas e 24 minutos, e não 2 horas e 40 minutos. O erro de 2 h 40 min acontece quando se lê 0,4 hora como 40 minutos sem multiplicar por 60.\nRegra rápida: Fração decimal de hora sempre se multiplica por 60 para virar minutos (0,4 h = 24 min, nunca 40 min).",
-  "pegadinha": "Converter 2,4 horas direto para 2 h 40 min em vez de multiplicar 0,4 por 60 minutos.",
-  "conhecimento": "No sistema sexagesimal de tempo, a parte decimal da hora deve ser multiplicada por 60 para obter os minutos exatos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-05-09",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Trabalho conjunto e torneiras",
-  "subassunto": "Serviço executado em etapas (início individual seguido de trabalho conjunto)",
-  "dificuldade": 5,
-  "raciocinio": "Calcular a fração feita nas 2 horas iniciais, dividir o restante pela soma das taxas e somar as 2 horas ao tempo em dupla.",
-  "enunciado": "Sozinho, Lucas revisa um arquivo de ocorrências em 12 horas, enquanto Marta realiza o mesmo serviço em 18 horas. Se Lucas trabalhar sozinho por 2 horas e, em seguida, Marta se juntar a ele até o término, toda a revisão será concluída em 8 horas contadas do início.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Quando uma pessoa adianta parte de uma limpeza sozinha e outra entra depois, primeiro descontamos o pedaço já limpo e só então calculamos o tempo em dupla para o que faltou.\nFórmula: Trabalho feito = taxa por hora × tempo. Em conjunto, a taxa é 1/t1 + 1/t2, e o tempo restante é fração restante ÷ taxa conjunta (em horas).\nPasso 1: calcular a fração feita por Lucas em 2 horas. 2 × 1/12 = 2/12 = 1/6 do serviço; faltam 1 − 1/6 = 5/6.\nPasso 2: somar as taxas por hora dos dois juntos usando MMC de 12 e 18, que é 36. 1/12 + 1/18 = (3 + 2) ÷ 36 = 5/36 por hora.\nPasso 3: dividir o que falta pela taxa conjunta. (5/6) ÷ (5/36) = (5/6) × (36/5) = 6 horas trabalhando juntos.\nPasso 4: somar as 2 horas iniciais às 6 horas em dupla. 2 + 6 = 8 horas no total.\nConclusão: Toda a revisão termina exatamente em 8 horas contadas do início, confirmando o item.\nRegra rápida: Em trabalho por etapas, subtraia a fração já pronta, calcule o tempo do resto e some o tempo inicial.",
-  "pegadinha": "Parar nas 6 horas do trabalho em dupla e esquecer de somar as 2 horas iniciais trabalhadas por Lucas.",
-  "conhecimento": "O método do tempo padrão permite descontar frações já concluídas antes de aplicar a taxa conjunta ao serviço remanescente.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-05-10",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Trabalho conjunto e torneiras",
-  "subassunto": "Vazões opostas com reservatório parcialmente preenchido",
-  "dificuldade": 5,
-  "raciocinio": "Achar a taxa líquida (1/6 − 1/8 = 1/24) e aplicá-la sobre os 2/3 vazios do tanque, não sobre o 1/3 já cheio.",
-  "enunciado": "Um reservatório encontra-se com um terço de sua capacidade preenchida. Uma bomba enche o reservatório vazio em 6 horas, e um dreno o esvazia completamente em 8 horas. Acionados juntos a partir desse nível, o reservatório ficará cheio em 8 horas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Completar uma caixa-d'água que já tem um terço cheio enquanto um ralo drena água significa encher apenas os dois terços vazios usando o saldo líquido entre entrada e saída.\nFórmula: A taxa líquida por hora é 1/t1 − 1/t2 (t1 enche e t2 esvazia, em horas). O tempo necessário é igual à fração vazia dividida pela taxa líquida.\nPasso 1: achar a fração que entra por hora descontando o dreno (MMC de 6 e 8 é 24). 1/6 − 1/8 = (4 − 3) ÷ 24 = 1/24 do tanque por hora.\nPasso 2: calcular quanto falta encher. Se já há 1/3 cheio, falta 1 − 1/3 = 2/3 do tanque.\nPasso 3: dividir a fração vazia pela taxa líquida (ou multiplicar 2/3 pelo tempo cheio de 24 h). (2/3) ÷ (1/24) = (2/3) × 24 = 16 horas.\nConclusão: O reservatório leva 16 horas para completar, e não 8 horas. O número 8 sai do erro de multiplicar 24 horas pela fração já cheia (1/3 × 24 = 8) em vez da parte vazia.\nRegra rápida: Quando o tanque já tem água, aplique o tempo total sobre a fração que ainda está vazia.",
-  "pegadinha": "Multiplicar o tempo de enchimento total (24 h) pela fração já cheia (1/3) gera 8 horas, valor que parece plausível.",
-  "conhecimento": "Com volume inicial já presente, o tempo para completar o reservatório corresponde à razão entre a fração vazia e a vazão líquida.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-05-11",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Conceito de divisão proporcional",
-  "subassunto": "Produto constante na divisão inversamente proporcional e equivalência aos inversos",
-  "dificuldade": 5,
-  "raciocinio": "Verificar que parte × índice = k é sempre constante na divisão inversa e equivale a dividir diretamente pelos inversos.",
-  "enunciado": "Na repartição de uma grandeza positiva em partes inversamente proporcionais a números reais positivos distintos, o produto de cada parcela pelo respectivo índice de referência é sempre constante e equivale a dividir a grandeza em partes diretamente proporcionais aos inversos desses índices.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense numa gangorra em equilíbrio: quanto maior o peso em um lado, menor precisa ser a distância dele até o centro, de modo que peso × distância permanece sempre igual.\nRegra: Na divisão inversamente proporcional a índices positivos a, b e c, as parcelas x, y e z satisfazem x × a = y × b = z × c = k (produto constante). Dividir cada parcela pelo inverso do índice (x ÷ 1/a) gera exatamente esse mesmo produto x × a.\nConclusão: As duas formas descrevem a mesma relação matemática e valem sempre para quaisquer índices reais positivos, sejam inteiros ou frações, confirmando integralmente a afirmação.\nRegra rápida: Divisão inversa significa produto constante (parte × índice = k) e equivale à divisão direta pelos inversos.",
-  "pegadinha": "A palavra “sempre” e a menção a “produto” levam muitos candidatos a suspeitar erroneamente de uma afirmação restritiva falsa.",
-  "conhecimento": "Dividir em partes inversamente proporcionais a índices positivos é matematicamente idêntico a dividir em partes diretamente proporcionais aos seus inversos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-rlm-05-12",
-  "materia": "rlm",
-  "aula": "rlm-05",
-  "topico": "Trabalho conjunto e torneiras",
-  "subassunto": "Limitação do atalho produto dividido pela soma para dois tempos",
-  "dificuldade": 5,
-  "raciocinio": "Conferir que a soma dos inversos vale para qualquer número de agentes, mas o atalho produto ÷ soma vale apenas para dois tempos.",
-  "enunciado": "Quando três agentes executam a mesma tarefa com ritmos constantes e tempos individuais distintos, o inverso do tempo conjunto equivale à soma dos inversos dos tempos individuais, podendo esse tempo conjunto ser calculado diretamente dividindo o produto dos três tempos pela soma deles.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Se três caixas de supermercado atendem a mesma fila juntos, somamos quantos clientes cada caixa atende por hora; um atalho criado para apenas dois caixas quebra ao tentar usá-lo com três.\nRegra: A fórmula geral 1/T = 1/t1 + 1/t2 + 1/t3 vale para qualquer quantidade de agentes. Já o atalho (produto ÷ soma) resulta da simplificação de 1/t1 + 1/t2 e só funciona para exatamente dois tempos.\nConclusão: A primeira parte está correta, mas a segunda falha ao estender o atalho para três agentes. Exemplo: com 2 h, 3 h e 6 h, a soma dos inversos dá 1 hora, enquanto (2 × 3 × 6) ÷ (2 + 3 + 6) dá 36 ÷ 11, mais de 3 horas.\nRegra rápida: Use produto ÷ soma somente para dois tempos; com três ou mais, some sempre os inversos.",
-  "pegadinha": "A primeira metade é verdadeira e técnica, escondendo no final a generalização indevida do atalho de dois tempos para três.",
-  "conhecimento": "O atalho produto dos tempos dividido pela soma dos tempos aplica-se exclusivamente a dois tempos, ainda que com sinais contrários.",
   "origem": "inedita"
  }
 ];

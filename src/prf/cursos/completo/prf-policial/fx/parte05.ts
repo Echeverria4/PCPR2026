@@ -3,6 +3,926 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_05: QuestaoCurso[] = [
  {
+  "id": "fx-nivelamento-08-12",
+  "materia": "rlm",
+  "aula": "rlm-01",
+  "topico": "Argumentação lógica",
+  "subassunto": "Encadeamento condicional, silogismo disjuntivo e negação de conjunção no consequente",
+  "dificuldade": 5,
+  "raciocinio": "Parta da premissa simples verdadeira, volte pelas condicionais e verifique se a falsidade de uma conjunção obriga cada parte dela a ser falsa.",
+  "enunciado": "Considere verdadeiras as seguintes premissas: “Se o plantão está completo, então Marcos patrulha o trecho norte e Luísa coordena a triagem”; “Se Marcos patrulha o trecho norte e Luísa coordena a triagem, então o tempo de espera diminui”; “O relatório é entregue no turno ou o tempo de espera diminui”; e “O tempo de espera não diminuiu”. A partir dessas premissas, conclui-se corretamente que o plantão não está completo, o relatório é entregue no turno e Marcos não patrulha o trecho norte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Como o tempo de espera não diminuiu, a terceira premissa garante que o relatório é entregue no turno, e a segunda condicional impõe que é falsa a conjunção “Marcos patrulha o trecho norte e Luísa coordena a triagem”. Por sua vez, a primeira condicional garante que o plantão não está completo. Porém, uma conjunção falsa apenas indica que pelo menos uma das partes falhou: Marcos pode muito bem patrulhar o trecho norte desde que Luísa não coordene a triagem, o que impede concluir que Marcos não patrulha o trecho norte.",
+  "pegadinha": "Acerto nas duas primeiras conclusões aliado à falsa impressão de que negar uma conjunção (A ∧ B) obrigaria tanto A quanto B a serem falsas.",
+  "conhecimento": "Ao concluir pela falsidade de uma conjunção (A ∧ B) pela negação do consequente, só se pode afirmar (~A ∨ ~B), não sendo válido garantir isoladamente que ~A é verdadeira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-01",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Homicídio simples",
+  "subassunto": "Hediondez em grupo de extermínio e tutela da vida extrauterina",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a única exceção de hediondez do homicídio simples e a dispensa de viabilidade futura da vida extrauterina.",
+  "enunciado": "O homicídio simples apenas integra o rol dos crimes hediondos quando praticado em atividade típica de grupo de extermínio, ainda que por um único agente, prescindindo a tipificação do delito da viabilidade futura da vida extrauterina da vítima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 1º, I, da Lei nº 8.072/1990, o homicídio simples só é hediondo quando cometido em atividade típica de grupo de extermínio, mesmo que haja apenas um executor. Além disso, o art. 121 do Código Penal protege a vida humana extrauterina sem exigir que ela seja viável no futuro. Assim, matar um recém-nascido com doença fatal já configura homicídio.",
+  "pegadinha": "Associar o termo “apenas” a erro ou imaginar que “grupo de extermínio” exige concurso de vários agentes no crime.",
+  "conhecimento": "O homicídio simples só é hediondo em atividade típica de grupo de extermínio, ainda que por um só agente, e o art. 121 do CP não exige viabilidade futura da vida extrauterina.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-02",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Homicídio qualificado",
+  "subassunto": "Pluralidade de qualificadoras e incomunicabilidade da paga ou promessa",
+  "dificuldade": 5,
+  "raciocinio": "Checar a regra do STJ para duas qualificadoras e a natureza pessoal (não elementar) da paga ou promessa de recompensa.",
+  "enunciado": "Reconhecidas duas qualificadoras no homicídio, uma qualifica o crime e a outra atua como agravante, se prevista em lei, ou como circunstância judicial; contudo, a qualificadora da paga ou promessa de recompensa comunica-se ao mandante por constituir elementar do delito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando há duas ou mais qualificadoras no homicídio, o juiz usa uma para qualificar o crime e aplica as demais como agravantes, se estiverem no art. 61 do Código Penal, ou como circunstâncias judiciais na pena-base. Porém, a paga ou promessa de recompensa do art. 121, § 2º, I, não é elementar do homicídio, mas circunstância pessoal ligada apenas ao executor. Por força do art. 30 do Código Penal e da jurisprudência do STJ, ela não se comunica ao mandante.",
+  "pegadinha": "Apresentar a primeira metade rigorosamente verdadeira e classificar a qualificadora como elementar comunicável no final.",
+  "conhecimento": "A qualificadora da paga ou promessa de recompensa (art. 121, § 2º, I, do CP) é circunstância pessoal não elementar e não se comunica ao mandante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-03",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Homicídio qualificado",
+  "subassunto": "Homicídio pela tortura versus tortura qualificada pela morte",
+  "dificuldade": 5,
+  "raciocinio": "Separar o dolo de matar com emprego de tortura (Tribunal do Júri) do crime preterdoloso de tortura com morte (juízo singular).",
+  "enunciado": "Se o agente inflige intenso sofrimento à vítima com dolo de matar, responde por homicídio qualificado pela tortura, julgado pelo Tribunal do Júri; porém, se visa apenas torturar e a morte decorre de culpa, configura-se crime preterdoloso de competência do juízo singular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A diferença entre os dois crimes está na intenção do autor. Quando o agente quer matar e usa a tortura como meio para prolongar o sofrimento, incide o homicídio qualificado do art. 121, § 2º, III, do Código Penal, julgado pelo Tribunal do Júri. Se a intenção era apenas torturar e a morte ocorreu por culpa, configura-se tortura qualificada pelo resultado morte (art. 1º, § 3º, da Lei nº 9.455/1997), crime preterdoloso julgado pelo juiz singular.",
+  "pegadinha": "Achar que toda morte ligada à tortura vai a julgamento no Tribunal do Júri ou desconfiar do termo “apenas”.",
+  "conhecimento": "O homicídio qualificado pela tortura exige dolo de matar (Júri), enquanto a tortura qualificada pela morte é preterdolosa (juízo singular).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-04",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Homicídio qualificado",
+  "subassunto": "Conexão teleológica, consequencial e ocasional",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a conexão ocasional tem previsão legal como qualificadora no art. 121, § 2º, V, do CP.",
+  "enunciado": "Ao subtrair bens de um depósito, Carlos reconhece um desafeto que entra no local e o mata por inimizade anterior, sem visar à execução, ocultação ou impunidade do delito patrimonial; nesse caso, o homicídio qualifica-se pela conexão ocasional, em concurso material com o furto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 121, § 2º, V, do Código Penal qualifica o homicídio apenas na conexão teleológica (para assegurar a execução de outro crime) e na consequencial (para garantir ocultação, impunidade ou vantagem de outro delito). Quando a morte acontece apenas por ocasião de outro crime, por inimizade pessoal sem vínculo com o delito patrimonial, há conexão ocasional. Como a lei não prevê a conexão ocasional como qualificadora, o agente responde pelo furto em concurso material com homicídio simples, salvo presença de outra qualificadora.",
+  "pegadinha": "Misturar o concurso material verdadeiro com o nome técnico real “conexão ocasional”, que não qualifica o homicídio.",
+  "conhecimento": "Apenas as conexões teleológica e consequencial qualificam o homicídio no art. 121, § 2º, V, do CP; a conexão ocasional não o qualifica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-05",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Homicídio funcional",
+  "subassunto": "Parentesco por afinidade nas alíneas do art. 121, § 2º, VII",
+  "dificuldade": 5,
+  "raciocinio": "Comparar a extensão do parentesco na alínea “a” (só consanguíneo) e na alínea “b” (inclusive por afinidade) do art. 121, § 2º, VII, do CP.",
+  "enunciado": "Praticado em razão da função pública, o homicídio contra o sogro de um oficial de justiça incide na qualificadora do homicídio funcional, ao passo que o mesmo fato contra o sogro de um policial militar não configura tal qualificadora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com a Lei nº 15.134/2025, o art. 121, § 2º, VII, do Código Penal passou a tratar de forma diferente os dois grupos de agentes públicos. Na alínea “b”, que alcança membros do Judiciário, do Ministério Público, da Defensoria, da Advocacia Pública e oficiais de justiça, a lei protege expressamente parentes até o terceiro grau, inclusive por afinidade, como o sogro. Já na alínea “a”, voltada aos agentes de segurança pública, a proteção abrange apenas parentes consanguíneos até o terceiro grau, não cabendo estendê-la por analogia contra o réu.",
+  "pegadinha": "Presumir tratamento simétrico entre policiais e oficiais de justiça quanto ao parentesco por afinidade.",
+  "conhecimento": "No art. 121, § 2º, VII, do CP, a alínea “a” restringe-se ao parente consanguíneo até o terceiro grau, enquanto a alínea “b” inclui o parentesco por afinidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-06",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Homicídio qualificado",
+  "subassunto": "Arma de uso restrito ou proibido e concurso com porte ilegal",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a absorção do porte ilegal pelo homicídio qualificado do art. 121, § 2º, VIII, é absoluta ou cede diante de contexto fático distinto.",
+  "enunciado": "A qualificadora do homicídio cometido com emprego de arma de fogo de uso restrito ou proibido constitui norma penal em branco de natureza objetiva e sempre absorve o crime de porte ilegal da arma, ainda que este ocorra em contexto fático autônomo e destacado no tempo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A qualificadora do art. 121, § 2º, VIII, do Código Penal realmente é norma penal em branco de natureza objetiva, pois o conceito de arma de uso restrito ou proibido vem de regulamento (Decreto nº 11.615/2023). Em regra, o homicídio qualificado absorve a posse ou o porte ilegal quando a arma é usada apenas como meio na execução do crime. Entretanto, se ficar provado que o agente já portava a arma em contexto fático distinto e destacado no tempo, responde em concurso de crimes.",
+  "pegadinha": "Transformar a regra geral da consunção em regra absoluta mesmo quando há autonomia fática e temporal do porte.",
+  "conhecimento": "O homicídio qualificado do art. 121, § 2º, VIII, do CP só absorve o porte ilegal quando este integra a execução; em contexto fático distinto, há concurso de crimes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-08",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Homicídio culposo",
+  "subassunto": "Causa de aumento pela fuga e natureza jurídica do perdão judicial",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a majorante da fuga no § 4º e a Súmula 18 do STJ sobre a natureza declaratória da sentença de perdão judicial.",
+  "enunciado": "No homicídio culposo, incide aumento de um terço se o agente foge para evitar prisão em flagrante; todavia, concedido o perdão judicial diante da gravidade das consequências morais suportadas pelo autor, a sentença tem natureza condenatória e subsiste para fins de reincidência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De fato, o art. 121, § 4º, primeira parte, do Código Penal aumenta em um terço a pena do homicídio culposo quando o agente foge para evitar a prisão em flagrante. Porém, quando o juiz concede o perdão judicial do art. 121, § 5º (previsto como causa extintiva no art. 107, IX), a sentença não é condenatória. Segundo a Súmula 18 do STJ, ela é apenas declaratória da extinção da punibilidade, não gerando reincidência nem qualquer efeito penal ou extrapenal.",
+  "pegadinha": "Misturar a majorante verdadeira com a tese superada de que o perdão judicial teria natureza condenatória com efeitos secundários.",
+  "conhecimento": "Pela Súmula 18 do STJ, a sentença concessiva do perdão judicial (art. 121, § 5º, do CP) é declaratória da extinção da punibilidade, sem efeitos condenatórios.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-09",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Homicídio qualificado",
+  "subassunto": "Homicídio contra menor de 14 anos, teoria da atividade e bis in idem",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar a teoria da atividade à idade da vítima e checar a independência de violência doméstica e a vedação ao bis in idem com o § 4º.",
+  "enunciado": "Se o agente atira em vítima de treze anos que morre após completar quatorze, incide a qualificadora do homicídio contra menor de quatorze anos, que independe de violência doméstica, vedada a cumulação com a causa de aumento etária do § 4º do art. 121.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A qualificadora do art. 121, § 2º, IX, do Código Penal (incluída pela Lei nº 14.344/2022) aplica-se a qualquer homicídio contra menor de catorze anos, independentemente de contexto doméstico ou familiar. Pela teoria da atividade (art. 4º do Código Penal), considera-se a idade da vítima no momento da conduta, e não na data da morte. Como a idade passou a qualificar o crime, não se pode cumular a antiga causa de aumento do art. 121, § 4º, sob pena de dupla punição pelo mesmo fato (bis in idem).",
+  "pegadinha": "Achar que a morte após os catorze anos afasta a qualificadora ou supor que a lei exige vínculo familiar.",
+  "conhecimento": "No homicídio contra menor de 14 anos (art. 121, § 2º, IX, do CP), a idade afere-se no momento da conduta, independe de violência doméstica e afasta a majorante do § 4º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-10",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Induzimento, instigação ou auxílio a suicídio ou automutilação",
+  "subassunto": "Crime formal, hediondez em rede social e lesão grave em menor de 14 anos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o alcance exato do art. 122, § 6º, do CP, que só desloca para o art. 129, § 2º, quando a lesão for gravíssima.",
+  "enunciado": "O induzimento à automutilação é crime formal e hediondo quando praticado por rede social; todavia, se a instigação dirigida a vítima de treze anos provoca lesão corporal de natureza grave, o autor responde diretamente pelo delito de lesão corporal grave do art. 129, § 1º, do Código Penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Após a Lei nº 13.968/2019, o crime do art. 122 do Código Penal passou a ser formal, e a Lei nº 14.811/2024 incluiu a forma praticada por rede social (§ 4º) no rol dos crimes hediondos (art. 1º, X, da Lei nº 8.072/1990). Contudo, o § 6º do art. 122 manda aplicar o crime de lesão corporal apenas quando a vítima menor de catorze anos sofre lesão gravíssima (art. 129, § 2º). Se a lesão for grave, o agente responde pelo próprio art. 122, § 1º, com a pena duplicada pelo § 3º, II.",
+  "pegadinha": "Trocar lesão corporal gravíssima (art. 129, § 2º) por lesão corporal grave (art. 129, § 1º) na regra do art. 122, § 6º, do CP.",
+  "conhecimento": "No art. 122, § 6º, do CP, somente a lesão gravíssima em vítima menor de 14 anos desloca a tipificação para o art. 129, § 2º; na lesão grave, permanece no art. 122 com pena duplicada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-11",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Aborto",
+  "subassunto": "Teoria pluralista e aborto majorado preterdoloso (art. 127 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Checar a exceção à teoria monista nos arts. 124 e 126 e a incidência do art. 127 pelos meios empregados mesmo sem morte do feto.",
+  "enunciado": "No aborto consentido por gestante maior e capaz, aplica-se excepcionalmente a teoria pluralista do concurso de pessoas; se dos meios empregados pelo terceiro resultar, por culpa, lesão corporal grave à gestante, incide o aumento de um terço ainda que o feto sobreviva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No aborto com consentimento válido, o Código Penal abre exceção à teoria monista e adota a teoria pluralista: a gestante responde pelo art. 124, parte final, e o terceiro responde pelo art. 126. Além disso, o art. 127 prevê forma preterdolosa que aumenta a pena do terceiro em um terço se a gestante sofre lesão grave por culpa, seja em consequência do aborto consumado, seja pelos meios empregados para provocá-lo. Por isso, a majorante incide mesmo quando o feto sobrevive.",
+  "pegadinha": "Supor que a sobrevivência do feto impede a aplicação do aumento de pena do art. 127 do CP.",
+  "conhecimento": "O aborto consentido segue a teoria pluralista (arts. 124 e 126) e a majorante preterdolosa do art. 127 incide pelos meios empregados ainda que o aborto não se consume.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-01-12",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Aborto legal",
+  "subassunto": "Feto anencefálico (ADPF 54) e aborto humanitário (art. 128, II)",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar a tese da ADPF 54 e os três requisitos legais do aborto humanitário no art. 128, II, do CP, que dispensa ordem judicial.",
+  "enunciado": "Embora a interrupção de gravidez de feto anencefálico não configure crime conforme o STF, o aborto humanitário em gestação resultante de estupro, ainda que praticado por médico com consentimento da vítima capaz, exige prévia autorização judicial para afastar a ilicitude da conduta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na ADPF 54, o STF decidiu que não há crime na interrupção da gravidez de feto anencefálico. Quanto ao aborto humanitário ou sentimental, previsto no art. 128, II, do Código Penal, a lei não exige autorização judicial. Para afastar a ilicitude, bastam três requisitos: ser praticado por médico, resultar a gravidez de estupro e haver consentimento prévio da gestante ou, quando incapaz, de seu representante legal.",
+  "pegadinha": "Acrescentar exigência inexistente de autorização judicial ao aborto decorrente de estupro previsto no art. 128, II, do CP.",
+  "conhecimento": "O aborto humanitário (art. 128, II, do CP) dispensa autorização judicial, exigindo apenas médico, gravidez resultante de estupro e consentimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-01",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal — conceito, consumação e crime único",
+  "subassunto": "Meios não violentos, dispensa de dor ou sangue e dupla ofensa física e psíquica",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a lesão corporal admite meios não violentos, dispensa dor ou sangramento e constitui crime único quando ofende corpo e mente ao mesmo tempo.",
+  "enunciado": "A lesão corporal é delito de forma livre, cuja consumação prescinde de dor ou efusão de sangue e admite meios não violentos, configurando crime único ainda que a mesma conduta ofenda simultaneamente a integridade física e a saúde psíquica da vítima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 129 do Código Penal pune a ofensa à integridade corporal ou à saúde de outra pessoa por qualquer meio, inclusive não violento, como a transmissão intencional de doença. A ausência de dor ou de sangramento não impede a consumação do crime, que é material e se completa com o efetivo dano anatômico, fisiológico ou mental. Além disso, se a mesma conduta causar simultaneamente lesão física e dano à saúde psíquica da vítima, configura-se crime único, e não concurso de crimes.",
+  "pegadinha": "Induzir a achar que lesão corporal exige violência física, dor ou sangue, ou que ferir o corpo e a mente gera dois crimes em concurso.",
+  "conhecimento": "A lesão corporal (art. 129 do CP) é crime de forma livre, independe de dor ou sangramento e forma crime único diante de ofensa simultânea física e psíquica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-02",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal grave — incapacidade para ocupações habituais",
+  "subassunto": "Atividades não remuneradas, exame complementar fora do prazo e prova testemunhal",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir ocupações habituais de trabalho remunerado e verificar o entendimento sobre o exame complementar do art. 168, §§ 2º e 3º, do CPP.",
+  "enunciado": "A lesão corporal grave por incapacidade para ocupações habituais por mais de trinta dias alcança qualquer atividade cotidiana lícita, ainda que não remunerada, e o atraso no exame complementar não o invalida, podendo sua falta ser suprida por prova testemunhal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na lesão corporal grave do art. 129, § 1º, I, do Código Penal, a expressão “ocupações habituais” abrange toda atividade lícita feita com regularidade pela vítima, inclusive lazer, estudos ou rotinas de idosos e crianças, sem exigir remuneração. Embora a regra seja realizar exame complementar logo após os trinta dias (art. 168, § 2º, do CPP), o STJ entende que esse prazo não é peremptório, sendo válido o laudo feito depois. Ademais, o próprio art. 168, § 3º, do CPP autoriza que a falta do exame complementar seja suprida por prova testemunhal.",
+  "pegadinha": "Confundir ocupações habituais com trabalho remunerado ou supor que o atraso no exame complementar anula a prova e impede o suprimento por testemunhas.",
+  "conhecimento": "As ocupações habituais do art. 129, § 1º, I, do CP incluem atividades lícitas não remuneradas, e o exame complementar não tem prazo peremptório, admitindo suprimento testemunhal (CPP, art. 168, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-03",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal grave — perigo de vida",
+  "subassunto": "Natureza exclusivamente preterdolosa e distinção com tentativa de homicídio",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o resultado agravador “perigo de vida” admite dolo ou apenas culpa.",
+  "enunciado": "Embora a qualificadora do perigo de vida exija demonstração pericial de risco real, concreto e imediato de morte, admite-se sua incidência tanto quando o resultado agravador decorre de culpa quanto quando o agente age com dolo direto de submeter a vítima a esse risco.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A qualificadora do perigo de vida (art. 129, § 1º, II, do Código Penal) exige mesmo perigo real, concreto e imediato comprovado por laudo pericial, não bastando risco presumido. Contudo, trata-se de hipótese exclusivamente preterdolosa: há dolo na agressão inicial e culpa no resultado agravador. Se o agente age com dolo de colocar a vida da vítima em perigo, ele assume o risco da morte e responde por tentativa de homicídio, e não por lesão corporal grave.",
+  "pegadinha": "Misturar a exigência verdadeira de laudo com risco concreto à ideia falsa de que o perigo de vida admite dolo no resultado agravador.",
+  "conhecimento": "O perigo de vida do art. 129, § 1º, II, do CP é exclusivamente preterdoloso; havendo dolo quanto ao risco de morte, caracteriza-se tentativa de homicídio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-04",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal contra gestante — aceleração de parto e aborto",
+  "subassunto": "Distinção entre os §§ 1º, IV, e 2º, V, e exigência de ciência da gravidez",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a diferença entre nascimento prematuro com vida e morte do feto, além da exigência de ciência da gravidez para afastar responsabilidade objetiva.",
+  "enunciado": "Na lesão corporal dolosa contra gestante, ocorrendo a expulsão prematura do feto com vida configura-se aceleração de parto, ao passo que a morte do feto qualifica o delito pelo resultado aborto ainda que o agressor desconhecesse totalmente o estado gravídico sem sinais aparentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De fato, se a lesão corporal dolosa antecipa o nascimento e o feto nasce vivo, configura-se a lesão grave por aceleração de parto (art. 129, § 1º, IV, do Código Penal), enquanto a morte do feto caracteriza a lesão gravíssima pelo aborto (art. 129, § 2º, V). Porém, tanto numa quanto noutra qualificadora preterdolosa é indispensável que o agressor tenha ciência do estado de gravidez da vítima, ou que este seja perceptível. Se ele desconhecia por completo a gestação sem nenhum sinal aparente, a qualificadora não incide, evitando responsabilidade penal objetiva.",
+  "pegadinha": "Acertar a distinção entre aceleração de parto e aborto no início para esconder, no final, a dispensa indevida da ciência da gravidez.",
+  "conhecimento": "As qualificadoras de aceleração de parto (art. 129, § 1º, IV) e aborto (art. 129, § 2º, V) são preterdolosas e exigem ciência ou previsibilidade do estado gravídico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-05",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal gravíssima — enfermidade incurável e incapacidade para o trabalho",
+  "subassunto": "Transmissão dolosa de HIV e alcance da incapacidade laboral permanente",
+  "dificuldade": 5,
+  "raciocinio": "Checar o enquadramento jurisprudencial da transmissão dolosa do HIV e os requisitos da incapacidade permanente para o trabalho.",
+  "enunciado": "A transmissão dolosa do vírus HIV configura lesão corporal gravíssima por enfermidade incurável, ao passo que a qualificadora da incapacidade permanente para o trabalho exige inaptidão duradoura, ainda que não perpétua, para o exercício de atividade laboral remunerada em geral.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Conforme entendimento do STF e do STJ, quem transmite dolosamente o vírus HIV, doença sem cura conhecida no estágio atual da medicina, responde por lesão corporal gravíssima por enfermidade incurável (art. 129, § 2º, II, do Código Penal). Já a qualificadora do art. 129, § 2º, I, refere-se a atividade laboral remunerada e exige incapacidade duradoura — não necessariamente perpétua — para o trabalho em geral, e não apenas para a profissão específica exercida antes pela vítima.",
+  "pegadinha": "Fazer o candidato duvidar de que transmitir HIV seja lesão gravíssima ou pensar que permanente exige incapacidade perpétua.",
+  "conhecimento": "Transmissão dolosa de HIV tipifica o art. 129, § 2º, II, do CP, e a incapacidade permanente do inciso I exige inaptidão duradoura para o labor remunerado em geral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-06",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal seguida de morte e marco legal do crime organizado",
+  "subassunto": "Inadmissibilidade de tentativa, qualificadora do § 3º-A e ressalva do § 8º-A",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a incompatibilidade da tentativa com o preterdolo, a pena do § 3º-A e a exclusão expressa do aumento do § 8º-A (Lei 15.358/2026).",
+  "enunciado": "A lesão corporal seguida de morte nunca admite tentativa e, se praticada no contexto do marco legal do combate ao crime organizado, sujeita-se à reclusão de vinte a quarenta anos, ressalvada a inaplicabilidade do aumento de dois terços previsto no § 8º-A do art. 129 do Código Penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lesão corporal seguida de morte (art. 129, § 3º, do Código Penal) é crime preterdoloso, pois o resultado morte decorre de culpa, o que torna juridicamente impossível a tentativa. A Lei nº 15.358/2026 incluiu o § 3º-A, cominando reclusão de 20 a 40 anos se esse crime ocorrer no contexto ou para consecução das condutas do art. 2º do marco legal do combate ao crime organizado. Para evitar dupla punição pelo mesmo fato, o § 8º-A ressalva expressamente o § 3º-A ao prever o aumento de dois terços para integrantes de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada.",
+  "pegadinha": "Usar “nunca” em item correto e cobrar a ressalva expressa que impede cumular o § 3º-A com o aumento de 2/3 do § 8º-A.",
+  "conhecimento": "A lesão seguida de morte não admite tentativa; no contexto do art. 2º da Lei 15.358/2026, aplica-se o § 3º-A (20 a 40 anos), afastado o aumento do § 8º-A do art. 129 do CP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-07",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal privilegiada e substituição por multa",
+  "subassunto": "Abrangência do § 4º e vedação de multa isolada na violência doméstica contra a mulher",
+  "dificuldade": 5,
+  "raciocinio": "Separar o alcance amplo da causa de diminuição do § 4º da proibição legal de multa isolada em violência doméstica contra a mulher.",
+  "enunciado": "A redução de pena por relevante valor social ou moral aplica-se a qualquer modalidade dolosa de lesão corporal, sendo facultado ao juiz substituir a pena privativa de liberdade por multa isolada na lesão leve praticada em violência doméstica contra a mulher.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A causa de diminuição de pena de um sexto a um terço do art. 129, § 4º, do Código Penal alcança todas as formas dolosas de lesão corporal, inclusive grave, gravíssima, seguida de morte e violência doméstica. Entretanto, embora o § 5º preveja a substituição da pena de detenção por multa nas lesões não graves, o art. 17 da Lei Maria da Penha proíbe expressamente a substituição que implique pagamento isolado de multa nos casos de violência doméstica e familiar contra a mulher. Além disso, os §§ 9º e 13 do art. 129 passaram a cominar pena de reclusão, e não de detenção.",
+  "pegadinha": "Acertar a abrangência ampla do privilégio do § 4º e, ao fim, estender indevidamente a substituição por multa isolada à violência doméstica contra a mulher.",
+  "conhecimento": "O privilégio do art. 129, § 4º, vale para toda lesão dolosa, mas é vedada a substituição por multa isolada em violência doméstica contra a mulher (Lei Maria da Penha, art. 17).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-08",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal culposa e perdão judicial",
+  "subassunto": "Especialidade do CTB, aplicação do § 8º e efeitos da sentença concessiva",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a aplicação do perdão judicial do CP ao art. 303 do CTB e a natureza declaratória da sentença sem efeito para reincidência.",
+  "enunciado": "Embora a lesão corporal culposa na direção de veículo automotor sujeite-se ao CTB pela especialidade, admite-se nessa hipótese o perdão judicial do Código Penal, cuja sentença tem natureza declaratória de extinção da punibilidade e não gera reincidência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando a lesão corporal culposa ocorre na direção de veículo automotor, aplica-se o art. 303 do CTB em vez do art. 129, § 6º, do Código Penal, por força do princípio da especialidade. Mesmo assim, admite-se o perdão judicial previsto no art. 129, § 8º, do Código Penal (remetido ao art. 121, § 5º) se as consequências atingirem o próprio agente de forma tão grave que a pena se torne desnecessária. Conforme a Súmula 18 do STJ e o art. 120 do Código Penal, a sentença que concede perdão judicial é declaratória de extinção da punibilidade e não produz efeitos para reincidência.",
+  "pegadinha": "Sugerir conflito entre a especialidade do CTB e o perdão judicial do CP, ou induzir dúvida sobre os efeitos da sentença na reincidência.",
+  "conhecimento": "O perdão judicial do art. 129, § 8º, do CP aplica-se ao art. 303 do CTB, tem natureza declaratória (Súmula 18 do STJ) e não gera reincidência (art. 120 do CP).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-09",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Majorantes do art. 129, § 7º — idade da vítima e grupo de extermínio",
+  "subassunto": "Restrição à modalidade dolosa e inexistência de hediondez na lesão por grupo de extermínio",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a majorante etária restringe-se à lesão dolosa e se a lesão praticada por grupo de extermínio integra o rol da Lei 8.072/1990.",
+  "enunciado": "O aumento de um terço da pena pela idade da vítima menor de quatorze ou maior de sessenta anos aplica-se apenas à lesão corporal dolosa, mas a lesão praticada por grupo de extermínio adquire natureza hedionda à semelhança do homicídio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 129, § 7º, do Código Penal manda aumentar a pena em um terço nas hipóteses do art. 121, §§ 4º e 6º, e a majorante relativa à vítima menor de 14 ou maior de 60 anos incide mesmo apenas na lesão corporal dolosa, exigindo ciência da idade. Contudo, ao contrário do homicídio praticado em atividade típica de grupo de extermínio, a lesão corporal cometida por grupo de extermínio ou milícia privada não é crime hediondo, pois não consta no rol legal do art. 1º da Lei nº 8.072/1990.",
+  "pegadinha": "Usar “apenas” na parte verdadeira e estender à lesão corporal a hediondez prevista apenas para o homicídio em atividade típica de grupo de extermínio.",
+  "conhecimento": "A majorante etária do art. 129, § 7º, só vale na lesão dolosa, e a lesão praticada por grupo de extermínio não constitui crime hediondo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-10",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal em violência doméstica — §§ 9º e 11 do art. 129",
+  "subassunto": "Natureza objetiva, relação de trabalho doméstico (Lei 15.455/2026) e vítima com deficiência",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a compatibilidade do § 9º com agravante subjetiva, a inclusão do trabalho doméstico em 2026 e o aumento do § 11 para pessoa com deficiência.",
+  "enunciado": "A lesão corporal qualificada pela violência doméstica tem natureza objetiva compatível com a agravante do motivo fútil, alcança quem se prevalece das relações de trabalho doméstico e sofre aumento de um terço se praticada contra pessoa com deficiência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Segundo o STJ, a qualificadora da violência doméstica (art. 129, § 9º, do Código Penal) tem caráter objetivo e pode conviver com agravantes subjetivas, como o motivo fútil, sem configurar dupla punição indevida. Com a Lei nº 15.455/2026, o § 9º passou a abranger expressamente a lesão contra pessoa com relação de trabalho doméstico ou quando o agente se prevalece das relações de trabalho doméstico. Além disso, nos termos do art. 129, § 11, a pena do § 9º é aumentada de um terço se o crime for cometido contra pessoa com deficiência.",
+  "pegadinha": "Induzir a rejeitar a soma com motivo fútil por suposto bis in idem ou desconhecer a inclusão expressa do trabalho doméstico no § 9º em 2026.",
+  "conhecimento": "O art. 129, § 9º (redação da Lei 15.455/2026), é qualificadora objetiva compatível com motivo fútil, inclui relações de trabalho doméstico e recebe aumento de 1/3 se a vítima tiver deficiência (§ 11).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-02-12",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal contra a mulher por razões da condição de sexo feminino",
+  "subassunto": "Alcance fora do âmbito doméstico e nova pena da Lei 14.994/2024",
+  "dificuldade": 5,
+  "raciocinio": "Verificar as duas hipóteses de razões da condição de sexo feminino e a pena atual do art. 129, § 13, após a Lei 14.994/2024.",
+  "enunciado": "A lesão corporal praticada contra mulher por menosprezo ou discriminação à condição de sexo feminino, ainda que fora do âmbito doméstico e familiar, configura a qualificadora do art. 129, § 13, do Código Penal, apenada com reclusão de um a quatro anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Por remissão ao art. 121-A, § 1º, do Código Penal, há razões da condição de sexo feminino tanto na violência doméstica e familiar quanto no menosprezo ou discriminação à condição de mulher, o que permite a incidência do art. 129, § 13, mesmo fora do ambiente doméstico. Contudo, a pena indicada corresponde à redação revogada da Lei nº 14.188/2021. Com a Lei nº 14.994/2024, a pena do art. 129, § 13 (assim como a do § 9º), foi elevada para reclusão de dois a cinco anos.",
+  "pegadinha": "Combinar a regra correta sobre discriminação fora do âmbito doméstico com a pena antiga de um a quatro anos, revogada pela Lei 14.994/2024.",
+  "conhecimento": "A qualificadora do art. 129, § 13, do CP abrange menosprezo ou discriminação fora da violência doméstica, mas tem pena atual de reclusão de 2 a 5 anos (Lei 14.994/2024).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-01",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Perigo de contágio venéreo",
+  "subassunto": "Ação penal condicionada e crime de mão própria (art. 130 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o art. 130 é o único crime de ação condicionada do Capítulo III e se admite participação mesmo sem coautoria.",
+  "enunciado": "Entre os crimes de periclitação da vida e da saúde previstos no Código Penal, apenas o perigo de contágio venéreo procede mediante representação, delito classificado como de mão própria que, embora incompatível com a coautoria, admite a participação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos crimes de periclitação da vida e da saúde (arts. 130 a 136 do CP), somente o perigo de contágio venéreo exige representação da vítima para iniciar o processo (art. 130, § 2º, do CP); todos os demais são de ação penal pública incondicionada. Além disso, como o crime só pode ser praticado pessoalmente por quem está contaminado, mediante ato sexual ou libidinoso, ele é de mão própria. Por isso, não existe coautoria, mas outra pessoa pode atuar como partícipe, por exemplo instigando o agente a praticar o ato.",
+  "pegadinha": "Usar a palavra “apenas” em um item verdadeiro e juntar ação penal com a diferença entre coautoria e participação no crime de mão própria.",
+  "conhecimento": "O art. 130 é o único delito do Capítulo III dependente de representação e, por ser de mão própria, afasta a coautoria sem impedir a participação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-02",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Perigo de contágio de moléstia grave",
+  "subassunto": "Forma livre, dolo específico e consequência da lesão grave (art. 131 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Separar o que acontece quando a contaminação produz lesão leve (absorvida) de quando produz lesão grave ou morte (crime mais grave).",
+  "enunciado": "O crime de perigo de contágio de moléstia grave é de forma livre e exige dolo específico de transmitir a enfermidade, de modo que, caso a contaminação se concretize e produza lesão corporal leve ou grave na vítima, tais resultados restam absorvidos pelo delito de perigo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No art. 131 do CP, o agente pode usar qualquer meio capaz de transmitir a doença (crime de forma livre) e precisa agir com a intenção específica de contaminar a vítima. Se a transmissão ocorrer e causar apenas lesão leve, essa lesão fica absorvida pelo crime do art. 131. Porém, se a doença gerar lesão corporal grave ou morte, o agente responde pelo crime de lesão corporal grave ou de homicídio, que não ficam absorvidos pelo delito de perigo.",
+  "pegadinha": "Colocar duas regras verdadeiras no início e estender a absorção, que só vale para a lesão leve, também para a lesão corporal grave.",
+  "conhecimento": "No art. 131 do CP, a lesão leve decorrente do contágio é absorvida, mas a lesão grave ou a morte atraem a responsabilização pelo crime de dano correspondente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-03",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Perigo para a vida ou saúde de outrem",
+  "subassunto": "Subsidiariedade expressa, perigo concreto e consentimento do ofendido (art. 132 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a cláusula subsidiária do art. 132, a exigência de vítima determinada sob perigo concreto e a indisponibilidade do bem jurídico.",
+  "enunciado": "O crime de perigo para a vida ou saúde de outrem possui natureza expressamente subsidiária, exige exposição de pessoa determinada a perigo concreto, direto e iminente, e sua configuração subsiste ainda que haja consentimento do ofendido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 132 do CP traz a cláusula “se o fato não constitui crime mais grave”, o que o torna um delito expressamente subsidiário. Para existir o crime, é preciso comprovar perigo concreto, imediato (iminente) e dirigido a pessoa certa e determinada (direto), pois se o risco atingir número indeterminado de pessoas haverá crime de perigo comum. Como a vida e a saúde são bens indisponíveis, o fato de a vítima concordar com o risco não afasta o delito.",
+  "pegadinha": "Levar o candidato a achar que o consentimento da vítima elimina o crime quando ela aceita se expor ao perigo.",
+  "conhecimento": "O art. 132 do CP é expressamente subsidiário, exige perigo concreto, direto e iminente contra vítima determinada e torna irrelevante o consentimento do ofendido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-04",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Perigo para a vida ou saúde de outrem",
+  "subassunto": "Majorante do transporte irregular de trabalhadores (art. 132, parágrafo único, do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a fração exata da causa de aumento do parágrafo único do art. 132 (1/6 a 1/3, e não 1/3 fixo).",
+  "enunciado": "João transportou trabalhadores para prestação de serviços em estabelecimento rural sem observância das normas legais, expondo dolosamente a vida deles a perigo direto e iminente; nesse caso, aplica-se ao delito do art. 132 do Código Penal aumento de pena fixo de um terço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O caso descrito se encaixa perfeitamente no crime do art. 132 do CP com a causa de aumento prevista no parágrafo único, que trata do transporte irregular de pessoas para prestação de serviços em estabelecimentos de qualquer natureza. No entanto, a lei prevê que a pena será aumentada de um sexto a um terço, e não em fração fixa de um terço. A fração fixa de um terço aparece em outros crimes do mesmo capítulo, como abandono de incapaz e maus-tratos.",
+  "pegadinha": "Trocar a fração variável de 1/6 a 1/3 do art. 132, parágrafo único, pela fração fixa de 1/3 usada nos arts. 133, § 3º, e 136, § 3º.",
+  "conhecimento": "No art. 132, parágrafo único, do CP, o transporte irregular de trabalhadores aumenta a pena de 1/6 a 1/3.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-05",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Abandono de incapaz",
+  "subassunto": "Conceito penal de incapaz e exigência de perigo concreto (art. 133 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir incapacidade civil da incapacidade fática de se defender e verificar se houve exposição efetiva a perigo.",
+  "enunciado": "Para a caracterização do abandono de incapaz, o conceito de incapacidade prescinde do enquadramento civil da vítima, mas a tipicidade do fato exige perigo concreto, ficando afastada se o responsável deixar a pessoa em local onde será prontamente assistida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No art. 133 do CP, incapaz não é apenas quem a lei civil considera incapaz, mas qualquer pessoa que, por qualquer motivo, não consiga se defender sozinha dos riscos do abandono. Além disso, trata-se de crime de perigo concreto, que exige risco real à vida ou à saúde da vítima. Por isso, não há crime se o responsável deixa a pessoa em hospital ou creche onde receberá atendimento imediato, sem ficar exposta a perigo.",
+  "pegadinha": "Misturar a ideia de que a incapacidade independe do Direito Civil com a exclusão do crime quando o incapaz é deixado em local seguro com pronta assistência.",
+  "conhecimento": "O art. 133 do CP adota conceito fático de incapacidade e exige perigo concreto, afastado quando há pronta assistência no local.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-06",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Abandono de incapaz",
+  "subassunto": "Natureza preterdolosa das qualificadoras e penas da Lei 15.163/2025 (art. 133, §§ 2º e 3º, do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o agente teve culpa ou dolo eventual quanto à morte, pois a qualificadora do art. 133, § 2º, é exclusivamente preterdolosa.",
+  "enunciado": "Se Carlos, curador de pessoa incapaz de defender-se, abandoná-la em lugar ermo assumindo e aceitando o risco de sua morte, que efetivamente ocorre, responderá por abandono de incapaz qualificado pela morte, com pena de reclusão de 8 a 14 anos aumentada de um terço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Embora a Lei nº 15.163/2025 tenha de fato elevado a pena do abandono de incapaz com resultado morte para reclusão de 8 a 14 anos (art. 133, § 2º, do CP) e o § 3º preveja aumento de um terço para curador e lugar ermo, essa qualificadora é preterdolosa. Isso significa que o agente precisa ter dolo no abandono, mas apenas culpa no resultado morte. Como Carlos assumiu e aceitou o risco de matar (dolo eventual), ele responde por homicídio, e não por abandono de incapaz qualificado.",
+  "pegadinha": "Apresentar a pena correta atualizada pela Lei 15.163/2025 e as majorantes reais do § 3º para disfarçar o dolo eventual, que afasta a figura preterdolosa.",
+  "conhecimento": "As qualificadoras do art. 133, §§ 1º e 2º, exigem culpa no resultado; se houver dolo direto ou eventual de morte, o agente responde por homicídio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-07",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Exposição ou abandono de recém-nascido",
+  "subassunto": "Comunicabilidade da elementar subjetiva e desonra alheia (art. 134 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar o art. 30 do CP ao terceiro que ajuda a mãe, mas negar o privilégio do art. 134 ao marido que oculta desonra alheia.",
+  "enunciado": "O terceiro que, ciente do motivo, auxilia a mãe a abandonar recém-nascido para ocultar desonra própria responde pelo art. 134 do Código Penal, mas o marido que sozinho abandona o bebê sob seus cuidados, fruto de traição da esposa, responde por abandono de incapaz.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No art. 134 do CP, a finalidade de ocultar desonra própria é uma elementar do crime e, pela regra do art. 30 do CP, comunica-se aos coautores e partícipes que saibam desse motivo e atuem junto com a mãe. Já o marido que, sozinho e indignado com a traição da esposa, abandona o recém-nascido sob seus cuidados não oculta desonra própria, mas alheia. Por faltar essa exigência do tipo privilegiado, ele responde pelo crime mais grave de abandono de incapaz (art. 133 do CP).",
+  "pegadinha": "Contrastar o terceiro estranho beneficiado pela forma privilegiada com o marido traído enquadrado no crime mais grave de abandono de incapaz.",
+  "conhecimento": "A desonra própria do art. 134 comunica-se ao partícipe ciente do motivo (art. 30 do CP), mas não beneficia quem abandona o recém-nascido por desonra alheia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-08",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Exposição ou abandono de recém-nascido",
+  "subassunto": "Consumação e cabimento de tentativa nas formas comissiva e omissiva (art. 134 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Checar a classificação quanto ao momento consumativo e lembrar que a modalidade omissiva é unissubsistente e não admite tentativa.",
+  "enunciado": "O crime de exposição ou abandono de recém-nascido classifica-se como instantâneo de efeitos permanentes e admite a modalidade tentada tanto na forma comissiva quanto na omissiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 134 do CP é de fato crime instantâneo de efeitos permanentes, pois se consuma no instante da exposição ou do abandono, mas seus efeitos seguem enquanto o bebê permanece em perigo. Quanto à tentativa, ela só é possível na modalidade comissiva, quando a ação pode ser dividida em etapas, como levar o bebê até um local ermo e ser impedido antes de deixá-lo. Na modalidade omissiva, o crime ocorre em ato único (unissubsistente), não admitindo tentativa.",
+  "pegadinha": "Acertar a classificação mais técnica no começo e estender a possibilidade de tentativa também para a modalidade omissiva.",
+  "conhecimento": "O art. 134 do CP é crime instantâneo de efeitos permanentes e só admite tentativa na forma comissiva, nunca na omissiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-09",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Omissão de socorro",
+  "subassunto": "Risco pessoal, assistência mediata e recusa da vítima (art. 135 do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o risco pessoal dispensa também o pedido de socorro à autoridade pública e se a recusa da vítima torna o fato atípico.",
+  "enunciado": "Mesmo diante de risco pessoal concreto que impeça a prestação de assistência imediata a pessoa ferida ao desamparo, configura-se a omissão de socorro se o agente, podendo acionar a autoridade pública, deixa de fazê-lo, ainda que a vítima recuse auxílio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 135 do CP, o risco pessoal só dispensa o agente de prestar o socorro diretamente com as próprias mãos (assistência imediata). Se mesmo assim ele pode chamar a autoridade pública (assistência mediata) e se omite, comete o crime de omissão de socorro. Além disso, a recusa da vítima em receber ajuda não elimina o delito, pois a vida e a saúde são bens indisponíveis.",
+  "pegadinha": "Juntar dois fatores que parecem desculpar a omissão pelo senso comum — o risco pessoal e a recusa da própria vítima — quando nenhum dos dois afasta o crime nesse cenário.",
+  "conhecimento": "Na omissão de socorro, o risco pessoal não dispensa o pedido de auxílio à autoridade pública e a recusa da vítima é irrelevante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-10",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Condicionamento de atendimento médico-hospitalar",
+  "subassunto": "Norma penal em branco homogênea: emergência versus urgência (art. 135-A do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o art. 135-A abrange formulários administrativos e se pode ser estendido ao atendimento de urgência da Lei 9.656/1998.",
+  "enunciado": "O crime de condicionamento de atendimento médico-hospitalar emergencial abrange tanto a exigência de cheque-caução quanto a imposição de preenchimento prévio de formulários administrativos, aplicando-se igualmente aos casos classificados legalmente como de urgência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 135-A do CP pune tanto exigir cheque-caução ou outra garantia quanto impor o preenchimento prévio de formulários administrativos como condição para o atendimento emergencial. Porém, trata-se de norma penal em branco homogênea completada pelo art. 35-C da Lei nº 9.656/1998, que separa emergência (risco imediato de vida ou lesões irreparáveis) de urgência (acidentes pessoais ou complicações gestacionais). Como a lei penal cita apenas atendimento emergencial, não se pode estender o crime aos casos de urgência, pois é proibida a analogia prejudicial ao réu.",
+  "pegadinha": "Tratar urgência e emergência como sinônimos após afirmar corretamente a inclusão dos formulários administrativos.",
+  "conhecimento": "O art. 135-A do CP aplica-se somente ao atendimento de emergência (art. 35-C, I, da Lei 9.656/1998), não alcançando o de urgência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-11",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Condicionamento de atendimento médico-hospitalar",
+  "subassunto": "Consumação formal e causa de aumento por lesão grave (art. 135-A do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que a consumação prescinde da entrega da garantia e conferir a fração exata da majorante do parágrafo único do art. 135-A.",
+  "enunciado": "O crime do art. 135-A do Código Penal consuma-se com a mera exigência da garantia ou do preenchimento prévio de formulários como condição para o atendimento emergencial, independentemente de anuência do paciente, aumentando-se a pena até o dobro se da negativa resultar lesão corporal grave.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O crime do art. 135-A do CP é formal, ou seja, fica consumado no momento em que o agente faz a exigência indevida para liberar o atendimento de emergência, mesmo que o paciente se recuse a assinar ou entregar a garantia. Além disso, o parágrafo único do art. 135-A determina que a pena é aumentada até o dobro se a recusa de atendimento gerar lesão corporal grave, e até o triplo se resultar morte. Essa fração difere da omissão de socorro do art. 135, que aumenta de metade na lesão grave.",
+  "pegadinha": "Fazer o candidato confundir o aumento “até o dobro” do art. 135-A com o aumento “de metade” do art. 135, ou achar que o paciente precisa ceder à exigência.",
+  "conhecimento": "O art. 135-A do CP é crime formal consumado com a mera exigência e tem pena aumentada até o dobro se da negativa resultar lesão corporal grave.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-03-12",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Rixa qualificada",
+  "subassunto": "Rixoso vítima de lesão grave e ingresso posterior ao resultado qualificador (art. 137, parágrafo único, do CP)",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o rixoso ferido gravemente responde pela qualificada, mas quem entra na rixa após o resultado qualificador responde apenas pela forma simples.",
+  "enunciado": "Durante uma rixa, Pedro sofreu lesão corporal grave e, somente após esse resultado, Marcos ingressou na contenda; nesse cenário, tanto Pedro, mesmo sendo a vítima da lesão, quanto Marcos responderão pelo crime de rixa qualificada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No art. 137, parágrafo único, do CP, até mesmo o participante que sofre a lesão corporal grave responde por rixa qualificada, pois a lei não faz exceção em seu favor. Contudo, quem entra na briga somente depois que a lesão grave ou a morte já aconteceu não concorreu para esse resultado. Por isso, Marcos responde apenas por rixa simples (art. 137, caput, do CP), e não pela forma qualificada.",
+  "pegadinha": "Acertar o detalhe contraintuitivo sobre o rixoso ferido responder pela forma qualificada e esconder o erro na situação de quem aderiu após o resultado.",
+  "conhecimento": "Na rixa qualificada, responde pela majoração o próprio rixoso gravemente ferido e quem saiu antes do resultado, mas não quem ingressou na briga depois dele.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-01",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Calúnia e difamação",
+  "subassunto": "Propalação, divulgação e crime contra os mortos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se quem divulga calúnia sabendo-a falsa recebe a mesma pena e se a punição contra mortos vale só para calúnia.",
+  "enunciado": "Incorre na mesma pena da calúnia quem, ciente da falsidade, apenas divulga imputação falsa de crime atribuída a pessoa já falecida, ao passo que a difamação não é punível contra os mortos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 138, § 1º, do Código Penal, quem propala ou divulga a calúnia sabendo que ela é falsa sofre a mesma pena de quem criou a mentira. O § 2º do mesmo artigo prevê expressamente que a calúnia contra os mortos é punível. Já no art. 139 não existe previsão semelhante, razão pela qual a difamação contra mortos não é punida.",
+  "pegadinha": "Usar “apenas” na conduta de divulgar e juntar a diferença de punibilidade contra mortos para induzir o candidato a achar o item restritivo ou incorreto.",
+  "conhecimento": "Propalar ou divulgar calúnia sabendo da falsidade gera a mesma pena, e apenas a calúnia é punível contra os mortos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-02",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Difamação",
+  "subassunto": "Exceção da verdade e nexo com a função pública",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o fato desonroso narrado sobre o servidor público tem relação com o exercício das funções dele.",
+  "enunciado": "Caso Pedro relate a colegas de repartição fato desonroso, porém verdadeiro e não criminoso, relativo à vida privada de um servidor público, ficará isento de responder por difamação se provar a veracidade da imputação mediante exceção da verdade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na difamação, prevista no art. 139 do Código Penal, o crime ocorre mesmo quando o fato ofensivo à reputação é verdadeiro. Pelo parágrafo único do art. 139, a exceção da verdade só é admitida se o ofendido for funcionário público e a ofensa estiver ligada ao exercício de suas funções. Como o episódio diz respeito à vida privada do servidor, não cabe exceção da verdade.",
+  "pegadinha": "Colocar um servidor público como vítima em ambiente de repartição para fazer parecer que a exceção da verdade seria admitida, escondendo que o fato é da vida privada.",
+  "conhecimento": "A exceção da verdade na difamação exige dois requisitos juntos: vítima funcionário público e ofensa ligada ao exercício da função.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-03",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Crimes contra a honra",
+  "subassunto": "Pessoa jurídica como sujeito passivo",
+  "dificuldade": 5,
+  "raciocinio": "Separar honra objetiva de honra subjetiva e lembrar o único tipo de crime que a pessoa jurídica pode praticar.",
+  "enunciado": "A pessoa jurídica pode figurar como sujeito passivo de difamação e, apenas quando lhe for imputada falsamente a prática de crime ambiental, de calúnia, sendo incabível contra ela o delito de injúria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A pessoa jurídica tem reputação no mercado, ou seja, honra objetiva, por isso pode ser vítima de difamação (art. 139 do Código Penal). Também pode sofrer calúnia (art. 138), mas somente quando o fato criminoso falsamente atribuído for crime ambiental, único campo em que ela pode ser responsabilizada penalmente. Já a injúria (art. 140) protege a dignidade e o decoro, que são próprios da pessoa física.",
+  "pegadinha": "Empregar “apenas” para a calúnia contra pessoa jurídica e afirmar que ela pode sofrer dois dos três crimes contra a honra, o que soa estranho a quem não estudou o ponto.",
+  "conhecimento": "Pessoa jurídica pode ser vítima de difamação e de calúnia ligada a crime ambiental, mas nunca de injúria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-04",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Injúria",
+  "subassunto": "Perdão judicial e inaplicabilidade à difamação",
+  "dificuldade": 5,
+  "raciocinio": "Conferir quais crimes contra a honra admitem o perdão judicial por provocação ou retorsão imediata.",
+  "enunciado": "O juiz pode deixar de aplicar a pena quando o ofendido, de forma reprovável, provocou diretamente a ofensa ou no caso de retorsão imediata consistente em outra injúria, hipótese de perdão aplicável tanto à injúria quanto à difamação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 140, § 1º, I e II, do Código Penal autoriza o juiz a deixar de aplicar a pena quando o ofendido provocou diretamente a injúria de forma reprovável ou quando houve retorsão imediata consistente em outra injúria. Contudo, esse perdão judicial é previsto exclusivamente para o crime de injúria. Ele não se estende à difamação nem à calúnia.",
+  "pegadinha": "Reproduzir corretamente as duas hipóteses do art. 140, § 1º, e ampliar o benefício no final para abranger também a difamação.",
+  "conhecimento": "O perdão judicial por provocação reprovável ou retorsão imediata do art. 140, § 1º, aplica-se somente à injúria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-05",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Injúria real e ação penal",
+  "subassunto": "Cúmulo de penas e dispensa de queixa quando há lesão corporal",
+  "dificuldade": 5,
+  "raciocinio": "Combinar a regra do cúmulo de penas do art. 140, § 2º, com a exceção de ação penal no art. 145, caput.",
+  "enunciado": "Na injúria consistente em violência aviltante da qual resulte lesão corporal, o agente sujeita-se à pena da injúria real cumulada com a correspondente à violência, prescindindo a ação penal de queixa do ofendido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Conforme o art. 140, § 2º, do Código Penal, na injúria real praticada com violência ou vias de fato aviltantes, aplica-se detenção de três meses a um ano e multa, além da pena correspondente à violência. Além disso, o art. 145, caput, excepciona a regra geral da ação penal privada quando da violência na injúria real resulta lesão corporal, dispensando a queixa.",
+  "pegadinha": "Exigir duas regras pouco lembradas juntas: a soma das penas na injúria real e o termo “prescindindo” para indicar que a queixa não é necessária.",
+  "conhecimento": "A injúria real soma a pena da violência e, havendo lesão corporal, afasta a exigência de queixa-crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-06",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Injúria qualificada e majorantes",
+  "subassunto": "Vedação ao aumento de um terço no art. 140, § 3º",
+  "dificuldade": 5,
+  "raciocinio": "Checar a ressalva final do art. 141, IV, para evitar dupla punição pela mesma condição da vítima.",
+  "enunciado": "Se João ofender a dignidade de pessoa com deficiência utilizando elementos referentes a essa condição, responderá por injúria qualificada com pena de reclusão de um a três anos, e multa, acrescida de um terço em razão da condição da vítima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ofender alguém usando elementos ligados à condição de pessoa com deficiência configura injúria qualificada, com pena de reclusão de um a três anos e multa, segundo o art. 140, § 3º, do Código Penal. Porém, o art. 141, IV, determina expressamente que o aumento de um terço contra pessoa com deficiência não se aplica na hipótese do art. 140, § 3º. Aplicar os dois juntos puniria o mesmo fato duas vezes.",
+  "pegadinha": "Acertar a qualificação e a pena exata do art. 140, § 3º, mas somar no final o aumento de um terço expressamente excluído pelo art. 141, IV.",
+  "conhecimento": "A causa de aumento de um terço do art. 141, IV, não incide sobre a injúria qualificada do art. 140, § 3º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-07",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Injúria qualificada e ação penal",
+  "subassunto": "Religião no Código Penal, raça na lei de racismo e representação",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir o enquadramento de ofensa racial e religiosa e conferir a espécie de ação penal do art. 140, § 3º.",
+  "enunciado": "Enquanto a ofensa baseada em raça submete-se à legislação de racismo, a injúria praticada com elementos referentes à religião da vítima permanece tipificada no Código Penal e procede-se mediante representação do ofendido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A ofensa relacionada à raça é tratada na legislação de racismo, enquanto a injúria com elementos referentes a religião, pessoa idosa ou pessoa com deficiência continua prevista no art. 140, § 3º, do Código Penal. Quanto à ação penal, o parágrafo único do art. 145 estabelece que, nos casos do art. 140, § 3º, procede-se mediante representação do ofendido.",
+  "pegadinha": "Misturar a retirada da ofensa racial do Código Penal com a manutenção da religião no art. 140, § 3º, e a exigência de representação em vez de queixa.",
+  "conhecimento": "A injúria ligada à religião segue no art. 140, § 3º, do Código Penal e depende de representação do ofendido, enquanto a ofensa racial vai para a lei de racismo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-08",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Ação penal e causas de aumento",
+  "subassunto": "Chefes do Legislativo e do Judiciário no art. 141, II, e art. 145",
+  "dificuldade": 5,
+  "raciocinio": "Conferir em qual inciso do art. 141 estão os Presidentes do Senado, da Câmara e do STF e qual condição de procedibilidade o art. 145 prevê.",
+  "enunciado": "Nos crimes contra a honra praticados contra os Presidentes do Senado Federal, da Câmara dos Deputados ou do Supremo Tribunal Federal, a pena aumenta-se de um terço e procede-se mediante requisição do Ministro da Justiça.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os Presidentes do Senado Federal, da Câmara dos Deputados e do Supremo Tribunal Federal estão listados no art. 141, II, do Código Penal, o que realmente gera aumento de um terço na pena. No entanto, pelo parágrafo único do art. 145, a requisição do Ministro da Justiça vale apenas para o inciso I do art. 141, que trata do Presidente da República e de chefe de governo estrangeiro. Para o inciso II, a lei prevê representação do ofendido.",
+  "pegadinha": "Trocar o regime de ação penal do inciso II pelo do inciso I do art. 141, aproveitando a semelhança entre chefes de Poderes.",
+  "conhecimento": "A requisição do Ministro da Justiça aplica-se só ao art. 141, I; os chefes do Legislativo e do STF estão no inciso II, sujeitos à representação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-09",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Causas de aumento de pena",
+  "subassunto": "Criança ou adolescente e paga ou promessa de recompensa",
+  "dificuldade": 5,
+  "raciocinio": "Comparar as frações e multiplicadores do art. 141, IV, § 1º e § 2º, do Código Penal.",
+  "enunciado": "As penas dos crimes contra a honra aumentam-se de um terço quando praticados contra criança ou adolescente, aplicando-se a pena em triplo se o delito for cometido mediante paga ou promessa de recompensa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 141, IV, do Código Penal prevê aumento de um terço quando o crime contra a honra é cometido contra criança ou adolescente. Contudo, se o crime for praticado mediante paga ou promessa de recompensa, o art. 141, § 1º, determina a aplicação da pena em dobro, e não em triplo. A pena em triplo está prevista no § 2º para crimes cometidos ou divulgados em redes sociais.",
+  "pegadinha": "Acertar o aumento de um terço contra criança ou adolescente e trocar o dobro da paga ou promessa de recompensa pelo triplo das redes sociais.",
+  "conhecimento": "Na paga ou promessa de recompensa a pena aplica-se em dobro (art. 141, § 1º), enquanto nas redes sociais aplica-se em triplo (art. 141, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-10",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Exclusão do crime",
+  "subassunto": "Imunidade judiciária, publicidade por terceiro e calúnia",
+  "dificuldade": 5,
+  "raciocinio": "Verificar os três limites do art. 142: quem é alcançado, quem responde pela publicidade e qual crime fica de fora.",
+  "enunciado": "Ainda que a ofensa irrogada em juízo na discussão da causa pela parte ou por seu procurador não constitua injúria ou difamação punível, responde por tais delitos quem lhe dá publicidade, e a excludente jamais afasta a punibilidade da calúnia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 142, I, do Código Penal exclui a punibilidade da injúria e da difamação quando a ofensa é feita em juízo, na discussão da causa, pela parte ou por seu procurador. Porém, o parágrafo único do art. 142 determina que responde pelo crime quem der publicidade à ofensa nos casos dos incisos I e III. Além disso, o caput limita a excludente à injúria e à difamação, nunca abrangendo a calúnia.",
+  "pegadinha": "Usar a palavra absoluta “jamais” em uma assertiva correta e combinar o inciso I com a ressalva do parágrafo único sobre quem dá publicidade.",
+  "conhecimento": "A exclusão do art. 142 nunca alcança a calúnia e não protege quem dá publicidade à ofensa proferida em juízo ou por servidor no ofício.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-penal-especial-04-11",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Calúnia",
+  "subassunto": "Vedações à exceção da verdade no art. 138, § 3º",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os três incisos do art. 138, § 3º, distinguindo ação pública com absolvição definitiva de ação privada sem condenação definitiva.",
+  "enunciado": "Na calúnia, admite-se a exceção da verdade em regra, sendo vedada quando o fato imputado for crime de ação pública do qual o ofendido foi absolvido por sentença irrecorrível, mas admitida se constituir crime de ação privada ainda pendente de julgamento definitivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 138, § 3º, do Código Penal, a exceção da verdade na calúnia é admitida em regra, mas proibida em três casos. Um deles é o crime de ação pública em que o ofendido já foi absolvido por sentença irrecorrível (inciso III). Outro é o crime de ação privada sem condenação por sentença irrecorrível (inciso I), de modo que, estando pendente de julgamento definitivo, a prova da verdade também é vedada.",
+  "pegadinha": "Acertar a vedação do inciso III e inverter a regra do inciso I, sugerindo que a pendência do processo de ação privada permitiria provar a verdade.",
+  "conhecimento": "Na calúnia sobre crime de ação privada, a exceção da verdade só é admitida se o ofendido já tiver sido condenado por sentença irrecorrível.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-penal-especial-04-12",
   "materia": "penal",
   "aula": "penal-06",
@@ -5080,926 +6000,6 @@ export const FX_05: QuestaoCurso[] = [
   "explicacao": "A parte da investigação está certa. No processo, o “de ofício” ficou no passado. O Pacote Anticrime mudou o art. 282, § 2º, do CPP, e o juiz passou a depender de pedido em todas as fases. Essa regra vale para as cautelares mais leves, e não só para a prisão.",
   "pegadinha": "Responder com a redação antiga, que deixava o juiz agir sozinho durante o processo.",
   "conhecimento": "Revogar ou substituir a medida sem motivo, isso o juiz pode fazer de ofício (art. 282, § 5º).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-04-03",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Medidas cautelares",
-  "subassunto": "Contraditório prévio",
-  "dificuldade": 5,
-  "raciocinio": "Separar a regra (ouvir antes) da exceção (urgência ou ineficácia).",
-  "enunciado": "Recebido o pedido de medida cautelar, o juiz, ressalvados os casos de urgência ou de perigo de ineficácia da medida, determinará a intimação da parte contrária, para se manifestar no prazo de cinco dias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A regra do art. 282, § 3º, do CPP é ouvir a outra parte antes de decidir, em cinco dias. Há casos em que avisar estraga a medida: a pessoa poderia fugir ou esconder provas. Por isso, a urgência e o perigo de ineficácia dispensam o aviso, e o juiz precisa justificar essa escolha na decisão.",
-  "pegadinha": "Pensar que toda cautelar é decidida em segredo.",
-  "conhecimento": "A urgência ou o perigo deve ser fundamentado com elementos do caso concreto.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-04-04",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Descumprimento de cautelar",
-  "subassunto": "Providências do juiz",
-  "dificuldade": 5,
-  "raciocinio": "Conferir o que o juiz pode fazer e também quem precisa pedir.",
-  "enunciado": "Descumprida a obrigação imposta, o juiz poderá, de ofício, substituir a medida cautelar, impor outra em cumulação ou, em último caso, decretar a prisão preventiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As três saídas estão certas e aparecem nessa ordem no art. 282, § 4º, do CPP. O erro é o “de ofício”. Desde o Pacote Anticrime, o juiz precisa de pedido do MP, do assistente ou do querelante para agravar a situação de quem descumpriu a medida.",
-  "pegadinha": "Conferir só a lista de providências e deixar passar o “de ofício”.",
-  "conhecimento": "A preventiva vem em último caso: o descumprimento não leva à prisão automática.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-04-05",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Recolhimento domiciliar noturno",
-  "subassunto": "Requisito",
-  "dificuldade": 5,
-  "raciocinio": "Conferir o horário da medida e os dois requisitos.",
-  "enunciado": "O recolhimento domiciliar no período noturno e nos dias de folga constitui medida cautelar diversa da prisão, aplicável quando o investigado ou acusado tenha residência e trabalho fixos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Essa medida está no art. 319, V, do CPP. A pessoa trabalha de dia e fica em casa à noite e nas folgas. Por isso, a lei pede residência e trabalho fixos, os dois. Ela é diferente da prisão domiciliar, em que a pessoa fica o tempo todo em casa e só sai com autorização do juiz.",
-  "pegadinha": "Confundir o recolhimento noturno com a prisão domiciliar.",
-  "conhecimento": "A prisão domiciliar (arts. 317 e 318) substitui a preventiva. O recolhimento noturno é cautelar mais leve.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-04-06",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Suspensão de função ou atividade",
-  "subassunto": "Alcance",
-  "dificuldade": 5,
-  "raciocinio": "Conferir o motivo (receio de novos crimes) e os dois alvos da medida.",
-  "enunciado": "Havendo justo receio de sua utilização para a prática de infrações penais, o juiz poderá suspender, como medida cautelar, o exercício de função pública ou de atividade de natureza econômica ou financeira.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 319, VI, do CPP quer evitar que a pessoa use o cargo ou o negócio para cometer novos crimes. A medida alcança a função pública e também a atividade privada, econômica ou financeira. Não é preciso esperar a condenação: trata-se de cautela, e não de pena.",
-  "pegadinha": "Achar que a suspensão só atinge servidor público.",
-  "conhecimento": "A perda do cargo é outra coisa: é efeito da condenação (CP, art. 92).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-04-07",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Internação provisória",
-  "subassunto": "Requisitos",
-  "dificuldade": 5,
-  "raciocinio": "Contar os três requisitos e marcar os que aparecem.",
-  "enunciado": "A internação provisória do acusado cabe nos crimes praticados com violência ou grave ameaça, quando os peritos concluírem ser ele inimputável ou semi-imputável, dispensada a verificação de risco de reiteração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 319, VII, do CPP pede três coisas juntas: crime com violência ou grave ameaça, conclusão dos peritos pela inimputabilidade ou semi-imputabilidade, e risco de repetir o crime. O item acertou as duas primeiras e dispensou a terceira, que a lei exige.",
-  "pegadinha": "Parar a leitura na lista de requisitos conhecidos e não ver a dispensa no fim.",
-  "conhecimento": "Semi-imputável é quem entendia só em parte o que fazia. A medida também vale para ele.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-04-08",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Proibição de ausentar-se do País",
-  "subassunto": "Entrega do passaporte",
-  "dificuldade": 5,
-  "raciocinio": "Conferir o número no fim do item.",
-  "enunciado": "A proibição de ausentar-se do País será comunicada pelo juiz às autoridades encarregadas de fiscalizar as saídas do território nacional, intimando-se o indiciado ou acusado para entregar o passaporte no prazo de quarenta e oito horas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 320 do CPP prevê as duas providências: avisar quem controla as fronteiras e recolher o passaporte. O prazo para a entrega é de 24 horas, e não de 48. Um prazo curto diminui a chance de fuga.",
-  "pegadinha": "Passar pelo prazo sem conferir, porque o resto do item está certo.",
-  "conhecimento": "O “prazo de 48 horas” aparece no CPP em outros pontos, como na decisão do juiz sobre a fiança (art. 322).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-04-09",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Proibição de ausentar-se da comarca",
-  "subassunto": "Finalidade",
-  "dificuldade": 5,
-  "raciocinio": "Ligar cada medida do art. 319 à sua finalidade.",
-  "enunciado": "A proibição de ausentar-se da comarca pode ser imposta, como cautelar diversa da prisão, quando a permanência do investigado for conveniente ou necessária para a investigação ou a instrução.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Essa medida está no art. 319, IV, do CPP. O objetivo é manter a pessoa por perto, para que os atos da investigação ou do processo possam acontecer. A lei aceita tanto a necessidade quanto a conveniência. Não é preciso que a pessoa já tenha tentado fugir.",
-  "pegadinha": "Exigir prova de tentativa de fuga, que a lei não pede.",
-  "conhecimento": "Para evitar contato com a vítima ou com alguém ligado ao fato, a medida é outra: a do art. 319, III.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-04-10",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Medidas cautelares",
-  "subassunto": "Infração sem pena de prisão",
-  "dificuldade": 5,
-  "raciocinio": "Olhar a pena prevista para a infração antes de pensar na medida.",
-  "enunciado": "As medidas cautelares pessoais, inclusive as diversas da prisão, não se aplicam à infração a que não for isolada, cumulativa ou alternativamente cominada pena privativa de liberdade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Se a infração nunca leva à prisão, nem no fim do processo, não faz sentido limitar a liberdade da pessoa no começo. É o que diz o art. 283, § 1º, do CPP. Um exemplo é ter droga para consumo pessoal, que não tem pena de prisão. É a ideia de proporcionalidade.",
-  "pegadinha": "Achar que a proibição vale só para a prisão preventiva.",
-  "conhecimento": "Basta haver prisão prevista, mesmo como alternativa à multa, para que a cautelar seja possível em tese.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-04-11",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Fiança como cautelar",
-  "subassunto": "Cumulação",
-  "dificuldade": 5,
-  "raciocinio": "Conferir as finalidades e depois a possibilidade de somar medidas.",
-  "enunciado": "A fiança pode ser imposta, nas infrações que a admitem, para assegurar o comparecimento do acusado a atos do processo e evitar a obstrução do seu andamento, vedada a cumulação com outras medidas cautelares.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As finalidades estão certas: são as do art. 319, VIII, do CPP. O fim contraria o § 4º do mesmo artigo, que permite somar a fiança a outras medidas cautelares. O juiz pode, por exemplo, fixar fiança e também proibir contato com a vítima.",
-  "pegadinha": "Achar que o pagamento da fiança libera a pessoa de qualquer outra obrigação.",
-  "conhecimento": "A fiança também serve quando há resistência injustificada à ordem do juiz.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-04-12",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Medidas cautelares reais",
-  "subassunto": "Sequestro e hipoteca legal",
-  "dificuldade": 5,
-  "raciocinio": "Testar a ressalva: ela facilitaria a fraude?",
-  "enunciado": "O sequestro recai sobre os bens imóveis adquiridos pelo indiciado com os proventos da infração, salvo se já transferidos a terceiro, ao passo que a hipoteca legal pode alcançar imóveis de origem lícita.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A diferença entre as duas medidas está certa: o sequestro mira o que veio do crime, e a hipoteca legal garante a indenização com bens lícitos. O erro está na ressalva. O art. 125 do CPP diz que o sequestro cabe ainda que os bens já tenham sido transferidos a terceiro. Sem isso, bastaria passar o imóvel para outra pessoa.",
-  "pegadinha": "Aceitar a ressalva porque o restante do item está certo.",
-  "conhecimento": "O terceiro de boa-fé pode se defender por embargos (CPP, arts. 129 e 130).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-05-01",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Infração de menor potencial ofensivo",
-  "subassunto": "Conceito",
-  "dificuldade": 5,
-  "raciocinio": "Testar as duas partes: contravenção (todas) e crime (até dois anos).",
-  "enunciado": "Consideram-se infrações penais de menor potencial ofensivo todas as contravenções penais, independentemente da pena cominada, e os crimes a que a lei comine pena máxima não superior a dois anos, cumulada ou não com multa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o conceito do art. 61 da Lei 9.099/1995. O limite de dois anos só vale para os crimes. As contravenções entram todas, mesmo que a pena passe disso. A multa junto com a prisão não muda nada. E “não superior a dois anos” inclui o crime com pena de exatos dois anos.",
-  "pegadinha": "Aplicar o limite de dois anos também às contravenções.",
-  "conhecimento": "Nessas infrações, o termo circunstanciado substitui, em regra, o inquérito.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-05-02",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Termo circunstanciado",
-  "subassunto": "Compromisso de comparecer ao juizado",
-  "dificuldade": 5,
-  "raciocinio": "Conferir as duas consequências do compromisso.",
-  "enunciado": "Lavrado o termo circunstanciado, se o autor do fato não puder ser imediatamente encaminhado ao juizado, mas assumir o compromisso de a ele comparecer, não se imporá prisão em flagrante, embora possa ser exigida fiança.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei dá duas saídas: ir na hora ao juizado ou assumir o compromisso de comparecer. Uma delas basta. Cumprida qualquer uma, não há prisão em flagrante e também não se exige fiança (Lei 9.099/1995, art. 69, parágrafo único). O item acertou a primeira consequência e errou a segunda.",
-  "pegadinha": "Ver a fiança como troca pelo não encaminhamento imediato.",
-  "conhecimento": "Se o autor se recusar a ir e a se comprometer, o flagrante pode ser lavrado.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-05-03",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Termo circunstanciado",
-  "subassunto": "Natureza e lei estadual",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se o ato apura o crime ou só registra a ocorrência.",
-  "enunciado": "Para o STF, a lavratura de termo circunstanciado não configura atividade investigativa, razão pela qual é válida lei estadual que atribua essa competência também à polícia militar e ao corpo de bombeiros militar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O termo circunstanciado só registra o fato: quem são os envolvidos, o que houve e quais provas existem. Para o STF, isso não é investigar, e por isso não é ato exclusivo da polícia judiciária. Com essa ideia, o Tribunal manteve lei estadual que dava a tarefa também a militares (ADI 5.637).",
-  "pegadinha": "Tratar o termo circunstanciado como um pequeno inquérito.",
-  "conhecimento": "Inquérito policial continua sendo presidido por delegado de polícia.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-05-04",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Termo circunstanciado",
-  "subassunto": "Lavratura pela PRF",
-  "dificuldade": 5,
-  "raciocinio": "Ligar a validade do decreto à natureza do termo circunstanciado.",
-  "enunciado": "O STF reconheceu a constitucionalidade de decreto federal que autoriza a Polícia Rodoviária Federal a lavrar termo circunstanciado de ocorrência, por entender que esse ato não é próprio das funções de polícia judiciária.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A questão chegou ao STF nas ADIs 6.245 e 6.264, contra o decreto que deu essa tarefa à PRF. O Tribunal manteve a regra, pelo mesmo motivo usado para a polícia militar: o termo registra o fato, mas não investiga. Na prática, isso evita levar uma ocorrência simples de rodovia até a delegacia.",
-  "pegadinha": "Concluir que a autorização dá à PRF poder de presidir inquérito.",
-  "conhecimento": "A PRF faz policiamento ostensivo. Investigar crimes federais cabe à Polícia Federal.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-05-05",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Posse de droga para consumo pessoal",
-  "subassunto": "Recusa de comparecer",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a lei especial afasta a regra geral.",
-  "enunciado": "Surpreendido com droga para consumo pessoal, o agente será encaminhado ao juízo competente ou assumirá o compromisso de a ele comparecer e, caso se recuse, será autuado em flagrante, na forma da Lei dos Juizados Especiais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nas outras infrações de menor potencial ofensivo, a recusa pode levar ao flagrante. Aqui, não. A Lei de Drogas proíbe a prisão em flagrante de quem tem droga para uso próprio (Lei 11.343/2006, art. 48, § 2º). Como não existe pena de prisão para esse caso, não há flagrante nem diante da recusa.",
-  "pegadinha": "Aplicar a regra geral da Lei 9.099/1995 a um caso com regra própria.",
-  "conhecimento": "Na falta do juiz, a autoridade policial toma as providências no local, vedada a detenção do agente (art. 48, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-05-06",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Termo circunstanciado",
-  "subassunto": "Violência doméstica contra a mulher",
-  "dificuldade": 5,
-  "raciocinio": "Antes da pena, verificar se há violência doméstica contra a mulher.",
-  "enunciado": "A ameaça praticada pelo marido contra a esposa, no contexto de violência doméstica, por ter pena máxima inferior a dois anos, enseja a lavratura de termo circunstanciado, vedada apenas a aplicação da transação penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A pena baixa engana. O art. 41 da Lei Maria da Penha afasta toda a Lei 9.099/1995 nos crimes com violência doméstica contra a mulher, qualquer que seja a pena. Por isso, não cabe termo circunstanciado nem transação. O caminho é o auto de prisão em flagrante ou o inquérito.",
-  "pegadinha": "Olhar só para a pena máxima e esquecer o contexto do crime.",
-  "conhecimento": "Também não cabem a suspensão condicional do processo nem a composição civil dos danos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-05-07",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Afastamento do lar na Lei 9.099/1995",
-  "subassunto": "Quem decide",
-  "dificuldade": 5,
-  "raciocinio": "Conferir em qual lei o item se apoia e quem ela autoriza.",
-  "enunciado": "Nos termos da Lei dos Juizados Especiais, em caso de violência doméstica, a autoridade policial que lavrar o termo circunstanciado poderá determinar, como medida de cautela, o afastamento do autor do fato do lar ou local de convivência com a vítima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O afastamento do lar existe no art. 69, parágrafo único, da Lei 9.099/1995, mas quem o determina é o juiz. A autoridade policial registra o fato e encaminha o caso. Na Lei Maria da Penha, há uma regra própria que permite, em situações limitadas, o afastamento por delegado ou policial.",
-  "pegadinha": "Transferir para a polícia uma decisão que essa lei deu ao juiz.",
-  "conhecimento": "Na Lei Maria da Penha, o art. 12-C autoriza o delegado onde não há juiz na sede, e o policial quando também não há delegado disponível.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-05-08",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Juizado especial criminal",
-  "subassunto": "Causa complexa",
-  "dificuldade": 5,
-  "raciocinio": "Separar o tipo da infração (pena) da complexidade do caso.",
-  "enunciado": "Se a complexidade ou as circunstâncias do caso não permitirem a formulação da denúncia oral, o Ministério Público poderá requerer ao juiz o encaminhamento das peças existentes ao juízo comum, ainda que se trate de infração de menor potencial ofensivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O juizado foi feito para casos simples e rápidos. Se for preciso perícia difícil ou muita apuração, o rito curto não serve. O art. 77, § 2º, da Lei 9.099/1995 permite, então, mandar o caso ao juízo comum. A infração continua sendo de menor potencial ofensivo, mas segue outro caminho.",
-  "pegadinha": "Achar que a pena baixa prende o caso ao juizado.",
-  "conhecimento": "No juízo comum, o processo segue o procedimento sumário (CPP, art. 538).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-05-09",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Acidente de trânsito com vítima",
-  "subassunto": "Socorro e flagrante",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se o art. 301 limita a regra pela pena do crime.",
-  "enunciado": "Ao condutor de veículo, no caso de acidente de trânsito de que resulte vítima, não se imporá a prisão em flagrante nem se exigirá fiança se prestar pronto e integral socorro, ainda que o crime não seja de menor potencial ofensivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A regra está no art. 301 do CTB e vale também para o homicídio culposo na direção, que tem pena maior que dois anos. O objetivo é incentivar o motorista a ficar e ajudar. Para isso, o socorro deve ser imediato e completo. O caso continua a ser investigado: só não há flagrante nem fiança.",
-  "pegadinha": "Ligar esse benefício apenas às infrações de menor potencial ofensivo.",
-  "conhecimento": "Deixar de prestar socorro, quando era possível, aumenta a pena do homicídio culposo no trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-05-10",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Transação penal",
-  "subassunto": "Efeitos",
-  "dificuldade": 5,
-  "raciocinio": "Conferir os três dados: reincidência, finalidade do registro e prazo.",
-  "enunciado": "A aceitação da proposta de transação penal, uma vez acolhida pelo juiz, não importa em reincidência, sendo registrada apenas para impedir novamente o mesmo benefício no prazo de cinco anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na transação, a pessoa aceita cumprir uma pena de multa ou restritiva de direitos e o processo nem começa. Como não há condenação, não há reincidência nem maus antecedentes. O registro tem uma só função: evitar que ela use o mesmo benefício de novo em cinco anos (Lei 9.099/1995, art. 76, § 4º).",
-  "pegadinha": "Confundir aceitar a proposta com confessar ou ser condenado.",
-  "conhecimento": "A sanção também não gera efeitos civis. Quem quiser indenização deve propor ação própria.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-05-11",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Composição dos danos civis",
-  "subassunto": "Efeito sobre a ação penal",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se, naquela ação, existe queixa ou representação a renunciar.",
-  "enunciado": "Homologada pelo juiz, a composição dos danos civis terá eficácia de título executivo e, qualquer que seja a espécie de ação penal, acarretará a renúncia ao direito de queixa ou de representação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O acordo homologado vale mesmo como título, que pode ser executado no juízo cível. Mas a renúncia só ocorre na ação privada e na pública condicionada, em que a vítima tem algo a renunciar (Lei 9.099/1995, art. 74, parágrafo único). Na ação pública incondicionada, o acordo não impede o MP de agir.",
-  "pegadinha": "Estender o efeito a toda ação por causa do “qualquer que seja”.",
-  "conhecimento": "A sentença que homologa o acordo civil é irrecorrível.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-05-12",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Juizado especial criminal",
-  "subassunto": "Conexão com outro crime",
-  "dificuldade": 5,
-  "raciocinio": "Separar mudança de competência de perda de benefício.",
-  "enunciado": "Reunidos os processos no tribunal do júri em decorrência de conexão entre um crime doloso contra a vida e uma infração de menor potencial ofensivo, fica afastada, quanto a esta, a aplicação da transação penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A infração menor sai do juizado e segue com o crime mais grave. Mas a pessoa não perde os benefícios por causa dessa reunião. O art. 60, parágrafo único, da Lei 9.099/1995 manda observar, no juízo comum ou no júri, a transação penal e a composição dos danos civis.",
-  "pegadinha": "Achar que os benefícios só existem dentro do juizado.",
-  "conhecimento": "O que muda é o lugar do julgamento, e não os direitos ligados à infração.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-06-01",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Contagem de prazos",
-  "subassunto": "Prazo penal e prazo processual",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se o prazo atinge o direito de punir ou só o andamento do processo.",
-  "enunciado": "No prazo decadencial para a queixa, inclui-se o dia do começo, por se tratar de prazo de natureza penal; no prazo para recorrer, ao contrário, não se computa o dia do começo, incluindo-se o do vencimento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Prazo penal mexe com o direito de punir, como a decadência e a prescrição. Nele, o dia do começo já conta (CP, art. 10). Prazo processual regula atos do processo, como o recurso. Nele, o primeiro dia fica de fora e o último entra (CPP, art. 798, § 1º).",
-  "pegadinha": "Tratar a decadência como prazo processual porque a queixa inicia um processo.",
-  "conhecimento": "O prazo penal não é prorrogado quando termina em domingo ou feriado. O processual, sim.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-06-02",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Contagem de prazos",
-  "subassunto": "Início com a intimação",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a Súmula 710: vale o dia em que a pessoa foi intimada.",
-  "enunciado": "No processo penal, os prazos são contínuos e peremptórios e contam-se, quando a intimação é feita por oficial de justiça, da data da juntada aos autos do mandado devidamente cumprido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "“Contínuos e peremptórios” está certo: é o art. 798 do CPP. O começo da contagem está errado. A Súmula 710 do STF diz que, no processo penal, o prazo conta da data da intimação, e não da juntada do mandado ou da carta precatória. Contar da juntada é regra do processo civil.",
-  "pegadinha": "Usar no processo penal o marco do processo civil.",
-  "conhecimento": "Peremptório é o prazo que não pode ser aumentado por acordo das partes.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-06-03",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Suspensão dos prazos no fim do ano",
-  "subassunto": "Réu preso",
-  "dificuldade": 5,
-  "raciocinio": "Conferir as exceções: réu preso, Lei Maria da Penha e urgência.",
-  "enunciado": "Suspende-se o curso do prazo processual penal nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive nos processos que envolvam réus presos, quanto às prisões a eles vinculadas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A suspensão existe e foi criada pela Lei 14.365/2022, no art. 798-A do CPP. Mas o próprio artigo traz exceções, e o réu preso é a primeira delas. Quem está preso não pode esperar um mês parado. Também correm normalmente os prazos da Lei Maria da Penha e das medidas urgentes.",
-  "pegadinha": "Ler “inclusive” como parte do período e não perceber que ele inclui o réu preso.",
-  "conhecimento": "Nesse período, também não se fazem audiências, com as mesmas exceções.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-06-04",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Decisões judiciais",
-  "subassunto": "Pronúncia",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se, depois da decisão, o processo acaba ou segue.",
-  "enunciado": "A decisão de pronúncia, que encerra a primeira fase do procedimento do júri e submete o acusado a julgamento pelos jurados, classifica-se como interlocutória mista terminativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A pronúncia encerra uma fase, mas o processo continua. Por isso, é interlocutória mista não terminativa. A terminativa encerra o processo sem julgar se o réu é culpado, como a decisão que rejeita a denúncia. O item descreveu bem a pronúncia e errou só a classificação.",
-  "pegadinha": "Confundir fim de uma fase com fim do processo.",
-  "conhecimento": "Interlocutória simples resolve uma questão sem encerrar fase nem processo, como a que recebe a denúncia.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-06-05",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Decisões judiciais",
-  "subassunto": "Órgão que decide",
-  "dificuldade": 5,
-  "raciocinio": "Contar os órgãos, e não as pessoas.",
-  "enunciado": "A sentença proferida no tribunal do júri é subjetivamente complexa, pois resulta da decisão de mais de um órgão: aos jurados cabe decidir sobre o crime e a autoria, e ao juiz presidente, fixar a pena.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A classificação olha para quem decide. Simples é a decisão de um só juiz. Plúrima é a de um órgão colegiado, como uma turma de tribunal. Complexa é a que junta órgãos diferentes. No júri, os jurados dizem se houve crime e se o réu deve ser absolvido, e o juiz aplica a pena.",
-  "pegadinha": "Chamar de plúrima, por haver sete jurados.",
-  "conhecimento": "Plúrima: várias pessoas do mesmo órgão. Complexa: órgãos diferentes.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-06-06",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Atos do juiz",
-  "subassunto": "Despacho de mero expediente",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se o ato decidiu alguma coisa.",
-  "enunciado": "Os despachos de mero expediente, que apenas impulsionam o processo sem resolver questão controvertida, são em regra irrecorríveis, ao contrário das decisões interlocutórias, que podem ser impugnadas nos casos previstos em lei.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Despacho de mero expediente só faz o processo andar, como “dê-se vista ao MP”. Ele não decide nada contra ninguém, então não há o que recorrer. A decisão interlocutória resolve uma questão no meio do processo. No processo penal, ela só admite recurso quando a lei prevê, como nos casos do art. 581 do CPP.",
-  "pegadinha": "Achar que toda interlocutória tem recurso ou que todo despacho tem.",
-  "conhecimento": "Se o despacho causar tumulto no processo, pode caber correição parcial.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-06-07",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Procedimentos comuns",
-  "subassunto": "Pena máxima de quatro anos",
-  "dificuldade": 5,
-  "raciocinio": "Testar o caso de exatos quatro anos.",
-  "enunciado": "O procedimento comum será ordinário quando o crime tiver sanção máxima cominada superior a quatro anos de pena privativa de liberdade e sumário quando for igual ou inferior a esse limite, ressalvadas as infrações de menor potencial ofensivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A linha divisória está no lugar errado. Pelo art. 394, § 1º, do CPP, o ordinário vale para pena máxima igual ou superior a quatro anos, e o sumário, para pena inferior a quatro. Então, o crime com pena de exatos quatro anos segue o ordinário. O juizado fica com as infrações de até dois anos.",
-  "pegadinha": "Trocar “igual ou superior” por “superior”, que é o limite da prisão preventiva.",
-  "conhecimento": "O critério é a pena máxima prevista, e não o tipo de pena (reclusão ou detenção).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-06-08",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Lugar dos atos processuais",
-  "subassunto": "Residência do juiz",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a lei admite a exceção e exige necessidade.",
-  "enunciado": "Em caso de necessidade, as audiências, as sessões e os atos processuais poderão realizar-se na residência do juiz ou em outra casa por ele especialmente designada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A regra é fazer os atos na sede do juízo ou do tribunal. O art. 792, § 2º, do CPP abre uma exceção para os casos de necessidade. Parece estranho, mas está na lei. Um exemplo seria um prédio interditado quando há um ato urgente a praticar.",
-  "pegadinha": "Marcar errado porque a situação parece absurda.",
-  "conhecimento": "Testemunha doente ou idosa, que não pode se deslocar, é ouvida onde estiver (CPP, art. 220).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-06-09",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Publicidade dos atos",
-  "subassunto": "Portas fechadas",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a causa e depois quem pode tomar a iniciativa.",
-  "enunciado": "Se da publicidade da audiência puder resultar escândalo, inconveniente grave ou perigo de perturbação da ordem, o ato poderá ser realizado a portas fechadas, desde que haja requerimento da parte ou do Ministério Público.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As causas estão certas e vêm do art. 792, § 1º, do CPP. O erro é exigir pedido. O juiz, o tribunal, a câmara ou a turma também podem decidir de ofício, limitando o número de pessoas presentes. A publicidade é a regra, e essa é uma das suas exceções.",
-  "pegadinha": "Achar que o juiz só restringe a publicidade quando alguém pede.",
-  "conhecimento": "A Constituição permite limitar a publicidade para proteger a intimidade ou o interesse social.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-06-10",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Carta precatória",
-  "subassunto": "Efeito sobre a instrução",
-  "dificuldade": 5,
-  "raciocinio": "Separar três momentos: expedição, fim do prazo e devolução.",
-  "enunciado": "A expedição de carta precatória para a oitiva de testemunha que more fora da jurisdição do juiz não suspende a instrução criminal, e, findo o prazo marcado, poderá realizar-se o julgamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A testemunha que mora em outra comarca é ouvida pelo juiz de lá, por carta precatória. Enquanto isso, o processo principal continua andando. Passado o prazo, o juiz pode julgar mesmo sem a resposta. Quando a carta voltar, ela é juntada aos autos, a todo tempo (CPP, art. 222, §§ 1º e 2º).",
-  "pegadinha": "Achar que o processo para até a devolução da carta.",
-  "conhecimento": "A defesa deve ser intimada da expedição da carta. Não é obrigatório intimá-la da data da audiência no outro juízo (Súmula 273 do STJ).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-06-11",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Preclusão",
-  "subassunto": "Espécies",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar por que a parte não pode mais agir.",
-  "enunciado": "Interposto recurso dentro do prazo, a parte fica impedida de apresentar outro, mais completo, contra a mesma decisão, ainda que o prazo não se tenha esgotado, por força da preclusão lógica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O impedimento existe, mas o nome é outro. Quem já praticou o ato gastou a sua chance: é a preclusão consumativa. A lógica ocorre quando a parte faz algo que não combina com o ato seguinte, como aceitar a decisão e depois recorrer. A temporal é a perda pelo fim do prazo.",
-  "pegadinha": "Guardar o efeito e não conferir o nome da preclusão.",
-  "conhecimento": "Temporal: perdeu o prazo. Lógica: agiu de modo contrário. Consumativa: já praticou o ato.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-06-12",
-  "materia": "proc",
-  "aula": "proc-01",
-  "topico": "Termos do processo",
-  "subassunto": "Conclusão e vista",
-  "dificuldade": 5,
-  "raciocinio": "Ver para quem os autos vão: juiz ou parte.",
-  "enunciado": "O escrivão faz o termo de conclusão quando remete os autos ao juiz para que profira despacho ou decisão, e o termo de vista, quando os coloca à disposição do Ministério Público ou do advogado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Termo é o registro escrito de um ato do processo. “Autos conclusos” quer dizer que o processo está com o juiz, esperando uma decisão. “Vista” é a entrega para a parte ler e se manifestar. Já a juntada registra a entrada de um documento, e o desentranhamento, a sua retirada.",
-  "pegadinha": "Ler “conclusão” como fim do processo.",
-  "conhecimento": "Autuação é o termo que forma o processo, com capa e número.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-07-01",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Identificação criminal",
-  "subassunto": "Quem decide quando é essencial à investigação",
-  "dificuldade": 5,
-  "raciocinio": "Nas hipóteses do art. 3º, pergunte se é caso de “essencial às investigações”. Se for, só o juiz autoriza.",
-  "enunciado": "Ainda que o indiciado apresente documento civil íntegro, a identificação criminal será possível se for essencial às investigações policiais, caso em que o delegado a determinará por despacho próprio, com comunicação ao juiz em até vinte e quatro horas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte está certa: o documento íntegro não impede a identificação criminal quando ela for essencial às investigações. O erro está em quem decide. Nessa hipótese, a lei exige despacho da autoridade judiciária competente (Lei 12.037/2009, art. 3º, IV). O juiz decide de ofício ou a pedido do delegado, do Ministério Público ou da defesa. O delegado não determina primeiro para comunicar depois.",
-  "pegadinha": "Trocar a decisão prévia do juiz por uma simples comunicação em 24 horas.",
-  "conhecimento": "Art. 3º, IV, da Lei 12.037/2009: hipótese que depende de despacho judicial.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-07-02",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Identificação criminal",
-  "subassunto": "Documentos que provam a identificação civil",
-  "dificuldade": 5,
-  "raciocinio": "A lista termina com “outro documento público que permita a identificação”. Ela é aberta, não fechada.",
-  "enunciado": "A carteira funcional é documento apto a atestar a identificação civil do abordado, e, para os fins da lei que trata da identificação criminal do civilmente identificado, os documentos de identificação militares equiparam-se aos documentos civis.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lista da lei inclui carteira de identidade, carteira de trabalho, carteira profissional, passaporte, carteira de identificação funcional e outro documento público que permita identificar a pessoa (Lei 12.037/2009, art. 2º). O parágrafo único do mesmo artigo equipara os documentos militares aos civis. Assim, as duas afirmações do item estão na lei.",
-  "pegadinha": "Achar que só a carteira de identidade serve como prova de identificação civil.",
-  "conhecimento": "Art. 2º, V e parágrafo único, da Lei 12.037/2009.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-07-03",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Identificação criminal",
-  "subassunto": "Documento com rasura",
-  "dificuldade": 5,
-  "raciocinio": "A primeira parte é verdadeira e dá confiança. Confira sempre a consequência colocada no fim do item.",
-  "enunciado": "Apresentado documento de identidade com rasura, a autoridade policial poderá proceder à identificação criminal do indiciado, hipótese em que fica dispensada a juntada de cópia desse documento aos autos do inquérito, por ser ele insuficiente para identificá-lo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A rasura ou o indício de falsificação autoriza a identificação criminal (Lei 12.037/2009, art. 3º, I). Mas a lei manda juntar as cópias dos documentos apresentados aos autos do inquérito, ainda que sejam consideradas insuficientes para identificar o indiciado (art. 3º, parágrafo único). O documento defeituoso continua registrado, e isso permite conferir depois por que houve a identificação criminal.",
-  "pegadinha": "Concluir que documento insuficiente não precisa constar dos autos.",
-  "conhecimento": "Art. 3º, I e parágrafo único, da Lei 12.037/2009.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-07-04",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Identificação criminal",
-  "subassunto": "Outros nomes nos registros policiais",
-  "dificuldade": 5,
-  "raciocinio": "Separe os incisos: “outros nomes” é dado objetivo, o delegado decide. “Essencial às investigações” é avaliação, o juiz decide.",
-  "enunciado": "Se constar de registros policiais o uso de outros nomes ou de diferentes qualificações pelo indiciado, a autoridade policial poderá proceder à sua identificação criminal, independentemente de despacho judicial e da apresentação de documento civil.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O uso de outros nomes ou de diferentes qualificações em registros policiais é uma das hipóteses que autorizam a identificação criminal mesmo com documento (Lei 12.037/2009, art. 3º, V). Só a hipótese do inciso IV, quando a medida é essencial às investigações, depende de despacho do juiz. Nas demais, a própria autoridade policial decide.",
-  "pegadinha": "Estender a todas as hipóteses a exigência de ordem judicial, que vale só para o inciso IV.",
-  "conhecimento": "Art. 3º, IV e V, da Lei 12.037/2009.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-07-05",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Banco de perfis genéticos",
-  "subassunto": "Conteúdo permitido",
-  "dificuldade": 5,
-  "raciocinio": "Regra: só identificar. Exceção única: gênero.",
-  "enunciado": "As informações genéticas contidas nos bancos de dados de perfis genéticos não poderão revelar traços somáticos ou comportamentais das pessoas, salvo a determinação genética de gênero, e os dados neles armazenados têm caráter sigiloso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O perfil genético serve para comparar e identificar, não para descrever a pessoa. Por isso a lei proíbe revelar traços físicos ou de comportamento, com uma única exceção: a determinação genética de gênero (Lei 12.037/2009, art. 5º-A, § 1º). O § 2º do mesmo artigo completa a proteção e dá caráter sigiloso aos dados. Quem usa os dados para fim diferente do previsto responde civil, penal e administrativamente.",
-  "pegadinha": "Desconfiar da ressalva do gênero, que está mesmo na lei.",
-  "conhecimento": "Art. 5º-A, §§ 1º e 2º, da Lei 12.037/2009.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-07-06",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Identificação criminal",
-  "subassunto": "Menção em atestado de antecedentes",
-  "dificuldade": 5,
-  "raciocinio": "Ligue a regra à presunção de inocência. Ela só termina com a condenação definitiva.",
-  "enunciado": "É vedado mencionar a identificação criminal do indiciado em atestado de antecedentes ou em informação não destinada ao juízo criminal, proibição que cessa com o recebimento da denúncia, momento em que o indiciado passa à condição de réu.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A proibição existe, mas dura mais tempo do que o item diz. Ela vale até o trânsito em julgado da sentença condenatória (Lei 12.037/2009, art. 6º). O recebimento da denúncia só abre o processo e não derruba a presunção de inocência. Enquanto houver recurso possível, a menção continua vedada.",
-  "pegadinha": "Trocar o marco final: a lei usa o trânsito em julgado da condenação, não o recebimento da denúncia.",
-  "conhecimento": "Art. 6º da Lei 12.037/2009.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-07-07",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Identificação criminal",
-  "subassunto": "Retirada do material após absolvição",
-  "dificuldade": 5,
-  "raciocinio": "Identificação criminal = digitais + foto. Retirada a pedido = só a foto.",
-  "enunciado": "Transitada em julgado a absolvição, o réu que provar a sua identificação civil poderá requerer que sejam retirados do inquérito ou do processo os materiais da identificação criminal, o que abrange tanto a fotografia quanto as impressões digitais colhidas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei dá esse direito de forma limitada. O absolvido pode pedir a retirada da identificação fotográfica, desde que apresente prova da identificação civil (Lei 12.037/2009, art. 7º). As impressões digitais não entram nessa regra. O mesmo pedido cabe quando a denúncia não é oferecida ou é rejeitada, depois do arquivamento definitivo do inquérito.",
-  "pegadinha": "Ampliar o direito para as impressões digitais, que o artigo não menciona.",
-  "conhecimento": "Art. 7º da Lei 12.037/2009: só a identificação fotográfica.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-07-08",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Banco de perfis genéticos",
-  "subassunto": "Exclusão do perfil",
-  "dificuldade": 5,
-  "raciocinio": "Guarde as três peças da segunda hipótese: requerimento, vinte anos e cumprimento da pena.",
-  "enunciado": "A exclusão do perfil genético dos bancos de dados ocorrerá no caso de absolvição do acusado ou, havendo condenação, mediante requerimento, depois de decorridos vinte anos do cumprimento da pena.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei prevê duas portas de saída do banco (Lei 12.037/2009, art. 7º-A). A primeira é a absolvição do acusado. A segunda vale para o condenado: ele precisa pedir, e só depois de vinte anos contados do cumprimento da pena. Na condenação, portanto, não há exclusão automática.",
-  "pegadinha": "Contar os vinte anos da condenação ou do fato. O marco é o cumprimento da pena.",
-  "conhecimento": "Art. 7º-A, I e II, da Lei 12.037/2009.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-07-09",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Banco Nacional Multibiométrico",
-  "subassunto": "Acesso aos dados",
-  "dificuldade": 5,
-  "raciocinio": "O verbo da lei é “requerer”. Quem requer depende da decisão de outra autoridade.",
-  "enunciado": "O Banco Nacional Multibiométrico e de Impressões Digitais tem caráter sigiloso, mas a autoridade policial e o Ministério Público, instaurado o inquérito ou a ação penal, têm acesso direto aos seus registros, independentemente de autorização judicial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O banco é mesmo sigiloso. Porém, o acesso passa pelo juiz: a autoridade policial e o Ministério Público podem requerer ao juiz competente o acesso aos dados, quando já houver inquérito ou ação penal (Lei 12.037/2009, art. 7º-C, § 11). Não existe acesso direto por decisão própria desses órgãos.",
-  "pegadinha": "Confundir poder de requerer ao juiz com poder de acessar sem autorização.",
-  "conhecimento": "Art. 7º-C, § 11, da Lei 12.037/2009.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-07-10",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Banco Nacional Multibiométrico",
-  "subassunto": "Conteúdo e integração",
-  "dificuldade": 5,
-  "raciocinio": "Separe duas perguntas: o que o banco guarda (amplo) e o que ele troca com cadastro civil (restrito).",
-  "enunciado": "O Banco Nacional Multibiométrico pode armazenar, quando possível, registros de íris, face e voz, mas a sua integração com bancos de natureza civil ou eleitoral limita-se às impressões digitais e às informações necessárias à identificação do titular.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O banco foi criado para apoiar investigações criminais e guarda impressões digitais e, quando possível, íris, face e voz (Lei 12.037/2009, art. 7º-C, § 2º). Já a troca com bancos civis, administrativos ou eleitorais é mais estreita. Nesse caso, só circulam as impressões digitais e os dados necessários para identificar o titular (§ 6º). Íris, face e voz ficam de fora dessa integração.",
-  "pegadinha": "Imaginar que tudo o que o banco guarda pode ser trocado com os cadastros civis.",
-  "conhecimento": "Art. 7º-C, §§ 2º e 6º, da Lei 12.037/2009.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-07-11",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Identificação criminal",
-  "subassunto": "Crimes contra a liberdade sexual",
-  "dificuldade": 5,
-  "raciocinio": "Lei mais nova e crime grave: a tendência é ampliar a coleta, não proibir. Desconfie do “vedada”.",
-  "enunciado": "Recebida a denúncia por crime contra a liberdade sexual, o acusado civilmente identificado será submetido à identificação criminal, com os processos datiloscópico e fotográfico, vedada, nessa hipótese, a coleta de material biológico para a obtenção do perfil genético.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Lei 15.295/2025 criou essa hipótese: com a denúncia recebida por crime contra a liberdade sexual, há identificação criminal mesmo que a pessoa tenha documento (Lei 12.037/2009, art. 3º, VII). A mesma mudança determinou que, nesse caso, a identificação inclua a coleta de material biológico para obter o perfil genético (art. 5º, § 1º). O item inverte essa parte ao falar em vedação.",
-  "pegadinha": "A regra antiga ligava a coleta só aos casos essenciais à investigação. A lei nova ampliou.",
-  "conhecimento": "Art. 3º, VII, e art. 5º, § 1º, da Lei 12.037/2009, com a Lei 15.295/2025.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-proc-07-12",
-  "materia": "proc",
-  "aula": "proc-04",
-  "topico": "Identificação da pessoa",
-  "subassunto": "Falsa identidade e recusa de dados",
-  "dificuldade": 5,
-  "raciocinio": "Mentiu a identidade = crime. Recusou os dados = contravenção.",
-  "enunciado": "Comete crime de falsa identidade quem, abordado em flagrante, atribui a si nome diverso do verdadeiro, ainda que alegue autodefesa; já a simples recusa em fornecer à autoridade dados sobre a própria identidade configura contravenção penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O direito ao silêncio não autoriza mentir sobre quem a pessoa é. A Súmula 522 do STJ diz que atribuir-se falsa identidade perante a autoridade policial é fato típico, mesmo em situação de alegada autodefesa. Apenas se recusar a informar os próprios dados, quando a autoridade pede com justificativa, é a contravenção do art. 68 da Lei das Contravenções Penais. Mentir pesa mais do que calar.",
-  "pegadinha": "Aceitar a autodefesa como justificativa para usar nome falso.",
-  "conhecimento": "Súmula 522 do STJ; art. 307 do CP; art. 68 do Decreto-Lei 3.688/1941.",
   "origem": "inedita"
  }
 ];

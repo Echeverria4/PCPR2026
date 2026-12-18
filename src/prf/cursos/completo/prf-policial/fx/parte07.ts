@@ -3,6 +3,926 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_07: QuestaoCurso[] = [
  {
+  "id": "fx-rlm-02-03",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Metades sucessivas intercaladas com gastos fixos",
+  "dificuldade": 5,
+  "raciocinio": "Devolva cada gasto fixo antes de dobrar o valor, sempre caminhando da última parada para a primeira.",
+  "enunciado": "Um agente levou certa quantia em dinheiro para uma viagem de serviço. Na primeira parada, gastou metade do que possuía e, em seguida, pagou R$ 35,00 por uma refeição; na segunda parada, gastou metade do que ainda lhe restava e pagou R$ 25,00 de pedágio, encerrando a viagem com exatamente R$ 40,00. Nessas condições, a quantia levada inicialmente pelo agente era inferior a R$ 300,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Começando pelos R$ 40,00 finais, devolvemos primeiro os R$ 25,00 do pedágio e obtemos R$ 65,00. Como esse valor era a metade que sobrou na segunda parada, multiplicamos por 2 e chegamos a R$ 130,00. Devolvendo os R$ 35,00 da refeição, temos R$ 165,00, e multiplicando novamente por 2 encontramos R$ 330,00, valor superior a R$ 300,00.",
+  "pegadinha": "Quem dobra antes de somar o gasto fixo em cada parada encontra R$ 245,00 e julga a afirmação como verdadeira.",
+  "conhecimento": "Em etapas mistas, a última subtração fixa deve ser desfeita antes da multiplicação que recompõe a metade gasta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-04",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Frações unitárias do restante com retiradas fixas",
+  "dificuldade": 5,
+  "raciocinio": "Após devolver cada retirada fixa, associe o saldo à fração que sobrou (3/4 e depois 2/3), e não à fração gasta.",
+  "enunciado": "Um posto de fiscalização iniciou o mês com certo estoque de formulários. Na primeira semana, consumiu um terço do estoque inicial e encaminhou mais 12 formulários a uma equipe de apoio; na segunda semana, consumiu um quarto do que havia sobrado e separou outros 9 formulários para arquivo, restando exatamente 36 formulários no estoque. Com base nesses dados, o estoque inicial contava com 108 formulários.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Partindo dos 36 formulários finais, somamos os 9 separados para arquivo e obtemos 45, que representam os 3/4 que sobraram após o consumo de 1/4 na segunda semana. Dividindo 45 por 3 e multiplicando por 4, chegamos a 60 formulários antes da segunda semana. Somando os 12 encaminhados à equipe de apoio, temos 72, que equivalem a 2/3 do estoque inicial; dividindo 72 por 2 e multiplicando por 3, obtemos exatamente 108 formulários.",
+  "pegadinha": "Induz a multiplicar o saldo diretamente por 4 e por 3, esquecendo que o restante corresponde a 3/4 e a 2/3.",
+  "conhecimento": "Quando se retira 1/n de uma quantia, o que resta equivale a (n − 1)/n, de modo que a volta divide por (n − 1) e multiplica por n.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-05",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Regressão a partir do valor final zero com acréscimo intermediário",
+  "dificuldade": 5,
+  "raciocinio": "Parta de zero, devolva 28, recomponha os 2/3, subtraia os 6 cones recolhidos e dobre o resultado.",
+  "enunciado": "Uma viatura saiu da base transportando certa quantidade de cones de sinalização. No primeiro trecho, descarregou metade dos cones e, logo depois, recolheu 6 cones extras em um posto avançado; no segundo trecho, descarregou um terço da quantidade que carregava naquele momento; no terceiro trecho, descarregou os últimos 28 cones, ficando sem nenhum cone na carroceria. Nessa situação, a viatura partiu inicialmente com 72 cones.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Mesmo com valor final igual a zero, a regressão começa somando os 28 cones descarregados no terceiro trecho, o que dá 28. Esse total equivale aos 2/3 que restaram após descarregar 1/3 no segundo trecho, logo antes havia 28 ÷ 2 × 3 = 42 cones. Como 6 cones haviam sido recolhidos no posto avançado, a operação inversa é subtrair 6, chegando a 36, e dobrando essa metade obtemos os 72 cones iniciais.",
+  "pegadinha": "Mistura valor final nulo com uma adição intermediária que precisa virar subtração na volta, punindo quem soma todos os valores fixos no automático.",
+  "conhecimento": "O valor final zero serve perfeitamente como ponto de partida da regressão, e cada acréscimo na ida torna-se subtração no retorno.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-06",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Contraste entre fração do valor inicial e fração do restante",
+  "dificuldade": 5,
+  "raciocinio": "No primeiro servidor, some 1/4 + 1/3 sobre o inicial; no segundo, faça a reversão passo a passo sobre o restante.",
+  "enunciado": "Dois servidores encerraram uma viagem de serviço com exatamente R$ 100,00 restantes cada um. O primeiro gastou um quarto da quantia inicial e, depois, um terço dessa mesma quantia inicial; o segundo gastou um quarto da quantia inicial e, depois, um terço do valor que havia sobrado. Nessas condições, o segundo servidor partiu com R$ 40,00 a mais do que o primeiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No primeiro caso, as duas frações incidem sobre o valor inicial, somando 1/4 + 1/3 = 7/12 gastos, logo os R$ 100,00 finais equivalem a 5/12 e a quantia inicial era 100 ÷ 5 × 12 = R$ 240,00. No segundo caso, aplicamos a regressão passo a passo: R$ 100,00 correspondem a 2/3 do que sobrou da primeira despesa, dando R$ 150,00, que por sua vez equivalem a 3/4 do início, totalizando R$ 200,00. Portanto, foi o primeiro servidor quem partiu com R$ 40,00 a mais, e não o segundo.",
+  "pegadinha": "Inverte qual dos dois servidores começou com a maior quantia, mantendo exata a diferença numérica de R$ 40,00.",
+  "conhecimento": "Frações aplicadas sobre o valor inicial somam-se diretamente antes da inversão, enquanto frações sucessivas sobre o restante são revertidas uma a uma.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-07",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Frações sucessivas sobre o restante com numerador maior que um",
+  "dificuldade": 5,
+  "raciocinio": "Se 3/7 foram revisados à tarde, sobraram 4/7 = 48; se 2/5 foram revisados de manhã, sobraram 3/5.",
+  "enunciado": "Durante a conferência de um lote de autos de infração, uma equipe revisou dois quintos do lote pela manhã e três sétimos do que restou à tarde, permanecendo 48 autos sem revisão ao término do expediente. A partir desses dados, conclui-se que o lote original continha mais de 150 autos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ao revisar 3/7 do restante à tarde, sobraram 4/7 sem revisão, que correspondem aos 48 autos finais. Dividindo 48 por 4 e multiplicando por 7, descobrimos que havia 84 autos ao fim da manhã. Como pela manhã foram revisados 2/5 do lote original, esses 84 autos equivalem a 3/5, o que dá 84 ÷ 3 × 5 = 140 autos inicialmente, quantidade inferior a 150.",
+  "pegadinha": "Quem soma 2/5 + 3/7 como se fossem sobre o lote inteiro encontra 280 autos e marca o item como verdadeiro.",
+  "conhecimento": "Com numerador maior que 1, a fração restante é obtida subtraindo o numerador do denominador antes de inverter a operação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-08",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Três etapas combinando frações do restante e retiradas fixas",
+  "dificuldade": 5,
+  "raciocinio": "Volte da terceira para a primeira equipe: recomponha 4/5, devolva 6, recomponha 2/3, devolva 6 e recomponha 3/4.",
+  "enunciado": "Um inspetor distribuiu um pacote de lacres entre três equipes de vistoria. À primeira equipe entregou um quarto do total inicial e descartou 6 lacres danificados; à segunda entregou um terço do que havia sobrado e mais 6 lacres; à terceira entregou um quinto do que ainda restava, permanecendo ao final com 24 lacres. Nesse caso, o pacote continha inicialmente exatamente 80 lacres.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Partindo dos 24 lacres finais, que equivalem aos 4/5 restantes após a terceira equipe, obtemos 24 ÷ 4 × 5 = 30 lacres antes da última entrega. Devolvendo os 6 lacres extras entregues à segunda equipe, temos 36, valor correspondente aos 2/3 que sobraram após o terço entregue a ela, o que resulta em 36 ÷ 2 × 3 = 54 lacres. Por fim, somando os 6 lacres descartados, chegamos a 60, que representam 3/4 do pacote inicial, totalizando 60 ÷ 3 × 4 = 80 lacres.",
+  "pegadinha": "Exige controlar três etapas sucessivas sem trocar a ordem entre devolver a parcela fixa e recompor a fração complementar.",
+  "conhecimento": "Em cada etapa com fração seguida de retirada fixa, a volta sempre devolve primeiro a retirada fixa e depois recompõe o inteiro pela fração restante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-09",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Cálculo de quantidades intermediárias após três frações sucessivas",
+  "dificuldade": 5,
+  "raciocinio": "Regrida até o início (48 → 72 → 120) e calcule separadamente quanto foi feito de manhã (48) e no início da tarde (24).",
+  "enunciado": "Em um mutirão de conferência de processos, um servidor analisou dois quintos do total pela manhã, um terço do que restou no início da tarde e um quarto do que ainda faltava no fim da tarde, encerrando o dia com 36 processos pendentes. Nessa situação, a quantidade de processos analisados pela manhã superou em exatamente 24 unidades a quantidade analisada no início da tarde.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os 36 processos pendentes equivalem aos 3/4 que sobraram no fim da tarde, indicando que havia 36 ÷ 3 × 4 = 48 processos antes desse período. Esses 48 processos correspondem aos 2/3 restantes após o início da tarde, logo havia 48 ÷ 2 × 3 = 72 processos após a manhã, o que significa que 72 − 48 = 24 foram analisados no início da tarde. Por fim, 72 equivalem a 3/5 do total inicial de 120 processos, de modo que 120 − 72 = 48 foram analisados pela manhã, exatamente 24 unidades a mais do que os 24 do início da tarde.",
+  "pegadinha": "Cobra a diferença entre duas etapas intermediárias em vez do total inicial, exigindo atenção ao que cada passo da regressão representa.",
+  "conhecimento": "A regressão fornece não apenas o valor inicial, mas também o saldo exato em cada transição entre etapas do problema.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-10",
+  "materia": "rlm",
+  "aula": "rlm-03",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Multiplicação e subtração repetidas em rodadas sucessivas",
+  "dificuldade": 5,
+  "raciocinio": "Desfaça rodada por rodada (soma 16 e divide por 2) três vezes; não junte os descontos em um único bloco.",
+  "enunciado": "Em uma simulação composta por três rodadas consecutivas, a pontuação de um participante sempre dobra no início de cada rodada e, ao final dela, sofre o desconto fixo de 16 pontos. Se o participante concluiu a terceira rodada com exatamente 32 pontos, então sua pontuação antes de iniciar a primeira rodada era igual a 10 pontos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Desfazendo a terceira rodada de trás para frente, somamos 16 a 32 e dividimos 48 por 2, chegando a 24 pontos ao fim da segunda rodada. Repetindo o processo na segunda rodada, somamos 16 a 24 e dividimos 40 por 2, obtendo 20 pontos ao fim da primeira rodada. Por último, na primeira rodada, somamos 16 a 20 e dividimos 36 por 2, encontrando 18 pontos iniciais, e não 10.",
+  "pegadinha": "Tenta induzir o erro de somar os três descontos de 16 ao final (32 + 48 = 80) e dividir por 8, o que gera exatamente 10.",
+  "conhecimento": "Quando uma subtração ocorre antes de novas multiplicações, cada etapa precisa ser revertida individualmente porque os descontos também deixam de ser multiplicados nas rodadas seguintes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-11",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Equivalência com a equação do 1º grau e condição de uso direto",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se estão presentes os três sinais da regressão (sem inicial, operações sucessivas sobre o resultado anterior, com final) e a equivalência com a equação do 1º grau.",
+  "enunciado": "Em problemas modeláveis por equação do 1º grau que omitem o valor inicial, informam o valor final e aplicam operações aritméticas sucessivas sempre sobre o resultado imediatamente anterior, o Princípio da Regressão determina o valor inicial mediante a aplicação das operações inversas em ordem reversa, conduzindo exatamente ao mesmo resultado da resolução algébrica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Princípio da Regressão é uma forma prática de resolver de trás para frente problemas clássicos de equação do 1º grau em que não se conhece o valor inicial, mas se conhecem as operações realizadas e o resultado final. Como cada operação incide sobre o resultado imediatamente anterior, desfazer a última operação e recuar até a primeira isola a incógnita exatamente como ocorre na resolução algébrica tradicional. Assim, ambos os métodos conduzem necessariamente ao mesmo valor inicial.",
+  "pegadinha": "A precisão na condição de cada operação agir sobre o resultado imediatamente anterior pode fazer o candidato duvidar de uma regra verdadeira.",
+  "conhecimento": "A regressão direta resolve problemas de equação do 1º grau sempre que as operações formam uma cadeia contínua do valor inicial até o valor final.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-02-12",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Princípio da Regressão",
+  "subassunto": "Combinação de frações do valor inicial, fração do restante e retirada fixa",
+  "dificuldade": 5,
+  "raciocinio": "Regrida o segundo dia (75 + 15 = 90 → 120) e só então use 5/12 = 120, pois as duas frações do primeiro dia incidem sobre o total inicial.",
+  "enunciado": "De um depósito de suprimentos, foram retirados um quarto do total inicial pela manhã e um terço desse mesmo total inicial à tarde; no dia seguinte, retirou-se um quarto do que havia sobrado e descartaram-se 15 unidades avariadas, restando exatamente 75 unidades no depósito. Diante desses dados, o depósito continha inicialmente 240 unidades.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Voltando pelo segundo dia, somamos as 15 unidades descartadas às 75 restantes e obtemos 90, que representam 3/4 do que sobrou do primeiro dia, indicando 90 ÷ 3 × 4 = 120 unidades ao fim do primeiro dia. No primeiro dia, tanto 1/4 quanto 1/3 incidiram sobre o total inicial, somando 1/4 + 1/3 = 7/12 retirados e deixando 5/12 do estoque original. Como 5/12 equivalem a 120 unidades, o depósito tinha inicialmente 120 ÷ 5 × 12 = 288 unidades, e não 240.",
+  "pegadinha": "Apresenta 240, exatamente o valor obtido por quem aplica a regressão cega tratando o terço da tarde como fração do restante em vez de fração do total inicial.",
+  "conhecimento": "Quando um mesmo problema mistura frações do total inicial com frações do restante, a reversão etapa a etapa para no bloco de mesma base inicial, que é somado antes da etapa final.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-01",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 1º grau",
+  "subassunto": "Forma geral ax + b = 0 e condição de existência da raiz única",
+  "dificuldade": 5,
+  "raciocinio": "Reescreva a equação na forma ax + b = 0 e exija a ≠ 0 para haver raiz única.",
+  "enunciado": "Na equação real (2m − 6)x + 15 = 3x + 3, na incógnita x, existe solução real única somente quando o parâmetro real m é diferente de 4,5; além disso, para m = 6, a raiz da equação é igual a −4.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense numa balança de dois pratos em que o parâmetro m controla quantos pesos x ficam no prato esquerdo. Se o total de x dos dois lados empatar, o x desaparece e não dá para achar um valor único.\nFórmula: ax + b = 0, em que a é o número que multiplica x e b é o termo fixo. Só existe raiz única x = −b ÷ a quando a ≠ 0.\nPasso 1: juntar x à esquerda e números à direita. (2m − 6)x − 3x = 3 − 15 → (2m − 9)x = −12.\nPasso 2: exigir coeficiente de x diferente de zero. 2m − 9 ≠ 0 → 2m ≠ 9 → m ≠ 4,5. Se m = 4,5, fica 0 × x = −12, impossível.\nPasso 3: substituir m = 6. (2 × 6 − 9)x = −12 → 3x = −12 → x = −12 ÷ 3 = −4.\nConclusão: a solução única só existe para m ≠ 4,5 e, com m = 6, a raiz vale −4, exatamente como afirma o item.\nRegra rápida: agrupe todos os termos com x primeiro; equação de 1º grau exige coeficiente de x diferente de zero.",
+  "pegadinha": "A palavra somente leva quem desconfia de termos restritivos a marcar Errado, e quem não passa 3x para o lado esquerdo acha m ≠ 3.",
+  "conhecimento": "Na equação ax + b = 0, a solução única x = −b/a exige primeiro agrupar os termos em x e garantir a ≠ 0.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-02",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 1º grau",
+  "subassunto": "Propriedade distributiva com sinal negativo fora dos parênteses",
+  "dificuldade": 5,
+  "raciocinio": "Aplique a distributiva levando o sinal negativo de −4 para os dois termos dentro dos parênteses.",
+  "enunciado": "Ao resolver a equação do 1º grau 5(2x − 3) − 4(x − 6) = 3(x + 7) − 18 no conjunto dos números reais, obtém-se como raiz única um número inteiro positivo igual a 14.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine abrir caixas lacradas onde um sinal negativo na frente inverte o sinal de tudo o que está lá dentro, como cancelar uma dívida que vira crédito.\nFórmula: propriedade distributiva c(u − v) = c × u − c × v, multiplicando o número externo (com seu sinal) por cada termo interno.\nPasso 1: abrir todos os parênteses com cuidado no sinal. 10x − 15 − 4x + 24 = 3x + 21 − 18.\nPasso 2: reduzir os termos semelhantes de cada lado. 6x + 9 = 3x + 3.\nPasso 3: isolar x e resolver. 6x − 3x = 3 − 9 → 3x = −6 → x = −6 ÷ 3 = −2.\nConclusão: a raiz real é −2, número negativo, e não 14. O valor 14 surge de quem esquece de inverter o sinal em −4 × (−6) e escreve −24 no lugar de +24, obtendo 6x − 39 = 3x + 3.\nRegra rápida: menos com menos dá mais; ao distribuir fator negativo, inverta o sinal de todos os termos dos parênteses.",
+  "pegadinha": "Quem distribui −4 em (x − 6) sem inverter o segundo sinal obtém −4x − 24 e chega exatamente ao valor falso x = 14.",
+  "conhecimento": "Na propriedade distributiva, o sinal negativo antes dos parênteses multiplica e inverte o sinal de cada termo interno.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-03",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 1º grau",
+  "subassunto": "Equação com frações, MMC e sinal negativo antes de numerador composto",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique todos os termos pelo MMC, mantenha parênteses no numerador após o sinal de menos e depois calcule 3x − 4.",
+  "enunciado": "O valor real de x que satisfaz a equação (2x + 1)/3 − (x − 5)/4 = 2, quando substituído na expressão 3x − 4, resulta em 17.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: para somar ou subtrair pedaços de pizzas cortadas em 3 e em 4 fatias, primeiro cortamos tudo em 12 fatias iguais; o sinal de menos antes da segunda pizza vale para o pedaço inteiro dela.\nFórmula: multiplicar todos os termos pelo MMC dos denominadores elimina as frações sem alterar a igualdade.\nPasso 1: usar MMC(3, 4) = 12 em todos os termos, inclusive no 2. 4(2x + 1) − 3(x − 5) = 24.\nPasso 2: aplicar a distributiva nos parênteses. 8x + 4 − 3x + 15 = 24 → 5x + 19 = 24.\nPasso 3: isolar x. 5x = 24 − 19 → 5x = 5 → x = 1.\nPasso 4: substituir x = 1 em 3x − 4. 3 × 1 − 4 = 3 − 4 = −1.\nConclusão: a expressão vale −1, não 17. O resultado 17 vem do descuido de escrever −3x − 15 em vez de −3x + 15, achando x = 7 e 3 × 7 − 4 = 17.\nRegra rápida: sempre coloque parênteses no numerador quando houver sinal de menos antes da fração.",
+  "pegadinha": "O sinal negativo antes de (x − 5)/4 vale para todo o numerador; quem esquece de inverter −5 acha x = 7 e obtém exatamente 17.",
+  "conhecimento": "Ao eliminar denominadores pelo MMC, todo termo da equação é multiplicado e numeradores precedidos de menos exigem parênteses.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-04",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 1º grau",
+  "subassunto": "Equação na forma de proporção e multiplicação cruzada",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique em cruz mantendo parênteses nos numeradores, isole x e confira o valor dos dois lados.",
+  "enunciado": "A única raiz real da equação (3x − 5)/4 = (5x + 1)/6 é x = −17, valor para o qual cada um dos dois membros da igualdade resulta exatamente em −14.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: uma proporção funciona como duas receitas de cozinha na mesma medida; se o resultado das duas panelas é igual, multiplicar o numerador de uma pelo denominador da outra mantém o equilíbrio.\nFórmula: se A ÷ B = C ÷ D (com B e D diferentes de zero), então A × D = B × C.\nPasso 1: multiplicar em cruz com parênteses. 6(3x − 5) = 4(5x + 1).\nPasso 2: aplicar a distributiva. 18x − 30 = 20x + 4.\nPasso 3: isolar x. −30 − 4 = 20x − 18x → −34 = 2x → x = −34 ÷ 2 = −17.\nPasso 4: conferir os dois lados com x = −17. Esquerdo: (3 × (−17) − 5) ÷ 4 = −56 ÷ 4 = −14. Direito: (5 × (−17) + 1) ÷ 6 = −84 ÷ 6 = −14.\nConclusão: tanto a raiz x = −17 quanto o valor comum −14 nos dois membros coincidem com o que o item afirma.\nRegra rápida: na multiplicação cruzada, cada denominador multiplica o numerador inteiro do outro lado.",
+  "pegadinha": "A raiz negativa grande (−17) leva candidatos a desconfiarem da conta e presumirem erro de sinal, além de exigir a verificação dos dois membros.",
+  "conhecimento": "Na igualdade de frações, a multiplicação cruzada transforma a proporção em equação linear e a substituição confirma os dois lados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-05",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 1º grau",
+  "subassunto": "Frações com termos inteiros e equações equivalentes",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique todos os termos da primeira equação por 10 para achar x e substitua esse x na segunda para encontrar k.",
+  "enunciado": "Para que as equações 3x/5 − 4 = x/2 − 1 e 4(x − 25) − 3k = −1 admitam a mesma raiz real x, o parâmetro real k deve ser obrigatoriamente igual a 7.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em duas fechaduras que precisam abrir com a mesma chave. Primeiro descobrimos qual chave (valor de x) abre a primeira fechadura e depois ajustamos o pino k da segunda para ela aceitar essa mesma chave.\nFórmula: equações equivalentes têm o mesmo valor de x; para tirar frações, multiplicam-se todos os termos pelo MMC dos denominadores.\nPasso 1: usar MMC(5, 2) = 10 em toda a primeira equação. 6x − 40 = 5x − 10.\nPasso 2: isolar x. 6x − 5x = −10 + 40 → x = 30.\nPasso 3: substituir x = 30 na segunda equação. 4(30 − 25) − 3k = −1 → 4 × 5 − 3k = −1 → 20 − 3k = −1.\nPasso 4: isolar k. 20 + 1 = 3k → 21 = 3k → k = 21 ÷ 3 = 7.\nConclusão: a raiz comum é x = 30 e exige k = 7, confirmando integralmente a afirmação.\nRegra rápida: ao aplicar o MMC, nunca deixe os números inteiros sem fração de fora da multiplicação.",
+  "pegadinha": "O advérbio obrigatoriamente tenta induzir marcação de Errado, e quem esquece de multiplicar −4 e −1 por 10 encontra x = 3 e k = −29.",
+  "conhecimento": "Duas equações são equivalentes quando compartilham a mesma raiz; ao eliminar denominadores, todo termo inteiro também é multiplicado pelo MMC.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-06",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Problemas de 1º grau",
+  "subassunto": "Fração de um total com acréscimo ou desconto e restante conhecido",
+  "dificuldade": 5,
+  "raciocinio": "Monte a equação somando a parte da equipe A (3/8 de x menos 10) com os 60 da equipe B e igualando ao total x.",
+  "enunciado": "Na conferência de um lote de autos de infração, a equipe A analisou 10 autos a menos que 3/8 do total do lote, e a equipe B analisou os 60 autos restantes. Nessa situação, o lote possuía exatamente 112 autos de infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine um tanque dividido entre duas pessoas. Se a primeira pega 10 litros a menos que sua cota, esses 10 litros sobram dentro da parte da segunda pessoa; logo a cota da segunda vale menos que o que ela recebeu.\nFórmula: parte A + parte B = total x, traduzindo “10 a menos que 3/8 do total” como (3 ÷ 8) × x − 10.\nPasso 1: montar a equação. (3x ÷ 8) − 10 + 60 = x → (3x ÷ 8) + 50 = x.\nPasso 2: agrupar os termos com x. 50 = x − (3x ÷ 8) → 50 = 5x ÷ 8.\nPasso 3: resolver para x. 5x = 50 × 8 = 400 → x = 400 ÷ 5 = 80 autos.\nConclusão: o lote tinha 80 autos (20 na equipe A e 60 na B), não 112. O valor 112 vem de quem soma 10 a 60 em vez de subtrair, calculando 5x ÷ 8 = 70.\nRegra rápida: nunca chute se soma ou subtrai o ajuste; escreva a soma das partes igual ao total x.",
+  "pegadinha": "A frase 10 autos a menos faz o aluno somar 10 aos 60 restantes e igualar 5/8 a 70, chegando exatamente ao distrator inteiro 112.",
+  "conhecimento": "Em problemas de fração com acréscimo ou desconto, somar todas as expressões das partes e igualar a x evita inverter o sinal do ajuste.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-07",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Problemas de 1º grau",
+  "subassunto": "Frações sucessivas sobre o restante",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique as frações que sobram em cada etapa para igualar ao resto final de 36 cones e depois calcule o segundo bloqueio.",
+  "enunciado": "Uma viatura saiu com um estoque de cones e empregou 1/4 do total no primeiro bloqueio, 2/5 do restante no segundo e 1/3 do que ainda sobrou no terceiro, restando 36 cones. Logo, o estoque inicial era de 120 cones, tendo sido usados exatamente 36 cones no segundo bloqueio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em fazer três compras na viagem usando sempre uma fração do dinheiro que ainda está na carteira. Cada etapa reduz o que sobrou antes, e não o valor inicial.\nFórmula: sobra final = total x × (fração restante 1) × (fração restante 2) × (fração restante 3).\nPasso 1: achar o que sobra em cada etapa. Gastou 1/4, sobram 3/4; gastou 2/5 do resto, sobram 3/5; gastou 1/3 do novo resto, sobram 2/3.\nPasso 2: multiplicar as frações que sobram. (3 ÷ 4) × (3 ÷ 5) × (2 ÷ 3) = 18 ÷ 60 = 3 ÷ 10.\nPasso 3: igualar à sobra de 36 cones. (3 ÷ 10) × x = 36 → 3x = 360 → x = 120 cones.\nPasso 4: conferir o segundo bloqueio. Após usar 1/4 de 120 (30), restaram 90; no segundo usou 2/5 de 90 = 36 cones.\nConclusão: o estoque inicial era 120 e o segundo bloqueio usou 36 cones, exatamente como afirmado.\nRegra rápida: em frações do restante, multiplique as frações complementares (o que sobra) em sequência.",
+  "pegadinha": "Somar as frações 1/4 + 2/5 + 1/3 diretamente sobre o total, sem aplicar sobre o restante, leva a erro imediato na montagem da equação.",
+  "conhecimento": "Quando cada fração incide sobre o restante da etapa anterior, a sobra final corresponde ao produto sucessivo das frações complementares.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-08",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Problemas de 1º grau",
+  "subassunto": "Problemas de idades no passado e no futuro",
+  "dificuldade": 5,
+  "raciocinio": "Escreva a idade atual de Bruno como x e a de Carlos como x + 12, ajuste os tempos (+5 e −3) e use parênteses no dobro.",
+  "enunciado": "Atualmente, Carlos é 12 anos mais velho que Bruno, e a idade que Carlos terá daqui a 5 anos corresponde ao dobro da idade que Bruno tinha há 3 anos. Com base nessas informações, a idade atual de Carlos é igual a 32 anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine duas marcas num calendário separadas por 12 anos. Daqui a 5 anos você avança 5 casas na idade de Carlos; há 3 anos você volta 3 casas na de Bruno, e o dobro vale para a idade inteira dele naquele passado.\nFórmula: se Bruno tem x hoje, Carlos tem x + 12; daqui a t anos soma-se t e há t anos subtrai-se t.\nPasso 1: escrever as idades nos tempos pedidos. Carlos daqui a 5 anos = (x + 12) + 5 = x + 17. Bruno há 3 anos = x − 3.\nPasso 2: montar a equação com parênteses no dobro. x + 17 = 2(x − 3).\nPasso 3: distribuir e resolver. x + 17 = 2x − 6 → 17 + 6 = 2x − x → x = 23 anos (Bruno).\nPasso 4: achar Carlos hoje. 23 + 12 = 35 anos.\nConclusão: Carlos tem 35 anos hoje, não 32. O número 32 sai de quem escreve 2x − 3 sem parênteses, achando x = 20 e Carlos = 32.\nRegra rápida: em problemas de idade, sempre coloque entre parênteses a expressão do passado ou futuro antes de multiplicar.",
+  "pegadinha": "Esquecer os parênteses ao dobrar (x − 3) gera 2x − 3 em vez de 2x − 6, produzindo x = 20 e a idade falsa de 32 anos para Carlos.",
+  "conhecimento": "Em problemas de idades, o fator multiplicativo (dobro, triplo) incide sobre toda a expressão temporal entre parênteses.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-09",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Problemas de 1º grau",
+  "subassunto": "Distribuição em grupos iguais com relação proporcional",
+  "dificuldade": 5,
+  "raciocinio": "Subtraia os 8 agentes da central, multiplique o número de equipes g por 3g igualando a 147 e depois calcule 3g.",
+  "enunciado": "De um efetivo de 155 agentes, 8 permaneceram na central de comando e os demais foram distribuídos igualmente em equipes de patrulhamento, de modo que cada equipe ficou com o triplo do número total de equipes formadas. Nessa distribuição, cada equipe contou com exatamente 21 agentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: imagine arrumar cadeiras em fileiras iguais num auditório depois de separar 8 cadeiras para a mesa principal. O total de cadeiras nas fileiras é o número de fileiras vezes quantas cadeiras cabem em cada uma.\nFórmula: total nas equipes = (número de equipes g) × (agentes por equipe), com agentes por equipe = 3g.\nPasso 1: descontar os 8 agentes da central. 155 − 8 = 147 agentes nas equipes.\nPasso 2: montar a equação com g equipes e 3g agentes em cada. g × 3g = 147 → 3g² = 147.\nPasso 3: dividir por 3 e extrair a raiz positiva. g² = 147 ÷ 3 = 49 → g = 7 equipes.\nPasso 4: calcular agentes por equipe. 3 × 7 = 21 agentes.\nConclusão: foram 7 equipes com 21 agentes cada (7 × 21 + 8 = 155), exatamente como o item descreve.\nRegra rápida: após achar g, releia o pedido para não confundir número de grupos com quantidade em cada grupo.",
+  "pegadinha": "O enunciado exige separar primeiro os 8 agentes da central e lembrar ao final que o valor pedido é 3g (21), e não g (7).",
+  "conhecimento": "Na distribuição em grupos iguais com relação de proporcionalidade, o produto do número de grupos pelo tamanho de cada grupo iguala o efetivo distribuído.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-10",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Problemas de 1º grau",
+  "subassunto": "Tradução algébrica de relações encadeadas entre três partes",
+  "dificuldade": 5,
+  "raciocinio": "Expresse os três turnos em função da manhã x, dividindo toda a expressão da tarde por 2 ao montar o turno da noite.",
+  "enunciado": "Em três turnos, uma unidade registrou 142 autuações, de modo que a tarde teve 8 autuações a menos que o dobro da manhã e a noite teve 10 autuações a mais que a metade da tarde. Nessa operação, o turno da manhã registrou exatamente 37 autuações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: pense em dividir uma conta de 142 reais entre três amigos escrevendo o valor de todos a partir do primeiro. Ao calcular metade da parte do segundo amigo, a divisão por 2 vale para tudo o que compõe o valor dele.\nFórmula: manhã + tarde + noite = 142, chamando a manhã de x.\nPasso 1: traduzir cada turno. Manhã = x; tarde = 2x − 8; noite = (2x − 8) ÷ 2 + 10.\nPasso 2: simplificar a noite dividindo os dois termos por 2. (2x − 8) ÷ 2 = x − 4; somando 10, noite = x + 6.\nPasso 3: somar os três turnos. x + (2x − 8) + (x + 6) = 142 → 4x − 2 = 142.\nPasso 4: isolar x. 4x = 144 → x = 144 ÷ 4 = 36 autuações.\nConclusão: a manhã teve 36 autuações (tarde 64 e noite 42), não 37. O valor 37 surge de dividir só 2x por 2 e esquecer de dividir −8 por 2, montando 4x − 6 = 142.\nRegra rápida: metade de uma soma ou diferença divide cada termo dela por 2.",
+  "pegadinha": "Ao calcular metade de (2x − 8), dividir apenas 2x por 2 e manter −8 sem dividir produz a equação falsa 4x − 6 = 142 e x = 37.",
+  "conhecimento": "Na tradução algébrica, dividir uma expressão composta por 2 exige dividir todos os seus termos, nunca apenas o termo com incógnita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-11",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 1º grau",
+  "subassunto": "Equação fracionária com múltiplos denominadores e raiz racional não inteira",
+  "dificuldade": 5,
+  "raciocinio": "Multiplique toda a equação pelo MMC de 4, 6 e 3 (12), aplique distributiva cuidando do sinal negativo e simplifique.",
+  "enunciado": "A única solução real da equação (3x − 2)/4 − (x + 4)/6 = (x − 1)/3 é uma fração irredutível igual a 10/3, situada estritamente entre os inteiros 3 e 4.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: somar medidas vindas de réguas diferentes fica simples quando convertemos tudo para a mesma unidade. Aqui o 12 serve de régua comum para quartos, sextos e terços.\nFórmula: multiplicar ambos os lados pelo MMC dos denominadores conserva a raiz da equação.\nPasso 1: multiplicar todos os termos por MMC(4, 6, 3) = 12. 3(3x − 2) − 2(x + 4) = 4(x − 1).\nPasso 2: abrir os parênteses com atenção ao sinal de −2. 9x − 6 − 2x − 8 = 4x − 4.\nPasso 3: reduzir e isolar x. 7x − 14 = 4x − 4 → 7x − 4x = −4 + 14 → 3x = 10 → x = 10 ÷ 3.\nPasso 4: conferir o intervalo. 10 ÷ 3 = 3,33..., entre 3 e 4, e 10 e 3 não têm divisor comum além de 1 (fração irredutível).\nConclusão: a raiz é mesmo 10/3, entre 3 e 4. Quem erra o sinal em −2 × (+4) acha o inteiro falso −2 e rejeita 10/3.\nRegra rápida: raiz em fração não indica erro; revise o sinal antes dos parênteses.",
+  "pegadinha": "Quem erra o sinal em −2(x + 4) escrevendo −2x + 8 encontra a solução inteira x = −2 e julga erroneamente que a fração 10/3 está incorreta.",
+  "conhecimento": "Uma equação do 1º grau com coeficientes inteiros pode ter raiz racional não inteira, e o sinal negativo antes da fração afeta todo o numerador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-03-12",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 1º grau",
+  "subassunto": "Conceitos de aritmética e álgebra e restrição a ≠ 0 em ax + b = 0",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a fórmula x = −b/a funciona para todo a real, testando o caso limite a = 0.",
+  "enunciado": "Enquanto a aritmética trata das operações entre números, a álgebra ocupa-se da manipulação formal de equações e estruturas algébricas; nesse contexto, toda expressão da forma ax + b = 0, com a e b reais quaisquer, constitui equação do 1º grau com raiz real única dada por x = −b/a.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: a aritmética é como somar suas compras no caixa com valores conhecidos, enquanto a álgebra cria uma regra com letras para qualquer valor. Mas nenhuma regra permite dividir uma conta por zero pessoas.\nRegra: a forma geral ax + b = 0 só define equação do 1º grau e só admite a fórmula x = −b ÷ a quando o coeficiente a é diferente de zero (a ≠ 0). A primeira parte sobre aritmética e álgebra está correta, mas a segunda falha ao permitir a = 0. Com a = 0 e b ≠ 0 (ex.: 0x + 5 = 0), não existe solução; com a = 0 e b = 0 (0x + 0 = 0), qualquer número real é solução.\nConclusão: nem toda expressão ax + b = 0 com a e b reais quaisquer é equação do 1º grau com raiz única, pois falta a exigência a ≠ 0. O erro comum é memorizar x = −b ÷ a sem conferir se o denominador pode zerar.\nRegra rápida: em ax + b = 0, o coeficiente b pode ser zero, mas o coeficiente a nunca pode ser zero.",
+  "pegadinha": "A primeira metade correta sobre aritmética e álgebra disfarça a generalização indevida de permitir a = 0 em ax + b = 0.",
+  "conhecimento": "Para que ax + b = 0 seja equação do 1º grau com raiz única x = −b/a, é indispensável que a ≠ 0, pois não existe divisão por zero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-01",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Coeficientes da equação do 2º grau",
+  "subassunto": "Forma reduzida fora de ordem e condição a ≠ 0",
+  "dificuldade": 5,
+  "raciocinio": "Juntar todos os termos de um lado só antes de olhar o coeficiente de x².",
+  "enunciado": "Na equação real (k − 3)x² + 2k = 2x² + 4x − 1, o valor k = 3 é o único número real que impede a expressão de ser uma equação do 2º grau.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa balança de dois pratos com pesos espalhados dos dois lados; só dá para saber o peso real de cada item depois de juntar tudo no mesmo prato.\nFórmula: Forma reduzida ax² + bx + c = 0, em que a é o número que multiplica x², b multiplica x e c é o termo livre. Para ser do 2º grau, a precisa ser diferente de zero (a ≠ 0).\nPasso 1: Passar todos os termos da direita para a esquerda, trocando os sinais. (k − 3)x² − 2x² − 4x + 2k + 1 = 0.\nPasso 2: Juntar os termos com x². (k − 3 − 2)x² = (k − 5)x², logo a = k − 5.\nPasso 3: Igualar a a zero para achar o valor proibido. k − 5 = 0 dá k = 5.\nConclusão: Quando k = 3, temos a = 3 − 5 = −2, então a equação continua sendo do 2º grau. O item afirma k = 3 porque olhou apenas para (k − 3)x² e esqueceu de subtrair o 2x² do outro lado.\nRegra rápida: Antes de identificar a, b e c, jogue tudo para um lado só e iguale a zero.",
+  "pegadinha": "Olhar só para o parêntese (k − 3)x² e esquecer o 2x² do lado direito da igualdade.",
+  "conhecimento": "Uma expressão só é equação do 2º grau quando o coeficiente de x² na forma reduzida é diferente de zero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-02",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 2º grau completa",
+  "subassunto": "Fórmula resolutiva com a ≠ 1 e diferença entre raízes de sinais opostos",
+  "dificuldade": 5,
+  "raciocinio": "Reduzir a equação a zero, achar as duas raízes e cuidar do sinal ao subtrair a raiz negativa.",
+  "enunciado": "Considere a equação do 2º grau 6x² − 22x = 8 no conjunto dos números reais. A diferença entre a maior e a menor de suas raízes é igual a 13/3.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Medir a diferença entre um valor positivo e um negativo é como medir a distância entre 4 °C acima de zero e 1/3 °C abaixo de zero no termômetro: os dois trechos se somam.\nFórmula: Δ = b² − 4 × a × c e x = (−b ± √Δ) ÷ (2 × a), em que a, b e c são os coeficientes da forma ax² + bx + c = 0. Ela entrega as duas raízes da equação completa.\nPasso 1: Passar o 8 para a esquerda e simplificar dividindo tudo por 2. 6x² − 22x − 8 = 0 vira 3x² − 11x − 4 = 0 (a = 3, b = −11, c = −4).\nPasso 2: Calcular o discriminante. Δ = (−11)² − 4 × 3 × (−4) = 121 + 48 = 169, e √169 = 13.\nPasso 3: Achar as raízes. x₁ = (11 + 13) ÷ 6 = 4 e x₂ = (11 − 13) ÷ 6 = −2/6 = −1/3.\nPasso 4: Subtrair a menor da maior. 4 − (−1/3) = 4 + 1/3 = 12/3 + 1/3 = 13/3.\nConclusão: A diferença entre a maior e a menor raiz é exatamente 13/3, confirmando a afirmação.\nRegra rápida: Ao subtrair uma raiz negativa, menos com menos vira mais e os valores se somam.",
+  "pegadinha": "Fazer 4 − 1/3 = 11/3 esquecendo que a segunda raiz é negativa, ou dividir por 2 em vez de 2a.",
+  "conhecimento": "Na equação completa ax² + bx + c = 0, as raízes vêm de x = (−b ± √Δ) ÷ (2a), e a diferença entre elas considera seus sinais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-03",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Discriminante",
+  "subassunto": "Duas raízes reais e iguais (Δ = 0) com parâmetro no coeficiente b",
+  "dificuldade": 5,
+  "raciocinio": "Igualar Δ a zero e lembrar que k² = 144 gera duas soluções reais, uma positiva e uma negativa.",
+  "enunciado": "Para que a equação 4x² + kx + 9 = 0 admita duas raízes reais e iguais, o coeficiente real k deve assumir um único valor possível, igual a 12.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Dois caminhos opostos a partir do mesmo marco, 12 km ao norte ou 12 km ao sul, têm exatamente a mesma distância ao quadrado.\nFórmula: Δ = b² − 4 × a × c, em que a é o coeficiente de x², b o de x e c o termo livre. Para duas raízes reais e iguais, o discriminante precisa ser zero (Δ = 0).\nPasso 1: Identificar os coeficientes em 4x² + kx + 9 = 0. Temos a = 4, b = k e c = 9.\nPasso 2: Igualar o discriminante a zero. Δ = k² − 4 × 4 × 9 = k² − 144 = 0.\nPasso 3: Isolar k². k² = 144, o que dá dois resultados reais: k = 12 ou k = −12.\nConclusão: Existem dois valores possíveis para k (12 e −12), não um único valor. O erro do item vem do descuido de tirar √144 e lembrar apenas do número positivo.\nRegra rápida: Quando a incógnita está ao quadrado (k² = número positivo), sempre há duas soluções, uma positiva e outra negativa.",
+  "pegadinha": "Extrair √144 = 12 e esquecer que (−12)² também resulta em 144.",
+  "conhecimento": "A condição Δ = 0 com o parâmetro em b produz equação do tipo k² = constante, admitindo valores opostos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-04",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Discriminante",
+  "subassunto": "Duas raízes reais e distintas (Δ > 0) com parâmetro no termo independente",
+  "dificuldade": 5,
+  "raciocinio": "Impor Δ > 0 estritamente (sem o igual) e distribuir o sinal de −4 sobre todo o termo c = m + 2.",
+  "enunciado": "Na equação x² − 6x + (m + 2) = 0, em que m é um número inteiro, o maior valor de m para que existam duas raízes reais e distintas é igual a 6.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa ponte com limite estritamente abaixo de 7 toneladas: um caminhão de 7 toneladas exatas já não passa, então o maior peso inteiro permitido é 6.\nFórmula: Δ = b² − 4 × a × c, com a = 1, b = −6 e c = m + 2. Para duas raízes reais e distintas, é obrigatório ter Δ > 0 (estritamente maior que zero).\nPasso 1: Substituir os coeficientes na fórmula do discriminante. Δ = (−6)² − 4 × 1 × (m + 2).\nPasso 2: Aplicar a multiplicação nos dois termos dentro dos parênteses. Δ = 36 − 4m − 8 = 28 − 4m.\nPasso 3: Impor Δ > 0. 28 − 4m > 0 dá 28 > 4m, logo m < 7.\nPasso 4: Como m é inteiro e precisa ser menor que 7, o maior valor possível é m = 6.\nConclusão: Para m = 6, Δ = 4 > 0 (raízes 2 e 4); já para m = 7, Δ = 0 e as raízes ficam iguais. A afirmação confere.\nRegra rápida: Raízes distintas exigem Δ > 0 sem incluir o zero; quando m < 7, o maior inteiro é 6.",
+  "pegadinha": "Usar Δ ≥ 0 e aceitar m = 7, caso em que Δ zera e as raízes deixam de ser distintas.",
+  "conhecimento": "Duas raízes reais e distintas exigem Δ > 0 estritamente, excluindo o valor que anula o discriminante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-05",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Discriminante",
+  "subassunto": "Ausência de raízes reais (Δ < 0) com coeficientes negativos",
+  "dificuldade": 5,
+  "raciocinio": "Controlar os três sinais negativos em −4ac para não inverter o sinal de 8k na desigualdade Δ < 0.",
+  "enunciado": "A equação −2x² + 6x − k = 0 não possui nenhuma raiz real somente quando o parâmetro real k é estritamente maior que 4,5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma conta bancária que começa com R$ 36 e perde R$ 8 por tarifa; ela só fica no vermelho quando o total de tarifas passa de 36.\nFórmula: Δ = b² − 4 × a × c, em que a = −2, b = 6 e c = −k. Uma equação do 2º grau não possui raízes reais quando Δ < 0.\nPasso 1: Calcular o produto 4 × a × c com cuidado nos sinais. 4 × (−2) × (−k) = +8k.\nPasso 2: Montar o discriminante subtraindo esse valor de b². Δ = 6² − (+8k) = 36 − 8k.\nPasso 3: Impor Δ < 0. 36 − 8k < 0 dá 36 < 8k, logo k > 36 ÷ 8, ou seja, k > 4,5.\nConclusão: Para k = 4,5, Δ = 0 e existe raiz real; para k < 4,5, Δ > 0 e existem duas raízes reais. Logo, não há raiz real somente quando k > 4,5.\nRegra rápida: Com três sinais de menos em −4ac, o resultado continua negativo; confira cada sinal passo a passo.",
+  "pegadinha": "Errar o jogo de sinais em −4 × (−2) × (−k) e trocar −8k por +8k, além de desconfiar da palavra “somente”.",
+  "conhecimento": "A equação não admite raiz real se, e somente se, Δ < 0, respeitando os sinais de a e c no cálculo de −4ac.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-06",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Raiz e coeficiente desconhecido",
+  "subassunto": "Substituição da raiz conhecida e determinação da segunda raiz",
+  "dificuldade": 5,
+  "raciocinio": "Substituir x = −2 para descobrir p e, depois, manter o sinal negativo ao calcular a segunda raiz pelo produto.",
+  "enunciado": "Se −2 é uma das raízes reais da equação 2x² − px + 6 = 0, então o coeficiente real p vale −7 e a outra raiz da equação é igual a 1,5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Saber uma raiz é ter uma chave que abre a fechadura: ao colocá-la no lugar de x, a equação zera e revela o coeficiente escondido.\nFórmula: Na equação ax² + bx + c = 0, a raiz zera a expressão e o produto das raízes vale x₁ × x₂ = c ÷ a.\nPasso 1: Trocar x por −2 em 2x² − px + 6 = 0. 2 × (−2)² − p × (−2) + 6 = 0.\nPasso 2: Resolver os sinais e achar p. 2 × 4 + 2p + 6 = 0 vira 14 + 2p = 0, logo p = −7.\nPasso 3: Reescrever a equação com p = −7. 2x² − (−7)x + 6 = 0 vira 2x² + 7x + 6 = 0.\nPasso 4: Usar o produto das raízes para achar x₂. (−2) × x₂ = 6 ÷ 2 = 3, logo x₂ = 3 ÷ (−2) = −1,5.\nConclusão: A primeira parte (p = −7) bate, mas a outra raiz é −1,5, e não 1,5. O número 1,5 surge ao dividir 3 por 2 esquecendo o sinal negativo de −2.\nRegra rápida: Quando o produto das raízes é positivo e uma raiz é negativa, a outra raiz também é negativa.",
+  "pegadinha": "Confirmar corretamente que p = −7 e baixar a guarda no sinal da segunda raiz, aceitando 1,5 em vez de −1,5.",
+  "conhecimento": "Substituir uma raiz conhecida determina o coeficiente faltante, e o produto c ÷ a preserva o sinal da segunda raiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-07",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 2º grau incompleta",
+  "subassunto": "Equação sem termo independente (c = 0) e perda da raiz nula",
+  "dificuldade": 5,
+  "raciocinio": "Expandir, passar tudo para o mesmo lado e colocar x em evidência, sem dividir os dois lados por x.",
+  "enunciado": "No conjunto dos números reais, a equação 3x(x − 2) = 9x admite como solução exclusivamente o valor x = 5.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Cortar x dos dois lados de uma equação é como fechar uma porta sem conferir se havia alguém atrás dela: você joga fora a resposta x = 0.\nFórmula: Equação incompleta sem termo independente (ax² + bx = 0) se resolve colocando x em evidência: x(ax + b) = 0, dando x = 0 ou x = −b ÷ a.\nPasso 1: Multiplicar o parêntese. 3x(x − 2) = 9x vira 3x² − 6x = 9x.\nPasso 2: Trazer tudo para o lado esquerdo. 3x² − 6x − 9x = 0 vira 3x² − 15x = 0.\nPasso 3: Colocar 3x em evidência. 3x(x − 5) = 0.\nPasso 4: Igualar cada fator a zero. 3x = 0 dá x = 0; x − 5 = 0 dá x = 5.\nConclusão: O conjunto solução real é {0, 5}, não apenas 5. O erro do item ocorre ao dividir os dois lados por x logo no início, apagando a raiz nula.\nRegra rápida: Nunca corte a incógnita x dos dois lados; passe tudo para um lado e fatore.",
+  "pegadinha": "Cancelar o x dos dois lados de 3x(x − 2) = 9x, perdendo a raiz x = 0.",
+  "conhecimento": "Toda equação do 2º grau incompleta com c = 0 possui obrigatoriamente zero como uma de suas raízes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-08",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 2º grau incompleta",
+  "subassunto": "Equação sem termo em x (b = 0) e simetria das raízes",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que a e c com sinais contrários tornam −c ÷ a sempre positivo, gerando raízes opostas.",
+  "enunciado": "Toda equação do 2º grau incompleta da forma ax² + c = 0, com a e c reais não nulos e de sinais contrários, possui sempre duas raízes reais opostas cuja soma é nula.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa gangorra equilibrada bem no centro: dois pesos iguais em lados opostos ficam à mesma distância do meio e, juntos, têm soma zero.\nRegra: Na equação incompleta ax² + c = 0 (onde b = 0), isolar x² resulta em x² = −c ÷ a. Quando a e c são não nulos e têm sinais contrários, a divisão c ÷ a é negativa, então −c ÷ a fica sempre positivo. Ao extrair a raiz quadrada de um número positivo, obtemos exatamente dois valores reais opostos, +√(−c ÷ a) e −√(−c ÷ a), cuja soma é nula.\nConclusão: Como a e c não podem ser zero e têm sinais opostos, não há exceção: as duas raízes reais sempre existem, são simétricas e somam zero.\nRegra rápida: Em ax² + c = 0, a e c com sinais contrários garantem duas raízes opostas; com sinais iguais, não há raiz real.",
+  "pegadinha": "Confundir a condição de sinais contrários com sinais iguais ou desconfiar dos termos “Toda” e “sempre”.",
+  "conhecimento": "Em ax² + c = 0 com a e c não nulos de sinais opostos, x² = −c ÷ a > 0 produz duas raízes simétricas de soma zero.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-09",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Equação do 2º grau incompleta",
+  "subassunto": "Equação sem termo em x (b = 0) sem solução real",
+  "dificuldade": 5,
+  "raciocinio": "Isolar x² respeitando a troca de sinais ao mudar de lado e observar que x² negativo não tem raiz real.",
+  "enunciado": "A equação incompleta 5x² + 12 = x² − 4 admite, no conjunto dos números reais, duas raízes simétricas, iguais a −2 e 2.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine tentar montar um piso quadrado com área negativa: no mundo real, multiplicar qualquer número por ele mesmo nunca gera resultado negativo.\nFórmula: Na equação incompleta ax² + c = 0, isolamos x² = −c ÷ a. Só existem raízes reais quando −c ÷ a ≥ 0.\nPasso 1: Juntar os termos com x² à esquerda e os números à direita, trocando o sinal de quem muda de lado. 5x² − x² = −4 − 12.\nPasso 2: Simplificar os dois lados. 4x² = −16.\nPasso 3: Dividir por 4. x² = −16 ÷ 4 = −4.\nConclusão: Nenhum número real ao quadrado vale −4, logo não existe raiz real. As raízes −2 e 2 só aparecem para quem erra o sinal ao passar o 12 ou o −4 de lado e chega em 4x² = 16.\nRegra rápida: Depois de isolar x², olhe o sinal do outro lado: se for negativo, pare, pois não há raiz real.",
+  "pegadinha": "Trocar o sinal de −4 ou esquecer de trocar o de +12 ao isolar x², obtendo x² = 4 em vez de x² = −4.",
+  "conhecimento": "Na equação incompleta ax² + c = 0, se o isolamento resulta em x² < 0, o conjunto solução nos reais é vazio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-10",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Soma e produto das raízes",
+  "subassunto": "Soma dos inversos das raízes em equação fora de ordem",
+  "dificuldade": 5,
+  "raciocinio": "Organizar na forma reduzida, confirmar Δ > 0 e usar S ÷ P para achar 1/x₁ + 1/x₂ sem calcular as raízes.",
+  "enunciado": "Na equação 2x² + 5 = 9x, cujas raízes reais são x₁ e x₂, o valor da soma dos inversos 1/x₁ + 1/x₂ é igual a 1,8.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Somar os inversos de dois valores desconhecidos é como somar duas frações sem abrir o pacote de cada número: o atalho junta a soma em cima e o produto embaixo.\nFórmula: Em ax² + bx + c = 0, a soma é S = −b ÷ a, o produto é P = c ÷ a, e 1/x₁ + 1/x₂ = (x₁ + x₂) ÷ (x₁ × x₂) = S ÷ P.\nPasso 1: Colocar 2x² + 5 = 9x na forma reduzida. 2x² − 9x + 5 = 0 (a = 2, b = −9, c = 5).\nPasso 2: Conferir que as raízes são reais e não nulas. Δ = (−9)² − 4 × 2 × 5 = 41 > 0 e c = 5 ≠ 0.\nPasso 3: Achar soma e produto. S = −(−9) ÷ 2 = 9/2 e P = 5 ÷ 2 = 5/2.\nPasso 4: Dividir S por P. (9/2) ÷ (5/2) = 9/5 = 1,8.\nConclusão: A soma dos inversos resulta exatamente em 1,8, confirmando o enunciado.\nRegra rápida: Para 1/x₁ + 1/x₂, não precisa achar cada raiz: faça S ÷ P, que equivale a −b ÷ c.",
+  "pegadinha": "Usar b = +9 sem passar 9x para o lado esquerdo, chegando ao resultado negativo −1,8.",
+  "conhecimento": "A soma dos inversos das raízes não nulas de ax² + bx + c = 0 vale S ÷ P = −b ÷ c.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-11",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Montagem da equação do 2º grau",
+  "subassunto": "Construção de equação com coeficientes inteiros a partir de raízes fracionárias",
+  "dificuldade": 5,
+  "raciocinio": "Calcular S e P das frações, montar x² − Sx + P = 0 sem esquecer o sinal negativo em S, e multiplicar pelo denominador.",
+  "enunciado": "A equação do 2º grau com coeficientes inteiros que tem os números 2/3 e −1/2 como raízes pode ser escrita na forma reduzida 6x² + x − 2 = 0.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Montar a equação a partir das raízes é seguir uma receita de trás para frente: o cuidado está no sinal do termo do meio, que entra invertido.\nFórmula: Conhecendo a soma S = x₁ + x₂ e o produto P = x₁ × x₂, a equação fica x² − Sx + P = 0. Podemos multiplicar tudo pelo mesmo número para tirar frações.\nPasso 1: Somar as raízes 2/3 e −1/2. S = 2/3 − 1/2 = 4/6 − 3/6 = 1/6.\nPasso 2: Multiplicar as raízes. P = (2/3) × (−1/2) = −2/6 = −1/3.\nPasso 3: Montar x² − Sx + P = 0. x² − (1/6)x − 1/3 = 0.\nPasso 4: Multiplicar todos os termos por 6. 6x² − x − 2 = 0.\nConclusão: A equação correta é 6x² − x − 2 = 0, e não 6x² + x − 2 = 0. O sinal de + antes do x surge quando se esquece o sinal de menos da fórmula x² − Sx + P = 0.\nRegra rápida: Na hora de montar a equação pelas raízes, troque o sinal da soma e mantenha o sinal do produto.",
+  "pegadinha": "Escrever x² + Sx + P = 0 em vez de x² − Sx + P = 0, invertendo o sinal do coeficiente b.",
+  "conhecimento": "A equação do 2º grau de raízes conhecidas segue x² − Sx + P = 0, podendo ser multiplicada por constante não nula.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-04-12",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Problemas com equação do 2º grau",
+  "subassunto": "Modelagem de repartição e interpretação da raiz positiva",
+  "dificuldade": 5,
+  "raciocinio": "Equacionar a diferença de cones por posto, resolver a equação do 2º grau e calcular 120 ÷ n ao final.",
+  "enunciado": "Em uma operação rodoviária, 120 cones foram repartidos igualmente entre n postos de fiscalização. Se houvesse 2 postos a mais, cada posto receberia 3 cones a menos. Nessa situação, cada posto recebeu inicialmente 15 cones.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Repartir 120 cones entre postos é como dividir uma pizza: se chegam 2 pessoas a mais, cada uma ganha menos fatias, e essa diferença monta a equação.\nFórmula: No início, cada posto recebe 120 ÷ n cones; com n + 2 postos, recebe 120 ÷ (n + 2). A equação final usa Δ = b² − 4ac e n = (−b ± √Δ) ÷ (2a).\nPasso 1: Escrever a diferença de 3 cones. 120 ÷ n − 120 ÷ (n + 2) = 3.\nPasso 2: Multiplicar tudo por n(n + 2). 120(n + 2) − 120n = 3n(n + 2), logo 3n² + 6n − 240 = 0.\nPasso 3: Dividir por 3. n² + 2n − 80 = 0.\nPasso 4: Achar n. Δ = 4 + 320 = 324 (√324 = 18); n₁ = (−2 + 18) ÷ 2 = 8 e n₂ = −10 (descartado).\nPasso 5: Achar os cones iniciais por posto. 120 ÷ 8 = 15 cones.\nConclusão: Com 8 postos são 15 cones cada e, com 10 postos, 12 cones (3 a menos), confirmando o enunciado.\nRegra rápida: Após achar a raiz positiva, confira se o item pede x ou uma conta feita com x.",
+  "pegadinha": "Parar na raiz n = 8 e achar que o item errou ao dizer 15, ou confundir os 15 cones iniciais com os 12 da hipótese.",
+  "conhecimento": "Problemas modelados por equação do 2º grau exigem descartar raízes incompatíveis com o contexto e retornar à grandeza pedida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-01",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão diretamente proporcional com frações",
+  "subassunto": "Redução ao mesmo denominador para repartição proporcional a três frações",
+  "dificuldade": 5,
+  "raciocinio": "Igualar os denominadores pelo MMC antes de somar os pesos, sem usar apenas os numeradores.",
+  "enunciado": "Um lote de 138 cones de sinalização será distribuído entre três postos rodoviários em partes diretamente proporcionais a 1/2, 2/3 e 3/4. Nessa repartição, o posto correspondente à maior fração receberá exatamente 69 cones.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Somar frações com denominadores diferentes é como juntar fatias de pizzas cortadas em tamanhos distintos; primeiro precisamos cortar tudo em fatias iguais.\nFórmula: Na divisão diretamente proporcional a frações, igualamos os denominadores pelo MMC e usamos a parte de cima como peso: k = Total ÷ soma dos pesos, e cada cota = peso × k.\nPasso 1: igualar os denominadores de 1/2, 2/3 e 3/4 usando o MMC de 2, 3 e 4, que é 12. Obtemos 6/12, 8/12 e 9/12.\nPasso 2: somar os pesos de cima e achar o valor de uma parte. 6 + 8 + 9 = 23; k = 138 ÷ 23 = 6 cones por peso.\nPasso 3: multiplicar o maior peso (9, referente a 3/4) por k. 9 × 6 = 54 cones.\nConclusão: O posto da maior fração recebe 54 cones, e não 69. O número 69 vem do erro de ignorar os denominadores e dividir 138 apenas pelos numeradores 1, 2 e 3 (138 ÷ 6 = 23; 3 × 23 = 69).\nRegra rápida: Frações diferentes na divisão proporcional exigem denominador comum antes de somar os pesos.",
+  "pegadinha": "Usar apenas os numeradores 1, 2 e 3 como pesos leva exatamente a 69 cones.",
+  "conhecimento": "Na divisão diretamente proporcional a frações, os pesos reais surgem após reduzir todas ao mesmo denominador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-02",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão diretamente proporcional com frações",
+  "subassunto": "Repartição com número inteiro e frações combinada com diferença entre cotas",
+  "dificuldade": 5,
+  "raciocinio": "Converter o inteiro para o mesmo denominador das frações, achar as três cotas e comparar a maior com a soma das demais.",
+  "enunciado": "Um total de 390 horas de patrulhamento será repartido entre três equipes em partes diretamente proporcionais a 2, 3/4 e 1/2. Nesse caso, a equipe de maior cota receberá 90 horas a mais que a soma das horas atribuídas às outras duas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Dividir horas usando um número inteiro e frações é como medir ingredientes com xícara inteira, três quartos e meia xícara; tudo fica claro ao passar para a menor medida.\nFórmula: Transformamos todos os índices em frações de mesmo denominador pelo MMC e aplicamos k = Total ÷ soma dos pesos, sendo cada cota = peso × k (em horas).\nPasso 1: escrever 2, 3/4 e 1/2 com denominador 4. Ficam 8/4, 3/4 e 2/4, gerando pesos 8, 3 e 2.\nPasso 2: somar os pesos e calcular k. 8 + 3 + 2 = 13; k = 390 ÷ 13 = 30 horas por peso.\nPasso 3: achar a cota de cada equipe. Maior: 8 × 30 = 240 h; segunda: 3 × 30 = 90 h; menor: 2 × 30 = 60 h.\nPasso 4: comparar a maior cota com a soma das outras duas. 90 + 60 = 150 h; 240 − 150 = 90 h.\nConclusão: A maior cota realmente supera a soma das outras duas em exatamente 90 horas, confirmando a afirmação.\nRegra rápida: Converta inteiros para o mesmo denominador das frações e depois divida o total pela soma dos numeradores.",
+  "pegadinha": "Tratar o inteiro 2 como peso 2 sem convertê-lo para 8/4 distorce completamente todas as cotas.",
+  "conhecimento": "Um número inteiro deve ser escrito sobre o mesmo denominador das frações para manter a proporção correta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-03",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão em duas partes inversamente proporcionais",
+  "subassunto": "Troca de índices e diferença entre as duas cotas",
+  "dificuldade": 5,
+  "raciocinio": "Inverter os dois índices entre os participantes, achar cada cota e calcular a diferença entre elas.",
+  "enunciado": "Uma remessa de 260 processos administrativos será distribuída entre Ana e Bruno em partes inversamente proporcionais às pendências de cada um, que são 5 e 8, respectivamente. Assim, Ana receberá 60 processos a mais que Bruno.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Dividir serviço de forma inversa às pendências é como distribuir caixas entre dois carregadores: quem já carrega mais peso recebe menos caixas novas.\nFórmula: Para duas partes inversamente proporcionais a a e b, trocamos os índices de lugar e dividimos diretamente proporcional a b e a. Assim, k = Total ÷ (a + b).\nPasso 1: trocar os índices 5 (Ana) e 8 (Bruno). Ana fica com peso 8 e Bruno fica com peso 5.\nPasso 2: somar os pesos e achar k. 8 + 5 = 13; k = 260 ÷ 13 = 20 processos por peso.\nPasso 3: calcular cada cota. Ana = 8 × 20 = 160 processos; Bruno = 5 × 20 = 100 processos.\nPasso 4: calcular a diferença entre as duas cotas. 160 − 100 = 60 processos.\nConclusão: Ana recebe 160 processos e Bruno recebe 100, ou seja, Ana fica com exatamente 60 processos a mais que Bruno.\nRegra rápida: Na divisão inversa entre apenas duas pessoas, inverta os dois índices e faça uma divisão direta comum.",
+  "pegadinha": "Atribuir o maior peso a quem tem o maior índice (8) inverte quem recebe mais processos.",
+  "conhecimento": "Em divisão inversamente proporcional a dois valores, a menor referência sempre recebe a maior parcela.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-04",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão em duas partes inversamente proporcionais",
+  "subassunto": "Conversão de horas e minutos antes da divisão inversa",
+  "dificuldade": 5,
+  "raciocinio": "Converter 1 h 30 min para 90 minutos (nunca 1,3 h nem 130) antes de inverter os índices.",
+  "enunciado": "Uma verba de R$ 22.100,00 será dividida entre dois postos em partes inversamente proporcionais aos seus tempos médios de atendimento: 1 h 30 min no posto A e 40 min no posto B. Nessa divisão, caberá ao posto B o valor de R$ 16.900,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Comparar 1 h 30 min com 40 min sem converter é como somar reais com centavos sem ajustar a vírgula; é preciso colocar ambos na mesma unidade de tempo.\nFórmula: Convertemos os tempos para minutos e, como a divisão é inversa entre dois postos, trocamos os valores de posição: k = Total ÷ (peso A + peso B).\nPasso 1: converter 1 h 30 min para minutos. 60 + 30 = 90 min (posto A), contra 40 min (posto B). Simplificando por 10, os índices são 9 e 4.\nPasso 2: trocar os índices por ser divisão inversa. Posto A fica com peso 4 e posto B fica com peso 9.\nPasso 3: somar os pesos e achar k. 4 + 9 = 13; k = 22.100 ÷ 13 = R$ 1.700,00 por peso.\nPasso 4: achar a parte do posto B. 9 × 1.700 = R$ 15.300,00.\nConclusão: O posto B recebe R$ 15.300,00, e não R$ 16.900,00. O erro de R$ 16.900,00 surge ao ler 1 h 30 min como 130 (ou 1,3 h), somando 13 + 4 = 17 e fazendo 13 × 1.300.\nRegra rápida: Converta horas em minutos (1 h = 60 min) antes de montar qualquer proporção.",
+  "pegadinha": "Ler 1 h 30 min como 130 min (ou 1,3 h) leva exatamente a R$ 16.900,00 para o posto B.",
+  "conhecimento": "Grandezas em unidades mistas precisam ser convertidas para a mesma unidade antes de calcular a divisão proporcional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-05",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão simultaneamente proporcional",
+  "subassunto": "Partes diretamente proporcionais a um critério e inversamente a outro com inteiros",
+  "dificuldade": 5,
+  "raciocinio": "Dividir cada índice direto pelo respectivo índice inverso, igualar denominadores e subtrair a menor cota da maior.",
+  "enunciado": "Uma verba de R$ 33.000,00 será dividida entre três delegacias em partes diretamente proporcionais às extensões de seus trechos (30 km, 40 km e 50 km) e inversamente proporcionais às falhas registradas (2, 3 e 6, respectivamente). A maior parcela superará a menor em R$ 6.000,00.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Repartir verba por dois critérios é como premiar vendas descontando atrasos: o critério direto sobe a cota e o inverso reduz.\nFórmula: Na divisão simultânea, cada grupo recebe o peso (índice direto ÷ índice inverso). Igualamos denominadores e fazemos k = Total ÷ soma dos pesos.\nPasso 1: dividir extensão por falhas. Grupo 1: 30 ÷ 2 = 15; Grupo 2: 40 ÷ 3; Grupo 3: 50 ÷ 6 = 25/3.\nPasso 2: igualar o denominador para 3 e simplificar por 5. 45/3, 40/3 e 25/3 viram pesos 9, 8 e 5.\nPasso 3: somar os pesos e calcular k. 9 + 8 + 5 = 22; k = 33.000 ÷ 22 = R$ 1.500,00.\nPasso 4: achar maior e menor cota e subtrair. 9 × 1.500 = 13.500; 5 × 1.500 = 7.500; 13.500 − 7.500 = R$ 6.000,00.\nConclusão: A maior parcela supera a menor em exatamente R$ 6.000,00, confirmando a afirmação.\nRegra rápida: Em divisão simultânea, divida o índice direto pelo inverso e simplifique os pesos.",
+  "pegadinha": "Supor que o maior trecho (50 km) garante a maior verba ignora o peso penalizador das 6 falhas.",
+  "conhecimento": "Na divisão composta (direta e inversa), o peso final de cada parte resulta do quociente entre o índice direto e o inverso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-06",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Divisão simultaneamente proporcional",
+  "subassunto": "Divisão direta por inteiros e inversa por frações",
+  "dificuldade": 5,
+  "raciocinio": "Dividir cada inteiro pela fração inversa correspondente (multiplicando pelo inverso dela), sem multiplicar direto pela fração.",
+  "enunciado": "Ao repartir 209 relatórios entre três equipes em partes diretamente proporcionais a 2, 3 e 6 e, simultaneamente, inversamente proporcionais a 1/3, 3/5 e 3/4, nessa ordem, a segunda equipe receberá exatamente 54 relatórios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Quando o segundo critério é inverso, ele atua como divisor; se esse divisor for uma fração menor que 1, dividir por ela faz a cota crescer em vez de encolher.\nFórmula: Na divisão simultânea, peso = índice direto ÷ índice inverso. Dividir por uma fração equivale a multiplicar pela fração invertida. Depois, k = Total ÷ soma dos pesos.\nPasso 1: calcular cada peso invertendo as frações. Equipe 1: 2 × 3/1 = 6; Equipe 2: 3 × 5/3 = 5; Equipe 3: 6 × 4/3 = 8.\nPasso 2: somar os pesos e achar k. 6 + 5 + 8 = 19; k = 209 ÷ 19 = 11 relatórios por peso.\nPasso 3: calcular a cota da segunda equipe. 5 × 11 = 55 relatórios.\nConclusão: A segunda equipe recebe 55 relatórios, e não 54. O valor 54 surge do descuido de multiplicar os índices pelas frações (2/3, 9/5 e 9/2, que dão pesos 20, 54 e 135).\nRegra rápida: Inversamente proporcional a uma fração significa multiplicar o valor direto pela fração virada de ponta-cabeça.",
+  "pegadinha": "Multiplicar diretamente pelos valores fracionários em vez de dividir por eles produz o número enganoso 54.",
+  "conhecimento": "Na divisão simultânea com frações na parte inversa, deve-se multiplicar cada índice direto pelo inverso da fração correspondente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-07",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Três vazões simultâneas com sinais opostos e conversão em horas e minutos",
+  "dificuldade": 5,
+  "raciocinio": "Somar os inversos das duas bombas, subtrair o inverso do dreno, inverter o resultado e converter os décimos de hora em minutos.",
+  "enunciado": "Um reservatório vazio dispõe de duas bombas, que o enchem isoladamente em 6 horas e 8 horas, e de um dreno, que o esvazia em 12 horas. Acionados os três simultaneamente, o reservatório ficará cheio em exatamente 4 horas e 48 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Encher um reservatório com duas bombas ligadas e um dreno aberto é como depositar água com dois baldes enquanto um furo no fundo deixa parte dela escorrer.\nFórmula: Somamos o que cada bomba enche em 1 hora e subtraímos o que o dreno retira: 1/T = 1/t1 + 1/t2 − 1/t3, onde T é o tempo total em horas.\nPasso 1: montar a fração preenchida por hora com MMC de 6, 8 e 12, que é 24. 1/6 + 1/8 − 1/12 = (4 + 3 − 2) ÷ 24 = 5/24 por hora.\nPasso 2: inverter a fração para achar o tempo total T em horas. T = 24 ÷ 5 = 4,8 horas.\nPasso 3: transformar a parte decimal (0,8 hora) em minutos multiplicando por 60. 0,8 × 60 = 48 minutos.\nConclusão: O reservatório enche em 4 horas e 48 minutos, exatamente como afirma o enunciado.\nRegra rápida: Em torneiras simultâneas, some as frações de quem enche, subtraia quem esvazia e inverta o resultado.",
+  "pegadinha": "Confundir 4,8 horas com 4 horas e 80 minutos (ou 4 horas e 8 minutos) ou somar o dreno em vez de subtrair.",
+  "conhecimento": "Vazões que enchem somam taxas positivas e vazões que esvaziam entram com sinal negativo na fórmula dos inversos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-08",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Três agentes trabalhando juntos e conversão de fração decimal de hora",
+  "dificuldade": 5,
+  "raciocinio": "Somar as três taxas por hora, inverter para achar 2,4 horas e converter 0,4 hora em 24 minutos (não 40).",
+  "enunciado": "Três servidores conferem um lote de documentos em 4 horas, 10 horas e 15 horas, respectivamente, quando atuam sozinhos. Trabalhando juntos e mantendo seus ritmos constantes, os três concluirão a conferência desse lote em 2 horas e 40 minutos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Quando três pessoas fazem o mesmo serviço juntas, cada uma conclui uma fatia em 1 hora; somamos essas fatias para descobrir quanto tempo leva para completar o todo.\nFórmula: Para três agentes trabalhando juntos, 1/T = 1/t1 + 1/t2 + 1/t3, onde t1, t2 e t3 são os tempos individuais em horas e T é o tempo conjunto em horas.\nPasso 1: somar o trabalho feito em 1 hora usando MMC de 4, 10 e 15, que é 60. 1/4 + 1/10 + 1/15 = (15 + 6 + 4) ÷ 60 = 25/60 = 5/12 por hora.\nPasso 2: inverter o resultado para achar o tempo total em horas. T = 12 ÷ 5 = 2,4 horas.\nPasso 3: converter 0,4 hora em minutos multiplicando por 60. 0,4 × 60 = 24 minutos.\nConclusão: O tempo real é 2 horas e 24 minutos, e não 2 horas e 40 minutos. O erro de 2 h 40 min acontece quando se lê 0,4 hora como 40 minutos sem multiplicar por 60.\nRegra rápida: Fração decimal de hora sempre se multiplica por 60 para virar minutos (0,4 h = 24 min, nunca 40 min).",
+  "pegadinha": "Converter 2,4 horas direto para 2 h 40 min em vez de multiplicar 0,4 por 60 minutos.",
+  "conhecimento": "No sistema sexagesimal de tempo, a parte decimal da hora deve ser multiplicada por 60 para obter os minutos exatos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-09",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Serviço executado em etapas (início individual seguido de trabalho conjunto)",
+  "dificuldade": 5,
+  "raciocinio": "Calcular a fração feita nas 2 horas iniciais, dividir o restante pela soma das taxas e somar as 2 horas ao tempo em dupla.",
+  "enunciado": "Sozinho, Lucas revisa um arquivo de ocorrências em 12 horas, enquanto Marta realiza o mesmo serviço em 18 horas. Se Lucas trabalhar sozinho por 2 horas e, em seguida, Marta se juntar a ele até o término, toda a revisão será concluída em 8 horas contadas do início.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Quando uma pessoa adianta parte de uma limpeza sozinha e outra entra depois, primeiro descontamos o pedaço já limpo e só então calculamos o tempo em dupla para o que faltou.\nFórmula: Trabalho feito = taxa por hora × tempo. Em conjunto, a taxa é 1/t1 + 1/t2, e o tempo restante é fração restante ÷ taxa conjunta (em horas).\nPasso 1: calcular a fração feita por Lucas em 2 horas. 2 × 1/12 = 2/12 = 1/6 do serviço; faltam 1 − 1/6 = 5/6.\nPasso 2: somar as taxas por hora dos dois juntos usando MMC de 12 e 18, que é 36. 1/12 + 1/18 = (3 + 2) ÷ 36 = 5/36 por hora.\nPasso 3: dividir o que falta pela taxa conjunta. (5/6) ÷ (5/36) = (5/6) × (36/5) = 6 horas trabalhando juntos.\nPasso 4: somar as 2 horas iniciais às 6 horas em dupla. 2 + 6 = 8 horas no total.\nConclusão: Toda a revisão termina exatamente em 8 horas contadas do início, confirmando o item.\nRegra rápida: Em trabalho por etapas, subtraia a fração já pronta, calcule o tempo do resto e some o tempo inicial.",
+  "pegadinha": "Parar nas 6 horas do trabalho em dupla e esquecer de somar as 2 horas iniciais trabalhadas por Lucas.",
+  "conhecimento": "O método do tempo padrão permite descontar frações já concluídas antes de aplicar a taxa conjunta ao serviço remanescente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-10",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Vazões opostas com reservatório parcialmente preenchido",
+  "dificuldade": 5,
+  "raciocinio": "Achar a taxa líquida (1/6 − 1/8 = 1/24) e aplicá-la sobre os 2/3 vazios do tanque, não sobre o 1/3 já cheio.",
+  "enunciado": "Um reservatório encontra-se com um terço de sua capacidade preenchida. Uma bomba enche o reservatório vazio em 6 horas, e um dreno o esvazia completamente em 8 horas. Acionados juntos a partir desse nível, o reservatório ficará cheio em 8 horas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Completar uma caixa-d'água que já tem um terço cheio enquanto um ralo drena água significa encher apenas os dois terços vazios usando o saldo líquido entre entrada e saída.\nFórmula: A taxa líquida por hora é 1/t1 − 1/t2 (t1 enche e t2 esvazia, em horas). O tempo necessário é igual à fração vazia dividida pela taxa líquida.\nPasso 1: achar a fração que entra por hora descontando o dreno (MMC de 6 e 8 é 24). 1/6 − 1/8 = (4 − 3) ÷ 24 = 1/24 do tanque por hora.\nPasso 2: calcular quanto falta encher. Se já há 1/3 cheio, falta 1 − 1/3 = 2/3 do tanque.\nPasso 3: dividir a fração vazia pela taxa líquida (ou multiplicar 2/3 pelo tempo cheio de 24 h). (2/3) ÷ (1/24) = (2/3) × 24 = 16 horas.\nConclusão: O reservatório leva 16 horas para completar, e não 8 horas. O número 8 sai do erro de multiplicar 24 horas pela fração já cheia (1/3 × 24 = 8) em vez da parte vazia.\nRegra rápida: Quando o tanque já tem água, aplique o tempo total sobre a fração que ainda está vazia.",
+  "pegadinha": "Multiplicar o tempo de enchimento total (24 h) pela fração já cheia (1/3) gera 8 horas, valor que parece plausível.",
+  "conhecimento": "Com volume inicial já presente, o tempo para completar o reservatório corresponde à razão entre a fração vazia e a vazão líquida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-11",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Conceito de divisão proporcional",
+  "subassunto": "Produto constante na divisão inversamente proporcional e equivalência aos inversos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que parte × índice = k é sempre constante na divisão inversa e equivale a dividir diretamente pelos inversos.",
+  "enunciado": "Na repartição de uma grandeza positiva em partes inversamente proporcionais a números reais positivos distintos, o produto de cada parcela pelo respectivo índice de referência é sempre constante e equivale a dividir a grandeza em partes diretamente proporcionais aos inversos desses índices.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense numa gangorra em equilíbrio: quanto maior o peso em um lado, menor precisa ser a distância dele até o centro, de modo que peso × distância permanece sempre igual.\nRegra: Na divisão inversamente proporcional a índices positivos a, b e c, as parcelas x, y e z satisfazem x × a = y × b = z × c = k (produto constante). Dividir cada parcela pelo inverso do índice (x ÷ 1/a) gera exatamente esse mesmo produto x × a.\nConclusão: As duas formas descrevem a mesma relação matemática e valem sempre para quaisquer índices reais positivos, sejam inteiros ou frações, confirmando integralmente a afirmação.\nRegra rápida: Divisão inversa significa produto constante (parte × índice = k) e equivale à divisão direta pelos inversos.",
+  "pegadinha": "A palavra “sempre” e a menção a “produto” levam muitos candidatos a suspeitar erroneamente de uma afirmação restritiva falsa.",
+  "conhecimento": "Dividir em partes inversamente proporcionais a índices positivos é matematicamente idêntico a dividir em partes diretamente proporcionais aos seus inversos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-rlm-05-12",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Limitação do atalho produto dividido pela soma para dois tempos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir que a soma dos inversos vale para qualquer número de agentes, mas o atalho produto ÷ soma vale apenas para dois tempos.",
+  "enunciado": "Quando três agentes executam a mesma tarefa com ritmos constantes e tempos individuais distintos, o inverso do tempo conjunto equivale à soma dos inversos dos tempos individuais, podendo esse tempo conjunto ser calculado diretamente dividindo o produto dos três tempos pela soma deles.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Se três caixas de supermercado atendem a mesma fila juntos, somamos quantos clientes cada caixa atende por hora; um atalho criado para apenas dois caixas quebra ao tentar usá-lo com três.\nRegra: A fórmula geral 1/T = 1/t1 + 1/t2 + 1/t3 vale para qualquer quantidade de agentes. Já o atalho (produto ÷ soma) resulta da simplificação de 1/t1 + 1/t2 e só funciona para exatamente dois tempos.\nConclusão: A primeira parte está correta, mas a segunda falha ao estender o atalho para três agentes. Exemplo: com 2 h, 3 h e 6 h, a soma dos inversos dá 1 hora, enquanto (2 × 3 × 6) ÷ (2 + 3 + 6) dá 36 ÷ 11, mais de 3 horas.\nRegra rápida: Use produto ÷ soma somente para dois tempos; com três ou mais, some sempre os inversos.",
+  "pegadinha": "A primeira metade é verdadeira e técnica, escondendo no final a generalização indevida do atalho de dois tempos para três.",
+  "conhecimento": "O atalho produto dos tempos dividido pela soma dos tempos aplica-se exclusivamente a dois tempos, ainda que com sinais contrários.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-rlm-06-01",
   "materia": "rlm",
   "aula": "rlm-05",
@@ -5080,926 +6000,6 @@ export const FX_07: QuestaoCurso[] = [
   "explicacao": "Antes da aposentadoria por incapacidade, o servidor fica em licença para tratamento de saúde por até vinte e quatro meses. Se não puder voltar, é aposentado. A junta pode reavaliá-lo, e, se os motivos acabarem, ele retorna por reversão.",
   "pegadinha": "A aposentadoria parece definitiva e sem volta.",
   "conhecimento": "Até 24 meses de licença; depois, aposentadoria por incapacidade, sujeita a reavaliação e reversão (Lei 8.112/1990, art. 188).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-02",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Seguridade social do servidor (Lei 8.112)",
-  "subassunto": "doença grave e provento integral",
-  "dificuldade": 5,
-  "raciocinio": "Conferir os dois requisitos.",
-  "enunciado": "O servidor aposentado com provento proporcional que for acometido de doença grave especificada em lei e, por esse motivo, considerado inválido por junta médica oficial passa a perceber provento integral.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei prevê a conversão do provento proporcional em integral nesse caso. São dois requisitos: doença grave da lista legal e invalidez atestada por junta médica oficial. O cálculo segue o fundamento legal da concessão.",
-  "pegadinha": "A aposentadoria já concedida parece imutável.",
-  "conhecimento": "Aposentado proporcional com doença grave e invalidez atestada: provento integral (Lei 8.112/1990, art. 190).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-03",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Seguridade social do servidor (Lei 8.112)",
-  "subassunto": "dependente com renda",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a renda, além da idade.",
-  "enunciado": "Considera-se dependente para fins de salário-família o filho estudante de vinte e três anos que recebe pensão em valor igual ao salário mínimo, pois o limite etário para estudantes é de vinte e quatro anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A idade está dentro do limite, mas a renda afasta a dependência. Não é dependente quem tem rendimento, inclusive pensão, igual ou superior ao salário mínimo. O valor igual ao mínimo já exclui.",
-  "pegadinha": "A justificativa da idade está certa e desvia a atenção.",
-  "conhecimento": "Não é dependente quem recebe renda igual ou superior ao salário mínimo (Lei 8.112/1990, art. 198).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-04",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Seguridade social do servidor (Lei 8.112)",
-  "subassunto": "salário-família no afastamento",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a quem o benefício protege.",
-  "enunciado": "O salário-família continua sendo pago ao servidor afastado sem remuneração e não está sujeito a tributo nem serve de base para contribuição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O salário-família protege os dependentes, por isso não acaba quando o servidor fica sem remuneração. Ele também não sofre tributo e não entra na base de qualquer contribuição.",
-  "pegadinha": "Afastamento sem remuneração parece cortar todos os pagamentos.",
-  "conhecimento": "Salário-família: pago no afastamento sem remuneração; sem tributo e sem contribuição (Lei 8.112/1990, arts. 200 e 201).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-05",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Seguridade social do servidor (Lei 8.112)",
-  "subassunto": "licença longa e atestado particular",
-  "dificuldade": 5,
-  "raciocinio": "Contar os dias de licença.",
-  "enunciado": "A licença para tratamento de saúde que ultrapassar cento e vinte dias no período de doze meses pode ser concedida com base em atestado de médico particular, quando não houver médico do órgão no local de exercício do servidor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O atestado particular é aceito quando não há médico do órgão no local. Mas, se a licença passar de cento e vinte dias em doze meses, a lei exige avaliação por junta médica oficial. O atestado particular não basta nesse caso.",
-  "pegadinha": "A regra do atestado particular existe, mas não para licença longa.",
-  "conhecimento": "Mais de 120 dias em 12 meses: junta médica oficial (Lei 8.112/1990, art. 203, § 4º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-06",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Seguridade social do servidor (Lei 8.112)",
-  "subassunto": "aborto e natimorto",
-  "dificuldade": 5,
-  "raciocinio": "Separar o aborto do natimorto.",
-  "enunciado": "Em caso de aborto atestado por médico oficial, a servidora tem direito a trinta dias de repouso remunerado, e, no caso de natimorto, decorridos trinta dias do evento, é submetida a exame médico e, se julgada apta, reassume o exercício.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei trata das duas situações de forma parecida. No aborto atestado, são trinta dias de repouso remunerado. No natimorto, depois de trinta dias a servidora passa por exame e, se estiver apta, volta ao trabalho.",
-  "pegadinha": "Os dois prazos iguais fazem pensar que um está trocado.",
-  "conhecimento": "Aborto: 30 dias de repouso. Natimorto: exame após 30 dias (Lei 8.112/1990, art. 207).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-07",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Seguridade social do servidor (Lei 8.112)",
-  "subassunto": "licença à adotante e idade",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o entendimento do STF, e não só a letra da lei.",
-  "enunciado": "A servidora que adota criança de três anos tem direito a licença menor que a concedida à servidora que adota recém-nascido, porque o STF admite a variação do prazo conforme a idade da criança adotada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para o STF, a licença à adotante não pode ser menor que a licença à gestante e não pode variar conforme a idade da criança. Assim, gestante e adotante têm o mesmo prazo, com as mesmas prorrogações.",
-  "pegadinha": "A letra da Lei 8.112 ainda diferencia pela idade.",
-  "conhecimento": "Licença à adotante igual à da gestante, sem variar pela idade (STF, Tema 782).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-08",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Seguridade social do servidor (Lei 8.112)",
-  "subassunto": "pai solo",
-  "dificuldade": 5,
-  "raciocinio": "Pensar em quem a licença protege.",
-  "enunciado": "A licença-maternidade, pelo mesmo prazo concedido à gestante, é assegurada ao servidor público que seja pai solo, em razão da proteção integral da criança.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O STF estendeu a licença-maternidade ao pai que cria o filho sozinho. O fundamento é a proteção integral da criança, que precisa de cuidado nos primeiros meses, qualquer que seja o genitor.",
-  "pegadinha": "O nome maternidade faz pensar que só a mãe tem direito.",
-  "conhecimento": "Pai solo tem direito à licença-maternidade (STF, Tema 1.182).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-09",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Seguridade social do servidor (Lei 8.112)",
-  "subassunto": "agressão no exercício do cargo",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a agressão foi provocada pelo servidor.",
-  "enunciado": "Equipara-se a acidente em serviço a agressão sofrida e não provocada pelo servidor no exercício do cargo, assegurando-se ao acidentado licença com remuneração integral.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Acidente em serviço é o dano ligado às atribuições do cargo. A lei equipara a ele a agressão sofrida e não provocada pelo servidor no exercício do cargo. A licença por acidente em serviço é com remuneração integral.",
-  "pegadinha": "A palavra acidente sugere só evento involuntário.",
-  "conhecimento": "Agressão não provocada no exercício do cargo: acidente em serviço (Lei 8.112/1990, art. 212, parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-10",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Seguridade social do servidor (Lei 8.112)",
-  "subassunto": "ordem dos beneficiários",
-  "dificuldade": 5,
-  "raciocinio": "Ver se os beneficiários estão no mesmo grupo.",
-  "enunciado": "Com a morte de servidor que deixou cônjuge e mãe economicamente dependente dele, a pensão é dividida em partes iguais entre ambos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Há ordem entre os beneficiários. Cônjuge, companheiro e filhos excluem os pais. A mãe dependente só recebe se não houver beneficiários do primeiro grupo. A divisão em partes iguais vale entre habilitados do mesmo grupo.",
-  "pegadinha": "A regra das partes iguais existe e engana.",
-  "conhecimento": "Cônjuge, companheiro e filhos excluem os pais (Lei 8.112/1990, art. 217, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-11",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Seguridade social do servidor (Lei 8.112)",
-  "subassunto": "auxílio-funeral na acumulação",
-  "dificuldade": 5,
-  "raciocinio": "Contar quantos auxílios a lei manda pagar.",
-  "enunciado": "Na acumulação legal de cargos, o auxílio-funeral é pago em relação a cada um dos cargos acumulados, no valor de um mês da respectiva remuneração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O auxílio-funeral vale um mês de remuneração ou provento. Se o servidor acumulava cargos licitamente, o auxílio é pago só pelo cargo de maior remuneração, e não por cada cargo.",
-  "pegadinha": "A acumulação lícita parece dar direito em dobro.",
-  "conhecimento": "Acumulação: auxílio-funeral só pelo cargo de maior remuneração (Lei 8.112/1990, art. 226, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-12",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Seguridade social do servidor (Lei 8.112)",
-  "subassunto": "auxílio-reclusão",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a prisão cautelar paga mais.",
-  "enunciado": "Durante o afastamento por prisão preventiva, a família do servidor ativo recebe auxílio-reclusão de metade da remuneração, percentual que passa a dois terços com a condenação definitiva a pena que não determine a perda do cargo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os percentuais estão invertidos. Na prisão em flagrante ou preventiva, são dois terços da remuneração. Na condenação definitiva a pena que não cause perda do cargo, é metade. Se o servidor for absolvido, recebe o restante.",
-  "pegadinha": "A troca dos percentuais é o único erro.",
-  "conhecimento": "Prisão cautelar: 2/3. Condenação sem perda do cargo: 1/2 (Lei 8.112/1990, art. 229).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-13",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Processo administrativo disciplinar e sindicância",
-  "subassunto": "denúncia anônima",
-  "dificuldade": 5,
-  "raciocinio": "Ver se houve apuração prévia.",
-  "enunciado": "Denúncia anônima pode justificar a instauração de processo disciplinar, desde que a instauração seja motivada e amparada em investigação ou sindicância prévia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei pede denúncia identificada e por escrito. Mesmo assim, o STJ admite que a denúncia anônima leve ao processo disciplinar. Para isso, a instauração precisa ser motivada e apoiada em investigação ou sindicância.",
-  "pegadinha": "A exigência legal de identificação faz pensar que a anônima é descartada.",
-  "conhecimento": "Denúncia anônima pode gerar PAD, com instauração motivada e investigação prévia (STJ, Súmula 611).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-14",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Processo administrativo disciplinar e sindicância",
-  "subassunto": "presidência da comissão",
-  "dificuldade": 5,
-  "raciocinio": "Procurar quem escolhe o presidente.",
-  "enunciado": "A comissão do processo disciplinar é composta por três servidores estáveis, cabendo a presidência, necessariamente, ao servidor mais antigo no serviço público entre os designados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A comissão tem três servidores estáveis, mas o presidente é indicado pela autoridade. Ele deve ocupar cargo efetivo superior ou de mesmo nível do indiciado, ou ter escolaridade igual ou superior. A antiguidade não é o critério.",
-  "pegadinha": "A composição está certa; o erro está no critério do fim.",
-  "conhecimento": "Presidente indicado pela autoridade: cargo superior ou igual, ou escolaridade igual ou maior (Lei 8.112/1990, art. 149).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-15",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Processo administrativo disciplinar e sindicância",
-  "subassunto": "revelia e defensor dativo",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que sempre haverá defesa escrita.",
-  "enunciado": "No processo disciplinar, a revelia não importa confissão quanto aos fatos imputados, e a autoridade instauradora designa defensor dativo, ocupante de cargo efetivo superior ou de mesmo nível, ou com escolaridade igual ou superior à do indiciado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No PAD vale a verdade material. Quem não apresenta defesa é revel, mas a Administração continua tendo de provar os fatos. A autoridade nomeia defensor dativo para que sempre haja defesa escrita.",
-  "pegadinha": "No processo civil a revelia gera presunção, o que confunde.",
-  "conhecimento": "Revelia no PAD não é confissão; designa-se defensor dativo (Lei 8.112/1990, art. 164).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-16",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Processo administrativo disciplinar e sindicância",
-  "subassunto": "prazo de defesa com dois indiciados",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o prazo é comum ou sucessivo.",
-  "enunciado": "Havendo dois indiciados no mesmo processo disciplinar, o prazo para a defesa escrita é de dez dias para cada um, contados sucessivamente, a partir da citação do primeiro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Com um indiciado, o prazo de defesa é de dez dias. Com dois ou mais, o prazo é comum, de vinte dias. Não há contagem sucessiva. O prazo ainda pode ser prorrogado pelo dobro para diligências indispensáveis.",
-  "pegadinha": "Os dez dias por pessoa parecem dar o mesmo total.",
-  "conhecimento": "Dois ou mais indiciados: prazo comum de 20 dias (Lei 8.112/1990, art. 161, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-17",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Processo administrativo disciplinar e sindicância",
-  "subassunto": "julgamento fora do prazo",
-  "dificuldade": 5,
-  "raciocinio": "Separar a validade do processo da responsabilidade da autoridade.",
-  "enunciado": "O julgamento do processo disciplinar fora do prazo legal não implica sua nulidade, mas a autoridade julgadora responde se o atraso der causa à prescrição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O prazo de julgamento é de vinte dias, mas o atraso não anula o processo. Se o atraso levar à prescrição, a autoridade que demorou responde por isso.",
-  "pegadinha": "Prazo legal descumprido parece gerar nulidade.",
-  "conhecimento": "Julgamento fora do prazo: não anula; a autoridade responde se causar prescrição (Lei 8.112/1990, art. 169, §§ 1º e 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-18",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Processo administrativo disciplinar e sindicância",
-  "subassunto": "exoneração durante o PAD",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o objetivo de evitar fuga da punição.",
-  "enunciado": "O servidor que responde a processo disciplinar pode ser exonerado a pedido antes da conclusão do processo, desde que renuncie expressamente ao direito de apresentar defesa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem responde a PAD só pode ser exonerado a pedido ou aposentado voluntariamente depois do fim do processo e do cumprimento da pena, se houver. A renúncia à defesa não muda essa regra.",
-  "pegadinha": "A renúncia parece resolver o interesse do servidor.",
-  "conhecimento": "Exoneração a pedido só após o fim do PAD e o cumprimento da pena (Lei 8.112/1990, art. 172).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-03-2-19",
-  "materia": "adm-a",
-  "aula": "adm-a-14",
-  "topico": "Processo administrativo disciplinar e sindicância",
-  "subassunto": "relatório final",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar em que momento a defesa escrita ocorre.",
-  "enunciado": "Concluído o relatório da comissão, é obrigatória a intimação do indiciado para se manifestar sobre ele antes do julgamento, sob pena de nulidade do processo disciplinar por cerceamento de defesa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Não há obrigação de intimar o servidor sobre o relatório final. A defesa é exercida ao longo do inquérito, com a defesa escrita após a indiciação. O relatório segue direto para a autoridade julgar.",
-  "pegadinha": "O cerceamento de defesa parece argumento forte.",
-  "conhecimento": "Não é obrigatório intimar o servidor sobre o relatório final da comissão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-01",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: modalidades e critérios de julgamento",
-  "subassunto": "combinação de modalidades",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a vedação alcança também a combinação.",
-  "enunciado": "A Lei 14.133/2021 veda a criação de novas modalidades de licitação, mas admite, por ato motivado, a combinação das modalidades existentes quando o objeto for complexo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei proíbe as duas coisas: criar outras modalidades e combinar as que existem. São cinco modalidades, e cada licitação usa uma delas. A motivação não abre exceção.",
-  "pegadinha": "A primeira parte é verdadeira e faz aceitar a exceção.",
-  "conhecimento": "É vedado criar outras modalidades ou combinar as existentes (Lei 14.133/2021, art. 28, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-02",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: modalidades e critérios de julgamento",
-  "subassunto": "critérios por modalidade",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que o pregão é para objeto comum.",
-  "enunciado": "Os critérios de técnica e preço e de maior retorno econômico são compatíveis com a concorrência, mas não com o pregão, que admite apenas o menor preço e o maior desconto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A concorrência aceita menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço e maior retorno econômico. O pregão serve para bens e serviços comuns. Por isso, julga só por menor preço ou maior desconto.",
-  "pegadinha": "O “apenas” parece exagero, mas está certo.",
-  "conhecimento": "Pregão: menor preço ou maior desconto. Concorrência: os demais critérios também.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-03",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: modalidades e critérios de julgamento",
-  "subassunto": "leilão e habilitação",
-  "dificuldade": 5,
-  "raciocinio": "Pensar que quem paga já cumpriu o que importa.",
-  "enunciado": "Por envolver a alienação de patrimônio público, o leilão dispensa o registro cadastral prévio dos interessados, mas mantém a fase de habilitação dos arrematantes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O leilão não exige registro cadastral prévio e também não tem fase de habilitação. Ele é homologado depois dos lances, superada a fase recursal e feito o pagamento pelo vencedor. O pagamento substitui a habilitação.",
-  "pegadinha": "A primeira dispensa está certa; a segunda parte foi invertida.",
-  "conhecimento": "Leilão: sem registro cadastral prévio e sem fase de habilitação (art. 31, § 4º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-04",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: modalidades e critérios de julgamento",
-  "subassunto": "direitos do projeto",
-  "dificuldade": 5,
-  "raciocinio": "Ver quem decide sobre a execução.",
-  "enunciado": "No concurso destinado à elaboração de projeto, o vencedor deve ceder à administração os direitos patrimoniais relativos a ele, cuja execução fica sujeita à conveniência e à oportunidade das autoridades competentes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O vencedor recebe o prêmio ou a remuneração do edital. Em troca, cede os direitos patrimoniais do projeto. A administração decide depois se e quando vai executá-lo.",
-  "pegadinha": "Achar que a administração fica obrigada a executar o projeto premiado.",
-  "conhecimento": "Concurso de projeto: cessão dos direitos patrimoniais à administração (art. 30, parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-05",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: modalidades e critérios de julgamento",
-  "subassunto": "definição das especificações",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar para que serve a fase de diálogo.",
-  "enunciado": "Admite-se o diálogo competitivo para contratar objeto com inovação tecnológica, desde que a administração consiga definir com precisão suficiente as especificações técnicas da solução antes de publicar o edital.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O diálogo competitivo existe justamente porque a administração não consegue definir a solução sozinha. A lei exige inovação, impossibilidade de usar soluções prontas sem adaptação e impossibilidade de definir as especificações com precisão. O item inverteu o último requisito.",
-  "pegadinha": "A inovação tecnológica está certa e esconde a inversão.",
-  "conhecimento": "Diálogo competitivo: inovação + adaptação necessária + especificações que não podem ser definidas com precisão (art. 32, I).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-06",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: modalidades e critérios de julgamento",
-  "subassunto": "sigilo no diálogo",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a solução proposta é do licitante.",
-  "enunciado": "Na fase de diálogo, a administração não pode revelar aos demais licitantes as soluções propostas nem as informações sigilosas de um participante sem o consentimento dele.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei protege as ideias de cada licitante. Revelar soluções de um aos outros quebraria a isonomia e desestimularia a inovação. O consentimento do titular afasta a vedação.",
-  "pegadinha": "Achar que tudo no diálogo é público por causa da transparência.",
-  "conhecimento": "Diálogo competitivo: vedado revelar soluções e informações sigilosas sem consentimento (art. 32, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-07",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: modalidades e critérios de julgamento",
-  "subassunto": "peso da técnica",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que o preço nunca pode ser ignorado.",
-  "enunciado": "No critério de técnica e preço, a proposta técnica deve receber peso mínimo de 70% na pontuação final, por ser o fator que justifica a escolha desse critério.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O número está certo, mas o limite é máximo. A técnica pode valer até 70%. O preço precisa ter peso de pelo menos 30%, para não ser desprezado.",
-  "pegadinha": "O percentual verdadeiro faz não perceber a troca de máximo por mínimo.",
-  "conhecimento": "Técnica e preço: valoração máxima de 70% para a proposta técnica (art. 36, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-08",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: modalidades e critérios de julgamento",
-  "subassunto": "desconto nos aditivos",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a vantagem da licitação deve continuar no contrato.",
-  "enunciado": "No julgamento por maior desconto, o percentual ofertado pelo vencedor incide sobre o preço global de referência do edital e se estende a eventuais termos aditivos do contrato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O edital fixa o preço de referência e os licitantes oferecem descontos sobre ele. Para não haver vantagem perdida depois, o mesmo desconto vale nos aditivos. Isso evita aumentos que anulem o que foi oferecido.",
-  "pegadinha": "Achar que o aditivo é negociado do zero.",
-  "conhecimento": "Maior desconto: o desconto alcança os termos aditivos (art. 34, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-09",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: modalidades e critérios de julgamento",
-  "subassunto": "banca de avaliação",
-  "dificuldade": 5,
-  "raciocinio": "Ver de qual órgão colegiado a questão fala.",
-  "enunciado": "A banca que atribui notas às propostas técnicas tem, no mínimo, três membros, todos servidores efetivos ou empregados públicos permanentes, vedada a participação de profissionais contratados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O número mínimo está certo. Mas a banca pode ter profissionais contratados pelo conhecimento técnico, experiência ou renome. O trabalho deles é supervisionado pelos agentes responsáveis.",
-  "pegadinha": "Confundir com a comissão do diálogo competitivo, que exige servidores efetivos.",
-  "conhecimento": "Banca: mínimo de 3 membros; servidores efetivos ou profissionais contratados (art. 37, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-10",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: modalidades e critérios de julgamento",
-  "subassunto": "condução do leilão",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar as duas formas previstas na lei.",
-  "enunciado": "O leilão pode ser conduzido por servidor designado pela autoridade competente, sem a contratação de leiloeiro oficial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei dá duas opções: leiloeiro oficial ou servidor designado. Se usar leiloeiro, a administração deve escolhê-lo por credenciamento ou pregão. Com servidor, essa escolha não é necessária.",
-  "pegadinha": "Achar que só o leiloeiro oficial pode conduzir o leilão.",
-  "conhecimento": "Leilão: leiloeiro oficial ou servidor designado (art. 31).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-11",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: modalidades e critérios de julgamento",
-  "subassunto": "melhor técnica e preço",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o valor já está no edital.",
-  "enunciado": "No critério de melhor técnica ou conteúdo artístico, o julgamento considera as propostas técnicas ou artísticas e também o preço ofertado, cabendo ao vencedor o prêmio ou a remuneração definidos no edital.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nesse critério, o julgamento considera apenas as propostas técnicas ou artísticas. O preço não entra na disputa, porque o valor do prêmio ou da remuneração já vem fixado no edital. Quem soma técnica e preço é outro critério.",
-  "pegadinha": "Misturar com o critério de técnica e preço.",
-  "conhecimento": "Melhor técnica ou conteúdo artístico: julga só a técnica; prêmio fixado no edital (art. 35).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-12",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: princípios, objetivos e agentes",
-  "subassunto": "erro induzido pela equipe",
-  "dificuldade": 5,
-  "raciocinio": "Procurar a ressalva no fim do item.",
-  "enunciado": "O agente de contratação, auxiliado pela equipe de apoio, responde individualmente pelos atos que praticar, inclusive quando induzido a erro pela atuação dessa equipe.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A responsabilidade do agente é individual, e isso está certo. Mas a lei abre exceção: se ele foi induzido a erro pela equipe de apoio, não responde por esse ato. O erro está na palavra “inclusive”.",
-  "pegadinha": "A regra geral está certa, e a exceção foi trocada por “inclusive”.",
-  "conhecimento": "Agente de contratação responde individualmente, salvo se induzido a erro pela equipe (art. 8º, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-13",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: princípios, objetivos e agentes",
-  "subassunto": "objetivos da licitação",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que preço inexequível também é problema.",
-  "enunciado": "Além de assegurar a proposta mais vantajosa e o tratamento isonômico, a lei inclui entre os objetivos da licitação evitar contratações com sobrepreço ou com preços manifestamente inexequíveis e o superfaturamento na execução dos contratos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 11 traz quatro objetivos. São eles: a proposta mais vantajosa, a isonomia e a justa competição, evitar sobrepreço, preço inexequível e superfaturamento, e incentivar a inovação e o desenvolvimento nacional sustentável. O item cita três deles corretamente.",
-  "pegadinha": "Achar que preço baixo demais não preocupa a lei.",
-  "conhecimento": "Objetivos (art. 11): vantajosidade, isonomia, evitar distorções de preço, inovação e desenvolvimento sustentável.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-14",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: princípios, objetivos e agentes",
-  "subassunto": "servidor fora do setor",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a vedação é para todo o órgão.",
-  "enunciado": "O agente público do órgão licitante pode participar da licitação como sócio de empresa interessada, desde que não atue no setor de contratações nem tenha acesso a informações privilegiadas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei proíbe que agente público do órgão licitante ou contratante participe, direta ou indiretamente, da licitação ou da execução do contrato. A vedação vale mesmo para quem trabalha fora do setor de contratações. As ressalvas do item não existem.",
-  "pegadinha": "As condições parecem razoáveis, mas a lei não as prevê.",
-  "conhecimento": "Agente público do órgão licitante não participa da licitação, direta ou indiretamente (art. 9º, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-15",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: princípios, objetivos e agentes",
-  "subassunto": "defesa pela advocacia pública",
-  "dificuldade": 5,
-  "raciocinio": "Separar a regra da única exceção.",
-  "enunciado": "O agente que atuou em estrita observância de parecer jurídico pode ser representado pela advocacia pública mesmo depois de deixar o cargo, salvo se houver nos autos prova de ato ilícito doloso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei garante essa defesa nas esferas administrativa, controladora e judicial. Ela vale para quem já saiu do cargo, emprego ou função. Só fica afastada quando há prova de dolo nos autos.",
-  "pegadinha": "Achar que a saída do cargo encerra a defesa.",
-  "conhecimento": "Defesa pela advocacia pública: vale após a saída do cargo; não cabe com prova de ilícito doloso (art. 10).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-16",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: princípios, objetivos e agentes",
-  "subassunto": "princípio ou objetivo",
-  "dificuldade": 5,
-  "raciocinio": "Conferir as duas listas antes de excluir.",
-  "enunciado": "O desenvolvimento nacional sustentável figura na Lei 14.133/2021 como objetivo da licitação, mas não integra o rol de princípios do art. 5º, que trata da conduta dos agentes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ele aparece nas duas listas. É princípio no art. 5º e também objetivo no art. 11. A lei antiga já o previa, e a nova o manteve.",
-  "pegadinha": "Achar que um mesmo tema não pode estar nas duas listas.",
-  "conhecimento": "Desenvolvimento nacional sustentável: princípio (art. 5º) e objetivo (art. 11).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-17",
-  "materia": "adm-a",
-  "aula": "adm-a-07",
-  "topico": "Licitação: princípios, objetivos e agentes",
-  "subassunto": "vínculo com licitante habitual",
-  "dificuldade": 5,
-  "raciocinio": "Ver se há vínculo pessoal com quem contrata.",
-  "enunciado": "Não pode desempenhar funções essenciais à licitação o servidor que tenha parentesco colateral, até o terceiro grau, com contratado habitual da administração, ainda que ele seja efetivo e capacitado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os agentes não podem ser cônjuges, companheiros ou parentes, até o terceiro grau, de licitantes ou contratados habituais. Também não podem ter com eles vínculo técnico, comercial ou financeiro. A capacitação do servidor não afasta esse impedimento.",
-  "pegadinha": "A qualificação do servidor parece resolver a questão.",
-  "conhecimento": "Agente da licitação sem parentesco até o 3º grau com licitante ou contratado habitual (art. 7º, III).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-18",
-  "materia": "adm-a",
-  "aula": "adm-a-08",
-  "topico": "Contratação direta: dispensa e inexigibilidade",
-  "subassunto": "veículos e engenharia",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar em qual inciso a manutenção de veículos aparece.",
-  "enunciado": "O conserto de veículos automotores da frota oficial enquadra-se no mesmo limite de valor que a lei fixa para a dispensa em obras e serviços de engenharia, superior ao dos demais serviços e compras.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O inciso I do art. 75 junta obras e serviços de engenharia e a manutenção de veículos. O inciso II, com limite menor, vale para os outros serviços e compras. Por isso, o conserto de veículos fica no limite maior.",
-  "pegadinha": "Achar que conserto de carro é um serviço comum como os outros.",
-  "conhecimento": "Dispensa por valor: engenharia e manutenção de veículos (inciso I) × demais serviços e compras (inciso II).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-19",
-  "materia": "adm-a",
-  "aula": "adm-a-08",
-  "topico": "Contratação direta: dispensa e inexigibilidade",
-  "subassunto": "prazo da emergência",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar de quando se conta o prazo.",
-  "enunciado": "Na dispensa por emergência, contratam-se as parcelas de obras e serviços que possam ser concluídas no prazo máximo de um ano, contado da assinatura do contrato, vedada a sua prorrogação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo de um ano e a proibição de prorrogar estão certos. Mas o prazo conta da ocorrência da emergência ou da calamidade, e não da assinatura do contrato. Assim, a demora para contratar diminui o prazo disponível.",
-  "pegadinha": "Prazo e vedação verdadeiros; só o marco inicial está errado.",
-  "conhecimento": "Emergência: até 1 ano contado da ocorrência, sem prorrogação (art. 75, VIII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-20",
-  "materia": "adm-a",
-  "aula": "adm-a-08",
-  "topico": "Contratação direta: dispensa e inexigibilidade",
-  "subassunto": "recontratação após emergência",
-  "dificuldade": 5,
-  "raciocinio": "Separar a nova emergência da licitação comum.",
-  "enunciado": "A vedação de recontratar a empresa já contratada por emergência não a impede de participar da licitação que substituirá o contrato emergencial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei proíbe recontratar a mesma empresa com base na emergência. O STF confirmou a regra, mas esclareceu o alcance. A empresa pode disputar a licitação que vem depois, e pode ser contratada por outro fundamento.",
-  "pegadinha": "Ler a vedação como proibição total de contratar a empresa.",
-  "conhecimento": "Vedação de recontratar vale para a emergência; não impede a licitação seguinte (ADI 6.890).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-21",
-  "materia": "adm-a",
-  "aula": "adm-a-08",
-  "topico": "Contratação direta: dispensa e inexigibilidade",
-  "subassunto": "emergência por falta de planejamento",
-  "dificuldade": 5,
-  "raciocinio": "Ver quem sofreria se o serviço parasse.",
-  "enunciado": "Se a situação emergencial decorrer da falta de planejamento do próprio órgão, fica afastada a dispensa, devendo-se realizar licitação mesmo com risco à continuidade do serviço público.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei considera emergencial a contratação feita para manter a continuidade do serviço. Mesmo quando a emergência nasce da falta de planejamento, a dispensa é possível. O que muda é que se apura a responsabilidade de quem deu causa.",
-  "pegadinha": "Parece justo punir o órgão negando a dispensa, mas quem perderia é a população.",
-  "conhecimento": "Emergência criada pelo órgão: dispensa possível + apuração da responsabilidade (art. 75, § 6º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-22",
-  "materia": "adm-a",
-  "aula": "adm-a-08",
-  "topico": "Contratação direta: dispensa e inexigibilidade",
-  "subassunto": "empresário exclusivo",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a exclusividade é permanente.",
-  "enunciado": "Na contratação de artista consagrado por meio de empresário exclusivo, não serve como prova da exclusividade o documento que restringe a representação à data ou ao local do evento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A exclusividade precisa ser permanente e contínua, no País ou em estado específico. Carta só para o dia do show não basta. A regra fecha a brecha do intermediário que cobrava a mais.",
-  "pegadinha": "Achar que qualquer carta de exclusividade basta.",
-  "conhecimento": "Empresário exclusivo: representação permanente e contínua, nunca restrita a evento (art. 74, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-23",
-  "materia": "adm-a",
-  "aula": "adm-a-08",
-  "topico": "Contratação direta: dispensa e inexigibilidade",
-  "subassunto": "imóvel por inexigibilidade",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que o preço precisa ser conferido.",
-  "enunciado": "Na compra de imóvel por inexigibilidade, quando a localização torna necessária a sua escolha, dispensa-se a avaliação prévia, bastando justificar a singularidade do bem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A inexigibilidade do imóvel exige avaliação prévia, certificação de que não há imóvel público vago que sirva e justificativa da singularidade. A avaliação protege contra preço acima do mercado. Nenhum desses requisitos é dispensado.",
-  "pegadinha": "A justificativa é exigida, mas não substitui a avaliação.",
-  "conhecimento": "Imóvel por inexigibilidade: avaliação prévia + inexistência de imóvel público disponível + justificativa (art. 74, § 5º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-24",
-  "materia": "adm-a",
-  "aula": "adm-a-08",
-  "topico": "Licitação: fases e procedimentos auxiliares",
-  "subassunto": "validade da pré-qualificação",
-  "dificuldade": 5,
-  "raciocinio": "Ver qual prazo termina primeiro.",
-  "enunciado": "A pré-qualificação vale por, no máximo, um ano, pode ser atualizada a qualquer tempo e não pode ultrapassar o prazo de validade dos documentos apresentados pelos interessados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "São três regras juntas. O limite é de um ano, a atualização pode ocorrer a qualquer momento e a validade acompanha a dos documentos. Se um certificado vence antes, a pré-qualificação vence junto.",
-  "pegadinha": "Achar que a validade de um ano é sempre integral.",
-  "conhecimento": "Pré-qualificação: até 1 ano, atualizável, limitada à validade dos documentos (art. 80, § 8º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-25",
-  "materia": "adm-a",
-  "aula": "adm-a-08",
-  "topico": "Licitação: fases e procedimentos auxiliares",
-  "subassunto": "vigência do contrato da ata",
-  "dificuldade": 5,
-  "raciocinio": "Separar a ata do contrato que ela gera.",
-  "enunciado": "O contrato firmado com base em ata de registro de preços tem a vigência limitada ao prazo de validade da ata, extinguindo-se com ela.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A ata vale um ano, prorrogável por igual período. O contrato que nasce dela segue a vigência prevista na própria ata. Ele não termina quando a ata deixa de valer.",
-  "pegadinha": "Confundir a validade da ata com a duração do contrato.",
-  "conhecimento": "Contrato oriundo da ata: vigência conforme a ata prevê, não limitada à validade dela (art. 84, parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-1-26",
-  "materia": "adm-a",
-  "aula": "adm-a-08",
-  "topico": "Licitação: fases e procedimentos auxiliares",
-  "subassunto": "limites da adesão",
-  "dificuldade": 5,
-  "raciocinio": "Conferir o limite do total.",
-  "enunciado": "Cada órgão não participante pode aderir à ata de registro de preços até 50% dos quantitativos de cada item, e o conjunto das adesões não pode ultrapassar o triplo dessas quantidades.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O limite de 50% por órgão está certo. Somadas todas as adesões, o teto é o dobro da quantidade registrada para o gerenciador e os participantes. O triplo não está na lei.",
-  "pegadinha": "O primeiro limite verdadeiro dá confiança para aceitar o segundo.",
-  "conhecimento": "Adesão: até 50% por órgão; no total, até o dobro (art. 86, §§ 4º e 5º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-2-01",
-  "materia": "adm-b",
-  "aula": "adm-b-09",
-  "topico": "Contratos administrativos",
-  "subassunto": "repactuação × reajustamento",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o contrato tem mão de obra como custo principal.",
-  "enunciado": "Em contrato de fornecimento de bens sem predominância de mão de obra, o equilíbrio econômico-financeiro será mantido por repactuação, com análise da variação dos custos contratuais, em data vinculada à convenção coletiva da categoria.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A repactuação é própria dos serviços contínuos com dedicação exclusiva ou com predominância de mão de obra. No fornecimento de bens, o equilíbrio é mantido pelo reajustamento em sentido estrito, com a aplicação do índice de correção previsto no contrato.",
-  "pegadinha": "A descrição da repactuação está certa, mas o objeto não comporta esse instituto.",
-  "conhecimento": "Repactuação: serviços contínuos com mão de obra. Reajustamento: índice previsto no contrato (Lei 14.133/2021, art. 6º, LVIII e LIX).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-adm-05-2-02",
-  "materia": "adm-b",
-  "aula": "adm-b-09",
-  "topico": "Contratos administrativos",
-  "subassunto": "sobrepreço × superfaturamento",
-  "dificuldade": 5,
-  "raciocinio": "Separar preço alto de dano já causado.",
-  "enunciado": "Em obra contratada por empreitada por preço global, o sobrepreço é aferido pelo valor global do objeto, e a medição de quantidades superiores às efetivamente executadas configura superfaturamento, por representar dano ao patrimônio da Administração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Sobrepreço é o preço expressivamente acima do mercado. Na empreitada por preço global, ele é medido no valor global, e não item a item. Superfaturamento é o dano efetivo ao patrimônio, e a medição a maior é um dos exemplos da lei.",
-  "pegadinha": "Os dois termos costumam ser trocados um pelo outro.",
-  "conhecimento": "Sobrepreço: preço acima do mercado. Superfaturamento: dano, como a medição a maior (Lei 14.133/2021, art. 6º, LVI e LVII).",
   "origem": "inedita"
  }
 ];

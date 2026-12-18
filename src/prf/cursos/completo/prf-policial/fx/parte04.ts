@@ -3,6 +3,926 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_04: QuestaoCurso[] = [
  {
+  "id": "fx-geopolitica-01-12",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Hierarquia urbana",
+  "subassunto": "Sobreposição das redes de influência e conceito de centro local",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar que a rede urbana extrapola divisas estaduais e que o centro local atende apenas à própria população municipal.",
+  "enunciado": "Na classificação oficial da hierarquia urbana nacional, as redes de influência podem sobrepor-se às divisas estaduais, enquanto os centros locais caracterizam-se por centralidade restrita aos limites do próprio município, atendendo apenas aos seus habitantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O estudo oficial das regiões de influência das cidades organiza a rede urbana pela intensidade das ligações de gestão, serviços e comércio, que muitas vezes atravessam limites entre estados diferentes. Na base dessa hierarquia ficam os centros locais, geralmente municípios de pequeno porte cuja oferta de serviços não atrai moradores de fora. Por isso, sua centralidade limita-se ao próprio território municipal, servindo apenas à população local.",
+  "pegadinha": "Usa a expressão restritiva “apenas aos seus habitantes” em uma afirmação correta e testa a ideia equivocada de que redes urbanas respeitam divisas estaduais.",
+  "conhecimento": "Na hierarquia urbana oficial, redes de influência podem cruzar fronteiras estaduais, e o centro local exerce centralidade restrita apenas ao próprio município.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-01",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Formação territorial",
+  "subassunto": "Capitanias hereditárias, Governo-Geral e Capitanias da Coroa",
+  "dificuldade": 5,
+  "raciocinio": "O Governo-Geral de 1548 centralizou a coordenação colonial, mas as capitanias hereditárias coexistiram com as reais até retornarem totalmente à Coroa no século XVIII.",
+  "enunciado": "A instituição do Governo-Geral, em 1548, buscou centralizar a administração colonial e coordenar os donatários, extinguindo de imediato o regime de capitanias hereditárias mediante confisco integral pela Coroa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A criação do Governo-Geral em 1548, instalado no ano seguinte, teve realmente o objetivo de reforçar a presença real e coordenar os capitães donatários. Contudo, as capitanias hereditárias não foram extintas de imediato: elas coexistiram com as capitanias reais durante séculos. O retorno integral à Coroa só se completou no século XVIII, por compra ou confisco, culminando nas Capitanias da Coroa organizadas em 1759 em principais e subordinadas.",
+  "pegadinha": "Supor que a criação do Governo-Geral revogou instantaneamente todas as capitanias hereditárias.",
+  "conhecimento": "As capitanias hereditárias e as capitanias reais coexistiram até o século XVIII, quando todas voltaram à Coroa por compra ou confisco.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-02",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Formação territorial",
+  "subassunto": "União Ibérica, entradas e bandeiras",
+  "dificuldade": 5,
+  "raciocinio": "Entre 1580 e 1640 o tratado de 1494 não foi revogado, mas perdeu efeito prático com o avanço das bandeiras particulares, enquanto as entradas oficiais em regra o respeitavam.",
+  "enunciado": "Na união das coroas ibéricas (1580–1640), o tratado de limites de 1494 não foi formalmente revogado, mas perdeu eficácia prática diante das bandeiras particulares que avançavam além do meridiano, em contraste com as entradas oficiais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Durante o período em que as duas coroas ibéricas estiveram sob o mesmo reinado, o limite fixado em 1494 perdeu seu sentido prático, embora o tratado não tenha sido formalmente revogado. Nesse contexto, as bandeiras eram expedições particulares que não respeitavam a linha divisória e ampliaram enormemente o território ocupado. Já as entradas eram organizadas com financiamento público e, em regra, procuravam respeitar o limite original.",
+  "pegadinha": "Achar que a união das coroas ibéricas revogou formalmente o tratado de 1494 ou confundir o caráter público das entradas com o particular das bandeiras.",
+  "conhecimento": "Na união dinástica (1580–1640), o tratado de 1494 permaneceu formalmente sem revogação, mas perdeu eficácia prática com a expansão bandeirante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-03",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Formação territorial",
+  "subassunto": "Império, município neutro e Proclamação da República",
+  "dificuldade": 5,
+  "raciocinio": "O Decreto nº 1/1889 transformou as províncias em estados e o antigo município neutro (criado em 1834, ainda no Império) no ente distrital.",
+  "enunciado": "Ao proclamar a República e introduzir o federalismo pelo Decreto nº 1/1889, o novo regime converteu as províncias imperiais em estados com as mesmas fronteiras e criou, naquele ato, a figura do município neutro para sediar a capital federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Decreto nº 1, de 15 de novembro de 1889, de fato instituiu o federalismo e transformou as vinte províncias do Império em estados, preservando suas fronteiras anteriores. O erro está na origem do município neutro: ele já havia sido criado em 1834, ainda no período imperial, ao desligar a cidade-sede da Corte de sua província. Com a República, esse município neutro deixou de existir nessa condição e foi transformado no ente distrital.",
+  "pegadinha": "Atribuir à Proclamação da República a criação do município neutro, quando ela na verdade o converteu no ente distrital.",
+  "conhecimento": "O município neutro surgiu em 1834, durante o Império, e foi transformado no ente distrital em 1889.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-04",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Organização do Estado",
+  "subassunto": "Presidencialismo e investidura nos Três Poderes",
+  "dificuldade": 5,
+  "raciocinio": "No presidencialismo há acumulação de chefia de Estado e de Governo, e entre os Três Poderes apenas o Judiciário não tem titulares escolhidos por voto popular.",
+  "enunciado": "Pela Constituição vigente, o presidencialismo reúne no chefe do Poder Executivo federal as funções de chefe de Estado e de Governo, e apenas o Poder Judiciário prescinde de eleição popular para a investidura de seus titulares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na Constituição Federal de 1988, o País adota o sistema presidencialista, no qual o chefe do Poder Executivo federal acumula as funções de chefe de Estado e de chefe de Governo (arts. 76 e 84), atuando de forma independente em relação ao Poder Legislativo bicameral (arts. 2º e 44). Entre os três Poderes da República, somente os titulares do Poder Judiciário não são escolhidos por eleição popular, ingressando na carreira por concurso público ou nomeação constitucional (arts. 93 e 101).",
+  "pegadinha": "Desconfiar da palavra “apenas” e esquecer que tanto o chefe do Executivo quanto os parlamentares do Legislativo são eleitos pela população, ao contrário dos juízes.",
+  "conhecimento": "O presidencialismo concentra chefia de Estado e de Governo no Executivo federal, e o Judiciário é o único Poder cujos titulares não são eleitos pelo povo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-05",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Ciclos econômicos",
+  "subassunto": "Arquipélago econômico e cabotagem",
+  "dificuldade": 5,
+  "raciocinio": "Até a primeira metade do século XX, o território operou como células agroexportadoras isoladas ligadas quase só por cabotagem, fragilidade exposta na Segunda Guerra Mundial.",
+  "enunciado": "Até a primeira metade do século XX, o País estruturou-se como arquipélago de células agroexportadoras drenadas para portos e ligadas quase só por cabotagem, fragilidade exposta na Segunda Guerra Mundial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A sucessão de grandes ciclos voltados à exportação formou regiões quase autônomas, cada qual escoada por vias voltadas a um porto marítimo, sem integração terrestre consistente entre si. Até a primeira metade do século XX, a ligação entre essas “ilhas” econômicas fazia-se quase exclusivamente pela navegação costeira de cabotagem. Na Segunda Guerra Mundial, ataques de submarinos no litoral bastaram para cortar o contato entre o norte e o sul do território, comprovando esse isolamento interno.",
+  "pegadinha": "Achar que o modelo de “arquipélago econômico” terminou ainda no período colonial ou que já havia forte integração rodoviária nacional antes da segunda metade do século XX.",
+  "conhecimento": "O arquipélago agroexportador persistiu até meados do século XX, com comunicação quase restrita à cabotagem, vulnerabilidade revelada na Segunda Guerra Mundial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-06",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Ciclos econômicos",
+  "subassunto": "Pecuária extensiva e expansão interiorana",
+  "dificuldade": 5,
+  "raciocinio": "A pecuária, mais do que a mineração aurífera, dilatou e consolidou o interior de modo permanente, criando fazendas fixas, estradas boiadeiras e feiras.",
+  "enunciado": "No período colonial, a pecuária extensiva atuou como atividade induzida pelo açúcar e pela mineração ao ocupar o sertão e os campos meridionais, mas teve menor capacidade de dilatar e consolidar de modo duradouro o espaço interiorano do que o ciclo aurífero.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A pecuária realmente surgiu ligada ao abastecimento do litoral açucareiro e depois cresceu para atender às áreas de mineração, inclusive com a criação de mulas para transporte nos campos meridionais. Porém, ao contrário do que afirma o item, foi a pecuária — e não o ouro — o fator com maior capacidade de dilatar e consolidar o território interiorano. Enquanto o ouro entrou em colapso, as fazendas de gado permaneceram como pontos fixos, abrindo estradas boiadeiras e feiras que originaram diversas cidades.",
+  "pegadinha": "Inverter a relação histórica e atribuir ao ciclo do ouro maior poder de consolidação duradoura do interior do que à pecuária.",
+  "conhecimento": "A pecuária foi mais decisiva e duradoura do que o ciclo aurífero para dilatar, fixar e homogeneizar a ocupação do interior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-07",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Ciclos econômicos",
+  "subassunto": "Conquista colonial da Amazônia e ciclo da borracha",
+  "dificuldade": 5,
+  "raciocinio": "A conquista colonial amazônica ocorreu sem ciclo exportador (militares e missionários), e o ciclo da borracha entrou em crise após 1910 pela concorrência de plantações estrangeiras.",
+  "enunciado": "A conquista colonial da bacia amazônica prescindiu de ciclo econômico exportador, decorrendo de militares e missionários por defesa territorial, ao passo que o ciclo da borracha colapsou após 1910 pela concorrência de plantações estrangeiras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Entre os séculos XVII e XVIII, a ocupação da bacia amazônica não foi motivada por um grande ciclo econômico exportador, mas pela vontade política de defender a foz contra corsários e disputar espaço com a outra coroa ibérica, por meio de fortes militares e missões religiosas. Bem mais tarde, entre o fim do século XIX e o início do século XX, o ciclo da borracha atingiu seu auge e impulsionou migrações internas, mas entrou em colapso após 1910 quando plantações organizadas no exterior passaram a ofertar o produto de forma mais regular e barata.",
+  "pegadinha": "Presumir que a conquista colonial da Amazônia dependeu de um ciclo econômico exportador ou que o declínio da borracha ocorreu pelo esgotamento das árvores nativas.",
+  "conhecimento": "Militares e jesuítas conquistaram a Amazônia colonial sem ciclo exportador, e o posterior ciclo da borracha declinou após 1910 frente a plantações estrangeiras.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-08",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Industrialização e integração territorial",
+  "subassunto": "Mercado interno nacional e disparidades regionais",
+  "dificuldade": 5,
+  "raciocinio": "A industrialização no Sudeste integrou o mercado interno, mas gerou competição desigual que reduziu a participação industrial relativa do Nordeste.",
+  "enunciado": "A industrialização acelerada no Sudeste, a partir das décadas de 1920 e 1930, rompeu o isolamento dos mercados regionais e formou um mercado interno nacional, promovendo em contrapartida a expansão equilibrada da participação industrial do Nordeste no conjunto do País.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A concentração industrial no Sudeste a partir dos anos 1920 e 1930 efetivamente quebrou o isolamento dos antigos mercados regionais e estruturou um mercado interno nacional. No entanto, esse processo não trouxe equilíbrio industrial entre as regiões. Como os manufaturados do Sudeste tinham escala e tecnologia superiores, a competição desigual limitou o avanço industrial do Sul e fez o Nordeste retroceder em sua participação industrial relativa, agravando a pobreza regional.",
+  "pegadinha": "Associar a formação do mercado interno nacional a uma distribuição equilibrada da indústria no Nordeste, quando houve retração relativa dessa região.",
+  "conhecimento": "A integração do mercado interno pela industrialização do Sudeste impôs concorrência desigual que reduziu a participação industrial relativa do Nordeste.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-09",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Fronteiras",
+  "subassunto": "Formação histórica e extensões das fronteiras",
+  "dificuldade": 5,
+  "raciocinio": "A fronteira terrestre (15.719 km) supera a marítima (7.367 km), mas o período colonial delimitou apenas 17% dela, cabendo mais da metade ao Império e cerca de um terço à República.",
+  "enunciado": "Na conformação histórica das fronteiras terrestres nacionais, cuja extensão atual supera a da seção marítima, a maior parcela dos limites foi efetivamente delimitada ainda durante o período colonial, restando ao Império e à República apenas ajustes residuais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As fronteiras terrestres do País somam 15.719 km e superam de fato a extensão marítima de 7.367 km. Entretanto, os trechos efetivamente delimitados no período colonial correspondem a apenas 17% da atual seção terrestre. A maior parte — pouco mais da metade — foi fixada durante o Império, por acordos diplomáticos e desfechos de conflitos, enquanto aproximadamente um terço foi delimitado no início do período republicano.",
+  "pegadinha": "Confundir a expansão colonial do território com a delimitação efetiva das fronteiras, que ocorreu majoritariamente no Império e no início da República.",
+  "conhecimento": "O período colonial delimitou cerca de 17% das fronteiras terrestres atuais; o Império fixou mais da metade e a República, cerca de um terço.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-10",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Fronteiras",
+  "subassunto": "Vigilância de fronteiras, Sisfron e Projeto Calha Norte",
+  "dificuldade": 5,
+  "raciocinio": "Os ilícitos fronteiriços ficam na esfera policial sem ameaçar a soberania nacional; o Sisfron e o Projeto Calha Norte (hoje em toda a região amazônica) ampliam a presença estatal.",
+  "enunciado": "Embora a falta de postos e efetivo sujeite as fronteiras terrestres a ilícitos restritos à esfera policial sem ameaça à soberania, o Estado implantou o Sisfron e o Projeto Calha Norte, hoje estendido a toda a região amazônica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A grande extensão territorial e a carência de postos, efetivo e tecnologia tornam as fronteiras terrestres vulneráveis a crimes diversos, mas esses ilícitos permanecem no âmbito policial e não colocam em risco a soberania do Estado. Para ampliar a presença pública e a integração regional, foram adotadas iniciativas como o Projeto Calha Norte — criado em 1985 em concepção militar para a área ao norte do grande rio amazônico e hoje abrangendo toda a região — e o Sisfron, voltado ao monitoramento com radares, drones e telecomunicações.",
+  "pegadinha": "Achar que os ilícitos fronteiriços ameaçam a soberania nacional ou que o Projeto Calha Norte ainda se limita à porção norte do rio principal.",
+  "conhecimento": "Os ilícitos na fronteira restringem-se à esfera policial sem ameaçar a soberania, e o Projeto Calha Norte hoje cobre toda a região amazônica ao lado do Sisfron.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-11",
+  "materia": "geopolitica",
+  "aula": "geopolitica-01",
+  "topico": "Fronteiras",
+  "subassunto": "Cooperação amazônica e terras indígenas na faixa de fronteira",
+  "dificuldade": 5,
+  "raciocinio": "O tratado amazônico de 1978 reúne os oito Estados soberanos sem o departamento ultramarino, mas a Constituição assegura (e não veda) a demarcação de terras indígenas na faixa de fronteira.",
+  "enunciado": "Enquanto o tratado de cooperação amazônica de 1978 reúne os oito Estados soberanos da região — excluído o departamento ultramarino vizinho —, a Constituição veda a demarcação de terras indígenas na faixa de fronteira por imperativo de defesa nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está de acordo com a organização regional amazônica: o tratado firmado em 1978 reúne os oito Estados soberanos da bacia, sem incluir o departamento ultramarino europeu vizinho. Contudo, a Constituição Federal de 1988 (art. 231) não proíbe a demarcação de terras indígenas na faixa de fronteira; pelo contrário, reconhece e assegura essas demarcações, garantindo inclusive o livre trânsito aos povos cujos territórios se estendem pelos dois lados do limite internacional.",
+  "pegadinha": "Misturar a função de defesa da faixa de fronteira (art. 20, § 2º, da Constituição) com uma suposta proibição constitucional de demarcar terras indígenas nessa área.",
+  "conhecimento": "A Constituição de 1988 assegura a demarcação de terras indígenas na faixa de fronteira e admite o livre trânsito em territórios transfronteiriços.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x01-12",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Divisão regional",
+  "subassunto": "Regionalizações oficiais, geoeconômicas e meio técnico-científico-informacional",
+  "dificuldade": 5,
+  "raciocinio": "Há três recortes distintos: cinco grandes regiões oficiais (1970), três complexos geoeconômicos e quatro regiões pelo meio técnico-científico-informacional (com a Região Concentrada reunindo Sul e Sudeste).",
+  "enunciado": "Diferentemente da divisão oficial em cinco grandes regiões (1970) e dos três complexos geoeconômicos, o recorte pelo meio técnico-científico-informacional divide o País em quatro regiões e reúne Sul e Sudeste na Região Concentrada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A divisão regional oficial vigente desde 1970 agrupa os estados em cinco grandes regiões (Norte, Nordeste, Centro-Oeste, Sudeste e Sul) segundo traços físicos e socioeconômicos. Já a proposta geoeconômica adota três regiões (Amazônia, Centro-Sul e Nordeste) com base no processo histórico e na industrialização. Por fim, o recorte fundado no meio técnico-científico-informacional considera a distribuição desigual de técnicas, informações e finanças para estabelecer quatro regiões — Amazônia, Nordeste, Centro-Oeste e Região Concentrada —, juntando Sul e Sudeste nesta última.",
+  "pegadinha": "Confundir a Região Concentrada (Sul e Sudeste, no modelo de quatro regiões) com o Centro-Sul (do modelo de três complexos geoeconômicos).",
+  "conhecimento": "A regionalização pelo meio técnico-científico-informacional divide o País em quatro regiões e agrega Sul e Sudeste na Região Concentrada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-01",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Conceitos urbanos básicos",
+  "subassunto": "Município, cidade e aglomeração urbana",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar ente político-administrativo (município, que pode ter só área urbana) de cidade e aglomeração urbana (que ultrapassa um município).",
+  "enunciado": "Enquanto unidade político-administrativa da Federação, um município prescinde de zona rural, podendo compreender somente perímetro urbano, ao passo que a aglomeração urbana caracteriza-se por área urbanizada que ultrapassa os limites territoriais de um único município.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Município é uma divisão político-administrativa autônoma da Federação que normalmente possui zona urbana e zona rural, mas pode ser composto apenas por área urbana, sem campo. Já a cidade corresponde à área urbana de um município delimitada por perímetro urbano legal. Quando o espaço urbanizado cresce e ultrapassa a divisa de um único município, formando um conjunto mais extenso e complexo, tem-se uma aglomeração urbana.",
+  "pegadinha": "O candidato costuma desconfiar da palavra “somente” e achar que todo município precisa ter zona rural.",
+  "conhecimento": "Município não é sinônimo de cidade: pode ter somente área urbana, enquanto a aglomeração urbana abrange mais de um município.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-02",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Urbanização e desigualdades regionais",
+  "subassunto": "Êxodo rural e ordem regional da urbanização",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a segunda região mais urbanizada desde o final dos anos 1960 é o Sul ou o Centro-Oeste.",
+  "enunciado": "No País, o êxodo rural decorreu tanto da repulsão no campo, ligada à mecanização agrícola e à concentração fundiária, quanto da atração industrial urbana, processo que consolidou a região Sul, desde o final da década de 1960, como a segunda mais urbanizada do território nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte descreve bem o êxodo rural, que uniu a expulsão do trabalhador do campo pela mecanização e concentração de terras à atração exercida pela indústria e pelos serviços urbanos. Porém, a segunda região mais urbanizada do País desde o final da década de 1960 é o Centro-Oeste, atrás apenas do Sudeste, e não o Sul. A região Sul teve urbanização lenta até 1970 porque sua estrutura agrária baseada na propriedade familiar segurou a saída da população do campo.",
+  "pegadinha": "A primeira parte verdadeira induz a aceitar o final, trocando o Centro-Oeste pela região Sul no segundo lugar de urbanização.",
+  "conhecimento": "A ordem das regiões mais urbanizadas no País é Sudeste, Centro-Oeste, Sul, Norte e Nordeste.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-03",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Conurbação e regiões metropolitanas",
+  "subassunto": "Metrópole sem conurbação e requisito constitucional de municípios limítrofes",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a Constituição exige que os municípios de uma região metropolitana estadual sejam limítrofes.",
+  "enunciado": "A caracterização de uma metrópole independe da continuidade física da mancha urbana conurbada, bastando a interdependência de fluxos e serviços; todavia, a instituição estadual de região metropolitana igualmente prescinde de que os municípios agrupados sejam limítrofes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Uma metrópole não precisa ter suas áreas urbanas coladas fisicamente em conurbação, pois pode se caracterizar pela forte interdependência de fluxos econômicos e prestação de serviços. Contudo, nos termos do art. 25, § 3º, da Constituição Federal, os estados só podem instituir regiões metropolitanas mediante lei complementar e reunindo agrupamentos de municípios limítrofes. Esse requisito de vizinhança territorial é obrigatório para integrar funções públicas de interesse comum.",
+  "pegadinha": "Aproveitar a exceção verdadeira da metrópole sem conurbação para sugerir que a região metropolitana também dispensa municípios vizinhos.",
+  "conhecimento": "Pelo art. 25, § 3º, da Constituição Federal, a região metropolitana estadual exige lei complementar e municípios limítrofes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-04",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Dinâmica metropolitana",
+  "subassunto": "Megalópole e debate acadêmico sobre sua configuração",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a existência de uma megalópole nacional não é unânime entre os estudiosos.",
+  "enunciado": "A existência de uma megalópole plenamente configurada no País é controversa na geografia urbana, havendo corrente que a afasta diante de vazios urbanos sem conurbação contínua entre os principais polos metropolitanos, ainda que presentes intensos fluxos econômicos e populacionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Megalópole é o conjunto de duas ou mais metrópoles integradas física e funcionalmente. Parte dos estudiosos defende que ela já existe no principal eixo urbano-industrial nacional em razão dos intensos fluxos de pessoas, capitais e mercadorias. Outra corrente, porém, contesta essa classificação por haver vazios urbanos entre os grandes polos, sem conurbação contínua nem infraestrutura de transporte e comunicação plenamente consolidada.",
+  "pegadinha": "Achar que os intensos fluxos entre as grandes metrópoles encerram a discussão e tornam a megalópole incontestável.",
+  "conhecimento": "Há divergência acadêmica sobre a efetiva consolidação de uma megalópole no País devido aos vazios urbanos entre os polos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-05",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Rede urbana",
+  "subassunto": "Hierarquia urbana clássica versus contemporânea e fluxos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se na rede urbana atual a hierarquia desapareceu ou se convive com fluxos diretos entre todos os níveis.",
+  "enunciado": "Na hierarquia urbana contemporânea, a persistência de distintos níveis de polarização e comando coexiste com o estabelecimento de fluxos materiais e imateriais diretos entre quaisquer patamares da rede, prescindindo da intermediação sequencial típica do modelo clássico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No modelo clássico da hierarquia urbana, uma pequena localidade se ligava quase sempre apenas ao centro imediatamente superior, degrau por degrau, devido às limitações de transporte e comunicação. Na rede atual, continuam existindo níveis de comando e polarização entre as cidades. No entanto, com a internet e transportes mais modernos, qualquer nível pode estabelecer fluxos materiais e de informação diretamente com qualquer outro patamar, sem passar por degraus intermediários.",
+  "pegadinha": "Desconfiar de “quaisquer” ou imaginar que os fluxos diretos eliminaram a existência de níveis de comando na rede.",
+  "conhecimento": "A hierarquia urbana atual mantém níveis de polarização, mas permite fluxos diretos entre todos os patamares da rede.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-06",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Rede urbana",
+  "subassunto": "Níveis hierárquicos, metrópole não capital e caráter não oficial do estudo",
+  "dificuldade": 5,
+  "raciocinio": "Checar se o estudo de regiões de influência das cidades constitui classificação oficial vinculada a política pública coordenada.",
+  "enunciado": "No estudo de referência das regiões de influência das cidades, o primeiro nível hierárquico admite centro urbano que não seja capital estadual, tratando-se de classificação oficial que orienta a política pública coordenada de desconcentração da rede urbana nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte é verdadeira, pois a atualização mais recente da pesquisa elevou ao primeiro nível hierárquico um polo interiorano que não é capital de estado, tornando-o a única metrópole nessa condição. O erro está no trecho final: esse levantamento serve apenas como referência técnica e subsídio para o planejamento. Não existe uma classificação legal oficial da rede urbana nacional, tampouco uma política pública coordenada dedicada à sua desconcentração.",
+  "pegadinha": "Misturar a novidade real da metrópole não capital com a falsa ideia de que a pesquisa cria uma classificação oficial e uma política pública coordenada.",
+  "conhecimento": "O estudo das regiões de influência das cidades é referência técnica, não classificação oficial, e admite metrópole que não seja capital estadual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-07",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Rede urbana",
+  "subassunto": "Cidades globais e independência frente à conurbação",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se o conceito de cidade global depende necessariamente de conurbação física ou do poder de influência mundial.",
+  "enunciado": "As cidades globais funcionam como centros de gestão de redes mundiais ao concentrar mercados financeiros, sedes de empresas transnacionais e serviços avançados, condição que exige necessariamente a prévia ocorrência de conurbação física entre municípios limítrofes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Cidades globais são realmente centros de comando e tomada de decisões em escala mundial, reunindo bolsas financeiras, sedes de grandes corporações e serviços altamente especializados. Entretanto, esse conceito está ligado à noção de poder e ao alcance internacional de influência da cidade. Ele não exige necessariamente que tenha ocorrido conurbação física ou metropolização prévia entre municípios vizinhos.",
+  "pegadinha": "Associar automaticamente a ideia de cidade global à existência obrigatória de grande mancha urbana conurbada.",
+  "conhecimento": "O conceito de cidade global define-se pelo poder e raio de influência mundial, não necessariamente pela conurbação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-08",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Problemas urbanos",
+  "subassunto": "Gentrificação versus autossegregação urbana",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que melhorias urbanas podem gerar expulsão econômica (gentrificação), diferente da escolha voluntária da autossegregação.",
+  "enunciado": "A implantação de estações metroviárias e equipamentos culturais em bairros populares pode acentuar a segregação socioespacial por efeito da gentrificação, fenômeno distinto da autossegregação urbana por não resultar de escolha voluntária dos moradores deslocados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quando áreas de baixo valor imobiliário recebem obras e equipamentos valorizados, como metrô e espaços culturais, os aluguéis e tributos sobem e empurram os antigos moradores de baixa renda para periferias mais baratas. Esse processo é chamado de gentrificação e pode agravar a desigualdade no acesso à cidade. Ele difere da autossegregação urbana, na qual famílias de alta renda escolhem voluntariamente viver afastadas em condomínios fechados.",
+  "pegadinha": "Achar que levar metrô e cultura a bairros populares sempre reduz a segregação socioespacial.",
+  "conhecimento": "A gentrificação expulsa a população local pela valorização imobiliária; a autossegregação é o isolamento voluntário de grupos de alta renda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-09",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Problemas urbanos",
+  "subassunto": "Ocupação de áreas de risco e deslizamento de encostas",
+  "dificuldade": 5,
+  "raciocinio": "Separar a natureza do deslizamento de encostas (fenômeno natural) do fator humano que o agrava (retirada da vegetação).",
+  "enunciado": "Agravado pela ocupação irregular decorrente da segregação socioespacial e pela retirada da cobertura vegetal, o deslizamento de encostas em áreas urbanas configura fenômeno exclusivamente antrópico, não ocorrendo como processo natural em terrenos de declividade acentuada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A falta de acesso à moradia digna leva famílias de baixa renda a ocupar encostas e margens de mananciais, retirando a vegetação que protegia o solo contra a força das chuvas. Isso intensifica o risco de tragédias com perdas de casas e vidas. Ainda assim, o deslizamento de encostas é, em sua origem, um fenômeno natural causado pela gravidade em áreas inclinadas, especialmente em climas tropicais chuvosos, sendo apenas agravado pela ação humana.",
+  "pegadinha": "Confundir o agravamento causado pela ocupação irregular com a origem exclusiva do fenômeno, negando seu caráter natural.",
+  "conhecimento": "O deslizamento de encostas é um fenômeno natural agravado pela ocupação irregular e supressão da vegetação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-10",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Mobilidade urbana",
+  "subassunto": "Movimento pendular, custos econômicos e eficácia das soluções viárias",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os efeitos econômicos do trânsito caótico e a eficácia reduzida do rodízio e da ampliação de vias.",
+  "enunciado": "O congestionamento associado aos movimentos pendulares intermunicipais acarreta retração de investimentos produtivos e alta no preço das mercadorias, mostrando-se a ampliação viária e o rodízio de veículos medidas de eficácia limitada frente à expansão contínua da frota particular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O deslocamento diário de trabalhadores e estudantes entre cidades distintas, chamado de movimento pendular, sobrecarrega as vias nos horários de pico. Os congestionamentos elevam o gasto com combustíveis e o frete de cargas, encarecendo mercadorias e desestimulando investimentos na cadeia produtiva. Medidas como rodízio e alargamento de vias têm efeito limitado porque a frota particular segue crescendo; a solução efetiva depende de transporte coletivo e integração entre modais.",
+  "pegadinha": "Subestimar os reflexos do trânsito urbano sobre o preço das mercadorias e achar que ampliar vias e adotar rodízio resolvem o problema.",
+  "conhecimento": "Congestionamentos encarecem fretes e retraem investimentos; sua solução estrutural exige transporte coletivo e integração intermodal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-11",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Saneamento básico",
+  "subassunto": "Política Nacional de Resíduos Sólidos e diferença entre aterro controlado e sanitário",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir aterro controlado (medidas mínimas) de aterro sanitário (drenagem de chorume e metano) junto aos prazos da lei.",
+  "enunciado": "Após prorrogação do prazo inicial de 2014 para escalonamento até 2 de agosto de 2024 conforme o porte municipal, a Política Nacional de Resíduos Sólidos impôs a substituição dos lixões por aterros controlados, estruturas providas de drenagem de chorume e captação de metano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 54 da Lei nº 12.305/2010, com redação dada pela Lei nº 14.026/2020, de fato substituiu o prazo inicial de 2014 por metas escalonadas até 2 de agosto de 2024, segundo o porte populacional e outros critérios legais. O erro está em confundir aterro controlado com aterro sanitário. Apenas o aterro sanitário é a destinação adequada dotada de drenagem de chorume e captação de metano para proteger o solo e o lençol freático; o aterro controlado aplica apenas cuidados mínimos, como controle de volume e cobertura com cal ou terra.",
+  "pegadinha": "Usar os prazos corretos da legislação para mascarar a troca entre aterro controlado e aterro sanitário.",
+  "conhecimento": "Aterro sanitário drena chorume e metano protegendo o lençol freático; aterro controlado aplica apenas cuidados mínimos sem eliminar o passivo ambiental.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x02-12",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Violência urbana",
+  "subassunto": "Causas multifatoriais e ausência de determinismo exclusivo da pobreza",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar se a pobreza possui relação mecânica e exclusiva de causa e efeito com a criminalidade urbana.",
+  "enunciado": "A violência urbana resulta da convergência entre omissão estatal no provimento de direitos sociais, desigualdade socioeconômica e narcotráfico, inexistindo, contudo, relação direta e exclusiva de causa e efeito que vincule mecanicamente a pobreza à prática criminosa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A violência nas cidades decorre de fatores combinados, como a ausência ou omissão do poder público na oferta de direitos sociais constitucionais, a má distribuição de renda e a atuação do tráfico de drogas ilícitas. Embora a exclusão social seja fator relevante, não existe uma relação automática de causa e efeito entre ser pobre e cometer crimes. A criminalidade também ocorre em estratos sociais de alta renda, afastando qualquer vínculo exclusivo com a pobreza.",
+  "pegadinha": "Interpretar a parte final como negação do papel da desigualdade social na violência urbana.",
+  "conhecimento": "A violência urbana é multifatorial e não se explica por determinismo mecânico ou exclusivo entre pobreza e crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-01",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Divisão inter-regional do trabalho",
+  "subassunto": "Arquipélago econômico e caráter não estanque",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a origem histórica como arquipélago exportador e o fato de todas as cinco macrorregiões combinarem indústria e setor primário.",
+  "enunciado": "Antes da industrialização no Sudeste, a economia operava como arquipélago voltado ao exterior; hoje, embora desigual, a divisão inter-regional não é estanque, coexistindo indústria e setor primário em todas as cinco macrorregiões.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No passado colonial e agroexportador, cada região produzia bens primários diretamente para fora, com pouca ligação entre si, formando o chamado “arquipélago econômico”. Com a industrialização iniciada no Sudeste, as regiões passaram a se integrar economicamente. Apesar de a divisão do trabalho continuar desigual e heterogênea, ela não é rígida ou estanque, pois todas as cinco grandes regiões oficiais possuem tanto atividades industriais quanto agropecuária e extrativismo.",
+  "pegadinha": "O uso da expressão “todas as cinco macrorregiões” induz o candidato a desconfiar de generalização indevida, quando o conceito admite coexistência produtiva com predominâncias distintas.",
+  "conhecimento": "A divisão inter-regional do trabalho reflete predominâncias produtivas, sem impedir a presença simultânea de indústria e atividades primárias em todas as regiões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-02",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Regionalização do território nacional",
+  "subassunto": "Meio técnico-científico-informacional",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a comparação do grau de mecanização agrícola entre o Centro-Oeste e o Nordeste está na ordem correta.",
+  "enunciado": "A divisão fundada no meio técnico-científico-informacional reparte o território nacional em quatro regiões segundo técnicas, informações e finanças, distinguindo a Região Concentrada pela densidade técnica e o Centro-Oeste pela agricultura menos mecanizada que a nordestina.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A proposta de regionalização baseada no meio técnico-científico-informacional divide o território em quatro regiões (Amazônica, Nordeste, Centro-Oeste e Concentrada) conforme a distribuição desigual de técnicas, informações e finanças. A Região Concentrada realmente reúne a maior densidade técnica, industrial e financeira do País. A falha está no final: nessa classificação, o Nordeste apresenta agricultura menos mecanizada, ao passo que o Centro-Oeste destaca-se justamente por uma agricultura moderna e intensamente produtiva.",
+  "pegadinha": "A primeira parte descreve com precisão o critério e o número de regiões, escondendo a inversão entre Nordeste e Centro-Oeste na última cláusula.",
+  "conhecimento": "Na regionalização em quatro regiões do meio técnico-científico-informacional, o Centro-Oeste caracteriza-se por agricultura moderna e mais mecanizada que a do Nordeste.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-03",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Capitalismo informacional",
+  "subassunto": "Meio técnico-científico-informacional e território em rede",
+  "dificuldade": 5,
+  "raciocinio": "Relacionar a Terceira Revolução Industrial à difusão seletiva do conhecimento no território e à noção contemporânea de rede.",
+  "enunciado": "Vinculado à Terceira Revolução Industrial, o meio técnico-científico-informacional predomina nos países desenvolvidos e nas áreas modernas dos emergentes, sob lógica de redes que transcende a contiguidade física.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Terceira Revolução Industrial inaugurou o período informacional do capitalismo, marcado pela crescente incorporação de ciência e conhecimento aos produtos, aos serviços e ao próprio território. Esse meio técnico-científico-informacional concentra-se nos países desenvolvidos e nas porções mais modernas dos países emergentes, servindo de base aos fluxos globais. Nesse cenário, o território passa a funcionar em rede, conectando pontos distantes sob comando corporativo e financeiro, para além da simples vizinhança geográfica.",
+  "pegadinha": "O candidato pode achar equivocadamente que o meio técnico-científico-informacional restringe-se aos países desenvolvidos ou rejeitar a ideia de território sem contiguidade física.",
+  "conhecimento": "O meio técnico-científico-informacional sustenta os fluxos da globalização tanto nos países desenvolvidos quanto nas áreas mais modernas dos emergentes, operando em rede.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-04",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Disparidades econômicas e PIB",
+  "subassunto": "Crescimento zero e composição setorial",
+  "dificuldade": 5,
+  "raciocinio": "Separar o peso da agropecuária nas exportações da sua participação real na composição do Produto Interno Bruto.",
+  "enunciado": "No Produto Interno Bruto nacional, crescimento zero indica manutenção das riquezas frente ao período anterior; contudo, pelo peso exportador das commodities, a agropecuária supera a indústria na composição dessa riqueza, atrás apenas do setor de serviços.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Produto Interno Bruto mede o total de riquezas produzidas em determinado período, de modo que crescimento zero significa apenas que o volume produzido se manteve no mesmo nível do período anterior. Entretanto, a ordem dos setores na composição dessa riqueza está invertida na parte final. Apesar do forte destaque agroexportador, o setor de serviços responde pela maior fatia do produto nacional, seguido pela indústria e, só em terceiro lugar, pela agropecuária.",
+  "pegadinha": "A menção verdadeira ao peso exportador das commodities tenta induzir o candidato a colocar a agropecuária acima da indústria na fatia do PIB.",
+  "conhecimento": "Na composição do Produto Interno Bruto nacional, a participação decrescente dos setores é serviços, indústria e agropecuária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-05",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Políticas regionais e complexo nordestino",
+  "subassunto": "Mudanças produtivas e mensuração de renúncias fiscais",
+  "dificuldade": 5,
+  "raciocinio": "Avaliar as transformações recentes no complexo nordestino e o limite técnico para quantificar com exatidão os tributos renunciados.",
+  "enunciado": "No complexo nordestino, incentivos fiscais que atraem indústrias e polos fomentados pelo Estado alteram a estrutura rural ligada aos latifúndios, inexistindo mecanismos que meçam com exatidão os tributos renunciados, apurados apenas por estimativas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nas últimas décadas, o complexo geoeconômico nordestino passou por mudanças estruturais relevantes, com a chegada de indústrias atraídas por benefícios tributários, o avanço da soja e a consolidação de polos produtivos apoiados pelo Estado que se contrapõem ao predomínio histórico dos latifúndios. Quanto às políticas regionais baseadas em renúncias e isenções fiscais, não existem instrumentos capazes de calcular com exatidão absoluta quanto deixou de ser arrecadado. Por isso, a mensuração desse impacto fiscal baseia-se apenas em estimativas.",
+  "pegadinha": "A afirmação de que não existe medição exata das renúncias fiscais, combinada ao advérbio “apenas”, parece um exagero falso para quem presume controle contábil exato pelo Estado.",
+  "conhecimento": "As renúncias fiscais usadas para o desenvolvimento regional não permitem medição exata da arrecadação perdida, sendo apuradas somente por estimativas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-06",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Desconcentração industrial e redes",
+  "subassunto": "Seletividade espacial e tendência das desigualdades",
+  "dificuldade": 5,
+  "raciocinio": "Distinguir a permanência da concentração industrial no Centro-Sul da tendência recente de lenta desconcentração.",
+  "enunciado": "As aglomerações industriais expressam seletividade espacial enquanto redes logísticas interligam sistemas produtivos dentro e fora do País; contudo, o contínuo aumento das desigualdades regionais resulta da concentração crescente da indústria no Centro-Sul.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As empresas escolhem locais com melhor infraestrutura, mão de obra e acesso a mercados, o que gera aglomerações industriais marcadas pela seletividade espacial e integradas por redes de transporte e logística. Todavia, a parte final erra a tendência histórica recente do território. Embora o Centro-Sul continue concentrando a maior parte da economia, ocorre uma lenta desconcentração industrial em direção a outras regiões, o que tem contribuído para diminuir — e não aumentar continuamente — as disparidades espaciais em relação ao passado.",
+  "pegadinha": "A constatação verdadeira de que o Centro-Sul ainda lidera a economia disfarça o erro de dizer que a concentração e as desigualdades estariam crescendo continuamente.",
+  "conhecimento": "O território nacional vive um processo lento de desconcentração industrial, reduzindo gradualmente as disparidades regionais históricas sem eliminar o protagonismo do Centro-Sul.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-07",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Globalização e neoliberalismo",
+  "subassunto": "Origem histórica e papel do Estado na fase atual",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se a integração econômica contemporânea envolve estatização ou desestatização sob influência neoliberal.",
+  "enunciado": "Inexiste consenso sobre a origem da globalização, ora situada no século XV, ora consolidada somente nos anos 1990; em sua fase atual, a integração produtiva combina circulação de bens entre fábricas e crescente estatização induzida por fundos externos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Realmente não há acordo único entre os estudiosos sobre o marco inicial da globalização, existindo quem a relacione às navegações do século XV e quem a considere consolidada apenas a partir da década de 1990. Na fase atual, as cadeias produtivas internacionalizadas intensificam de fato a circulação de peças e mercadorias entre fábricas de diferentes países. O erro está em falar em “estatização”: como o pilar econômico da globalização contemporânea é o neoliberalismo, o movimento característico é a desestatização e a privatização, com menor intervenção direta do Estado.",
+  "pegadinha": "A troca de “desestatização” por “estatização” no final da frase passa despercebida por quem se concentra apenas na discussão sobre a origem da globalização.",
+  "conhecimento": "A internacionalização econômica contemporânea orienta-se por princípios neoliberais, favorecendo a desestatização e a maior participação de capitais privados e externos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-08",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Características da globalização",
+  "subassunto": "Comércio mundial, corporações e seletividade migratória",
+  "dificuldade": 5,
+  "raciocinio": "Conferir três traços estruturais da globalização contemporânea: ritmo do comércio, poder das transnacionais e filtragem migratória.",
+  "enunciado": "Na globalização atual, o comércio mundial cresce acima do produto global, combinando perda de poder estatal frente a corporações transnacionais e seletividade migratória, restritiva a baixa renda e permissiva a qualificados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A fase contemporânea da globalização caracteriza-se pela intensa expansão das trocas externas, fazendo o comércio mundial crescer em ritmo superior ao do próprio produto global. Ao mesmo tempo, grandes corporações transnacionais acumulam enorme capacidade de negociação e influência, reduzindo o poder de decisão dos Estados nacionais. Já os fluxos populacionais obedecem a uma forte seletividade: impõem-se barreiras rigorosas a trabalhadores de baixa renda, enquanto se facilita a entrada de profissionais altamente qualificados e investidores.",
+  "pegadinha": "A afirmação de que o comércio mundial cresce mais rápido que o produto global costuma soar inconsistente ao leigo, levando-o a marcar errado.",
+  "conhecimento": "A globalização atual articula expansão acelerada do comércio internacional, avanço do poder de corporações transnacionais e migrações internacionalmente seletivas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-09",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Neoliberalismo",
+  "subassunto": "Livre circulação de capitais e mercado de trabalho",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a doutrina neoliberal exige vínculo produtivo para os fluxos internacionais de capital ou se abrange capital financeiro especulativo.",
+  "enunciado": "A doutrina neoliberal defende a eliminação do protecionismo comercial, a flexibilização do mercado de trabalho e a livre circulação de capitais, desde que esses fluxos sejam aplicados exclusivamente em atividades produtivas e na geração direta de empregos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O ideário neoliberal de fato promove a abertura dos mercados internos contra o protecionismo e a flexibilização trabalhista para reduzir encargos e facilitar contratações e demissões. Também defende a livre entrada e saída de capitais entre os países. Contudo, essa liberdade de capitais não exige aplicação exclusiva na produção ou na criação de empregos: ao contrário, busca garantir que o dinheiro possa circular e ser remunerado livremente em operações financeiras, como bolsas de valores.",
+  "pegadinha": "A exigência de vinculação produtiva soa economicamente desejável, mas contraria o princípio neoliberal de ampla mobilidade inclusive para capitais financeiros e especulativos.",
+  "conhecimento": "Na concepção neoliberal, a livre circulação de capitais abarca aplicações financeiras e especulativas, sem restrição ao setor produtivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-10",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Divisão Internacional do Trabalho",
+  "subassunto": "Evolução da primeira à terceira fase da DIT",
+  "dificuldade": 5,
+  "raciocinio": "Associar corretamente a transição ao trabalho assalariado na segunda fase e o endividamento externo ligado à industrialização na terceira fase.",
+  "enunciado": "Na segunda Divisão Internacional do Trabalho, o trabalho assalariado substituiu gradualmente o escravo para ampliar mercados consumidores; já na terceira, a industrialização financiada de países subdesenvolvidos gerou grandes dívidas externas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com a Primeira Revolução Industrial, iniciou-se a segunda Divisão Internacional do Trabalho, na qual as potências industriais precisavam não apenas extrair matérias-primas, mas também formar mercados consumidores para seus manufaturados, impulsionando a substituição gradual do trabalho escravo pelo assalariado. Mais tarde, no pós-guerra, a terceira etapa marcou a industrialização gradual de vários países subdesenvolvidos mediante financiamento externo. Esse modelo permitiu exportar industrializados de baixo valor agregado, mas deixou grandes dívidas externas duradouras.",
+  "pegadinha": "A mistura de etapas históricas exige saber exatamente em qual fase ocorreu a pressão pelo trabalho assalariado e em qual surgiu o endividamento ligado à industrialização.",
+  "conhecimento": "A segunda DIT ligou-se à expansão do trabalho assalariado e dos mercados consumidores, enquanto a terceira associou a industrialização financiada de países subdesenvolvidos ao endividamento externo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-11",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "O País na Divisão Internacional do Trabalho",
+  "subassunto": "Nova DIT, pauta exportadora e remessas externas",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar exceções pontuais de alta tecnologia da posição predominante de um país emergente na Nova DIT.",
+  "enunciado": "Exportar pontualmente bens de alta tecnologia, como aeronaves, não descaracteriza o papel predominante do País na Nova Divisão Internacional do Trabalho como exportador de commodities e indústria de baixa tecnologia, remetendo lucros, royalties e juros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Nova Divisão Internacional do Trabalho não é uma regra absoluta e fechada, motivo pelo qual países emergentes podem exportar itens sofisticados, como aeronaves. Ainda assim, esses produtos representam pequena fatia da pauta exportadora nacional, que segue dominada por commodities agrícolas e minerais e por bens industriais de baixa intensidade tecnológica, como aço, papel, celulose e têxteis. Além disso, como país emergente receptor de filiais transnacionais e capitais externos, o País envia ao exterior remessas de lucros, royalties e juros de empréstimos.",
+  "pegadinha": "Citar a exportação de aeronaves de alta tecnologia tenta fazer o candidato acreditar que o País já superou o perfil típico de economia emergente na Nova DIT.",
+  "conhecimento": "Exceções tecnológicas na pauta exportadora não alteram a inserção predominante do País na Nova DIT como fornecedor de commodities e industrializados de baixa tecnologia e remetente de lucros e royalties.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x03-12",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Organização espacial e globalização",
+  "subassunto": "Globalização absoluta, circuitos da economia e assimetria",
+  "dificuldade": 5,
+  "raciocinio": "Reconhecer que existem áreas de globalização absoluta no território sem que isso signifique integração total ou simétrica do espaço nacional.",
+  "enunciado": "A existência de áreas de globalização absoluta no território nacional, voltadas a interesses de grandes multinacionais e articuladas ao circuito superior da economia, evidencia que todo o espaço do País se inseriu simetricamente nas dinâmicas de competição internacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O território nacional possui de fato áreas chamadas de “globalização absoluta”, cuja infraestrutura de transporte, energia e comunicação organiza-se para atender a interesses de grandes multinacionais, como em polos do agronegócio exportador e da mineração ligados ao circuito superior, de alta tecnologia e finanças. Porém, isso não significa que todo o espaço nacional participe dessas dinâmicas nem que a integração seja simétrica. A globalização é profundamente desigual e seletiva, convivendo o circuito superior moderno com um circuito inferior de pequena escala e trabalho intensivo, além de áreas pouco integradas.",
+  "pegadinha": "O conceito de “globalização absoluta” parece exagerado e desvia a atenção do erro real, que é estender essa integração de forma simétrica a todo o território.",
+  "conhecimento": "A presença de áreas altamente integradas às multinacionais e ao circuito superior coexiste com profunda assimetria territorial e com o circuito inferior da economia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-01",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Revoluções industriais",
+  "subassunto": "Energia e transporte",
+  "dificuldade": 5,
+  "raciocinio": "Associe cada inovação à fase de sua difusão.",
+  "enunciado": "A mecanização da fiação e o emprego do vapor no transporte de cargas caracterizaram a primeira revolução industrial, à qual também se associa a difusão do motor a explosão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O carvão alimentava as máquinas a vapor nas fábricas e nos transportes da primeira fase. O motor a explosão ganhou espaço na segunda, junto com a eletricidade.",
+  "pegadinha": "A mecanização dos transportes aparece em fases distintas.",
+  "conhecimento": "A difusão do motor a explosão pertence à segunda revolução industrial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-02",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Revoluções industriais",
+  "subassunto": "Informática e conectividade",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a informatização da conexão entre objetos.",
+  "enunciado": "Na passagem da terceira para a quarta revolução industrial, a novidade associada à internet das coisas reside na interconexão de equipamentos, e não no emprego industrial de microchips.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os microchips já integravam a transformação tecnológica da terceira fase. Na quarta, equipamentos conectados pela internet podem trocar informações entre si.",
+  "pegadinha": "Um componente usado na fase mais recente pode ter surgido na anterior.",
+  "conhecimento": "A internet das coisas amplia a conectividade entre dispositivos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-03",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Organização do trabalho",
+  "subassunto": "Taylorismo e fordismo",
+  "dificuldade": 5,
+  "raciocinio": "Separe o controle dos gestos da organização da linha.",
+  "enunciado": "Em uma fábrica, a engenharia fixa o tempo de cada operação e as peças chegam por esteira a postos fixos. A adoção da linha fordista preserva, nesse caso, o controle taylorista do trabalho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A engenharia continua a determinar o ritmo das tarefas por meio da medição dos tempos. A esteira organiza a sequência das operações e permite combinar os dois métodos.",
+  "pegadinha": "A introdução da esteira não elimina a divisão entre quem planeja e quem executa.",
+  "conhecimento": "A linha fordista pode incorporar a cronometragem taylorista.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-04",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Produção flexível",
+  "subassunto": "Polivalência e just in time",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o que orienta o ritmo de fabricação.",
+  "enunciado": "Uma unidade capacita operários para alternar funções e mantém a produção no ritmo máximo, absorvendo oscilações das vendas em estoques de produtos acabados. Essa política de reposição é compatível com o just in time.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A formação para várias tarefas é característica do toyotismo. No just in time, a fábrica ajusta a produção à demanda para reduzir os estoques. Produzir no máximo mesmo quando as vendas caem contraria essa lógica.",
+  "pegadinha": "A flexibilidade da equipe pode coexistir com uma política de estoques incompatível com o just in time.",
+  "conhecimento": "O just in time reduz o capital retido em estoques.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-05",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Industrialização e urbanização",
+  "subassunto": "Cafeicultura e mercado urbano",
+  "dificuldade": 5,
+  "raciocinio": "Compare os efeitos da expansão e da crise do café.",
+  "enunciado": "A expansão cafeeira favoreceu a indústria nacional pela infraestrutura de escoamento que legou, e a crise da cafeicultura voltou a favorecê-la ao ampliar a oferta urbana de mão de obra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As fábricas aproveitaram as vias de transporte abertas para exportar café. Mais tarde, a perda de ocupações nas lavouras levou trabalhadores às cidades, onde também passaram a integrar o mercado consumidor.",
+  "pegadinha": "A prosperidade e a crise da mesma atividade favoreceram a indústria por caminhos diferentes.",
+  "conhecimento": "A cafeicultura contribuiu para a formação de capital e sua crise acelerou o êxodo rural.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-06",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Espaço urbano-industrial",
+  "subassunto": "Eixos de expansão metropolitana",
+  "dificuldade": 5,
+  "raciocinio": "Compare a localização pioneira com a expansão do pós-guerra.",
+  "enunciado": "No principal núcleo industrial do Sudeste, a expansão fabril para municípios vizinhos no pós-guerra acelerou a conurbação e reforçou a primazia dos eixos ferroviários na atração de novas plantas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As primeiras concentrações fabris acompanharam as ferrovias. No pós-guerra, as rodovias passaram a orientar a instalação de novas fábricas, enquanto as áreas urbanizadas vizinhas se uniam.",
+  "pegadinha": "O avanço para municípios vizinhos coincidiu com uma mudança no eixo de atração industrial.",
+  "conhecimento": "As rodovias ganharam importância na expansão metropolitana da indústria.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-07",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Indústria regional",
+  "subassunto": "Planejamento no Nordeste",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a destinação setorial dos incentivos.",
+  "enunciado": "Na política de industrialização do Nordeste durante o regime militar, os incentivos públicos favoreceram prioritariamente os bens de consumo não duráveis, segmento expressivo da indústria regional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A região tinha forte presença de ramos como o de vestuário. Os incentivos privilegiaram os bens intermediários, como os produtos químicos utilizados em outras etapas industriais.",
+  "pegadinha": "A presença regional de um ramo não indica que ele tenha recebido prioridade no planejamento.",
+  "conhecimento": "O planejamento regional privilegiou insumos para outras indústrias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-08",
+  "materia": "geopolitica",
+  "aula": "geopolitica-03",
+  "topico": "Reestruturação produtiva",
+  "subassunto": "Inovação de processo e emprego",
+  "dificuldade": 5,
+  "raciocinio": "Localize a mudança técnica e distinga as ocupações afetadas.",
+  "enunciado": "Uma fábrica que mantém inalterado o produto e automatiza uma etapa antes manual pode registrar inovação apenas de processo, com redução do emprego fabril e criação de vagas na manutenção especializada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A automação muda a forma de fabricar o bem. Pode haver menos postos na operação direta e mais demanda por técnicos para manter os equipamentos. O produto pode continuar igual.",
+  "pegadinha": "A criação de vagas técnicas pode ocorrer mesmo com queda no total de empregados.",
+  "conhecimento": "A inovação de processo pode alterar o perfil da mão de obra sem alterar o produto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-geopolitica-x04-09",
+  "materia": "geopolitica",
+  "aula": "geopolitica-04",
+  "topico": "Matriz de transportes",
+  "subassunto": "Origem e consolidação do rodoviarismo",
+  "dificuldade": 5,
+  "raciocinio": "Separe a opção política pelo modal do momento em que ele se tornou dominante.",
+  "enunciado": "A instalação das grandes montadoras estrangeiras no País marcou tanto a consolidação do predomínio rodoviário quanto o início da política de implantação de rodovias vinculada à industrialização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O governo já orientava a expansão dos transportes para as rodovias antes da chegada das grandes montadoras. A instalação delas intensificou os investimentos e consolidou essa escolha.",
+  "pegadinha": "O marco da consolidação foi tomado como o da decisão inicial.",
+  "conhecimento": "A política rodoviarista antecedeu a expansão da indústria automobilística.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-geopolitica-x04-10",
   "materia": "geopolitica",
   "aula": "geopolitica-04",
@@ -5080,926 +6000,6 @@ export const FX_04: QuestaoCurso[] = [
   "explicacao": "Uma condicional só é falsa quando o antecedente é verdadeiro e o consequente é falso. Como o antecedente é uma conjunção verdadeira, suas duas partes são verdadeiras: o radar está calibrado e o relatório não foi arquivado. Como o consequente é uma disjunção inclusiva falsa, suas duas partes são falsas: “a autuação é anulada” é falsa (logo, não é anulada) e “o condutor não recebe pontuação” é falsa (logo, o condutor recebe pontuação). Todas as três conclusões do item são obrigatórias.",
   "pegadinha": "Coloca negações tanto no antecedente quanto no consequente para confundir o sinal final de cada proposição simples.",
   "conhecimento": "Quando (X ∧ Y) → (Z ∨ W) é falsa, necessariamente X e Y são verdadeiras e Z e W são falsas, invertendo o valor de qualquer parte que já contenha negação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-nivelamento-08-12",
-  "materia": "rlm",
-  "aula": "rlm-01",
-  "topico": "Argumentação lógica",
-  "subassunto": "Encadeamento condicional, silogismo disjuntivo e negação de conjunção no consequente",
-  "dificuldade": 5,
-  "raciocinio": "Parta da premissa simples verdadeira, volte pelas condicionais e verifique se a falsidade de uma conjunção obriga cada parte dela a ser falsa.",
-  "enunciado": "Considere verdadeiras as seguintes premissas: “Se o plantão está completo, então Marcos patrulha o trecho norte e Luísa coordena a triagem”; “Se Marcos patrulha o trecho norte e Luísa coordena a triagem, então o tempo de espera diminui”; “O relatório é entregue no turno ou o tempo de espera diminui”; e “O tempo de espera não diminuiu”. A partir dessas premissas, conclui-se corretamente que o plantão não está completo, o relatório é entregue no turno e Marcos não patrulha o trecho norte.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Como o tempo de espera não diminuiu, a terceira premissa garante que o relatório é entregue no turno, e a segunda condicional impõe que é falsa a conjunção “Marcos patrulha o trecho norte e Luísa coordena a triagem”. Por sua vez, a primeira condicional garante que o plantão não está completo. Porém, uma conjunção falsa apenas indica que pelo menos uma das partes falhou: Marcos pode muito bem patrulhar o trecho norte desde que Luísa não coordene a triagem, o que impede concluir que Marcos não patrulha o trecho norte.",
-  "pegadinha": "Acerto nas duas primeiras conclusões aliado à falsa impressão de que negar uma conjunção (A ∧ B) obrigaria tanto A quanto B a serem falsas.",
-  "conhecimento": "Ao concluir pela falsidade de uma conjunção (A ∧ B) pela negação do consequente, só se pode afirmar (~A ∨ ~B), não sendo válido garantir isoladamente que ~A é verdadeira.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-01-01",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Homicídio simples",
-  "subassunto": "Hediondez em grupo de extermínio e tutela da vida extrauterina",
-  "dificuldade": 5,
-  "raciocinio": "Verificar a única exceção de hediondez do homicídio simples e a dispensa de viabilidade futura da vida extrauterina.",
-  "enunciado": "O homicídio simples apenas integra o rol dos crimes hediondos quando praticado em atividade típica de grupo de extermínio, ainda que por um único agente, prescindindo a tipificação do delito da viabilidade futura da vida extrauterina da vítima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 1º, I, da Lei nº 8.072/1990, o homicídio simples só é hediondo quando cometido em atividade típica de grupo de extermínio, mesmo que haja apenas um executor. Além disso, o art. 121 do Código Penal protege a vida humana extrauterina sem exigir que ela seja viável no futuro. Assim, matar um recém-nascido com doença fatal já configura homicídio.",
-  "pegadinha": "Associar o termo “apenas” a erro ou imaginar que “grupo de extermínio” exige concurso de vários agentes no crime.",
-  "conhecimento": "O homicídio simples só é hediondo em atividade típica de grupo de extermínio, ainda que por um só agente, e o art. 121 do CP não exige viabilidade futura da vida extrauterina.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-01-02",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Homicídio qualificado",
-  "subassunto": "Pluralidade de qualificadoras e incomunicabilidade da paga ou promessa",
-  "dificuldade": 5,
-  "raciocinio": "Checar a regra do STJ para duas qualificadoras e a natureza pessoal (não elementar) da paga ou promessa de recompensa.",
-  "enunciado": "Reconhecidas duas qualificadoras no homicídio, uma qualifica o crime e a outra atua como agravante, se prevista em lei, ou como circunstância judicial; contudo, a qualificadora da paga ou promessa de recompensa comunica-se ao mandante por constituir elementar do delito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quando há duas ou mais qualificadoras no homicídio, o juiz usa uma para qualificar o crime e aplica as demais como agravantes, se estiverem no art. 61 do Código Penal, ou como circunstâncias judiciais na pena-base. Porém, a paga ou promessa de recompensa do art. 121, § 2º, I, não é elementar do homicídio, mas circunstância pessoal ligada apenas ao executor. Por força do art. 30 do Código Penal e da jurisprudência do STJ, ela não se comunica ao mandante.",
-  "pegadinha": "Apresentar a primeira metade rigorosamente verdadeira e classificar a qualificadora como elementar comunicável no final.",
-  "conhecimento": "A qualificadora da paga ou promessa de recompensa (art. 121, § 2º, I, do CP) é circunstância pessoal não elementar e não se comunica ao mandante.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-01-03",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Homicídio qualificado",
-  "subassunto": "Homicídio pela tortura versus tortura qualificada pela morte",
-  "dificuldade": 5,
-  "raciocinio": "Separar o dolo de matar com emprego de tortura (Tribunal do Júri) do crime preterdoloso de tortura com morte (juízo singular).",
-  "enunciado": "Se o agente inflige intenso sofrimento à vítima com dolo de matar, responde por homicídio qualificado pela tortura, julgado pelo Tribunal do Júri; porém, se visa apenas torturar e a morte decorre de culpa, configura-se crime preterdoloso de competência do juízo singular.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A diferença entre os dois crimes está na intenção do autor. Quando o agente quer matar e usa a tortura como meio para prolongar o sofrimento, incide o homicídio qualificado do art. 121, § 2º, III, do Código Penal, julgado pelo Tribunal do Júri. Se a intenção era apenas torturar e a morte ocorreu por culpa, configura-se tortura qualificada pelo resultado morte (art. 1º, § 3º, da Lei nº 9.455/1997), crime preterdoloso julgado pelo juiz singular.",
-  "pegadinha": "Achar que toda morte ligada à tortura vai a julgamento no Tribunal do Júri ou desconfiar do termo “apenas”.",
-  "conhecimento": "O homicídio qualificado pela tortura exige dolo de matar (Júri), enquanto a tortura qualificada pela morte é preterdolosa (juízo singular).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-01-04",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Homicídio qualificado",
-  "subassunto": "Conexão teleológica, consequencial e ocasional",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a conexão ocasional tem previsão legal como qualificadora no art. 121, § 2º, V, do CP.",
-  "enunciado": "Ao subtrair bens de um depósito, Carlos reconhece um desafeto que entra no local e o mata por inimizade anterior, sem visar à execução, ocultação ou impunidade do delito patrimonial; nesse caso, o homicídio qualifica-se pela conexão ocasional, em concurso material com o furto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 121, § 2º, V, do Código Penal qualifica o homicídio apenas na conexão teleológica (para assegurar a execução de outro crime) e na consequencial (para garantir ocultação, impunidade ou vantagem de outro delito). Quando a morte acontece apenas por ocasião de outro crime, por inimizade pessoal sem vínculo com o delito patrimonial, há conexão ocasional. Como a lei não prevê a conexão ocasional como qualificadora, o agente responde pelo furto em concurso material com homicídio simples, salvo presença de outra qualificadora.",
-  "pegadinha": "Misturar o concurso material verdadeiro com o nome técnico real “conexão ocasional”, que não qualifica o homicídio.",
-  "conhecimento": "Apenas as conexões teleológica e consequencial qualificam o homicídio no art. 121, § 2º, V, do CP; a conexão ocasional não o qualifica.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-01-05",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Homicídio funcional",
-  "subassunto": "Parentesco por afinidade nas alíneas do art. 121, § 2º, VII",
-  "dificuldade": 5,
-  "raciocinio": "Comparar a extensão do parentesco na alínea “a” (só consanguíneo) e na alínea “b” (inclusive por afinidade) do art. 121, § 2º, VII, do CP.",
-  "enunciado": "Praticado em razão da função pública, o homicídio contra o sogro de um oficial de justiça incide na qualificadora do homicídio funcional, ao passo que o mesmo fato contra o sogro de um policial militar não configura tal qualificadora.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Com a Lei nº 15.134/2025, o art. 121, § 2º, VII, do Código Penal passou a tratar de forma diferente os dois grupos de agentes públicos. Na alínea “b”, que alcança membros do Judiciário, do Ministério Público, da Defensoria, da Advocacia Pública e oficiais de justiça, a lei protege expressamente parentes até o terceiro grau, inclusive por afinidade, como o sogro. Já na alínea “a”, voltada aos agentes de segurança pública, a proteção abrange apenas parentes consanguíneos até o terceiro grau, não cabendo estendê-la por analogia contra o réu.",
-  "pegadinha": "Presumir tratamento simétrico entre policiais e oficiais de justiça quanto ao parentesco por afinidade.",
-  "conhecimento": "No art. 121, § 2º, VII, do CP, a alínea “a” restringe-se ao parente consanguíneo até o terceiro grau, enquanto a alínea “b” inclui o parentesco por afinidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-01-06",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Homicídio qualificado",
-  "subassunto": "Arma de uso restrito ou proibido e concurso com porte ilegal",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a absorção do porte ilegal pelo homicídio qualificado do art. 121, § 2º, VIII, é absoluta ou cede diante de contexto fático distinto.",
-  "enunciado": "A qualificadora do homicídio cometido com emprego de arma de fogo de uso restrito ou proibido constitui norma penal em branco de natureza objetiva e sempre absorve o crime de porte ilegal da arma, ainda que este ocorra em contexto fático autônomo e destacado no tempo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A qualificadora do art. 121, § 2º, VIII, do Código Penal realmente é norma penal em branco de natureza objetiva, pois o conceito de arma de uso restrito ou proibido vem de regulamento (Decreto nº 11.615/2023). Em regra, o homicídio qualificado absorve a posse ou o porte ilegal quando a arma é usada apenas como meio na execução do crime. Entretanto, se ficar provado que o agente já portava a arma em contexto fático distinto e destacado no tempo, responde em concurso de crimes.",
-  "pegadinha": "Transformar a regra geral da consunção em regra absoluta mesmo quando há autonomia fática e temporal do porte.",
-  "conhecimento": "O homicídio qualificado do art. 121, § 2º, VIII, do CP só absorve o porte ilegal quando este integra a execução; em contexto fático distinto, há concurso de crimes.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-01-08",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Homicídio culposo",
-  "subassunto": "Causa de aumento pela fuga e natureza jurídica do perdão judicial",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a majorante da fuga no § 4º e a Súmula 18 do STJ sobre a natureza declaratória da sentença de perdão judicial.",
-  "enunciado": "No homicídio culposo, incide aumento de um terço se o agente foge para evitar prisão em flagrante; todavia, concedido o perdão judicial diante da gravidade das consequências morais suportadas pelo autor, a sentença tem natureza condenatória e subsiste para fins de reincidência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "De fato, o art. 121, § 4º, primeira parte, do Código Penal aumenta em um terço a pena do homicídio culposo quando o agente foge para evitar a prisão em flagrante. Porém, quando o juiz concede o perdão judicial do art. 121, § 5º (previsto como causa extintiva no art. 107, IX), a sentença não é condenatória. Segundo a Súmula 18 do STJ, ela é apenas declaratória da extinção da punibilidade, não gerando reincidência nem qualquer efeito penal ou extrapenal.",
-  "pegadinha": "Misturar a majorante verdadeira com a tese superada de que o perdão judicial teria natureza condenatória com efeitos secundários.",
-  "conhecimento": "Pela Súmula 18 do STJ, a sentença concessiva do perdão judicial (art. 121, § 5º, do CP) é declaratória da extinção da punibilidade, sem efeitos condenatórios.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-01-09",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Homicídio qualificado",
-  "subassunto": "Homicídio contra menor de 14 anos, teoria da atividade e bis in idem",
-  "dificuldade": 5,
-  "raciocinio": "Aplicar a teoria da atividade à idade da vítima e checar a independência de violência doméstica e a vedação ao bis in idem com o § 4º.",
-  "enunciado": "Se o agente atira em vítima de treze anos que morre após completar quatorze, incide a qualificadora do homicídio contra menor de quatorze anos, que independe de violência doméstica, vedada a cumulação com a causa de aumento etária do § 4º do art. 121.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A qualificadora do art. 121, § 2º, IX, do Código Penal (incluída pela Lei nº 14.344/2022) aplica-se a qualquer homicídio contra menor de catorze anos, independentemente de contexto doméstico ou familiar. Pela teoria da atividade (art. 4º do Código Penal), considera-se a idade da vítima no momento da conduta, e não na data da morte. Como a idade passou a qualificar o crime, não se pode cumular a antiga causa de aumento do art. 121, § 4º, sob pena de dupla punição pelo mesmo fato (bis in idem).",
-  "pegadinha": "Achar que a morte após os catorze anos afasta a qualificadora ou supor que a lei exige vínculo familiar.",
-  "conhecimento": "No homicídio contra menor de 14 anos (art. 121, § 2º, IX, do CP), a idade afere-se no momento da conduta, independe de violência doméstica e afasta a majorante do § 4º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-01-10",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Induzimento, instigação ou auxílio a suicídio ou automutilação",
-  "subassunto": "Crime formal, hediondez em rede social e lesão grave em menor de 14 anos",
-  "dificuldade": 5,
-  "raciocinio": "Verificar o alcance exato do art. 122, § 6º, do CP, que só desloca para o art. 129, § 2º, quando a lesão for gravíssima.",
-  "enunciado": "O induzimento à automutilação é crime formal e hediondo quando praticado por rede social; todavia, se a instigação dirigida a vítima de treze anos provoca lesão corporal de natureza grave, o autor responde diretamente pelo delito de lesão corporal grave do art. 129, § 1º, do Código Penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Após a Lei nº 13.968/2019, o crime do art. 122 do Código Penal passou a ser formal, e a Lei nº 14.811/2024 incluiu a forma praticada por rede social (§ 4º) no rol dos crimes hediondos (art. 1º, X, da Lei nº 8.072/1990). Contudo, o § 6º do art. 122 manda aplicar o crime de lesão corporal apenas quando a vítima menor de catorze anos sofre lesão gravíssima (art. 129, § 2º). Se a lesão for grave, o agente responde pelo próprio art. 122, § 1º, com a pena duplicada pelo § 3º, II.",
-  "pegadinha": "Trocar lesão corporal gravíssima (art. 129, § 2º) por lesão corporal grave (art. 129, § 1º) na regra do art. 122, § 6º, do CP.",
-  "conhecimento": "No art. 122, § 6º, do CP, somente a lesão gravíssima em vítima menor de 14 anos desloca a tipificação para o art. 129, § 2º; na lesão grave, permanece no art. 122 com pena duplicada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-01-11",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Aborto",
-  "subassunto": "Teoria pluralista e aborto majorado preterdoloso (art. 127 do CP)",
-  "dificuldade": 5,
-  "raciocinio": "Checar a exceção à teoria monista nos arts. 124 e 126 e a incidência do art. 127 pelos meios empregados mesmo sem morte do feto.",
-  "enunciado": "No aborto consentido por gestante maior e capaz, aplica-se excepcionalmente a teoria pluralista do concurso de pessoas; se dos meios empregados pelo terceiro resultar, por culpa, lesão corporal grave à gestante, incide o aumento de um terço ainda que o feto sobreviva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No aborto com consentimento válido, o Código Penal abre exceção à teoria monista e adota a teoria pluralista: a gestante responde pelo art. 124, parte final, e o terceiro responde pelo art. 126. Além disso, o art. 127 prevê forma preterdolosa que aumenta a pena do terceiro em um terço se a gestante sofre lesão grave por culpa, seja em consequência do aborto consumado, seja pelos meios empregados para provocá-lo. Por isso, a majorante incide mesmo quando o feto sobrevive.",
-  "pegadinha": "Supor que a sobrevivência do feto impede a aplicação do aumento de pena do art. 127 do CP.",
-  "conhecimento": "O aborto consentido segue a teoria pluralista (arts. 124 e 126) e a majorante preterdolosa do art. 127 incide pelos meios empregados ainda que o aborto não se consume.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-01-12",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Aborto legal",
-  "subassunto": "Feto anencefálico (ADPF 54) e aborto humanitário (art. 128, II)",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar a tese da ADPF 54 e os três requisitos legais do aborto humanitário no art. 128, II, do CP, que dispensa ordem judicial.",
-  "enunciado": "Embora a interrupção de gravidez de feto anencefálico não configure crime conforme o STF, o aborto humanitário em gestação resultante de estupro, ainda que praticado por médico com consentimento da vítima capaz, exige prévia autorização judicial para afastar a ilicitude da conduta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na ADPF 54, o STF decidiu que não há crime na interrupção da gravidez de feto anencefálico. Quanto ao aborto humanitário ou sentimental, previsto no art. 128, II, do Código Penal, a lei não exige autorização judicial. Para afastar a ilicitude, bastam três requisitos: ser praticado por médico, resultar a gravidez de estupro e haver consentimento prévio da gestante ou, quando incapaz, de seu representante legal.",
-  "pegadinha": "Acrescentar exigência inexistente de autorização judicial ao aborto decorrente de estupro previsto no art. 128, II, do CP.",
-  "conhecimento": "O aborto humanitário (art. 128, II, do CP) dispensa autorização judicial, exigindo apenas médico, gravidez resultante de estupro e consentimento.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-02-01",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Lesão corporal — conceito, consumação e crime único",
-  "subassunto": "Meios não violentos, dispensa de dor ou sangue e dupla ofensa física e psíquica",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a lesão corporal admite meios não violentos, dispensa dor ou sangramento e constitui crime único quando ofende corpo e mente ao mesmo tempo.",
-  "enunciado": "A lesão corporal é delito de forma livre, cuja consumação prescinde de dor ou efusão de sangue e admite meios não violentos, configurando crime único ainda que a mesma conduta ofenda simultaneamente a integridade física e a saúde psíquica da vítima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 129 do Código Penal pune a ofensa à integridade corporal ou à saúde de outra pessoa por qualquer meio, inclusive não violento, como a transmissão intencional de doença. A ausência de dor ou de sangramento não impede a consumação do crime, que é material e se completa com o efetivo dano anatômico, fisiológico ou mental. Além disso, se a mesma conduta causar simultaneamente lesão física e dano à saúde psíquica da vítima, configura-se crime único, e não concurso de crimes.",
-  "pegadinha": "Induzir a achar que lesão corporal exige violência física, dor ou sangue, ou que ferir o corpo e a mente gera dois crimes em concurso.",
-  "conhecimento": "A lesão corporal (art. 129 do CP) é crime de forma livre, independe de dor ou sangramento e forma crime único diante de ofensa simultânea física e psíquica.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-02-02",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Lesão corporal grave — incapacidade para ocupações habituais",
-  "subassunto": "Atividades não remuneradas, exame complementar fora do prazo e prova testemunhal",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir ocupações habituais de trabalho remunerado e verificar o entendimento sobre o exame complementar do art. 168, §§ 2º e 3º, do CPP.",
-  "enunciado": "A lesão corporal grave por incapacidade para ocupações habituais por mais de trinta dias alcança qualquer atividade cotidiana lícita, ainda que não remunerada, e o atraso no exame complementar não o invalida, podendo sua falta ser suprida por prova testemunhal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na lesão corporal grave do art. 129, § 1º, I, do Código Penal, a expressão “ocupações habituais” abrange toda atividade lícita feita com regularidade pela vítima, inclusive lazer, estudos ou rotinas de idosos e crianças, sem exigir remuneração. Embora a regra seja realizar exame complementar logo após os trinta dias (art. 168, § 2º, do CPP), o STJ entende que esse prazo não é peremptório, sendo válido o laudo feito depois. Ademais, o próprio art. 168, § 3º, do CPP autoriza que a falta do exame complementar seja suprida por prova testemunhal.",
-  "pegadinha": "Confundir ocupações habituais com trabalho remunerado ou supor que o atraso no exame complementar anula a prova e impede o suprimento por testemunhas.",
-  "conhecimento": "As ocupações habituais do art. 129, § 1º, I, do CP incluem atividades lícitas não remuneradas, e o exame complementar não tem prazo peremptório, admitindo suprimento testemunhal (CPP, art. 168, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-02-03",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Lesão corporal grave — perigo de vida",
-  "subassunto": "Natureza exclusivamente preterdolosa e distinção com tentativa de homicídio",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se o resultado agravador “perigo de vida” admite dolo ou apenas culpa.",
-  "enunciado": "Embora a qualificadora do perigo de vida exija demonstração pericial de risco real, concreto e imediato de morte, admite-se sua incidência tanto quando o resultado agravador decorre de culpa quanto quando o agente age com dolo direto de submeter a vítima a esse risco.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A qualificadora do perigo de vida (art. 129, § 1º, II, do Código Penal) exige mesmo perigo real, concreto e imediato comprovado por laudo pericial, não bastando risco presumido. Contudo, trata-se de hipótese exclusivamente preterdolosa: há dolo na agressão inicial e culpa no resultado agravador. Se o agente age com dolo de colocar a vida da vítima em perigo, ele assume o risco da morte e responde por tentativa de homicídio, e não por lesão corporal grave.",
-  "pegadinha": "Misturar a exigência verdadeira de laudo com risco concreto à ideia falsa de que o perigo de vida admite dolo no resultado agravador.",
-  "conhecimento": "O perigo de vida do art. 129, § 1º, II, do CP é exclusivamente preterdoloso; havendo dolo quanto ao risco de morte, caracteriza-se tentativa de homicídio.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-02-04",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Lesão corporal contra gestante — aceleração de parto e aborto",
-  "subassunto": "Distinção entre os §§ 1º, IV, e 2º, V, e exigência de ciência da gravidez",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a diferença entre nascimento prematuro com vida e morte do feto, além da exigência de ciência da gravidez para afastar responsabilidade objetiva.",
-  "enunciado": "Na lesão corporal dolosa contra gestante, ocorrendo a expulsão prematura do feto com vida configura-se aceleração de parto, ao passo que a morte do feto qualifica o delito pelo resultado aborto ainda que o agressor desconhecesse totalmente o estado gravídico sem sinais aparentes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "De fato, se a lesão corporal dolosa antecipa o nascimento e o feto nasce vivo, configura-se a lesão grave por aceleração de parto (art. 129, § 1º, IV, do Código Penal), enquanto a morte do feto caracteriza a lesão gravíssima pelo aborto (art. 129, § 2º, V). Porém, tanto numa quanto noutra qualificadora preterdolosa é indispensável que o agressor tenha ciência do estado de gravidez da vítima, ou que este seja perceptível. Se ele desconhecia por completo a gestação sem nenhum sinal aparente, a qualificadora não incide, evitando responsabilidade penal objetiva.",
-  "pegadinha": "Acertar a distinção entre aceleração de parto e aborto no início para esconder, no final, a dispensa indevida da ciência da gravidez.",
-  "conhecimento": "As qualificadoras de aceleração de parto (art. 129, § 1º, IV) e aborto (art. 129, § 2º, V) são preterdolosas e exigem ciência ou previsibilidade do estado gravídico.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-02-05",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Lesão corporal gravíssima — enfermidade incurável e incapacidade para o trabalho",
-  "subassunto": "Transmissão dolosa de HIV e alcance da incapacidade laboral permanente",
-  "dificuldade": 5,
-  "raciocinio": "Checar o enquadramento jurisprudencial da transmissão dolosa do HIV e os requisitos da incapacidade permanente para o trabalho.",
-  "enunciado": "A transmissão dolosa do vírus HIV configura lesão corporal gravíssima por enfermidade incurável, ao passo que a qualificadora da incapacidade permanente para o trabalho exige inaptidão duradoura, ainda que não perpétua, para o exercício de atividade laboral remunerada em geral.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Conforme entendimento do STF e do STJ, quem transmite dolosamente o vírus HIV, doença sem cura conhecida no estágio atual da medicina, responde por lesão corporal gravíssima por enfermidade incurável (art. 129, § 2º, II, do Código Penal). Já a qualificadora do art. 129, § 2º, I, refere-se a atividade laboral remunerada e exige incapacidade duradoura — não necessariamente perpétua — para o trabalho em geral, e não apenas para a profissão específica exercida antes pela vítima.",
-  "pegadinha": "Fazer o candidato duvidar de que transmitir HIV seja lesão gravíssima ou pensar que permanente exige incapacidade perpétua.",
-  "conhecimento": "Transmissão dolosa de HIV tipifica o art. 129, § 2º, II, do CP, e a incapacidade permanente do inciso I exige inaptidão duradoura para o labor remunerado em geral.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-02-06",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Lesão corporal seguida de morte e marco legal do crime organizado",
-  "subassunto": "Inadmissibilidade de tentativa, qualificadora do § 3º-A e ressalva do § 8º-A",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a incompatibilidade da tentativa com o preterdolo, a pena do § 3º-A e a exclusão expressa do aumento do § 8º-A (Lei 15.358/2026).",
-  "enunciado": "A lesão corporal seguida de morte nunca admite tentativa e, se praticada no contexto do marco legal do combate ao crime organizado, sujeita-se à reclusão de vinte a quarenta anos, ressalvada a inaplicabilidade do aumento de dois terços previsto no § 8º-A do art. 129 do Código Penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lesão corporal seguida de morte (art. 129, § 3º, do Código Penal) é crime preterdoloso, pois o resultado morte decorre de culpa, o que torna juridicamente impossível a tentativa. A Lei nº 15.358/2026 incluiu o § 3º-A, cominando reclusão de 20 a 40 anos se esse crime ocorrer no contexto ou para consecução das condutas do art. 2º do marco legal do combate ao crime organizado. Para evitar dupla punição pelo mesmo fato, o § 8º-A ressalva expressamente o § 3º-A ao prever o aumento de dois terços para integrantes de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada.",
-  "pegadinha": "Usar “nunca” em item correto e cobrar a ressalva expressa que impede cumular o § 3º-A com o aumento de 2/3 do § 8º-A.",
-  "conhecimento": "A lesão seguida de morte não admite tentativa; no contexto do art. 2º da Lei 15.358/2026, aplica-se o § 3º-A (20 a 40 anos), afastado o aumento do § 8º-A do art. 129 do CP.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-02-07",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Lesão corporal privilegiada e substituição por multa",
-  "subassunto": "Abrangência do § 4º e vedação de multa isolada na violência doméstica contra a mulher",
-  "dificuldade": 5,
-  "raciocinio": "Separar o alcance amplo da causa de diminuição do § 4º da proibição legal de multa isolada em violência doméstica contra a mulher.",
-  "enunciado": "A redução de pena por relevante valor social ou moral aplica-se a qualquer modalidade dolosa de lesão corporal, sendo facultado ao juiz substituir a pena privativa de liberdade por multa isolada na lesão leve praticada em violência doméstica contra a mulher.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A causa de diminuição de pena de um sexto a um terço do art. 129, § 4º, do Código Penal alcança todas as formas dolosas de lesão corporal, inclusive grave, gravíssima, seguida de morte e violência doméstica. Entretanto, embora o § 5º preveja a substituição da pena de detenção por multa nas lesões não graves, o art. 17 da Lei Maria da Penha proíbe expressamente a substituição que implique pagamento isolado de multa nos casos de violência doméstica e familiar contra a mulher. Além disso, os §§ 9º e 13 do art. 129 passaram a cominar pena de reclusão, e não de detenção.",
-  "pegadinha": "Acertar a abrangência ampla do privilégio do § 4º e, ao fim, estender indevidamente a substituição por multa isolada à violência doméstica contra a mulher.",
-  "conhecimento": "O privilégio do art. 129, § 4º, vale para toda lesão dolosa, mas é vedada a substituição por multa isolada em violência doméstica contra a mulher (Lei Maria da Penha, art. 17).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-02-08",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Lesão corporal culposa e perdão judicial",
-  "subassunto": "Especialidade do CTB, aplicação do § 8º e efeitos da sentença concessiva",
-  "dificuldade": 5,
-  "raciocinio": "Verificar a aplicação do perdão judicial do CP ao art. 303 do CTB e a natureza declaratória da sentença sem efeito para reincidência.",
-  "enunciado": "Embora a lesão corporal culposa na direção de veículo automotor sujeite-se ao CTB pela especialidade, admite-se nessa hipótese o perdão judicial do Código Penal, cuja sentença tem natureza declaratória de extinção da punibilidade e não gera reincidência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Quando a lesão corporal culposa ocorre na direção de veículo automotor, aplica-se o art. 303 do CTB em vez do art. 129, § 6º, do Código Penal, por força do princípio da especialidade. Mesmo assim, admite-se o perdão judicial previsto no art. 129, § 8º, do Código Penal (remetido ao art. 121, § 5º) se as consequências atingirem o próprio agente de forma tão grave que a pena se torne desnecessária. Conforme a Súmula 18 do STJ e o art. 120 do Código Penal, a sentença que concede perdão judicial é declaratória de extinção da punibilidade e não produz efeitos para reincidência.",
-  "pegadinha": "Sugerir conflito entre a especialidade do CTB e o perdão judicial do CP, ou induzir dúvida sobre os efeitos da sentença na reincidência.",
-  "conhecimento": "O perdão judicial do art. 129, § 8º, do CP aplica-se ao art. 303 do CTB, tem natureza declaratória (Súmula 18 do STJ) e não gera reincidência (art. 120 do CP).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-02-09",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Majorantes do art. 129, § 7º — idade da vítima e grupo de extermínio",
-  "subassunto": "Restrição à modalidade dolosa e inexistência de hediondez na lesão por grupo de extermínio",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a majorante etária restringe-se à lesão dolosa e se a lesão praticada por grupo de extermínio integra o rol da Lei 8.072/1990.",
-  "enunciado": "O aumento de um terço da pena pela idade da vítima menor de quatorze ou maior de sessenta anos aplica-se apenas à lesão corporal dolosa, mas a lesão praticada por grupo de extermínio adquire natureza hedionda à semelhança do homicídio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 129, § 7º, do Código Penal manda aumentar a pena em um terço nas hipóteses do art. 121, §§ 4º e 6º, e a majorante relativa à vítima menor de 14 ou maior de 60 anos incide mesmo apenas na lesão corporal dolosa, exigindo ciência da idade. Contudo, ao contrário do homicídio praticado em atividade típica de grupo de extermínio, a lesão corporal cometida por grupo de extermínio ou milícia privada não é crime hediondo, pois não consta no rol legal do art. 1º da Lei nº 8.072/1990.",
-  "pegadinha": "Usar “apenas” na parte verdadeira e estender à lesão corporal a hediondez prevista apenas para o homicídio em atividade típica de grupo de extermínio.",
-  "conhecimento": "A majorante etária do art. 129, § 7º, só vale na lesão dolosa, e a lesão praticada por grupo de extermínio não constitui crime hediondo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-02-10",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Lesão corporal em violência doméstica — §§ 9º e 11 do art. 129",
-  "subassunto": "Natureza objetiva, relação de trabalho doméstico (Lei 15.455/2026) e vítima com deficiência",
-  "dificuldade": 5,
-  "raciocinio": "Verificar a compatibilidade do § 9º com agravante subjetiva, a inclusão do trabalho doméstico em 2026 e o aumento do § 11 para pessoa com deficiência.",
-  "enunciado": "A lesão corporal qualificada pela violência doméstica tem natureza objetiva compatível com a agravante do motivo fútil, alcança quem se prevalece das relações de trabalho doméstico e sofre aumento de um terço se praticada contra pessoa com deficiência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Segundo o STJ, a qualificadora da violência doméstica (art. 129, § 9º, do Código Penal) tem caráter objetivo e pode conviver com agravantes subjetivas, como o motivo fútil, sem configurar dupla punição indevida. Com a Lei nº 15.455/2026, o § 9º passou a abranger expressamente a lesão contra pessoa com relação de trabalho doméstico ou quando o agente se prevalece das relações de trabalho doméstico. Além disso, nos termos do art. 129, § 11, a pena do § 9º é aumentada de um terço se o crime for cometido contra pessoa com deficiência.",
-  "pegadinha": "Induzir a rejeitar a soma com motivo fútil por suposto bis in idem ou desconhecer a inclusão expressa do trabalho doméstico no § 9º em 2026.",
-  "conhecimento": "O art. 129, § 9º (redação da Lei 15.455/2026), é qualificadora objetiva compatível com motivo fútil, inclui relações de trabalho doméstico e recebe aumento de 1/3 se a vítima tiver deficiência (§ 11).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-02-12",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Lesão corporal contra a mulher por razões da condição de sexo feminino",
-  "subassunto": "Alcance fora do âmbito doméstico e nova pena da Lei 14.994/2024",
-  "dificuldade": 5,
-  "raciocinio": "Verificar as duas hipóteses de razões da condição de sexo feminino e a pena atual do art. 129, § 13, após a Lei 14.994/2024.",
-  "enunciado": "A lesão corporal praticada contra mulher por menosprezo ou discriminação à condição de sexo feminino, ainda que fora do âmbito doméstico e familiar, configura a qualificadora do art. 129, § 13, do Código Penal, apenada com reclusão de um a quatro anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Por remissão ao art. 121-A, § 1º, do Código Penal, há razões da condição de sexo feminino tanto na violência doméstica e familiar quanto no menosprezo ou discriminação à condição de mulher, o que permite a incidência do art. 129, § 13, mesmo fora do ambiente doméstico. Contudo, a pena indicada corresponde à redação revogada da Lei nº 14.188/2021. Com a Lei nº 14.994/2024, a pena do art. 129, § 13 (assim como a do § 9º), foi elevada para reclusão de dois a cinco anos.",
-  "pegadinha": "Combinar a regra correta sobre discriminação fora do âmbito doméstico com a pena antiga de um a quatro anos, revogada pela Lei 14.994/2024.",
-  "conhecimento": "A qualificadora do art. 129, § 13, do CP abrange menosprezo ou discriminação fora da violência doméstica, mas tem pena atual de reclusão de 2 a 5 anos (Lei 14.994/2024).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-03-01",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Perigo de contágio venéreo",
-  "subassunto": "Ação penal condicionada e crime de mão própria (art. 130 do CP)",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se o art. 130 é o único crime de ação condicionada do Capítulo III e se admite participação mesmo sem coautoria.",
-  "enunciado": "Entre os crimes de periclitação da vida e da saúde previstos no Código Penal, apenas o perigo de contágio venéreo procede mediante representação, delito classificado como de mão própria que, embora incompatível com a coautoria, admite a participação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Nos crimes de periclitação da vida e da saúde (arts. 130 a 136 do CP), somente o perigo de contágio venéreo exige representação da vítima para iniciar o processo (art. 130, § 2º, do CP); todos os demais são de ação penal pública incondicionada. Além disso, como o crime só pode ser praticado pessoalmente por quem está contaminado, mediante ato sexual ou libidinoso, ele é de mão própria. Por isso, não existe coautoria, mas outra pessoa pode atuar como partícipe, por exemplo instigando o agente a praticar o ato.",
-  "pegadinha": "Usar a palavra “apenas” em um item verdadeiro e juntar ação penal com a diferença entre coautoria e participação no crime de mão própria.",
-  "conhecimento": "O art. 130 é o único delito do Capítulo III dependente de representação e, por ser de mão própria, afasta a coautoria sem impedir a participação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-03-02",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Perigo de contágio de moléstia grave",
-  "subassunto": "Forma livre, dolo específico e consequência da lesão grave (art. 131 do CP)",
-  "dificuldade": 5,
-  "raciocinio": "Separar o que acontece quando a contaminação produz lesão leve (absorvida) de quando produz lesão grave ou morte (crime mais grave).",
-  "enunciado": "O crime de perigo de contágio de moléstia grave é de forma livre e exige dolo específico de transmitir a enfermidade, de modo que, caso a contaminação se concretize e produza lesão corporal leve ou grave na vítima, tais resultados restam absorvidos pelo delito de perigo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No art. 131 do CP, o agente pode usar qualquer meio capaz de transmitir a doença (crime de forma livre) e precisa agir com a intenção específica de contaminar a vítima. Se a transmissão ocorrer e causar apenas lesão leve, essa lesão fica absorvida pelo crime do art. 131. Porém, se a doença gerar lesão corporal grave ou morte, o agente responde pelo crime de lesão corporal grave ou de homicídio, que não ficam absorvidos pelo delito de perigo.",
-  "pegadinha": "Colocar duas regras verdadeiras no início e estender a absorção, que só vale para a lesão leve, também para a lesão corporal grave.",
-  "conhecimento": "No art. 131 do CP, a lesão leve decorrente do contágio é absorvida, mas a lesão grave ou a morte atraem a responsabilização pelo crime de dano correspondente.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-03-03",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Perigo para a vida ou saúde de outrem",
-  "subassunto": "Subsidiariedade expressa, perigo concreto e consentimento do ofendido (art. 132 do CP)",
-  "dificuldade": 5,
-  "raciocinio": "Verificar a cláusula subsidiária do art. 132, a exigência de vítima determinada sob perigo concreto e a indisponibilidade do bem jurídico.",
-  "enunciado": "O crime de perigo para a vida ou saúde de outrem possui natureza expressamente subsidiária, exige exposição de pessoa determinada a perigo concreto, direto e iminente, e sua configuração subsiste ainda que haja consentimento do ofendido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 132 do CP traz a cláusula “se o fato não constitui crime mais grave”, o que o torna um delito expressamente subsidiário. Para existir o crime, é preciso comprovar perigo concreto, imediato (iminente) e dirigido a pessoa certa e determinada (direto), pois se o risco atingir número indeterminado de pessoas haverá crime de perigo comum. Como a vida e a saúde são bens indisponíveis, o fato de a vítima concordar com o risco não afasta o delito.",
-  "pegadinha": "Levar o candidato a achar que o consentimento da vítima elimina o crime quando ela aceita se expor ao perigo.",
-  "conhecimento": "O art. 132 do CP é expressamente subsidiário, exige perigo concreto, direto e iminente contra vítima determinada e torna irrelevante o consentimento do ofendido.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-03-04",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Perigo para a vida ou saúde de outrem",
-  "subassunto": "Majorante do transporte irregular de trabalhadores (art. 132, parágrafo único, do CP)",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a fração exata da causa de aumento do parágrafo único do art. 132 (1/6 a 1/3, e não 1/3 fixo).",
-  "enunciado": "João transportou trabalhadores para prestação de serviços em estabelecimento rural sem observância das normas legais, expondo dolosamente a vida deles a perigo direto e iminente; nesse caso, aplica-se ao delito do art. 132 do Código Penal aumento de pena fixo de um terço.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O caso descrito se encaixa perfeitamente no crime do art. 132 do CP com a causa de aumento prevista no parágrafo único, que trata do transporte irregular de pessoas para prestação de serviços em estabelecimentos de qualquer natureza. No entanto, a lei prevê que a pena será aumentada de um sexto a um terço, e não em fração fixa de um terço. A fração fixa de um terço aparece em outros crimes do mesmo capítulo, como abandono de incapaz e maus-tratos.",
-  "pegadinha": "Trocar a fração variável de 1/6 a 1/3 do art. 132, parágrafo único, pela fração fixa de 1/3 usada nos arts. 133, § 3º, e 136, § 3º.",
-  "conhecimento": "No art. 132, parágrafo único, do CP, o transporte irregular de trabalhadores aumenta a pena de 1/6 a 1/3.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-03-05",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Abandono de incapaz",
-  "subassunto": "Conceito penal de incapaz e exigência de perigo concreto (art. 133 do CP)",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir incapacidade civil da incapacidade fática de se defender e verificar se houve exposição efetiva a perigo.",
-  "enunciado": "Para a caracterização do abandono de incapaz, o conceito de incapacidade prescinde do enquadramento civil da vítima, mas a tipicidade do fato exige perigo concreto, ficando afastada se o responsável deixar a pessoa em local onde será prontamente assistida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No art. 133 do CP, incapaz não é apenas quem a lei civil considera incapaz, mas qualquer pessoa que, por qualquer motivo, não consiga se defender sozinha dos riscos do abandono. Além disso, trata-se de crime de perigo concreto, que exige risco real à vida ou à saúde da vítima. Por isso, não há crime se o responsável deixa a pessoa em hospital ou creche onde receberá atendimento imediato, sem ficar exposta a perigo.",
-  "pegadinha": "Misturar a ideia de que a incapacidade independe do Direito Civil com a exclusão do crime quando o incapaz é deixado em local seguro com pronta assistência.",
-  "conhecimento": "O art. 133 do CP adota conceito fático de incapacidade e exige perigo concreto, afastado quando há pronta assistência no local.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-03-06",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Abandono de incapaz",
-  "subassunto": "Natureza preterdolosa das qualificadoras e penas da Lei 15.163/2025 (art. 133, §§ 2º e 3º, do CP)",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se o agente teve culpa ou dolo eventual quanto à morte, pois a qualificadora do art. 133, § 2º, é exclusivamente preterdolosa.",
-  "enunciado": "Se Carlos, curador de pessoa incapaz de defender-se, abandoná-la em lugar ermo assumindo e aceitando o risco de sua morte, que efetivamente ocorre, responderá por abandono de incapaz qualificado pela morte, com pena de reclusão de 8 a 14 anos aumentada de um terço.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Embora a Lei nº 15.163/2025 tenha de fato elevado a pena do abandono de incapaz com resultado morte para reclusão de 8 a 14 anos (art. 133, § 2º, do CP) e o § 3º preveja aumento de um terço para curador e lugar ermo, essa qualificadora é preterdolosa. Isso significa que o agente precisa ter dolo no abandono, mas apenas culpa no resultado morte. Como Carlos assumiu e aceitou o risco de matar (dolo eventual), ele responde por homicídio, e não por abandono de incapaz qualificado.",
-  "pegadinha": "Apresentar a pena correta atualizada pela Lei 15.163/2025 e as majorantes reais do § 3º para disfarçar o dolo eventual, que afasta a figura preterdolosa.",
-  "conhecimento": "As qualificadoras do art. 133, §§ 1º e 2º, exigem culpa no resultado; se houver dolo direto ou eventual de morte, o agente responde por homicídio.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-03-07",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Exposição ou abandono de recém-nascido",
-  "subassunto": "Comunicabilidade da elementar subjetiva e desonra alheia (art. 134 do CP)",
-  "dificuldade": 5,
-  "raciocinio": "Aplicar o art. 30 do CP ao terceiro que ajuda a mãe, mas negar o privilégio do art. 134 ao marido que oculta desonra alheia.",
-  "enunciado": "O terceiro que, ciente do motivo, auxilia a mãe a abandonar recém-nascido para ocultar desonra própria responde pelo art. 134 do Código Penal, mas o marido que sozinho abandona o bebê sob seus cuidados, fruto de traição da esposa, responde por abandono de incapaz.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No art. 134 do CP, a finalidade de ocultar desonra própria é uma elementar do crime e, pela regra do art. 30 do CP, comunica-se aos coautores e partícipes que saibam desse motivo e atuem junto com a mãe. Já o marido que, sozinho e indignado com a traição da esposa, abandona o recém-nascido sob seus cuidados não oculta desonra própria, mas alheia. Por faltar essa exigência do tipo privilegiado, ele responde pelo crime mais grave de abandono de incapaz (art. 133 do CP).",
-  "pegadinha": "Contrastar o terceiro estranho beneficiado pela forma privilegiada com o marido traído enquadrado no crime mais grave de abandono de incapaz.",
-  "conhecimento": "A desonra própria do art. 134 comunica-se ao partícipe ciente do motivo (art. 30 do CP), mas não beneficia quem abandona o recém-nascido por desonra alheia.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-03-08",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Exposição ou abandono de recém-nascido",
-  "subassunto": "Consumação e cabimento de tentativa nas formas comissiva e omissiva (art. 134 do CP)",
-  "dificuldade": 5,
-  "raciocinio": "Checar a classificação quanto ao momento consumativo e lembrar que a modalidade omissiva é unissubsistente e não admite tentativa.",
-  "enunciado": "O crime de exposição ou abandono de recém-nascido classifica-se como instantâneo de efeitos permanentes e admite a modalidade tentada tanto na forma comissiva quanto na omissiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 134 do CP é de fato crime instantâneo de efeitos permanentes, pois se consuma no instante da exposição ou do abandono, mas seus efeitos seguem enquanto o bebê permanece em perigo. Quanto à tentativa, ela só é possível na modalidade comissiva, quando a ação pode ser dividida em etapas, como levar o bebê até um local ermo e ser impedido antes de deixá-lo. Na modalidade omissiva, o crime ocorre em ato único (unissubsistente), não admitindo tentativa.",
-  "pegadinha": "Acertar a classificação mais técnica no começo e estender a possibilidade de tentativa também para a modalidade omissiva.",
-  "conhecimento": "O art. 134 do CP é crime instantâneo de efeitos permanentes e só admite tentativa na forma comissiva, nunca na omissiva.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-03-09",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Omissão de socorro",
-  "subassunto": "Risco pessoal, assistência mediata e recusa da vítima (art. 135 do CP)",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se o risco pessoal dispensa também o pedido de socorro à autoridade pública e se a recusa da vítima torna o fato atípico.",
-  "enunciado": "Mesmo diante de risco pessoal concreto que impeça a prestação de assistência imediata a pessoa ferida ao desamparo, configura-se a omissão de socorro se o agente, podendo acionar a autoridade pública, deixa de fazê-lo, ainda que a vítima recuse auxílio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 135 do CP, o risco pessoal só dispensa o agente de prestar o socorro diretamente com as próprias mãos (assistência imediata). Se mesmo assim ele pode chamar a autoridade pública (assistência mediata) e se omite, comete o crime de omissão de socorro. Além disso, a recusa da vítima em receber ajuda não elimina o delito, pois a vida e a saúde são bens indisponíveis.",
-  "pegadinha": "Juntar dois fatores que parecem desculpar a omissão pelo senso comum — o risco pessoal e a recusa da própria vítima — quando nenhum dos dois afasta o crime nesse cenário.",
-  "conhecimento": "Na omissão de socorro, o risco pessoal não dispensa o pedido de auxílio à autoridade pública e a recusa da vítima é irrelevante.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-03-10",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Condicionamento de atendimento médico-hospitalar",
-  "subassunto": "Norma penal em branco homogênea: emergência versus urgência (art. 135-A do CP)",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se o art. 135-A abrange formulários administrativos e se pode ser estendido ao atendimento de urgência da Lei 9.656/1998.",
-  "enunciado": "O crime de condicionamento de atendimento médico-hospitalar emergencial abrange tanto a exigência de cheque-caução quanto a imposição de preenchimento prévio de formulários administrativos, aplicando-se igualmente aos casos classificados legalmente como de urgência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 135-A do CP pune tanto exigir cheque-caução ou outra garantia quanto impor o preenchimento prévio de formulários administrativos como condição para o atendimento emergencial. Porém, trata-se de norma penal em branco homogênea completada pelo art. 35-C da Lei nº 9.656/1998, que separa emergência (risco imediato de vida ou lesões irreparáveis) de urgência (acidentes pessoais ou complicações gestacionais). Como a lei penal cita apenas atendimento emergencial, não se pode estender o crime aos casos de urgência, pois é proibida a analogia prejudicial ao réu.",
-  "pegadinha": "Tratar urgência e emergência como sinônimos após afirmar corretamente a inclusão dos formulários administrativos.",
-  "conhecimento": "O art. 135-A do CP aplica-se somente ao atendimento de emergência (art. 35-C, I, da Lei 9.656/1998), não alcançando o de urgência.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-03-11",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Condicionamento de atendimento médico-hospitalar",
-  "subassunto": "Consumação formal e causa de aumento por lesão grave (art. 135-A do CP)",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar que a consumação prescinde da entrega da garantia e conferir a fração exata da majorante do parágrafo único do art. 135-A.",
-  "enunciado": "O crime do art. 135-A do Código Penal consuma-se com a mera exigência da garantia ou do preenchimento prévio de formulários como condição para o atendimento emergencial, independentemente de anuência do paciente, aumentando-se a pena até o dobro se da negativa resultar lesão corporal grave.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O crime do art. 135-A do CP é formal, ou seja, fica consumado no momento em que o agente faz a exigência indevida para liberar o atendimento de emergência, mesmo que o paciente se recuse a assinar ou entregar a garantia. Além disso, o parágrafo único do art. 135-A determina que a pena é aumentada até o dobro se a recusa de atendimento gerar lesão corporal grave, e até o triplo se resultar morte. Essa fração difere da omissão de socorro do art. 135, que aumenta de metade na lesão grave.",
-  "pegadinha": "Fazer o candidato confundir o aumento “até o dobro” do art. 135-A com o aumento “de metade” do art. 135, ou achar que o paciente precisa ceder à exigência.",
-  "conhecimento": "O art. 135-A do CP é crime formal consumado com a mera exigência e tem pena aumentada até o dobro se da negativa resultar lesão corporal grave.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-03-12",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Rixa qualificada",
-  "subassunto": "Rixoso vítima de lesão grave e ingresso posterior ao resultado qualificador (art. 137, parágrafo único, do CP)",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que o rixoso ferido gravemente responde pela qualificada, mas quem entra na rixa após o resultado qualificador responde apenas pela forma simples.",
-  "enunciado": "Durante uma rixa, Pedro sofreu lesão corporal grave e, somente após esse resultado, Marcos ingressou na contenda; nesse cenário, tanto Pedro, mesmo sendo a vítima da lesão, quanto Marcos responderão pelo crime de rixa qualificada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No art. 137, parágrafo único, do CP, até mesmo o participante que sofre a lesão corporal grave responde por rixa qualificada, pois a lei não faz exceção em seu favor. Contudo, quem entra na briga somente depois que a lesão grave ou a morte já aconteceu não concorreu para esse resultado. Por isso, Marcos responde apenas por rixa simples (art. 137, caput, do CP), e não pela forma qualificada.",
-  "pegadinha": "Acertar o detalhe contraintuitivo sobre o rixoso ferido responder pela forma qualificada e esconder o erro na situação de quem aderiu após o resultado.",
-  "conhecimento": "Na rixa qualificada, responde pela majoração o próprio rixoso gravemente ferido e quem saiu antes do resultado, mas não quem ingressou na briga depois dele.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-04-01",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Calúnia e difamação",
-  "subassunto": "Propalação, divulgação e crime contra os mortos",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se quem divulga calúnia sabendo-a falsa recebe a mesma pena e se a punição contra mortos vale só para calúnia.",
-  "enunciado": "Incorre na mesma pena da calúnia quem, ciente da falsidade, apenas divulga imputação falsa de crime atribuída a pessoa já falecida, ao passo que a difamação não é punível contra os mortos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 138, § 1º, do Código Penal, quem propala ou divulga a calúnia sabendo que ela é falsa sofre a mesma pena de quem criou a mentira. O § 2º do mesmo artigo prevê expressamente que a calúnia contra os mortos é punível. Já no art. 139 não existe previsão semelhante, razão pela qual a difamação contra mortos não é punida.",
-  "pegadinha": "Usar “apenas” na conduta de divulgar e juntar a diferença de punibilidade contra mortos para induzir o candidato a achar o item restritivo ou incorreto.",
-  "conhecimento": "Propalar ou divulgar calúnia sabendo da falsidade gera a mesma pena, e apenas a calúnia é punível contra os mortos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-04-02",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Difamação",
-  "subassunto": "Exceção da verdade e nexo com a função pública",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se o fato desonroso narrado sobre o servidor público tem relação com o exercício das funções dele.",
-  "enunciado": "Caso Pedro relate a colegas de repartição fato desonroso, porém verdadeiro e não criminoso, relativo à vida privada de um servidor público, ficará isento de responder por difamação se provar a veracidade da imputação mediante exceção da verdade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na difamação, prevista no art. 139 do Código Penal, o crime ocorre mesmo quando o fato ofensivo à reputação é verdadeiro. Pelo parágrafo único do art. 139, a exceção da verdade só é admitida se o ofendido for funcionário público e a ofensa estiver ligada ao exercício de suas funções. Como o episódio diz respeito à vida privada do servidor, não cabe exceção da verdade.",
-  "pegadinha": "Colocar um servidor público como vítima em ambiente de repartição para fazer parecer que a exceção da verdade seria admitida, escondendo que o fato é da vida privada.",
-  "conhecimento": "A exceção da verdade na difamação exige dois requisitos juntos: vítima funcionário público e ofensa ligada ao exercício da função.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-04-03",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Crimes contra a honra",
-  "subassunto": "Pessoa jurídica como sujeito passivo",
-  "dificuldade": 5,
-  "raciocinio": "Separar honra objetiva de honra subjetiva e lembrar o único tipo de crime que a pessoa jurídica pode praticar.",
-  "enunciado": "A pessoa jurídica pode figurar como sujeito passivo de difamação e, apenas quando lhe for imputada falsamente a prática de crime ambiental, de calúnia, sendo incabível contra ela o delito de injúria.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A pessoa jurídica tem reputação no mercado, ou seja, honra objetiva, por isso pode ser vítima de difamação (art. 139 do Código Penal). Também pode sofrer calúnia (art. 138), mas somente quando o fato criminoso falsamente atribuído for crime ambiental, único campo em que ela pode ser responsabilizada penalmente. Já a injúria (art. 140) protege a dignidade e o decoro, que são próprios da pessoa física.",
-  "pegadinha": "Empregar “apenas” para a calúnia contra pessoa jurídica e afirmar que ela pode sofrer dois dos três crimes contra a honra, o que soa estranho a quem não estudou o ponto.",
-  "conhecimento": "Pessoa jurídica pode ser vítima de difamação e de calúnia ligada a crime ambiental, mas nunca de injúria.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-04-04",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Injúria",
-  "subassunto": "Perdão judicial e inaplicabilidade à difamação",
-  "dificuldade": 5,
-  "raciocinio": "Conferir quais crimes contra a honra admitem o perdão judicial por provocação ou retorsão imediata.",
-  "enunciado": "O juiz pode deixar de aplicar a pena quando o ofendido, de forma reprovável, provocou diretamente a ofensa ou no caso de retorsão imediata consistente em outra injúria, hipótese de perdão aplicável tanto à injúria quanto à difamação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 140, § 1º, I e II, do Código Penal autoriza o juiz a deixar de aplicar a pena quando o ofendido provocou diretamente a injúria de forma reprovável ou quando houve retorsão imediata consistente em outra injúria. Contudo, esse perdão judicial é previsto exclusivamente para o crime de injúria. Ele não se estende à difamação nem à calúnia.",
-  "pegadinha": "Reproduzir corretamente as duas hipóteses do art. 140, § 1º, e ampliar o benefício no final para abranger também a difamação.",
-  "conhecimento": "O perdão judicial por provocação reprovável ou retorsão imediata do art. 140, § 1º, aplica-se somente à injúria.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-04-05",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Injúria real e ação penal",
-  "subassunto": "Cúmulo de penas e dispensa de queixa quando há lesão corporal",
-  "dificuldade": 5,
-  "raciocinio": "Combinar a regra do cúmulo de penas do art. 140, § 2º, com a exceção de ação penal no art. 145, caput.",
-  "enunciado": "Na injúria consistente em violência aviltante da qual resulte lesão corporal, o agente sujeita-se à pena da injúria real cumulada com a correspondente à violência, prescindindo a ação penal de queixa do ofendido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Conforme o art. 140, § 2º, do Código Penal, na injúria real praticada com violência ou vias de fato aviltantes, aplica-se detenção de três meses a um ano e multa, além da pena correspondente à violência. Além disso, o art. 145, caput, excepciona a regra geral da ação penal privada quando da violência na injúria real resulta lesão corporal, dispensando a queixa.",
-  "pegadinha": "Exigir duas regras pouco lembradas juntas: a soma das penas na injúria real e o termo “prescindindo” para indicar que a queixa não é necessária.",
-  "conhecimento": "A injúria real soma a pena da violência e, havendo lesão corporal, afasta a exigência de queixa-crime.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-04-06",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Injúria qualificada e majorantes",
-  "subassunto": "Vedação ao aumento de um terço no art. 140, § 3º",
-  "dificuldade": 5,
-  "raciocinio": "Checar a ressalva final do art. 141, IV, para evitar dupla punição pela mesma condição da vítima.",
-  "enunciado": "Se João ofender a dignidade de pessoa com deficiência utilizando elementos referentes a essa condição, responderá por injúria qualificada com pena de reclusão de um a três anos, e multa, acrescida de um terço em razão da condição da vítima.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ofender alguém usando elementos ligados à condição de pessoa com deficiência configura injúria qualificada, com pena de reclusão de um a três anos e multa, segundo o art. 140, § 3º, do Código Penal. Porém, o art. 141, IV, determina expressamente que o aumento de um terço contra pessoa com deficiência não se aplica na hipótese do art. 140, § 3º. Aplicar os dois juntos puniria o mesmo fato duas vezes.",
-  "pegadinha": "Acertar a qualificação e a pena exata do art. 140, § 3º, mas somar no final o aumento de um terço expressamente excluído pelo art. 141, IV.",
-  "conhecimento": "A causa de aumento de um terço do art. 141, IV, não incide sobre a injúria qualificada do art. 140, § 3º.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-04-07",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Injúria qualificada e ação penal",
-  "subassunto": "Religião no Código Penal, raça na lei de racismo e representação",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir o enquadramento de ofensa racial e religiosa e conferir a espécie de ação penal do art. 140, § 3º.",
-  "enunciado": "Enquanto a ofensa baseada em raça submete-se à legislação de racismo, a injúria praticada com elementos referentes à religião da vítima permanece tipificada no Código Penal e procede-se mediante representação do ofendido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A ofensa relacionada à raça é tratada na legislação de racismo, enquanto a injúria com elementos referentes a religião, pessoa idosa ou pessoa com deficiência continua prevista no art. 140, § 3º, do Código Penal. Quanto à ação penal, o parágrafo único do art. 145 estabelece que, nos casos do art. 140, § 3º, procede-se mediante representação do ofendido.",
-  "pegadinha": "Misturar a retirada da ofensa racial do Código Penal com a manutenção da religião no art. 140, § 3º, e a exigência de representação em vez de queixa.",
-  "conhecimento": "A injúria ligada à religião segue no art. 140, § 3º, do Código Penal e depende de representação do ofendido, enquanto a ofensa racial vai para a lei de racismo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-04-08",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Ação penal e causas de aumento",
-  "subassunto": "Chefes do Legislativo e do Judiciário no art. 141, II, e art. 145",
-  "dificuldade": 5,
-  "raciocinio": "Conferir em qual inciso do art. 141 estão os Presidentes do Senado, da Câmara e do STF e qual condição de procedibilidade o art. 145 prevê.",
-  "enunciado": "Nos crimes contra a honra praticados contra os Presidentes do Senado Federal, da Câmara dos Deputados ou do Supremo Tribunal Federal, a pena aumenta-se de um terço e procede-se mediante requisição do Ministro da Justiça.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os Presidentes do Senado Federal, da Câmara dos Deputados e do Supremo Tribunal Federal estão listados no art. 141, II, do Código Penal, o que realmente gera aumento de um terço na pena. No entanto, pelo parágrafo único do art. 145, a requisição do Ministro da Justiça vale apenas para o inciso I do art. 141, que trata do Presidente da República e de chefe de governo estrangeiro. Para o inciso II, a lei prevê representação do ofendido.",
-  "pegadinha": "Trocar o regime de ação penal do inciso II pelo do inciso I do art. 141, aproveitando a semelhança entre chefes de Poderes.",
-  "conhecimento": "A requisição do Ministro da Justiça aplica-se só ao art. 141, I; os chefes do Legislativo e do STF estão no inciso II, sujeitos à representação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-04-09",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Causas de aumento de pena",
-  "subassunto": "Criança ou adolescente e paga ou promessa de recompensa",
-  "dificuldade": 5,
-  "raciocinio": "Comparar as frações e multiplicadores do art. 141, IV, § 1º e § 2º, do Código Penal.",
-  "enunciado": "As penas dos crimes contra a honra aumentam-se de um terço quando praticados contra criança ou adolescente, aplicando-se a pena em triplo se o delito for cometido mediante paga ou promessa de recompensa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 141, IV, do Código Penal prevê aumento de um terço quando o crime contra a honra é cometido contra criança ou adolescente. Contudo, se o crime for praticado mediante paga ou promessa de recompensa, o art. 141, § 1º, determina a aplicação da pena em dobro, e não em triplo. A pena em triplo está prevista no § 2º para crimes cometidos ou divulgados em redes sociais.",
-  "pegadinha": "Acertar o aumento de um terço contra criança ou adolescente e trocar o dobro da paga ou promessa de recompensa pelo triplo das redes sociais.",
-  "conhecimento": "Na paga ou promessa de recompensa a pena aplica-se em dobro (art. 141, § 1º), enquanto nas redes sociais aplica-se em triplo (art. 141, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-04-10",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Exclusão do crime",
-  "subassunto": "Imunidade judiciária, publicidade por terceiro e calúnia",
-  "dificuldade": 5,
-  "raciocinio": "Verificar os três limites do art. 142: quem é alcançado, quem responde pela publicidade e qual crime fica de fora.",
-  "enunciado": "Ainda que a ofensa irrogada em juízo na discussão da causa pela parte ou por seu procurador não constitua injúria ou difamação punível, responde por tais delitos quem lhe dá publicidade, e a excludente jamais afasta a punibilidade da calúnia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 142, I, do Código Penal exclui a punibilidade da injúria e da difamação quando a ofensa é feita em juízo, na discussão da causa, pela parte ou por seu procurador. Porém, o parágrafo único do art. 142 determina que responde pelo crime quem der publicidade à ofensa nos casos dos incisos I e III. Além disso, o caput limita a excludente à injúria e à difamação, nunca abrangendo a calúnia.",
-  "pegadinha": "Usar a palavra absoluta “jamais” em uma assertiva correta e combinar o inciso I com a ressalva do parágrafo único sobre quem dá publicidade.",
-  "conhecimento": "A exclusão do art. 142 nunca alcança a calúnia e não protege quem dá publicidade à ofensa proferida em juízo ou por servidor no ofício.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-penal-especial-04-11",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Calúnia",
-  "subassunto": "Vedações à exceção da verdade no art. 138, § 3º",
-  "dificuldade": 5,
-  "raciocinio": "Conferir os três incisos do art. 138, § 3º, distinguindo ação pública com absolvição definitiva de ação privada sem condenação definitiva.",
-  "enunciado": "Na calúnia, admite-se a exceção da verdade em regra, sendo vedada quando o fato imputado for crime de ação pública do qual o ofendido foi absolvido por sentença irrecorrível, mas admitida se constituir crime de ação privada ainda pendente de julgamento definitivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 138, § 3º, do Código Penal, a exceção da verdade na calúnia é admitida em regra, mas proibida em três casos. Um deles é o crime de ação pública em que o ofendido já foi absolvido por sentença irrecorrível (inciso III). Outro é o crime de ação privada sem condenação por sentença irrecorrível (inciso I), de modo que, estando pendente de julgamento definitivo, a prova da verdade também é vedada.",
-  "pegadinha": "Acertar a vedação do inciso III e inverter a regra do inciso I, sugerindo que a pendência do processo de ação privada permitiria provar a verdade.",
-  "conhecimento": "Na calúnia sobre crime de ação privada, a exceção da verdade só é admitida se o ofendido já tiver sido condenado por sentença irrecorrível.",
   "origem": "inedita"
  }
 ];

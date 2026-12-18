@@ -1463,6 +1463,926 @@ export const FX_02: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "fx-espanhol-x02-01",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Determinação",
+  "subassunto": "Retomada no plural",
+  "dificuldade": 5,
+  "raciocinio": "Compare a apresentação dos objetos com a retomada deles.",
+  "enunciado": "Em “Hallaron unas llaves en una bolsa y entregaron las llaves al portero”, a troca de “las” por “unas” preservaria o gênero, o número e a indicação de que se entregaram as chaves encontradas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Unas” apresenta um conjunto de chaves. Na segunda menção, “las” identifica as chaves já citadas. Repetir “unas” deixa em aberto se eram as mesmas.",
+  "pegadinha": "A concordância se mantém, mas a identificação muda.",
+  "conhecimento": "O artigo definido pode retomar um conjunto apresentado por um indefinido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x02-02",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Artigo neutro",
+  "subassunto": "Lo que e objeto direto",
+  "dificuldade": 5,
+  "raciocinio": "Verifique qual ocorrência equivale a “aquilo que” junto com “que”.",
+  "enunciado": "Em “El informe no aclara lo que pasó, aunque el testigo lo explicó”, apenas o primeiro “lo” é artigo neutro, e o segundo exerce a função de complemento direto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Lo que pasó” equivale a “aquilo que aconteceu”. Em “lo explicó”, o pronome representa aquilo que a testemunha explicou.",
+  "pegadinha": "A mesma forma aparece duas vezes com funções diferentes.",
+  "conhecimento": "O pronome “lo” pode representar o objeto direto de um verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x02-03",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Eufonia",
+  "subassunto": "Indefinidos e demonstrativos",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a forma reduzida do indefinido afeta a concordância.",
+  "enunciado": "Em “No quedó ningún aula abierta”, seria admissível substituir “ningún” por “ninguna” e, ao apontar a sala em questão, empregar “aquella aula”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O primeiro som de “aula” é um a tônico. Prefere-se “ningún”, mas também se admite “ninguna”. O demonstrativo e o adjetivo ficam no feminino.",
+  "pegadinha": "Uma forma preferida pode conviver com outra aceita.",
+  "conhecimento": "A redução de “ninguna” diante de a tônico é facultativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x02-04",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Nomes próprios",
+  "subassunto": "Nome delimitado por oração",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o trecho que delimita o sentido do nome.",
+  "enunciado": "Em “Clara ha cambiado mucho y ya no es la Clara que conocimos”, o artigo da segunda ocorrência do nome constitui uma marca regional que deve ser suprimida na escrita formal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Clara” aparece primeiro sem artigo. Depois, “que conocimos” delimita a referência à Clara de outra época. Esse uso de “la” cabe na escrita formal.",
+  "pegadinha": "A segunda menção traz uma restrição ausente na primeira.",
+  "conhecimento": "Uma oração que caracteriza o nome próprio pode justificar o artigo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x02-05",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Artigo neutro",
+  "subassunto": "Invariabilidade e particípio",
+  "dificuldade": 5,
+  "raciocinio": "Observe se a expressão designa coisas individualizadas ou um conteúdo em conjunto.",
+  "enunciado": "Em “Revisaron lo acordado en las reuniones”, caso tenham sido tomadas várias decisões, “los acordados” seria a flexão regular de “lo acordado” para expressar esse conjunto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Lo acordado” abrange tudo o que foi combinado, mesmo que haja várias decisões. O neutro não tem plural. “Los” é o plural do artigo “el”.",
+  "pegadinha": "A quantidade de decisões não determina a forma do neutro.",
+  "conhecimento": "O artigo neutro pode substantivar um particípio sem variar em número.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x02-06",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Expressões de tempo",
+  "subassunto": "Dia, data e hora",
+  "dificuldade": 5,
+  "raciocinio": "Separe o artigo que situa o evento no calendário daquele que indica a hora.",
+  "enunciado": "Em “La salida será el jueves a la una”, a substituição de “jueves” por “14 de mayo” e de “una” por “cuatro” exigiria alterar apenas o segundo dos dois artigos que indicam tempo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A data conserva o artigo em “el 14 de mayo”. Para a hora, “a la una” passa a “a las cuatro”.",
+  "pegadinha": "O número do dia e o número de horas têm efeitos distintos.",
+  "conhecimento": "O dia da semana e a data admitem “el”, enquanto a hora pode exigir “la” ou “las”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x02-07",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Nomes próprios",
+  "subassunto": "Artigo integrado ao topônimo",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o artigo do próprio nome daquele ligado a uma descrição.",
+  "enunciado": "Na tradução para o espanhol, a ausência de adjetivo ou complemento permite omitir o artigo que integra o nome oficial de uma cidade, como se faz em geral com nomes de pessoa sem modificador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Alguns nomes de cidades já incluem o artigo. Ele faz parte do nome mesmo quando nenhuma descrição o acompanha.",
+  "pegadinha": "A regra geral para nomes de pessoa foi estendida a um topônimo com artigo próprio.",
+  "conhecimento": "Um artigo integrante do topônimo independe de modificador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x02-08",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Artigo neutro",
+  "subassunto": "Lo de e de lo más",
+  "dificuldade": 5,
+  "raciocinio": "Compare a posição da preposição com a função de cada “lo”.",
+  "enunciado": "Em “Lo de la avería fue de lo más extraño”, as duas ocorrências de “lo” são de artigo neutro, embora a preposição “de” apareça depois da primeira e antes da segunda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Lo de la avería” remete ao episódio da avaria. “De lo más extraño” apresenta o episódio como muito estranho. As duas construções admitem o neutro.",
+  "pegadinha": "A posição de “de” muda sem que “lo” mude de classe.",
+  "conhecimento": "O neutro aparece tanto em “lo de” quanto em “de lo más” seguido de adjetivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x02-09",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Nomes próprios",
+  "subassunto": "Família e obra",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o que cada nome designa no contexto.",
+  "enunciado": "Em “Los Neral compraron un Virel”, sendo Neral o sobrenome de uma família fictícia e Virel o pseudônimo de um pintor fictício, os artigos admitem a leitura de que a família adquiriu uma obra do pintor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Los Neral” identifica os integrantes da família. “Un Virel” designa uma obra do pintor, sem especificar qual.",
+  "pegadinha": "Os sobrenomes podem designar um grupo familiar e uma obra.",
+  "conhecimento": "Um nome próprio usado para designar uma obra admite artigo indefinido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x02-10",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Artigos e pronomes",
+  "subassunto": "Un e uno",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se cada forma introduz um nome ou ocupa seu lugar.",
+  "enunciado": "Em “En un túnel sin luz, uno pierde la noción del tiempo”, “un” introduz um substantivo de modo indefinido e “uno” indica a quantidade exata de pessoas que perdem a noção do tempo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Un” apresenta um túnel sem identificá-lo. “Uno” equivale aqui a uma pessoa em geral e funciona como pronome indefinido. Não há contagem de pessoas.",
+  "pegadinha": "A forma “uno” também pode ter sentido genérico.",
+  "conhecimento": "O contexto distingue o pronome indefinido “uno” do numeral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x02-11",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Leitura e tradução",
+  "subassunto": "Gênero e vocabulário contextual",
+  "dificuldade": 5,
+  "raciocinio": "Confira o gênero em cada língua e o sentido do termo na defesa.",
+  "enunciado": "Em “El letrado de la defensa denunció el fraude”, a tradução “O advogado de defesa denunciou a fraude” preserva o sentido de “letrado” e o caráter definido dos dois substantivos introduzidos por “el”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No contexto da defesa, “letrado” significa advogado. “Fraude” é masculino em espanhol e feminino em português. Os artigos continuam definidos na tradução.",
+  "pegadinha": "A mudança de gênero pode ocorrer sem mudança de determinação.",
+  "conhecimento": "Na tradução, o artigo concorda com o substantivo na língua de chegada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x02-12",
+  "materia": "espanhol",
+  "aula": "espanhol-02",
+  "topico": "Eufonia",
+  "subassunto": "Adjetivo com a tônico",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a classe da palavra que vem logo após o artigo.",
+  "enunciado": "Em “Cerraron el ala norte”, a inserção de “amplia” entre o artigo e o substantivo permitiria manter “el”, visto que a primeira sílaba de “amplia” também contém um a tônico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A forma adequada é “la amplia ala norte”. O a tônico de “amplia” pertence a um adjetivo. Com ele entre o artigo e “ala”, volta a forma “la”.",
+  "pegadinha": "O som inicial se mantém, mas a palavra seguinte passa a ser um adjetivo.",
+  "conhecimento": "A regra de eufonia exige contato direto com o substantivo feminino singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x03-01",
+  "materia": "espanhol",
+  "aula": "espanhol-03",
+  "topico": "Preposições simples",
+  "subassunto": "Invariabilidade e função",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o termo que cada grupo modifica.",
+  "enunciado": "Em “Salieron sin escolta” e “Dos vehículos sin escolta quedaron allí”, “sin” mantém a forma, mas liga “escolta” a um verbo no primeiro trecho e a um substantivo no segundo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No primeiro trecho, a falta de escolta caracteriza a saída. No segundo, identifica os veículos que ficaram ali. A preposição permanece invariável.",
+  "pegadinha": "A repetição do complemento pode ocultar a mudança do termo principal.",
+  "conhecimento": "Uma preposição pode ligar seu complemento a termos de classes diferentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x03-02",
+  "materia": "espanhol",
+  "aula": "espanhol-03",
+  "topico": "Tempo",
+  "subassunto": "Hora aproximada e intervalo",
+  "dificuldade": 5,
+  "raciocinio": "Compare a hora de início com os limites do atendimento.",
+  "enunciado": "Em “La oficina atendía de nueve a once, pero el jueves abrió hacia las diez”, traduzir “hacia las diez” por “às dez” preserva o grau de precisão do horário de abertura na quinta-feira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O atendimento habitual ia das nove às onze. Na quinta-feira, a abertura ocorreu por volta das dez. A tradução proposta elimina a aproximação.",
+  "pegadinha": "A precisão do horário habitual não se estende à abertura excepcional.",
+  "conhecimento": "Diante de uma hora, “hacia” pode indicar aproximação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x03-03",
+  "materia": "espanhol",
+  "aula": "espanhol-03",
+  "topico": "Tempo",
+  "subassunto": "Desde, durante e tras",
+  "dificuldade": 5,
+  "raciocinio": "Localize a falha em relação ao período de testes.",
+  "enunciado": "Em “Desde el lunes se hacían pruebas y durante la tercera surgió un fallo”, a troca de “durante la tercera” por “tras la tercera” mantém a falha no mesmo intervalo de tempo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os testes começaram na segunda-feira. A falha surgiu no decorrer do terceiro teste. Com “tras”, ela teria surgido depois dele.",
+  "pegadinha": "O início da série permanece igual, mas muda a posição da falha.",
+  "conhecimento": "“Durante” situa o fato no período indicado e “tras” pode situá-lo depois dele.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x03-04",
+  "materia": "espanhol",
+  "aula": "espanhol-03",
+  "topico": "Locuções prepositivas",
+  "subassunto": "Lugar, distância e tempo",
+  "dificuldade": 5,
+  "raciocinio": "Separe a referência espacial da indicação de proximidade.",
+  "enunciado": "Em “Antes de salir, esperó delante del depósito, cerca del portón”, apenas uma das duas expressões com “del” indica distância, embora ambas situem a pessoa no espaço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Delante de” indica a posição à frente do depósito. “Cerca de” informa a proximidade do portão. Em ambos os casos, “de” se une ao artigo “el”. Já “antes de” indica tempo.",
+  "pegadinha": "A contração comum às duas expressões não determina seu sentido.",
+  "conhecimento": "A posição relativa e a distância são informações espaciais distintas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x03-05",
+  "materia": "espanhol",
+  "aula": "espanhol-03",
+  "topico": "Preposições pouco usuais",
+  "subassunto": "Cabe, ante e bajo",
+  "dificuldade": 5,
+  "raciocinio": "Distinga proximidade de posição frontal.",
+  "enunciado": "Em “El guardia permaneció cabe la torre, bajo un toldo”, a substituição de “cabe” por “ante” conserva a indicação de que o guarda se encontrava diante da torre.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Cabe” situa o guarda junto à torre, sem especificar de que lado. “Ante” acrescentaria a posição frontal. “Bajo” situa o guarda sob o toldo.",
+  "pegadinha": "A posição diante da torre só aparece na reescrita.",
+  "conhecimento": "“Cabe” equivale a “junto a”, enquanto “ante” pode equivaler a “delante de”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x03-06",
+  "materia": "espanhol",
+  "aula": "espanhol-03",
+  "topico": "Preposições pouco usuais",
+  "subassunto": "So e sobre",
+  "dificuldade": 5,
+  "raciocinio": "Observe o sentido de “so color de” como unidade.",
+  "enunciado": "Em “So color de informar sobre el cierre, pidió datos privados”, a tradução “Sob o pretexto de informar a respeito do fechamento, pediu dados privados” preserva os valores de “so” e “sobre”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“So color de” apresenta a justificativa usada como pretexto. O fechamento é o assunto da informação, daí a tradução de “sobre” por “a respeito de”.",
+  "pegadinha": "A semelhança gráfica entre as preposições encobre funções distintas.",
+  "conhecimento": "“So” subsiste em expressões fixas e “sobre” pode introduzir um assunto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x03-07",
+  "materia": "espanhol",
+  "aula": "espanhol-03",
+  "topico": "Meio e conformidade",
+  "subassunto": "Según, mediante e vía",
+  "dificuldade": 5,
+  "raciocinio": "Distinga quem fornece a informação do recurso utilizado.",
+  "enunciado": "Em “Según el parte, la identidad se verificó mediante una consulta vía radio”, “según” introduz a fonte do relato e “mediante” introduz o procedimento de verificação, cujo canal é indicado por “vía”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A informação consta do boletim. A consulta foi o recurso usado para verificar a identidade. O rádio foi o canal da consulta.",
+  "pegadinha": "A fonte do relato e o meio de verificação aparecem no mesmo período.",
+  "conhecimento": "“Según” pode atribuir a informação a uma fonte e “mediante” indica o meio empregado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x03-08",
+  "materia": "espanhol",
+  "aula": "espanhol-03",
+  "topico": "Transporte e modo",
+  "subassunto": "En e con",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o que caracteriza o deslocamento em cada grupo.",
+  "enunciado": "Em “Los técnicos viajaron en tren con el supervisor y regresaron en silencio”, “con” exprime companhia e as duas ocorrências de “en” introduzem o meio de deslocamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O trem foi o meio de transporte e o supervisor acompanhou os técnicos. “En silencio” descreve como eles voltaram. O trecho não informa o transporte usado na volta.",
+  "pegadinha": "O paralelismo entre ida e volta sugere uma repetição de sentido.",
+  "conhecimento": "“En” pode indicar tanto o meio de transporte quanto o modo de agir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x03-09",
+  "materia": "espanhol",
+  "aula": "espanhol-03",
+  "topico": "Valores de de",
+  "subassunto": "Matéria, posse e causa",
+  "dificuldade": 5,
+  "raciocinio": "Relacione cada complemento ao termo que o antecede.",
+  "enunciado": "Em “La caja de acero de la enfermera cayó cuando esta temblaba de frío”, as duas primeiras ocorrências de “de” indicam, respectivamente, matéria e posse, e a última exprime causa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O aço é o material da caixa. A caixa pertence à enfermeira. O frio provocou o tremor.",
+  "pegadinha": "A proximidade dos dois primeiros complementos pode confundir o material com o proprietário.",
+  "conhecimento": "O sentido de “de” depende da relação que o complemento estabelece com o termo principal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x03-10",
+  "materia": "espanhol",
+  "aula": "espanhol-03",
+  "topico": "Valores de por e para",
+  "subassunto": "Periodicidade, preço e tempo",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie a data prevista da frequência e do custo.",
+  "enunciado": "Em “Para el viernes se prevén dos viajes por hora por un precio único”, “para” situa os deslocamentos no tempo e apenas a segunda ocorrência de “por” exprime periodicidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A programação vale para sexta-feira. “Por hora” indica quantas viagens se preveem a cada hora. “Por un precio único” informa o preço.",
+  "pegadinha": "A periodicidade foi atribuída à segunda ocorrência de “por”.",
+  "conhecimento": "O termo introduzido por “por” distingue a frequência do preço.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x03-11",
+  "materia": "espanhol",
+  "aula": "espanhol-03",
+  "topico": "Oposição",
+  "subassunto": "Versus, contra e entre",
+  "dificuldade": 5,
+  "raciocinio": "Compare a relação entre os participantes com a posição do árbitro.",
+  "enunciado": "Em “En el duelo de veteranos versus novatos, el árbitro se situó entre los dos equipos”, a troca de “versus” por “contra” preserva a oposição, sem estendê-la à relação expressa por “entre”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Veteranos e novatos são adversários no duelo. Tanto “versus” quanto “contra” expressam esse confronto. “Entre” localiza o árbitro em posição intermediária.",
+  "pegadinha": "Os mesmos grupos servem de referência para duas relações diferentes.",
+  "conhecimento": "“Versus” pode ligar substantivos em oposição e “entre” pode marcar posição intermediária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x03-12",
+  "materia": "espanhol",
+  "aula": "espanhol-03",
+  "topico": "Concessão",
+  "subassunto": "Pese a e por",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o obstáculo é apresentado como causa da ação.",
+  "enunciado": "Em “Pese a la niebla, siguieron por la ruta prevista”, a substituição de “pese a” por “por” mantém o sentido concessivo do primeiro segmento e o valor de percurso do segundo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A equipe seguiu pela rota prevista apesar da neblina. Com “por la niebla”, a neblina passa a ser entendida como motivo da escolha. A indicação de percurso permanece.",
+  "pegadinha": "A segunda relação se mantém, mas a primeira passa de concessão a causa.",
+  "conhecimento": "“Pese a” introduz uma circunstância que não impediu o fato relatado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x04-01",
+  "materia": "espanhol",
+  "aula": "espanhol-04",
+  "topico": "Contrações",
+  "subassunto": "Feminino com a tônico",
+  "dificuldade": 5,
+  "raciocinio": "Compare a sílaba forte de “arma” e de “alarma”.",
+  "enunciado": "Em “El técnico se acercó al arma y comprobó el estado de la alarma”, as grafias “al arma” e “de la alarma” estão corretas, embora “arma” e “alarma” sejam substantivos femininos iniciados por “a”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em “arma”, o primeiro “a” é forte. Por isso, usa-se “el” e a união com “a” produz “al”. Em “alarma”, a força recai em “lar”, e “de la” fica separado.",
+  "pegadinha": "A letra inicial é a mesma, mas a sílaba forte muda.",
+  "conhecimento": "O “a” inicial tônico de “arma” exige “el” imediatamente antes do substantivo no singular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x04-02",
+  "materia": "espanhol",
+  "aula": "espanhol-04",
+  "topico": "Contrações",
+  "subassunto": "Gênero após del",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o que a forma do artigo permite concluir sobre o gênero.",
+  "enunciado": "Em “El informe del perito describe los daños del ala derecha”, a decomposição de ambos os empregos de “del” em “de” e “el” permite classificar os dois substantivos seguintes como masculinos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas formas contêm o artigo “el”. A palavra “ala” é feminina e começa por “a” tônico, o que explica o uso de “del” em “del ala derecha”.",
+  "pegadinha": "A decomposição é válida, mas a conclusão sobre o gênero falha.",
+  "conhecimento": "A presença de “del” não basta para identificar o gênero do substantivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x04-03",
+  "materia": "espanhol",
+  "aula": "espanhol-04",
+  "topico": "Contrações",
+  "subassunto": "Artigo neutro na tradução",
+  "dificuldade": 5,
+  "raciocinio": "Identifique os artigos que correspondem ao “o” de “do”.",
+  "enunciado": "Em “El resumen del informe difiere de lo acordado”, a tradução de “del informe” por “do relatório” e de “de lo acordado” por “do que foi acordado” revela duas ocorrências do artigo “el” no original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O primeiro “do” corresponde a “del”, formado com “el”. O segundo corresponde a “de lo”, com o artigo neutro “lo”, que permanece separado.",
+  "pegadinha": "A mesma forma em português encobre dois artigos espanhóis.",
+  "conhecimento": "O artigo “lo” não se contrai com “de”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x04-04",
+  "materia": "espanhol",
+  "aula": "espanhol-04",
+  "topico": "Contrações",
+  "subassunto": "Infinitivo temporal e perífrase",
+  "dificuldade": 5,
+  "raciocinio": "Compare o papel do infinitivo em cada trecho.",
+  "enunciado": "Em “Al revisar la copia, notó que iban a revisar el informe”, apenas a primeira ocorrência de “revisar” vem precedida de artigo, embora a preposição “a” esteja presente nas duas construções.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Al revisar” indica quando a pessoa percebeu o fato. A forma “al” inclui o artigo “el”. Em “iban a revisar”, a preposição liga os verbos sem artigo.",
+  "pegadinha": "O mesmo infinitivo aparece em construções diferentes.",
+  "conhecimento": "O valor temporal de “al” com infinitivo distingue essa construção de “ir a” com infinitivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x04-05",
+  "materia": "espanhol",
+  "aula": "espanhol-04",
+  "topico": "Contrações",
+  "subassunto": "Plural e pronome todos",
+  "dificuldade": 5,
+  "raciocinio": "Localize o artigo que acompanha cada referência aos destinatários.",
+  "enunciado": "Em “Se avisó a todos y se entregó una copia a los testigos”, a substituição de “los testigos” por “el testigo” exige a contração apenas no segundo trecho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O primeiro trecho continua “a todos”, sem artigo. No segundo, “a” encontra “el”, e o resultado é “al testigo”.",
+  "pegadinha": "A referência a pessoas ocorre nos dois trechos, mas o artigo aparece só no segundo.",
+  "conhecimento": "O encontro de “a” com “los” fica separado e com “el testigo” produz “al testigo”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x04-06",
+  "materia": "espanhol",
+  "aula": "espanhol-04",
+  "topico": "Contrações",
+  "subassunto": "Preposição e demonstrativo",
+  "dificuldade": 5,
+  "raciocinio": "Reconstrua em espanhol cada expressão contraída na tradução.",
+  "enunciado": "Na tradução de “En esta lista figuran los nombres de las víctimas del accidente” por “Nesta lista constam os nomes das vítimas do acidente”, duas das três contrações portuguesas já estavam contraídas no original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Nesta” corresponde a “en esta”, e “das” corresponde a “de las”. Só “do” já tinha uma contração correspondente em espanhol, “del”.",
+  "pegadinha": "O demonstrativo também participa da contração em português.",
+  "conhecimento": "Em espanhol, “en esta” e “de las” conservam duas palavras.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x04-07",
+  "materia": "espanhol",
+  "aula": "espanhol-04",
+  "topico": "Leitura e tradução",
+  "subassunto": "Sentido contextual de competencia",
+  "dificuldade": 5,
+  "raciocinio": "Observe em que atividade os vendedores estão envolvidos.",
+  "enunciado": "Em “La competencia entre vendedores todavía limita la subida de los precios”, preserva-se o sentido ao substituir “todavía” por “aún” e traduzir “competencia” por “competência profissional”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Todavía” e “aún” indicam que a situação continua. Nesse contexto, o que limita a alta dos preços é a concorrência entre os vendedores. A tradução proposta atribui esse efeito à habilidade deles.",
+  "pegadinha": "Um sentido possível no dicionário não se ajusta à disputa entre vendedores.",
+  "conhecimento": "O contexto determina qual sentido de “competencia” cabe na tradução.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x04-08",
+  "materia": "espanhol",
+  "aula": "espanhol-04",
+  "topico": "Leitura e tradução",
+  "subassunto": "Sentido figurado e sinonímia",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o efeito sobre a proposta da mudança nas despesas.",
+  "enunciado": "Em “Tras los cambios, la propuesta quedó descafeinada y la reducción de gastos fue mínima”, é adequado traduzir “quedó descafeinada” por “perdeu força” e substituir “reducción” por “merma”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A proposta perdeu parte de sua força com as mudanças. “Merma” indica diminuição e preserva o sentido de “reducción” nesse contexto.",
+  "pegadinha": "A leitura literal de “descafeinada” não descreve o efeito das mudanças.",
+  "conhecimento": "Uma expressão figurada e um sinônimo devem ser avaliados no contexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x04-09",
+  "materia": "espanhol",
+  "aula": "espanhol-04",
+  "topico": "Leitura e tradução",
+  "subassunto": "Alcance da conjunção o",
+  "dificuldade": 5,
+  "raciocinio": "Verifique quais dados são registrados e quais são consultados.",
+  "enunciado": "Em “Se registran los ingresos del mes o los gastos del año”, a tradução “Registram-se as receitas do mês e as despesas do ano” preserva tanto o sentido de “ingresos” quanto a relação entre os dois grupos de dados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Ingresos” significa “receitas” nesse contexto. A conjunção “o” apresenta uma alternativa entre os dois grupos. A tradução com “e” apresenta os dois como incluídos no registro.",
+  "pegadinha": "A tradução do substantivo está adequada, mas a ligação entre os grupos mudou.",
+  "conhecimento": "A conjunção disjuntiva “o” liga os termos entre os quais há alternativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x04-10",
+  "materia": "espanhol",
+  "aula": "espanhol-11",
+  "topico": "Leitura e tradução",
+  "subassunto": "Separador de milhar e escala",
+  "dificuldade": 5,
+  "raciocinio": "Converta as duas quantias para milhões antes de compará-las.",
+  "enunciado": "Um relatório emprega a vírgula para separar milhares em “2,400 millones” e como sinal decimal em “0,003 billones”. Na mesma unidade monetária, a segunda quantia supera a primeira em 600 milhões.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A primeira quantia é de 2.400 milhões. Um “billón” equivale a um trilhão, de modo que 0,003 trilhão corresponde a 3.000 milhões. A diferença é de 600 milhões.",
+  "pegadinha": "O sinal gráfico se repete com funções diferentes.",
+  "conhecimento": "Na escala espanhola, um “billón” equivale a um milhão de milhões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x05-01",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Coordenação",
+  "subassunto": "Preposição e conjunção",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quais termos ficam no mesmo nível.",
+  "enunciado": "Em “Se revisaron los frenos y las luces del remolque”, “y” coordena dois termos, ao passo que a preposição “de”, em “del”, liga “remolque” a um termo do qual depende.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A revisão abrange freios e luzes, unidos por “y”. Já “del remolque” especifica a que pertencem as peças.",
+  "pegadinha": "Duas palavras de ligação podem estabelecer relações sintáticas diferentes.",
+  "conhecimento": "A conjunção pode coordenar termos equivalentes dentro de uma oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x05-02",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Distributivas",
+  "subassunto": "Alternância e escolha",
+  "dificuldade": 5,
+  "raciocinio": "Compare o que o operador faz com a decisão que cabe a ele.",
+  "enunciado": "Em “Ya abre un carril, ya cierra el otro” e “Debe abrir un carril o cerrar el otro”, as duas construções são coordenativas e pertencem à mesma subclasse disjuntiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No primeiro trecho, o operador alterna entre duas ações. O par “ya… ya” é distributivo. No segundo, “o” apresenta uma escolha e é disjuntivo.",
+  "pegadinha": "A tradução como alternativa em português encobre duas subclasses em espanhol.",
+  "conhecimento": "A distribuição de ações se distingue da escolha entre opções.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x05-03",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Completivas",
+  "subassunto": "Dois empregos de si",
+  "dificuldade": 5,
+  "raciocinio": "Separe o conteúdo da dúvida do requisito para agir.",
+  "enunciado": "Em “El técnico no sabe si se cerrará el túnel si falla la alarma”, o primeiro “si” introduz uma oração integrante e o segundo introduz uma condição para a interdição do túnel.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A dúvida é se o túnel será fechado na hipótese de falha. O primeiro “si” introduz o que o técnico desconhece. O segundo delimita a hipótese considerada.",
+  "pegadinha": "A mesma tradução por “se” cabe aos dois usos.",
+  "conhecimento": "O “si” completivo introduz um conteúdo e o condicional apresenta uma hipótese.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x05-04",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Temporais",
+  "subassunto": "Siempre que",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se há repetição de um fato ou exigência para obter permissão.",
+  "enunciado": "Em “Siempre que pasaba por allí, veía obras” e “Podrá pasar siempre que presente el permiso”, a substituição de “siempre que” por “cada vez que” preserva o valor do conector nos dois contextos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, as obras eram vistas a cada passagem. Na segunda, a apresentação da autorização é um requisito. Nesse uso, “con tal de que” expressa a mesma condição.",
+  "pegadinha": "A ideia de repetição pode ser indevidamente estendida à permissão.",
+  "conhecimento": "“Siempre que” pode indicar tempo ou condição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x05-05",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Concessivas",
+  "subassunto": "Si bien e aun cuando",
+  "dificuldade": 5,
+  "raciocinio": "Observe se o fato inicial impede a ação principal.",
+  "enunciado": "Em “Si bien faltaban dos informes, se cerró la investigación”, a troca de “si bien” por “aun cuando” preserva a relação temporal entre a falta dos relatórios e o encerramento da investigação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas expressões têm valor concessivo nesse contexto. A falta de documentos poderia dificultar o encerramento, mas a investigação foi encerrada mesmo assim.",
+  "pegadinha": "A presença de “cuando” sugere uma indicação de tempo.",
+  "conhecimento": "Uma concessiva apresenta um obstáculo que não impede a ação principal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x05-06",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Causais",
+  "subassunto": "Causa e consequência",
+  "dificuldade": 5,
+  "raciocinio": "Localize o motivo e confira sua posição após a reescrita.",
+  "enunciado": "A relação expressa em “Se suspendió el paso, puesto que cedió el puente” mantém-se em “Cedió el puente, por ende, se suspendió el paso”, embora mude o valor do conector.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A ponte cedeu e isso motivou a suspensão da passagem. “Puesto que” introduz a causa. Na nova ordem, “por ende” introduz o resultado.",
+  "pegadinha": "A troca do conector vem acompanhada da inversão das orações.",
+  "conhecimento": "É possível relatar o mesmo fato introduzindo ora a causa, ora a consequência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x05-07",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Finais",
+  "subassunto": "Finalidade e resultado",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o objetivo de uma ação da confirmação de seu êxito.",
+  "enunciado": "De “Se instalaron luces a fin de que los conductores vieran el desvío” pode-se extrair, sem alterar o sentido, “Se instalaron luces, así que los conductores vieron el desvío”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A instalação tinha o objetivo de tornar o desvio visível. A segunda versão afirma que os motoristas de fato o viram. A primeira deixa esse resultado em aberto.",
+  "pegadinha": "Um resultado esperado pode ser confundido com um fato confirmado.",
+  "conhecimento": "“A fin de que” indica finalidade e “así que” pode introduzir uma consequência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x05-08",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Comparativas",
+  "subassunto": "Tan… como e tan… que",
+  "dificuldade": 5,
+  "raciocinio": "Examine o termo que fecha cada construção iniciada por “tan”.",
+  "enunciado": "Em “La fila era tan larga como la del lunes y avanzaba tan despacio que algunos se marcharon”, apenas o segundo “tan” integra uma construção consecutiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O comprimento da fila é comparado ao da fila de segunda-feira. Já a saída de algumas pessoas é apresentada como efeito da lentidão.",
+  "pegadinha": "A repetição de “tan” sugere a mesma relação nas duas partes.",
+  "conhecimento": "“Tan… como” compara e “tan… que” relaciona intensidade e consequência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x05-09",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Condicionais",
+  "subassunto": "Con que e conque",
+  "dificuldade": 5,
+  "raciocinio": "Localize a exigência para a liberação e a conclusão tirada dela.",
+  "enunciado": "Em “Con que presente el recibo, podrá salir” e “Ya presentó el recibo, conque podrá salir”, apenas na primeira frase cabe substituir o conector por “con tal de que” sem mudar a relação expressa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, basta apresentar o recibo para poder sair. Na segunda, a apresentação já ocorreu e dela se conclui que a saída é possível.",
+  "pegadinha": "O espaço entre as palavras distingue dois conectores de som idêntico.",
+  "conhecimento": "“Con que” pode indicar condição e “conque” pode introduzir uma conclusão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x05-10",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Causais",
+  "subassunto": "Porque e por qué",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o motivo é declarado ou se é objeto de uma pergunta indireta.",
+  "enunciado": "Em “Preguntó por qué se cerró el acceso y le respondieron que fue porque había humo”, o emprego de “porque” nas duas ocorrências seria admissível por se tratar, em ambas, do motivo do fechamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira oração relata uma pergunta sobre o motivo e exige “por qué”. A resposta fornece a causa com “porque”.",
+  "pegadinha": "A referência ao mesmo motivo não torna as grafias equivalentes.",
+  "conhecimento": "A pergunta indireta admite “por qué” e a explicação causal emprega “porque”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x05-11",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Temporais",
+  "subassunto": "No bien e apenas",
+  "dificuldade": 5,
+  "raciocinio": "Determine a ordem dos eventos e o intervalo sugerido pelo conector.",
+  "enunciado": "Em “No bien se levantó la barrera, arrancó el primer camión”, a tradução “Mal se ergueu a cancela, o primeiro caminhão arrancou” preserva o valor temporal que também se obteria com “apenas” no lugar de “no bien”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A partida ocorreu logo que a cancela se ergueu. Nesse contexto, tanto “no bien” quanto “apenas” marcam a sucessão imediata dos fatos.",
+  "pegadinha": "A aparência negativa de “no bien” pode sugerir que a cancela não se ergueu.",
+  "conhecimento": "“Apenas” pode equivaler a “assim que” em espanhol.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-espanhol-x05-12",
+  "materia": "espanhol",
+  "aula": "espanhol-05",
+  "topico": "Copulativas",
+  "subassunto": "Adição negativa e distribuição",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a frase nega as duas ações ou alterna entre elas.",
+  "enunciado": "Em “El prófugo ni pidió ayuda ni intentó huir”, a tradução de “prófugo” por “fugitivo” preserva o sentido do termo, e a repetição de “ni” confere à coordenação valor distributivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Prófugo” significa fugitivo. Ele não pediu ajuda e tampouco tentou fugir. “Ni… ni” soma duas negações, sem alternância.",
+  "pegadinha": "A repetição de um conector também ocorre em construções distributivas.",
+  "conhecimento": "“Ni” é uma conjunção copulativa de valor negativo.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-especial-01-01",
   "materia": "especial",
   "aula": "especial-06",
@@ -5080,926 +6000,6 @@ export const FX_02: QuestaoCurso[] = [
   "explicacao": "O art. 75, parágrafo único, só condiciona a entrada à companhia dos pais ou responsável no caso das crianças menores de dez anos. Aos 11 anos, se a sessão é adequada para a faixa etária, a criança tem direito de acesso.",
   "pegadinha": "Estender a todas as crianças a exigência feita só para as menores de dez anos.",
   "conhecimento": "Espetáculo adequado: só o menor de 10 anos precisa de acompanhante.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x04-02",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Prevenção geral",
-  "subassunto": "Pessoas capacitadas",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que proteger é dever de todos; a lei raramente libera a entidade privada.",
-  "enunciado": "Uma escola particular está dispensada de ter em seu quadro pessoas capacitadas a reconhecer e comunicar suspeitas de maus-tratos contra alunos, pois essa exigência do ECA recai apenas sobre entidades públicas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 70-B fala em entidades públicas e privadas das áreas de saúde, educação, cultura, lazer e esporte, entre outras. Todas devem contar com pessoas capacitadas a reconhecer e comunicar ao Conselho Tutelar suspeitas ou casos de violência.",
-  "pegadinha": "Tratar a proteção da criança como dever só do poder público.",
-  "conhecimento": "Art. 70-B: entidade pública e entidade privada precisam de gente capacitada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x04-03",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Viagem",
-  "subassunto": "Saída do País com estrangeiro",
-  "dificuldade": 5,
-  "raciocinio": "Veja onde o estrangeiro mora. Se for fora do País, o caminho passa pelo juiz.",
-  "enunciado": "Um estrangeiro que mora no exterior pretende levar uma criança nascida em território nacional para passear em seu país. Ainda que o pai e a mãe autorizem por escrito, a saída depende de prévia e expressa autorização judicial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 85 do ECA proíbe que criança ou adolescente nascido em território nacional saia do País em companhia de estrangeiro residente ou domiciliado no exterior sem prévia e expressa autorização judicial. A autorização dos pais não substitui a do juiz.",
-  "pegadinha": "Aplicar aqui a regra da viagem ao exterior com um dos pais, que aceita autorização do outro.",
-  "conhecimento": "Saída com estrangeiro que mora fora: sempre com autorização do juiz.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x04-04",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Prevenção especial",
-  "subassunto": "Jogos e apostas",
-  "dificuldade": 5,
-  "raciocinio": "Separe espetáculo de jogo: no espetáculo, o acompanhante ajuda; no jogo, não.",
-  "enunciado": "O responsável por um salão de bilhar não pode permitir a entrada de um adolescente de 17 anos, nem mesmo acompanhado do pai, e deve afixar aviso para orientação do público.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 80 manda que os responsáveis por estabelecimentos que explorem comercialmente bilhar, sinuca ou similar, ou por casas de jogos, cuidem para que não seja permitida a entrada e a permanência de crianças e adolescentes, com aviso ao público. Não há exceção para quem está com os pais.",
-  "pegadinha": "Buscar a presença dos pais como solução para todo acesso proibido.",
-  "conhecimento": "Bilhar, sinuca e casa de jogos: menor de 18 não entra, nem com os pais.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x04-05",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Prevenção especial",
-  "subassunto": "Produtos proibidos",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se o produto pode causar dependência de algum modo. Se pode, a venda é proibida.",
-  "enunciado": "É proibida a venda a adolescente de produto cujos componentes possam causar dependência física ou psíquica, ainda que essa dependência só decorra de uso indevido, como ocorre com a cola de sapateiro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 81, III, proíbe a venda de produtos cujos componentes possam causar dependência física ou psíquica “ainda que por utilização indevida”. Por isso, não importa que a cola seja vendida livremente para adultos e tenha uso comum em oficinas.",
-  "pegadinha": "Olhar só para o uso normal do produto.",
-  "conhecimento": "Produto que pode viciar, mesmo por mau uso, não se vende a menor de 18.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x04-06",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Medidas de proteção",
-  "subassunto": "Competência",
-  "dificuldade": 5,
-  "raciocinio": "Se a medida muda a família da criança, quem decide é o juiz.",
-  "enunciado": "Constatado que os pais morreram e que não há parentes próximos, o Conselho Tutelar pode colocar a criança em família substituta, já que essa é uma das medidas de proteção previstas no ECA.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A colocação em família substituta está no rol do art. 101, mas no inciso IX. O Conselho Tutelar aplica apenas as medidas dos incisos I a VII. O acolhimento familiar e a família substituta dependem do juiz.",
-  "pegadinha": "Concluir que o Conselho Tutelar aplica todas as medidas de proteção do rol.",
-  "conhecimento": "Conselho Tutelar aplica o art. 101, I a VII; família substituta é com o juiz.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x04-07",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Política de atendimento",
-  "subassunto": "Conselhos",
-  "dificuldade": 5,
-  "raciocinio": "Associe: quem define a política não recebe; quem atende os casos no dia a dia recebe.",
-  "enunciado": "A função de membro do conselho municipal dos direitos da criança e do adolescente não é remunerada, ao passo que o exercício da função de conselheiro tutelar é remunerado, na forma da lei local.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 89 trata a função nos conselhos dos direitos como de interesse público relevante e não remunerada. Já o art. 134 manda a lei municipal ou distrital dispor sobre a remuneração dos conselheiros tutelares, com férias, licenças e gratificação natalina.",
-  "pegadinha": "Igualar os dois conselhos por causa do nome parecido.",
-  "conhecimento": "Conselho dos direitos: sem remuneração. Conselho Tutelar: com remuneração.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x04-08",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Entidades de atendimento",
-  "subassunto": "Fiscalização",
-  "dificuldade": 5,
-  "raciocinio": "Desconfie de “com exclusividade” quando o tema é proteção em rede.",
-  "enunciado": "A fiscalização das entidades de atendimento, governamentais ou não, cabe ao Ministério Público, que a exerce com exclusividade, restando ao Conselho Tutelar e ao Judiciário o papel de receber seus relatórios.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 95 reparte a fiscalização entre três órgãos: o Judiciário, o Ministério Público e os Conselhos Tutelares. Nenhum deles tem exclusividade, e todos podem agir diante de irregularidade.",
-  "pegadinha": "Ligar a palavra “fiscalização” apenas ao Ministério Público.",
-  "conhecimento": "Entidades de atendimento: fiscalizam Judiciário, Ministério Público e Conselho Tutelar.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x04-09",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Medidas socioeducativas",
-  "subassunto": "Trabalho forçado",
-  "dificuldade": 5,
-  "raciocinio": "Diante de regra absoluta, qualquer “desde que” derruba o item.",
-  "enunciado": "Na prestação de serviços à comunidade, a recusa injustificada do adolescente autoriza o juiz a impor trabalho forçado, desde que o ato infracional tenha sido cometido com violência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 112, § 2º, veda o trabalho forçado “em hipótese alguma e sob pretexto algum”. Se o adolescente descumpre a medida, o caminho legal é ouvi-lo e avaliar a troca por outra medida, nunca obrigá-lo a trabalhar.",
-  "pegadinha": "Deixar a gravidade do ato criar uma exceção que a lei não admite.",
-  "conhecimento": "Trabalho forçado: em hipótese alguma.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x04-10",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Medidas socioeducativas",
-  "subassunto": "Liberação compulsória",
-  "dificuldade": 5,
-  "raciocinio": "Faça as duas contas, a do tempo e a da idade, e fique com a que termina primeiro.",
-  "enunciado": "Um jovem internado aos 19 anos, por ato infracional praticado aos 17, deverá ser liberado ao completar 21 anos, mesmo que ainda não tenha cumprido três anos de internação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Há dois limites. A internação não passa de três anos, e o art. 121, § 5º, manda liberar compulsoriamente aos 21 anos de idade. Vale o que chegar primeiro. No caso, os 21 anos chegam com dois anos de internação.",
-  "pegadinha": "Aplicar só o teto de três anos e esquecer o limite de idade.",
-  "conhecimento": "Internação acaba em 3 anos ou aos 21 de idade, o que vier antes.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x04-11",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Medidas socioeducativas",
-  "subassunto": "Local da internação",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que a medida existe para educar; por isso a atividade não espera a sentença.",
-  "enunciado": "Durante a internação provisória, as atividades pedagógicas são obrigatórias, do mesmo modo que na internação determinada por sentença, e os internos devem ser separados por idade, compleição física e gravidade da infração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 123 manda cumprir a internação em entidade exclusiva para adolescentes, com rigorosa separação por idade, compleição física e gravidade da infração. O parágrafo único torna obrigatórias as atividades pedagógicas, inclusive na internação provisória.",
-  "pegadinha": "Achar que o curto prazo da medida provisória dispensa a atividade pedagógica.",
-  "conhecimento": "Atividade pedagógica é obrigatória em toda internação, até na provisória.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x04-12",
-  "materia": "eca",
-  "aula": "eca-02",
-  "topico": "Medidas socioeducativas",
-  "subassunto": "Regressão",
-  "dificuldade": 5,
-  "raciocinio": "Se a medida vai piorar para o adolescente, procure a oitiva antes da decisão.",
-  "enunciado": "Se o adolescente em liberdade assistida deixa de comparecer, sem motivo conhecido, aos encontros com o orientador, o juiz pode decretar a troca por medida mais severa sem ouvi-lo, pois o descumprimento está comprovado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Súmula 265 do STJ diz que é necessária a oitiva do menor infrator antes de se decretar a regressão da medida socioeducativa. O adolescente pode ter um motivo que explique a ausência, e o juiz só sabe disso depois de ouvi-lo.",
-  "pegadinha": "Aceitar que a prova da ausência substitua a oitiva.",
-  "conhecimento": "Regressão da medida: primeiro ouvir, depois decidir (Súmula 265 do STJ).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x05-01",
-  "materia": "eca",
-  "aula": "eca-03",
-  "topico": "Irregularidade em entidade de atendimento",
-  "subassunto": "Afastamento liminar",
-  "dificuldade": 5,
-  "raciocinio": "Liminar é decisão de urgência. Confira só quem a lei manda ouvir antes dela.",
-  "enunciado": "Havendo motivo grave, o juiz pode afastar provisoriamente o dirigente da entidade de atendimento antes mesmo de ele se defender, desde que ouça o Ministério Público e fundamente a decisão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 191, parágrafo único, permite que o juiz decrete liminarmente o afastamento provisório do dirigente, por decisão fundamentada. Quem precisa ser ouvido antes é o Ministério Público; o dirigente é citado depois e tem dez dias para responder.",
-  "pegadinha": "Exigir a defesa prévia do dirigente para que a liminar seja válida.",
-  "conhecimento": "Afastamento liminar do dirigente: motivo grave, Ministério Público ouvido e decisão fundamentada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x05-02",
-  "materia": "eca",
-  "aula": "eca-03",
-  "topico": "Perda e suspensão do poder familiar",
-  "subassunto": "Citação",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se a Justiça sabe onde a pessoa está. Se sabe, a citação é pessoal.",
-  "enunciado": "No procedimento de perda do poder familiar, se o pai estiver preso, a citação poderá ser feita por edital, porque ele não se encontra no endereço informado na petição inicial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 158, § 2º, manda citar pessoalmente o requerido privado de liberdade. O Estado sabe onde ele está, então não há motivo para edital, que só serve para quem está em local incerto ou não sabido.",
-  "pegadinha": "Tratar o preso como pessoa de paradeiro desconhecido.",
-  "conhecimento": "Pai ou mãe preso: citação sempre pessoal.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x05-03",
-  "materia": "eca",
-  "aula": "eca-03",
-  "topico": "Acesso à Justiça",
-  "subassunto": "Custas",
-  "dificuldade": 5,
-  "raciocinio": "Diante de uma isenção, procure a ressalva que a lei escreveu logo depois.",
-  "enunciado": "As ações da competência da Justiça da Infância e da Juventude são isentas de custas e emolumentos, mas essa isenção não favorece quem litiga de má-fé.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a regra do art. 141, § 2º: a isenção de custas e emolumentos facilita o acesso à Justiça, e a própria lei ressalva a hipótese de litigância de má-fé. Quem usa o processo de forma desleal não recebe o benefício.",
-  "pegadinha": "Levar a isenção ao pé da letra, sem notar a ressalva.",
-  "conhecimento": "Justiça da Infância: sem custas, salvo litigância de má-fé.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x05-04",
-  "materia": "eca",
-  "aula": "eca-03",
-  "topico": "Colocação em família substituta",
-  "subassunto": "Pedido em cartório",
-  "dificuldade": 5,
-  "raciocinio": "Veja se existe alguém para brigar pelo poder familiar. Sem disputa, vale a forma simples.",
-  "enunciado": "Se os pais da criança já morreram, o pedido de colocação em família substituta pode ser feito diretamente em cartório, em petição assinada pelos próprios requerentes, sem assistência de advogado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 166 permite esse caminho mais simples quando os pais são falecidos, foram destituídos ou suspensos do poder familiar ou aderiram expressamente ao pedido. Nesses casos não há disputa, e a lei dispensa o advogado.",
-  "pegadinha": "Exigir advogado em todo pedido feito ao juiz.",
-  "conhecimento": "Sem conflito com os pais, o pedido de família substituta vai ao cartório sem advogado.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x05-05",
-  "materia": "eca",
-  "aula": "eca-03",
-  "topico": "Colocação em família substituta",
-  "subassunto": "Consentimento dos pais",
-  "dificuldade": 5,
-  "raciocinio": "Confira o momento e a confirmação. Antes do parto, o consentimento não vale.",
-  "enunciado": "O consentimento da gestante para a adoção do filho, dado por escrito no oitavo mês de gravidez, é válido e dispensa nova manifestação depois do parto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 166, § 6º, só dá valor ao consentimento manifestado após o nascimento da criança. E o § 4º exige que o consentimento dado por escrito seja ratificado em audiência. Faltam, portanto, as duas condições.",
-  "pegadinha": "Achar que a forma escrita basta para dar validade à concordância.",
-  "conhecimento": "Consentimento para adoção: só vale depois do nascimento e confirmado em audiência.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x05-06",
-  "materia": "eca",
-  "aula": "eca-03",
-  "topico": "Infração administrativa",
-  "subassunto": "Início do procedimento",
-  "dificuldade": 5,
-  "raciocinio": "Guarde que o voluntário precisa estar credenciado para lavrar o auto.",
-  "enunciado": "O procedimento para apurar infração administrativa às normas de proteção à criança pode começar por auto de infração, elaborado por servidor efetivo ou voluntário credenciado, além da representação do Ministério Público ou do Conselho Tutelar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 194 traz as três portas de entrada: representação do Ministério Público, representação do Conselho Tutelar e auto de infração lavrado por servidor efetivo ou voluntário credenciado, assinado por duas testemunhas, se possível.",
-  "pegadinha": "Estranhar o voluntário e descartar o item por isso.",
-  "conhecimento": "Infração administrativa: Ministério Público, Conselho Tutelar ou auto de infração.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x05-07",
-  "materia": "eca",
-  "aula": "eca-03",
-  "topico": "Irregularidade em entidade de atendimento",
-  "subassunto": "Multa e advertência",
-  "dificuldade": 5,
-  "raciocinio": "Pense em quem seria prejudicado se a entidade pagasse: as crianças atendidas.",
-  "enunciado": "Comprovada a irregularidade em entidade de atendimento, a multa e a advertência são impostas à própria entidade, e não ao seu dirigente, que responde apenas com o afastamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 193, § 4º, diz o contrário: a multa e a advertência são impostas ao dirigente da entidade ou do programa de atendimento. A lei evita que o dinheiro usado no cuidado das crianças seja gasto com a multa.",
-  "pegadinha": "Supor que a punição recai sobre a entidade porque a irregularidade ocorreu nela.",
-  "conhecimento": "Multa e advertência vão para o dirigente, não para a entidade.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x05-08",
-  "materia": "eca",
-  "aula": "eca-03",
-  "topico": "Infiltração de agentes",
-  "subassunto": "Sigilo",
-  "dificuldade": 5,
-  "raciocinio": "Conte três nomes. Se aparecer um quarto antes do fim da operação, desconfie.",
-  "enunciado": "Antes da conclusão da operação de infiltração de agentes na internet, o acesso aos autos é reservado ao juiz, ao Ministério Público e ao delegado de polícia responsável pela operação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o art. 190-B, parágrafo único. A restrição garante o sigilo das investigações e a segurança do policial infiltrado. As informações da operação vão diretamente ao juiz que autorizou a medida, e ele zela por esse sigilo.",
-  "pegadinha": "Incluir na lista os demais policiais da equipe ou a defesa do investigado.",
-  "conhecimento": "Autos da infiltração em curso: só juiz, Ministério Público e delegado responsável.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x05-09",
-  "materia": "eca",
-  "aula": "eca-03",
-  "topico": "Habilitação para adoção",
-  "subassunto": "Programa de preparação",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que a lei quer pretendentes preparados; por isso não deixa a escolha com eles.",
-  "enunciado": "Na habilitação para adoção, a participação dos pretendentes em programa oferecido pela Justiça da Infância e da Juventude é facultativa, servindo apenas para dar preferência no cadastro a quem o conclui.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 197-C, § 1º, torna obrigatória a participação dos postulantes nesse programa, que inclui preparação psicológica, orientação e estímulo à adoção de grupos de irmãos e de crianças maiores. A ordem do cadastro segue a data da habilitação.",
-  "pegadinha": "Aceitar que a preparação seja um curso opcional com vantagem na fila.",
-  "conhecimento": "Programa de preparação para adotar: obrigatório.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x05-10",
-  "materia": "eca",
-  "aula": "eca-03",
-  "topico": "Recursos",
-  "subassunto": "Sentença de adoção",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se o caso está em uma das duas exceções. Se não está, o efeito é imediato.",
-  "enunciado": "Na adoção nacional, a sentença que defere o pedido só produz efeito depois do julgamento da apelação, mesmo que não exista perigo de dano ao adotando.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 199-A, a sentença que defere a adoção produz efeito desde logo, e a apelação é recebida só no efeito devolutivo. As exceções são a adoção internacional e o perigo de dano irreparável ou de difícil reparação ao adotando.",
-  "pegadinha": "Aplicar à adoção nacional a espera prevista para a internacional.",
-  "conhecimento": "Sentença de adoção vale de imediato, salvo adoção internacional ou perigo de dano.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x05-11",
-  "materia": "eca",
-  "aula": "eca-03",
-  "topico": "Justiça da Infância",
-  "subassunto": "Competência",
-  "dificuldade": 5,
-  "raciocinio": "Diante de transmissão simultânea, procure a sede da emissora no estado.",
-  "enunciado": "Se uma rede de televisão comete infração às normas do ECA em transmissão simultânea que atinge várias comarcas do estado, cada juiz aplica a penalidade quanto à sua própria comarca.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 147, § 3º, concentra a competência no juiz do local da sede estadual da emissora ou rede. A sentença dele tem eficácia para todas as transmissoras ou retransmissoras do estado, o que evita várias punições pelo mesmo fato.",
-  "pegadinha": "Usar a regra do lugar do fato e multiplicar os processos.",
-  "conhecimento": "Transmissão que atinge várias comarcas: juiz da sede estadual da emissora.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x05-12",
-  "materia": "eca",
-  "aula": "eca-03",
-  "topico": "Ministério Público",
-  "subassunto": "Poderes",
-  "dificuldade": 5,
-  "raciocinio": "Note a condição: a falta precisa ser injustificada.",
-  "enunciado": "Nos procedimentos administrativos que instaura para proteger a criança, o Ministério Público pode expedir notificação para colher depoimento e, se a pessoa faltar sem justificativa, requisitar a condução coercitiva dela.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 201, VI, “a”, dá ao Ministério Público o poder de notificar para colher depoimentos ou esclarecimentos e, em caso de não comparecimento injustificado, requisitar condução coercitiva, inclusive pela polícia civil ou militar.",
-  "pegadinha": "Achar que só o juiz pode pedir a condução de quem não comparece.",
-  "conhecimento": "Faltou sem justificar à notificação do Ministério Público: cabe condução coercitiva.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x07-01",
-  "materia": "especial",
-  "aula": "especial-03",
-  "topico": "Tortura",
-  "subassunto": "Intensidade do sofrimento",
-  "dificuldade": 5,
-  "raciocinio": "Antes de julgar, descubra qual é a finalidade do agente. Ela indica o inciso e a redação certa.",
-  "enunciado": "Para a configuração da tortura praticada com o fim de obter confissão, a lei exige sofrimento físico ou mental da vítima, sem empregar a palavra “intenso”, que aparece na definição da tortura-castigo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No art. 1º, I, o texto diz apenas “causando-lhe sofrimento físico ou mental”. A expressão “intenso sofrimento físico ou mental” está no inciso II (castigo) e também no inciso III (mulher, na violência doméstica). A prova troca essas redações de lugar.",
-  "pegadinha": "Estender a palavra “intenso” a todas as formas de tortura.",
-  "conhecimento": "Tortura-prova: sofrimento. Tortura-castigo: intenso sofrimento.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x07-02",
-  "materia": "especial",
-  "aula": "especial-03",
-  "topico": "Tortura",
-  "subassunto": "Sofrimento mental",
-  "dificuldade": 5,
-  "raciocinio": "Confira meio, resultado e finalidade. A lei usa “ou” entre físico e mental.",
-  "enunciado": "Para obter a confissão de um suspeito, um agente ameaçou matar o filho dele e o deixou em pânico por horas, sem nunca tocar em seu corpo. Nessa situação, não há tortura, pois faltou o sofrimento físico.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º, I, aceita violência ou grave ameaça como meio e sofrimento físico ou mental como resultado. A ameaça de morte ao filho é grave, e o pânico por horas é sofrimento mental. Com o fim de obter confissão, a tortura está completa.",
-  "pegadinha": "Reduzir a tortura à dor física e esquecer o sofrimento mental.",
-  "conhecimento": "Grave ameaça que causa sofrimento mental também configura tortura.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x07-03",
-  "materia": "especial",
-  "aula": "especial-03",
-  "topico": "Tortura",
-  "subassunto": "Finalidade de provocar crime",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte o que a vítima foi obrigada a fazer e se aquilo é crime.",
-  "enunciado": "Pratica o crime de tortura quem agride a vítima, causando-lhe sofrimento físico, para obrigá-la a assinar a venda regular de um terreno, porque a lei pune a violência usada para provocar qualquer ação ou omissão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º, I, “b”, só fala em provocar ação ou omissão “de natureza criminosa”. Assinar a venda regular de um terreno não é crime. O agressor responde por outros crimes, conforme o caso, mas não por essa forma de tortura.",
-  "pegadinha": "Cortar o final da alínea e deixar de conferir se a ação exigida da vítima era criminosa.",
-  "conhecimento": "Tortura-crime: a vítima é forçada a praticar uma ação ou omissão criminosa.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x07-04",
-  "materia": "especial",
-  "aula": "especial-03",
-  "topico": "Tortura",
-  "subassunto": "Discriminação",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o motivo da violência e compare com as duas palavras da alínea “c”.",
-  "enunciado": "Um grupo espancou um torcedor, causando-lhe grande sofrimento físico, apenas porque ele torcia por time rival. Nessa situação, ficou configurada a tortura em razão de discriminação prevista na Lei nº 9.455/1997.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A alínea “c” do art. 1º, I, só trata de discriminação racial ou religiosa. Torcer por outro time não é nem uma nem outra, e o crime não pode ser ampliado por semelhança. Os agressores respondem por lesão corporal e por outros crimes que o caso mostrar.",
-  "pegadinha": "Ler “discriminação” e aceitar qualquer motivo de rivalidade.",
-  "conhecimento": "Tortura por discriminação: só a racial ou a religiosa.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x07-05",
-  "materia": "especial",
-  "aula": "especial-03",
-  "topico": "Tortura",
-  "subassunto": "Tortura-castigo",
-  "dificuldade": 5,
-  "raciocinio": "Antes da finalidade, procure o vínculo entre agressor e vítima.",
-  "enunciado": "Um vizinho, sem ter qualquer guarda, poder ou autoridade sobre um menino, o espancou para castigá-lo por ter quebrado uma janela. Nessa situação, ainda que o sofrimento tenha sido intenso, não se configura a tortura-castigo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A tortura-castigo (art. 1º, II) é crime próprio: só a pratica quem tem a vítima sob sua guarda, poder ou autoridade, como pais, cuidadores e agentes de custódia. O vizinho não tinha essa relação com o menino e responde por outro crime, como a lesão corporal.",
-  "pegadinha": "Olhar só para a intenção de castigar e para a intensidade da dor.",
-  "conhecimento": "Tortura-castigo exige vítima sob guarda, poder ou autoridade do agente.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x07-06",
-  "materia": "especial",
-  "aula": "especial-03",
-  "topico": "Tortura",
-  "subassunto": "Omissão",
-  "dificuldade": 5,
-  "raciocinio": "Sublinhe o verbo. “Podia” não substitui “devia” nessa lei.",
-  "enunciado": "Qualquer pessoa que presencie um ato de tortura e, podendo agir, nada faça para impedi-lo responde pelo crime de omissão previsto na Lei nº 9.455/1997, cuja pena é de detenção de um a quatro anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º, § 2º, só alcança quem se omite “quando tinha o dever” de evitar ou apurar a tortura. Poder agir não basta: é preciso ter o dever legal, como o chefe da equipe ou a autoridade que deveria apurar o fato. Quem não tem esse dever não comete esse crime.",
-  "pegadinha": "Trocar “tinha o dever” por “podia agir”.",
-  "conhecimento": "Omissão na tortura: só responde quem tinha o dever de evitar ou de apurar.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x07-07",
-  "materia": "especial",
-  "aula": "especial-03",
-  "topico": "Tortura",
-  "subassunto": "Aumento por agente público",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se o crime existiria sem o cargo. Se não existiria, o cargo não aumenta a pena.",
-  "enunciado": "O agente de custódia condenado por se omitir diante da tortura de um preso, quando tinha o dever de evitá-la, não recebe o aumento de pena previsto para o crime cometido por agente público, porque a sua função já foi considerada para existir o crime.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Nesse caso, o dever de agir nasce da própria função. Ela já serviu para formar o crime de omissão do § 2º. Usá-la de novo para aumentar a pena seria punir duas vezes pelo mesmo motivo, o que não se admite.",
-  "pegadinha": "Aplicar o aumento de forma automática sempre que o autor for servidor.",
-  "conhecimento": "O aumento por ser agente público não vale quando essa condição já faz parte do crime.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x07-08",
-  "materia": "especial",
-  "aula": "especial-03",
-  "topico": "Tortura",
-  "subassunto": "Aumento por sequestro",
-  "dificuldade": 5,
-  "raciocinio": "Observe a duração e o motivo da privação. Se ela só serviu às agressões, não há aumento.",
-  "enunciado": "Se a vítima fica presa em um cômodo somente pelo tempo necessário para ser torturada, a pena da tortura deve ser aumentada em razão do sequestro, já que houve privação de sua liberdade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O aumento do art. 1º, § 4º, III, pede que o crime seja cometido mediante sequestro. Quando a vítima só é contida durante as agressões e para que elas ocorram, essa privação faz parte da própria tortura. O aumento cabe quando a privação da liberdade vai além do necessário para torturar.",
-  "pegadinha": "Tratar toda contenção da vítima como sequestro.",
-  "conhecimento": "Aumento por sequestro: a privação da liberdade precisa ir além da necessária para torturar.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x07-09",
-  "materia": "especial",
-  "aula": "especial-03",
-  "topico": "Tortura",
-  "subassunto": "Tortura qualificada",
-  "dificuldade": 5,
-  "raciocinio": "Classifique a lesão antes de escolher a pena. Leve não muda nada.",
-  "enunciado": "Se da tortura resulta para a vítima apenas lesão corporal leve, a pena permanece a de reclusão de dois a oito anos, pois só a lesão grave, a gravíssima e a morte tornam o crime qualificado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º, § 3º, prevê pena de 4 a 10 anos quando resulta lesão corporal grave ou gravíssima e de 8 a 16 anos quando resulta morte. A lesão leve não aparece ali. Ela fica dentro da pena básica do crime.",
-  "pegadinha": "Supor que qualquer lesão deixa a tortura qualificada.",
-  "conhecimento": "Tortura qualificada: lesão grave ou gravíssima (4 a 10 anos) ou morte (8 a 16 anos).",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x07-10",
-  "materia": "especial",
-  "aula": "especial-03",
-  "topico": "Tortura",
-  "subassunto": "Regime inicial",
-  "dificuldade": 5,
-  "raciocinio": "Veja o que o item pede: “segundo a lei” ou “segundo o STJ”. As respostas são diferentes.",
-  "enunciado": "Embora a Lei nº 9.455/1997 preveja regime inicial fechado para o condenado por tortura, o STJ, seguindo decisão do STF sobre os crimes hediondos, entende que o juiz deve escolher o regime conforme a pena e as circunstâncias do caso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O texto do art. 1º, § 7º, manda iniciar em regime fechado, salvo na omissão. O STF, porém, afastou o regime fechado obrigatório nos crimes hediondos e equiparados (HC 111.840), e o STJ aplicou o mesmo raciocínio à tortura. O regime segue as regras gerais do Código Penal.",
-  "pegadinha": "Responder pela letra da lei quando o item pergunta o entendimento dos tribunais.",
-  "conhecimento": "Tortura: pela lei, regime inicial fechado; para STF e STJ, isso não é obrigatório.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x07-11",
-  "materia": "especial",
-  "aula": "especial-03",
-  "topico": "Tortura",
-  "subassunto": "Consumação e tentativa",
-  "dificuldade": 5,
-  "raciocinio": "Separe resultado (sofrimento) de finalidade (confissão). O primeiro consuma o crime.",
-  "enunciado": "A tortura se consuma com o sofrimento da vítima, de modo que é possível a tentativa quando, iniciada a violência com o fim de obter confissão, o agente é impedido por terceiros antes de causar esse resultado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A tortura é crime material: depende de um resultado, que é o sofrimento físico ou mental. Se a execução já começou e o resultado não veio por motivo alheio à vontade do agente, há tentativa. Conseguir a confissão não é necessário para a consumação.",
-  "pegadinha": "Ligar a consumação à confissão obtida, que é só a finalidade do agente.",
-  "conhecimento": "Tortura é crime material: consuma-se com o sofrimento e admite tentativa.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x07-12",
-  "materia": "especial",
-  "aula": "especial-03",
-  "topico": "Tortura",
-  "subassunto": "Tortura da mulher",
-  "dificuldade": 5,
-  "raciocinio": "Procure no caso a ideia de repetição, como “por meses” ou “várias vezes”.",
-  "enunciado": "Um único episódio de intenso sofrimento físico imposto à mulher, no contexto de violência doméstica e familiar, já configura a modalidade de tortura criada em 2026 para proteger a mulher nesse ambiente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O inciso III do art. 1º usa a palavra “reiteradamente”: é preciso repetição. Um episódio isolado não completa essa modalidade, mas continua sendo crime, como lesão corporal ou outro. A lei também deixa claro que as penas das outras infrações se somam.",
-  "pegadinha": "Ver “intenso sofrimento” e “violência doméstica” e não sentir falta da repetição.",
-  "conhecimento": "Tortura da mulher (art. 1º, III): sofrimento intenso e reiterado na violência doméstica.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x08-01",
-  "materia": "transito",
-  "aula": "transito-03",
-  "topico": "Novas definições",
-  "subassunto": "Patrulhamento e policiamento",
-  "dificuldade": 5,
-  "raciocinio": "Ligue cada nome ao órgão que exerce a função.",
-  "enunciado": "No Anexo I do CTB, com a redação da Lei nº 14.599/2023, a função da polícia militar de prevenir e reprimir atos ligados à segurança pública no trânsito recebe o nome de policiamento ostensivo, ao passo que patrulhamento ostensivo designa a função da PRF.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei separou os nomes. Patrulhamento ostensivo é a função da PRF. Policiamento ostensivo de trânsito é a função das polícias militares. Há ainda o patrulhamento viário, dos agentes de trânsito. O verbete “patrulhamento”, sozinho, foi revogado.",
-  "pegadinha": "Trocar os dois nomes, que parecem sinônimos.",
-  "conhecimento": "PRF patrulha; PM policia; agente de trânsito faz patrulhamento viário.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x08-02",
-  "materia": "transito",
-  "aula": "transito-03",
-  "topico": "Contran",
-  "subassunto": "Deliberação ad referendum",
-  "dificuldade": 5,
-  "raciocinio": "Separe o futuro (deixa de valer) do passado (o que já produziu).",
-  "enunciado": "A deliberação editada pelo presidente do Contran, em caso de urgência e relevante interesse público, perde a eficácia se não for aprovada pelo Plenário em 120 dias, mas os efeitos que já produziu ficam mantidos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o que diz o art. 12, § 4º, I, do CTB, incluído pela Lei nº 14.599/2023. A deliberação deixa de valer dali para a frente. O que aconteceu enquanto ela valia continua de pé. E ela não pode ser reeditada.",
-  "pegadinha": "Pensar que a perda da eficácia apaga também o que já foi feito.",
-  "conhecimento": "120 dias sem aprovação: cai, mas os efeitos ficam.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x08-03",
-  "materia": "transito",
-  "aula": "transito-03",
-  "topico": "Exame toxicológico",
-  "subassunto": "Art. 165-D",
-  "dificuldade": 5,
-  "raciocinio": "Veja se a conduta punida é dirigir ou deixar de fazer o exame.",
-  "enunciado": "Um condutor da categoria E, com 50 anos, deixou passar 45 dias do vencimento do exame toxicológico periódico, sem dirigir nesse intervalo. Ainda assim, ele cometeu infração, e cabe ao órgão de trânsito de registro da sua CNH aplicar a multa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 165-D do CTB pune quem deixa de fazer o exame periódico após 30 dias do vencimento. Não exige que a pessoa esteja dirigindo. A multa é aplicada pelo órgão onde a CNH está registrada (parágrafo único). Quem dirige nessa situação responde pelo art. 165-B.",
-  "pegadinha": "Achar que sem dirigir nunca há infração de trânsito.",
-  "conhecimento": "165-B: dirigir sem o exame. 165-D: só deixar de fazer o periódico.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x08-04",
-  "materia": "transito",
-  "aula": "transito-03",
-  "topico": "Competências",
-  "subassunto": "Suspensão específica",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se a suspensão veio dos pontos ou da própria infração.",
-  "enunciado": "Se a infração prevê de forma específica a suspensão do direito de dirigir e foi autuada por órgão executivo municipal de trânsito, o processo de suspensão não fica a cargo do órgão executivo estadual.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O órgão estadual cuida da suspensão em dois casos: quando o condutor atinge o limite de pontos e quando a própria autuação foi estadual (art. 22, § 1º, do CTB). Se o município autuou, é ele que aplica a suspensão específica (art. 24, XXII).",
-  "pegadinha": "Pensar que toda suspensão passa pelo órgão estadual.",
-  "conhecimento": "Suspensão específica: aplica quem autuou. Suspensão por pontos: órgão estadual.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x08-05",
-  "materia": "transito",
-  "aula": "transito-03",
-  "topico": "Remoção",
-  "subassunto": "Veículo abandonado ou sinistrado",
-  "dificuldade": 5,
-  "raciocinio": "Veja qual dos dois veículos tem uma condição a mais.",
-  "enunciado": "O veículo em estado de abandono pode ser removido ao depósito ainda que não haja infração de trânsito, mas a remoção do veículo sinistrado, com esse fundamento, depende de não haver responsável por ele no local do sinistro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 279-A do CTB, incluído pela Lei nº 14.599/2023, dispensa a infração nos dois casos. Para o veículo sinistrado, porém, o § 1º traz uma condição a mais: só se remove quando não há responsável no local.",
-  "pegadinha": "Aplicar a mesma condição aos dois tipos de veículo.",
-  "conhecimento": "Abandonado: remove sem infração. Sinistrado: só sem responsável no local.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x08-06",
-  "materia": "transito",
-  "aula": "transito-03",
-  "topico": "Fiscalização",
-  "subassunto": "Viatura sem identificação",
-  "dificuldade": 5,
-  "raciocinio": "Veja se a lei exige identificação visível.",
-  "enunciado": "A viatura policial descaracterizada, estacionada em local proibido pela sinalização, não gera infração de estacionamento, porque a lei estende essa proteção a veículos sem identificação ostensiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 280, § 6º, do CTB, incluído pela Lei nº 14.599/2023, afasta as infrações de circulação, parada e estacionamento para veículos de polícia, de socorro de incêndio e salvamento, de fiscalização e operação de trânsito e ambulâncias, “ainda que não identificados ostensivamente”.",
-  "pegadinha": "Exigir que a viatura esteja pintada ou com luzes.",
-  "conhecimento": "Polícia, bombeiro, fiscalização e ambulância: sem essas infrações, mesmo descaracterizados.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x08-07",
-  "materia": "transito",
-  "aula": "transito-03",
-  "topico": "Competências",
-  "subassunto": "Edificação privada de uso coletivo",
-  "dificuldade": 5,
-  "raciocinio": "Pense em qual tipo de vaga a lei permite fiscalizar ali.",
-  "enunciado": "Com a Lei nº 14.599/2023, o órgão executivo de trânsito do município passou a poder fiscalizar e autuar, no estacionamento de um shopping center, todas as infrações de parada e estacionamento previstas no CTB.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Em edificação privada de uso coletivo, o município só autua o uso irregular de vagas reservadas, como as de idoso e de pessoa com deficiência (art. 24, § 3º, do CTB). As demais infrações de parada e estacionamento ficam de fora ali.",
-  "pegadinha": "Sair da regra geral do inciso VI e esquecer o limite do § 3º.",
-  "conhecimento": "Dentro do prédio privado de uso coletivo: só vagas reservadas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x08-08",
-  "materia": "transito",
-  "aula": "transito-03",
-  "topico": "Competências",
-  "subassunto": "Estacionamento é privativo do município",
-  "dificuldade": 5,
-  "raciocinio": "Veja se a infração está em alguma lista privativa.",
-  "enunciado": "Em via sob circunscrição municipal, o órgão executivo estadual de trânsito pode autuar por estacionamento proibido sem depender de convênio, pois a competência para fiscalizar passou a ser concorrente entre estado e município.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A competência concorrente é a regra (art. 24-A do CTB), mas não alcança as listas privativas. O estacionamento proibido (art. 181) está na lista do município (art. 24, § 4º). O estado só pode autuar ali se receber a competência por convênio.",
-  "pegadinha": "Parar na regra geral do art. 24-A e esquecer as exceções.",
-  "conhecimento": "Art. 181: privativo do município. Para o estado agir, só com convênio.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x08-09",
-  "materia": "transito",
-  "aula": "transito-03",
-  "topico": "Multa",
-  "subassunto": "Desconto de 40%",
-  "dificuldade": 5,
-  "raciocinio": "Veja de quem a lei cobra os requisitos: do infrator ou do órgão.",
-  "enunciado": "O infrator que optou pelo sistema de notificação eletrônica, reconheceu a infração e abriu mão da defesa e do recurso só terá direito a pagar 60% da multa se o órgão que aplicou a penalidade também tiver aderido a esse sistema.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 284, § 6º, do CTB, incluído pela Lei nº 14.599/2023, garante o desconto mesmo quando o órgão não aderiu ao sistema. Basta que o infrator cumpra a parte dele: adesão antes do envio da notificação da autuação, reconhecimento e desistência de defesa e recurso.",
-  "pegadinha": "Achar que o desconto depende da escolha do órgão.",
-  "conhecimento": "Cumpriu os requisitos: paga 60%, com ou sem adesão do órgão.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x08-10",
-  "materia": "transito",
-  "aula": "transito-03",
-  "topico": "Exame toxicológico",
-  "subassunto": "Quem avisa o condutor",
-  "dificuldade": 5,
-  "raciocinio": "Uma coisa é avisar, outra é multar: veja quem faz cada uma.",
-  "enunciado": "Cabe ao órgão executivo de trânsito do estado de registro da CNH comunicar ao condutor, por notificação eletrônica e com 30 dias de antecedência, o vencimento do prazo para o exame toxicológico periódico.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo de 30 dias e o meio eletrônico estão certos. O órgão está errado: quem avisa é o órgão máximo executivo de trânsito da União (art. 148-A, § 9º, do CTB).",
-  "pegadinha": "Confundir com a multa do art. 165-D, que é do órgão de registro da CNH.",
-  "conhecimento": "Aviso do exame: órgão da União. Multa do 165-D: órgão de registro da CNH.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-especial-x08-11",
-  "materia": "transito",
-  "aula": "transito-03",
-  "topico": "Contran",
-  "subassunto": "Quem representa o ministro",
-  "dificuldade": 5,
-  "raciocinio": "Confira a categoria exigida do militar.",
-  "enunciado": "Nas reuniões do Contran, o ministro de Estado pode ser representado por servidor de nível igual ou superior ao CCE 17 ou, se a escolha recair sobre militar, por oficial superior das Forças Armadas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Se o representante for militar, a lei exige oficial-general (art. 10, § 4º, do CTB). Oficial superior é outra categoria, que vai de major a coronel, abaixo de general. A parte do CCE 17 está certa.",
-  "pegadinha": "Ler “oficial superior” como se fosse o posto mais alto.",
-  "conhecimento": "Representante no Contran: CCE 17 ou mais, ou oficial-general.",
   "origem": "inedita"
  }
 ];

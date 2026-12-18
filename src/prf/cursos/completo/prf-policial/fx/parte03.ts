@@ -3,6 +3,926 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_03: QuestaoCurso[] = [
  {
+  "id": "fx-especial-x04-02",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Prevenção geral",
+  "subassunto": "Pessoas capacitadas",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que proteger é dever de todos; a lei raramente libera a entidade privada.",
+  "enunciado": "Uma escola particular está dispensada de ter em seu quadro pessoas capacitadas a reconhecer e comunicar suspeitas de maus-tratos contra alunos, pois essa exigência do ECA recai apenas sobre entidades públicas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 70-B fala em entidades públicas e privadas das áreas de saúde, educação, cultura, lazer e esporte, entre outras. Todas devem contar com pessoas capacitadas a reconhecer e comunicar ao Conselho Tutelar suspeitas ou casos de violência.",
+  "pegadinha": "Tratar a proteção da criança como dever só do poder público.",
+  "conhecimento": "Art. 70-B: entidade pública e entidade privada precisam de gente capacitada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-03",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Viagem",
+  "subassunto": "Saída do País com estrangeiro",
+  "dificuldade": 5,
+  "raciocinio": "Veja onde o estrangeiro mora. Se for fora do País, o caminho passa pelo juiz.",
+  "enunciado": "Um estrangeiro que mora no exterior pretende levar uma criança nascida em território nacional para passear em seu país. Ainda que o pai e a mãe autorizem por escrito, a saída depende de prévia e expressa autorização judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 85 do ECA proíbe que criança ou adolescente nascido em território nacional saia do País em companhia de estrangeiro residente ou domiciliado no exterior sem prévia e expressa autorização judicial. A autorização dos pais não substitui a do juiz.",
+  "pegadinha": "Aplicar aqui a regra da viagem ao exterior com um dos pais, que aceita autorização do outro.",
+  "conhecimento": "Saída com estrangeiro que mora fora: sempre com autorização do juiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-04",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Prevenção especial",
+  "subassunto": "Jogos e apostas",
+  "dificuldade": 5,
+  "raciocinio": "Separe espetáculo de jogo: no espetáculo, o acompanhante ajuda; no jogo, não.",
+  "enunciado": "O responsável por um salão de bilhar não pode permitir a entrada de um adolescente de 17 anos, nem mesmo acompanhado do pai, e deve afixar aviso para orientação do público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 80 manda que os responsáveis por estabelecimentos que explorem comercialmente bilhar, sinuca ou similar, ou por casas de jogos, cuidem para que não seja permitida a entrada e a permanência de crianças e adolescentes, com aviso ao público. Não há exceção para quem está com os pais.",
+  "pegadinha": "Buscar a presença dos pais como solução para todo acesso proibido.",
+  "conhecimento": "Bilhar, sinuca e casa de jogos: menor de 18 não entra, nem com os pais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-05",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Prevenção especial",
+  "subassunto": "Produtos proibidos",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o produto pode causar dependência de algum modo. Se pode, a venda é proibida.",
+  "enunciado": "É proibida a venda a adolescente de produto cujos componentes possam causar dependência física ou psíquica, ainda que essa dependência só decorra de uso indevido, como ocorre com a cola de sapateiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 81, III, proíbe a venda de produtos cujos componentes possam causar dependência física ou psíquica “ainda que por utilização indevida”. Por isso, não importa que a cola seja vendida livremente para adultos e tenha uso comum em oficinas.",
+  "pegadinha": "Olhar só para o uso normal do produto.",
+  "conhecimento": "Produto que pode viciar, mesmo por mau uso, não se vende a menor de 18.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-06",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas de proteção",
+  "subassunto": "Competência",
+  "dificuldade": 5,
+  "raciocinio": "Se a medida muda a família da criança, quem decide é o juiz.",
+  "enunciado": "Constatado que os pais morreram e que não há parentes próximos, o Conselho Tutelar pode colocar a criança em família substituta, já que essa é uma das medidas de proteção previstas no ECA.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A colocação em família substituta está no rol do art. 101, mas no inciso IX. O Conselho Tutelar aplica apenas as medidas dos incisos I a VII. O acolhimento familiar e a família substituta dependem do juiz.",
+  "pegadinha": "Concluir que o Conselho Tutelar aplica todas as medidas de proteção do rol.",
+  "conhecimento": "Conselho Tutelar aplica o art. 101, I a VII; família substituta é com o juiz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-07",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Política de atendimento",
+  "subassunto": "Conselhos",
+  "dificuldade": 5,
+  "raciocinio": "Associe: quem define a política não recebe; quem atende os casos no dia a dia recebe.",
+  "enunciado": "A função de membro do conselho municipal dos direitos da criança e do adolescente não é remunerada, ao passo que o exercício da função de conselheiro tutelar é remunerado, na forma da lei local.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 89 trata a função nos conselhos dos direitos como de interesse público relevante e não remunerada. Já o art. 134 manda a lei municipal ou distrital dispor sobre a remuneração dos conselheiros tutelares, com férias, licenças e gratificação natalina.",
+  "pegadinha": "Igualar os dois conselhos por causa do nome parecido.",
+  "conhecimento": "Conselho dos direitos: sem remuneração. Conselho Tutelar: com remuneração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-08",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Entidades de atendimento",
+  "subassunto": "Fiscalização",
+  "dificuldade": 5,
+  "raciocinio": "Desconfie de “com exclusividade” quando o tema é proteção em rede.",
+  "enunciado": "A fiscalização das entidades de atendimento, governamentais ou não, cabe ao Ministério Público, que a exerce com exclusividade, restando ao Conselho Tutelar e ao Judiciário o papel de receber seus relatórios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 95 reparte a fiscalização entre três órgãos: o Judiciário, o Ministério Público e os Conselhos Tutelares. Nenhum deles tem exclusividade, e todos podem agir diante de irregularidade.",
+  "pegadinha": "Ligar a palavra “fiscalização” apenas ao Ministério Público.",
+  "conhecimento": "Entidades de atendimento: fiscalizam Judiciário, Ministério Público e Conselho Tutelar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-09",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas socioeducativas",
+  "subassunto": "Trabalho forçado",
+  "dificuldade": 5,
+  "raciocinio": "Diante de regra absoluta, qualquer “desde que” derruba o item.",
+  "enunciado": "Na prestação de serviços à comunidade, a recusa injustificada do adolescente autoriza o juiz a impor trabalho forçado, desde que o ato infracional tenha sido cometido com violência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 112, § 2º, veda o trabalho forçado “em hipótese alguma e sob pretexto algum”. Se o adolescente descumpre a medida, o caminho legal é ouvi-lo e avaliar a troca por outra medida, nunca obrigá-lo a trabalhar.",
+  "pegadinha": "Deixar a gravidade do ato criar uma exceção que a lei não admite.",
+  "conhecimento": "Trabalho forçado: em hipótese alguma.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-10",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas socioeducativas",
+  "subassunto": "Liberação compulsória",
+  "dificuldade": 5,
+  "raciocinio": "Faça as duas contas, a do tempo e a da idade, e fique com a que termina primeiro.",
+  "enunciado": "Um jovem internado aos 19 anos, por ato infracional praticado aos 17, deverá ser liberado ao completar 21 anos, mesmo que ainda não tenha cumprido três anos de internação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Há dois limites. A internação não passa de três anos, e o art. 121, § 5º, manda liberar compulsoriamente aos 21 anos de idade. Vale o que chegar primeiro. No caso, os 21 anos chegam com dois anos de internação.",
+  "pegadinha": "Aplicar só o teto de três anos e esquecer o limite de idade.",
+  "conhecimento": "Internação acaba em 3 anos ou aos 21 de idade, o que vier antes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-11",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas socioeducativas",
+  "subassunto": "Local da internação",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a medida existe para educar; por isso a atividade não espera a sentença.",
+  "enunciado": "Durante a internação provisória, as atividades pedagógicas são obrigatórias, do mesmo modo que na internação determinada por sentença, e os internos devem ser separados por idade, compleição física e gravidade da infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 123 manda cumprir a internação em entidade exclusiva para adolescentes, com rigorosa separação por idade, compleição física e gravidade da infração. O parágrafo único torna obrigatórias as atividades pedagógicas, inclusive na internação provisória.",
+  "pegadinha": "Achar que o curto prazo da medida provisória dispensa a atividade pedagógica.",
+  "conhecimento": "Atividade pedagógica é obrigatória em toda internação, até na provisória.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x04-12",
+  "materia": "eca",
+  "aula": "eca-02",
+  "topico": "Medidas socioeducativas",
+  "subassunto": "Regressão",
+  "dificuldade": 5,
+  "raciocinio": "Se a medida vai piorar para o adolescente, procure a oitiva antes da decisão.",
+  "enunciado": "Se o adolescente em liberdade assistida deixa de comparecer, sem motivo conhecido, aos encontros com o orientador, o juiz pode decretar a troca por medida mais severa sem ouvi-lo, pois o descumprimento está comprovado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 265 do STJ diz que é necessária a oitiva do menor infrator antes de se decretar a regressão da medida socioeducativa. O adolescente pode ter um motivo que explique a ausência, e o juiz só sabe disso depois de ouvi-lo.",
+  "pegadinha": "Aceitar que a prova da ausência substitua a oitiva.",
+  "conhecimento": "Regressão da medida: primeiro ouvir, depois decidir (Súmula 265 do STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-01",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Irregularidade em entidade de atendimento",
+  "subassunto": "Afastamento liminar",
+  "dificuldade": 5,
+  "raciocinio": "Liminar é decisão de urgência. Confira só quem a lei manda ouvir antes dela.",
+  "enunciado": "Havendo motivo grave, o juiz pode afastar provisoriamente o dirigente da entidade de atendimento antes mesmo de ele se defender, desde que ouça o Ministério Público e fundamente a decisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 191, parágrafo único, permite que o juiz decrete liminarmente o afastamento provisório do dirigente, por decisão fundamentada. Quem precisa ser ouvido antes é o Ministério Público; o dirigente é citado depois e tem dez dias para responder.",
+  "pegadinha": "Exigir a defesa prévia do dirigente para que a liminar seja válida.",
+  "conhecimento": "Afastamento liminar do dirigente: motivo grave, Ministério Público ouvido e decisão fundamentada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-02",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Perda e suspensão do poder familiar",
+  "subassunto": "Citação",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a Justiça sabe onde a pessoa está. Se sabe, a citação é pessoal.",
+  "enunciado": "No procedimento de perda do poder familiar, se o pai estiver preso, a citação poderá ser feita por edital, porque ele não se encontra no endereço informado na petição inicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 158, § 2º, manda citar pessoalmente o requerido privado de liberdade. O Estado sabe onde ele está, então não há motivo para edital, que só serve para quem está em local incerto ou não sabido.",
+  "pegadinha": "Tratar o preso como pessoa de paradeiro desconhecido.",
+  "conhecimento": "Pai ou mãe preso: citação sempre pessoal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-03",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Acesso à Justiça",
+  "subassunto": "Custas",
+  "dificuldade": 5,
+  "raciocinio": "Diante de uma isenção, procure a ressalva que a lei escreveu logo depois.",
+  "enunciado": "As ações da competência da Justiça da Infância e da Juventude são isentas de custas e emolumentos, mas essa isenção não favorece quem litiga de má-fé.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 141, § 2º: a isenção de custas e emolumentos facilita o acesso à Justiça, e a própria lei ressalva a hipótese de litigância de má-fé. Quem usa o processo de forma desleal não recebe o benefício.",
+  "pegadinha": "Levar a isenção ao pé da letra, sem notar a ressalva.",
+  "conhecimento": "Justiça da Infância: sem custas, salvo litigância de má-fé.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-04",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Colocação em família substituta",
+  "subassunto": "Pedido em cartório",
+  "dificuldade": 5,
+  "raciocinio": "Veja se existe alguém para brigar pelo poder familiar. Sem disputa, vale a forma simples.",
+  "enunciado": "Se os pais da criança já morreram, o pedido de colocação em família substituta pode ser feito diretamente em cartório, em petição assinada pelos próprios requerentes, sem assistência de advogado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 166 permite esse caminho mais simples quando os pais são falecidos, foram destituídos ou suspensos do poder familiar ou aderiram expressamente ao pedido. Nesses casos não há disputa, e a lei dispensa o advogado.",
+  "pegadinha": "Exigir advogado em todo pedido feito ao juiz.",
+  "conhecimento": "Sem conflito com os pais, o pedido de família substituta vai ao cartório sem advogado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-05",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Colocação em família substituta",
+  "subassunto": "Consentimento dos pais",
+  "dificuldade": 5,
+  "raciocinio": "Confira o momento e a confirmação. Antes do parto, o consentimento não vale.",
+  "enunciado": "O consentimento da gestante para a adoção do filho, dado por escrito no oitavo mês de gravidez, é válido e dispensa nova manifestação depois do parto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 166, § 6º, só dá valor ao consentimento manifestado após o nascimento da criança. E o § 4º exige que o consentimento dado por escrito seja ratificado em audiência. Faltam, portanto, as duas condições.",
+  "pegadinha": "Achar que a forma escrita basta para dar validade à concordância.",
+  "conhecimento": "Consentimento para adoção: só vale depois do nascimento e confirmado em audiência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-06",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Infração administrativa",
+  "subassunto": "Início do procedimento",
+  "dificuldade": 5,
+  "raciocinio": "Guarde que o voluntário precisa estar credenciado para lavrar o auto.",
+  "enunciado": "O procedimento para apurar infração administrativa às normas de proteção à criança pode começar por auto de infração, elaborado por servidor efetivo ou voluntário credenciado, além da representação do Ministério Público ou do Conselho Tutelar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 194 traz as três portas de entrada: representação do Ministério Público, representação do Conselho Tutelar e auto de infração lavrado por servidor efetivo ou voluntário credenciado, assinado por duas testemunhas, se possível.",
+  "pegadinha": "Estranhar o voluntário e descartar o item por isso.",
+  "conhecimento": "Infração administrativa: Ministério Público, Conselho Tutelar ou auto de infração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-07",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Irregularidade em entidade de atendimento",
+  "subassunto": "Multa e advertência",
+  "dificuldade": 5,
+  "raciocinio": "Pense em quem seria prejudicado se a entidade pagasse: as crianças atendidas.",
+  "enunciado": "Comprovada a irregularidade em entidade de atendimento, a multa e a advertência são impostas à própria entidade, e não ao seu dirigente, que responde apenas com o afastamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 193, § 4º, diz o contrário: a multa e a advertência são impostas ao dirigente da entidade ou do programa de atendimento. A lei evita que o dinheiro usado no cuidado das crianças seja gasto com a multa.",
+  "pegadinha": "Supor que a punição recai sobre a entidade porque a irregularidade ocorreu nela.",
+  "conhecimento": "Multa e advertência vão para o dirigente, não para a entidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-08",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Infiltração de agentes",
+  "subassunto": "Sigilo",
+  "dificuldade": 5,
+  "raciocinio": "Conte três nomes. Se aparecer um quarto antes do fim da operação, desconfie.",
+  "enunciado": "Antes da conclusão da operação de infiltração de agentes na internet, o acesso aos autos é reservado ao juiz, ao Ministério Público e ao delegado de polícia responsável pela operação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o art. 190-B, parágrafo único. A restrição garante o sigilo das investigações e a segurança do policial infiltrado. As informações da operação vão diretamente ao juiz que autorizou a medida, e ele zela por esse sigilo.",
+  "pegadinha": "Incluir na lista os demais policiais da equipe ou a defesa do investigado.",
+  "conhecimento": "Autos da infiltração em curso: só juiz, Ministério Público e delegado responsável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-09",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Habilitação para adoção",
+  "subassunto": "Programa de preparação",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a lei quer pretendentes preparados; por isso não deixa a escolha com eles.",
+  "enunciado": "Na habilitação para adoção, a participação dos pretendentes em programa oferecido pela Justiça da Infância e da Juventude é facultativa, servindo apenas para dar preferência no cadastro a quem o conclui.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 197-C, § 1º, torna obrigatória a participação dos postulantes nesse programa, que inclui preparação psicológica, orientação e estímulo à adoção de grupos de irmãos e de crianças maiores. A ordem do cadastro segue a data da habilitação.",
+  "pegadinha": "Aceitar que a preparação seja um curso opcional com vantagem na fila.",
+  "conhecimento": "Programa de preparação para adotar: obrigatório.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-10",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Recursos",
+  "subassunto": "Sentença de adoção",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o caso está em uma das duas exceções. Se não está, o efeito é imediato.",
+  "enunciado": "Na adoção nacional, a sentença que defere o pedido só produz efeito depois do julgamento da apelação, mesmo que não exista perigo de dano ao adotando.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 199-A, a sentença que defere a adoção produz efeito desde logo, e a apelação é recebida só no efeito devolutivo. As exceções são a adoção internacional e o perigo de dano irreparável ou de difícil reparação ao adotando.",
+  "pegadinha": "Aplicar à adoção nacional a espera prevista para a internacional.",
+  "conhecimento": "Sentença de adoção vale de imediato, salvo adoção internacional ou perigo de dano.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-11",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Justiça da Infância",
+  "subassunto": "Competência",
+  "dificuldade": 5,
+  "raciocinio": "Diante de transmissão simultânea, procure a sede da emissora no estado.",
+  "enunciado": "Se uma rede de televisão comete infração às normas do ECA em transmissão simultânea que atinge várias comarcas do estado, cada juiz aplica a penalidade quanto à sua própria comarca.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 147, § 3º, concentra a competência no juiz do local da sede estadual da emissora ou rede. A sentença dele tem eficácia para todas as transmissoras ou retransmissoras do estado, o que evita várias punições pelo mesmo fato.",
+  "pegadinha": "Usar a regra do lugar do fato e multiplicar os processos.",
+  "conhecimento": "Transmissão que atinge várias comarcas: juiz da sede estadual da emissora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x05-12",
+  "materia": "eca",
+  "aula": "eca-03",
+  "topico": "Ministério Público",
+  "subassunto": "Poderes",
+  "dificuldade": 5,
+  "raciocinio": "Note a condição: a falta precisa ser injustificada.",
+  "enunciado": "Nos procedimentos administrativos que instaura para proteger a criança, o Ministério Público pode expedir notificação para colher depoimento e, se a pessoa faltar sem justificativa, requisitar a condução coercitiva dela.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 201, VI, “a”, dá ao Ministério Público o poder de notificar para colher depoimentos ou esclarecimentos e, em caso de não comparecimento injustificado, requisitar condução coercitiva, inclusive pela polícia civil ou militar.",
+  "pegadinha": "Achar que só o juiz pode pedir a condução de quem não comparece.",
+  "conhecimento": "Faltou sem justificar à notificação do Ministério Público: cabe condução coercitiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x07-01",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Intensidade do sofrimento",
+  "dificuldade": 5,
+  "raciocinio": "Antes de julgar, descubra qual é a finalidade do agente. Ela indica o inciso e a redação certa.",
+  "enunciado": "Para a configuração da tortura praticada com o fim de obter confissão, a lei exige sofrimento físico ou mental da vítima, sem empregar a palavra “intenso”, que aparece na definição da tortura-castigo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No art. 1º, I, o texto diz apenas “causando-lhe sofrimento físico ou mental”. A expressão “intenso sofrimento físico ou mental” está no inciso II (castigo) e também no inciso III (mulher, na violência doméstica). A prova troca essas redações de lugar.",
+  "pegadinha": "Estender a palavra “intenso” a todas as formas de tortura.",
+  "conhecimento": "Tortura-prova: sofrimento. Tortura-castigo: intenso sofrimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x07-02",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Sofrimento mental",
+  "dificuldade": 5,
+  "raciocinio": "Confira meio, resultado e finalidade. A lei usa “ou” entre físico e mental.",
+  "enunciado": "Para obter a confissão de um suspeito, um agente ameaçou matar o filho dele e o deixou em pânico por horas, sem nunca tocar em seu corpo. Nessa situação, não há tortura, pois faltou o sofrimento físico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, I, aceita violência ou grave ameaça como meio e sofrimento físico ou mental como resultado. A ameaça de morte ao filho é grave, e o pânico por horas é sofrimento mental. Com o fim de obter confissão, a tortura está completa.",
+  "pegadinha": "Reduzir a tortura à dor física e esquecer o sofrimento mental.",
+  "conhecimento": "Grave ameaça que causa sofrimento mental também configura tortura.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x07-03",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Finalidade de provocar crime",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte o que a vítima foi obrigada a fazer e se aquilo é crime.",
+  "enunciado": "Pratica o crime de tortura quem agride a vítima, causando-lhe sofrimento físico, para obrigá-la a assinar a venda regular de um terreno, porque a lei pune a violência usada para provocar qualquer ação ou omissão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, I, “b”, só fala em provocar ação ou omissão “de natureza criminosa”. Assinar a venda regular de um terreno não é crime. O agressor responde por outros crimes, conforme o caso, mas não por essa forma de tortura.",
+  "pegadinha": "Cortar o final da alínea e deixar de conferir se a ação exigida da vítima era criminosa.",
+  "conhecimento": "Tortura-crime: a vítima é forçada a praticar uma ação ou omissão criminosa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x07-04",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Discriminação",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o motivo da violência e compare com as duas palavras da alínea “c”.",
+  "enunciado": "Um grupo espancou um torcedor, causando-lhe grande sofrimento físico, apenas porque ele torcia por time rival. Nessa situação, ficou configurada a tortura em razão de discriminação prevista na Lei nº 9.455/1997.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A alínea “c” do art. 1º, I, só trata de discriminação racial ou religiosa. Torcer por outro time não é nem uma nem outra, e o crime não pode ser ampliado por semelhança. Os agressores respondem por lesão corporal e por outros crimes que o caso mostrar.",
+  "pegadinha": "Ler “discriminação” e aceitar qualquer motivo de rivalidade.",
+  "conhecimento": "Tortura por discriminação: só a racial ou a religiosa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x07-05",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Tortura-castigo",
+  "dificuldade": 5,
+  "raciocinio": "Antes da finalidade, procure o vínculo entre agressor e vítima.",
+  "enunciado": "Um vizinho, sem ter qualquer guarda, poder ou autoridade sobre um menino, o espancou para castigá-lo por ter quebrado uma janela. Nessa situação, ainda que o sofrimento tenha sido intenso, não se configura a tortura-castigo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A tortura-castigo (art. 1º, II) é crime próprio: só a pratica quem tem a vítima sob sua guarda, poder ou autoridade, como pais, cuidadores e agentes de custódia. O vizinho não tinha essa relação com o menino e responde por outro crime, como a lesão corporal.",
+  "pegadinha": "Olhar só para a intenção de castigar e para a intensidade da dor.",
+  "conhecimento": "Tortura-castigo exige vítima sob guarda, poder ou autoridade do agente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x07-06",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Omissão",
+  "dificuldade": 5,
+  "raciocinio": "Sublinhe o verbo. “Podia” não substitui “devia” nessa lei.",
+  "enunciado": "Qualquer pessoa que presencie um ato de tortura e, podendo agir, nada faça para impedi-lo responde pelo crime de omissão previsto na Lei nº 9.455/1997, cuja pena é de detenção de um a quatro anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, § 2º, só alcança quem se omite “quando tinha o dever” de evitar ou apurar a tortura. Poder agir não basta: é preciso ter o dever legal, como o chefe da equipe ou a autoridade que deveria apurar o fato. Quem não tem esse dever não comete esse crime.",
+  "pegadinha": "Trocar “tinha o dever” por “podia agir”.",
+  "conhecimento": "Omissão na tortura: só responde quem tinha o dever de evitar ou de apurar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x07-07",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Aumento por agente público",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o crime existiria sem o cargo. Se não existiria, o cargo não aumenta a pena.",
+  "enunciado": "O agente de custódia condenado por se omitir diante da tortura de um preso, quando tinha o dever de evitá-la, não recebe o aumento de pena previsto para o crime cometido por agente público, porque a sua função já foi considerada para existir o crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nesse caso, o dever de agir nasce da própria função. Ela já serviu para formar o crime de omissão do § 2º. Usá-la de novo para aumentar a pena seria punir duas vezes pelo mesmo motivo, o que não se admite.",
+  "pegadinha": "Aplicar o aumento de forma automática sempre que o autor for servidor.",
+  "conhecimento": "O aumento por ser agente público não vale quando essa condição já faz parte do crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x07-08",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Aumento por sequestro",
+  "dificuldade": 5,
+  "raciocinio": "Observe a duração e o motivo da privação. Se ela só serviu às agressões, não há aumento.",
+  "enunciado": "Se a vítima fica presa em um cômodo somente pelo tempo necessário para ser torturada, a pena da tortura deve ser aumentada em razão do sequestro, já que houve privação de sua liberdade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O aumento do art. 1º, § 4º, III, pede que o crime seja cometido mediante sequestro. Quando a vítima só é contida durante as agressões e para que elas ocorram, essa privação faz parte da própria tortura. O aumento cabe quando a privação da liberdade vai além do necessário para torturar.",
+  "pegadinha": "Tratar toda contenção da vítima como sequestro.",
+  "conhecimento": "Aumento por sequestro: a privação da liberdade precisa ir além da necessária para torturar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x07-09",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Tortura qualificada",
+  "dificuldade": 5,
+  "raciocinio": "Classifique a lesão antes de escolher a pena. Leve não muda nada.",
+  "enunciado": "Se da tortura resulta para a vítima apenas lesão corporal leve, a pena permanece a de reclusão de dois a oito anos, pois só a lesão grave, a gravíssima e a morte tornam o crime qualificado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º, § 3º, prevê pena de 4 a 10 anos quando resulta lesão corporal grave ou gravíssima e de 8 a 16 anos quando resulta morte. A lesão leve não aparece ali. Ela fica dentro da pena básica do crime.",
+  "pegadinha": "Supor que qualquer lesão deixa a tortura qualificada.",
+  "conhecimento": "Tortura qualificada: lesão grave ou gravíssima (4 a 10 anos) ou morte (8 a 16 anos).",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x07-10",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Regime inicial",
+  "dificuldade": 5,
+  "raciocinio": "Veja o que o item pede: “segundo a lei” ou “segundo o STJ”. As respostas são diferentes.",
+  "enunciado": "Embora a Lei nº 9.455/1997 preveja regime inicial fechado para o condenado por tortura, o STJ, seguindo decisão do STF sobre os crimes hediondos, entende que o juiz deve escolher o regime conforme a pena e as circunstâncias do caso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O texto do art. 1º, § 7º, manda iniciar em regime fechado, salvo na omissão. O STF, porém, afastou o regime fechado obrigatório nos crimes hediondos e equiparados (HC 111.840), e o STJ aplicou o mesmo raciocínio à tortura. O regime segue as regras gerais do Código Penal.",
+  "pegadinha": "Responder pela letra da lei quando o item pergunta o entendimento dos tribunais.",
+  "conhecimento": "Tortura: pela lei, regime inicial fechado; para STF e STJ, isso não é obrigatório.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x07-11",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Consumação e tentativa",
+  "dificuldade": 5,
+  "raciocinio": "Separe resultado (sofrimento) de finalidade (confissão). O primeiro consuma o crime.",
+  "enunciado": "A tortura se consuma com o sofrimento da vítima, de modo que é possível a tentativa quando, iniciada a violência com o fim de obter confissão, o agente é impedido por terceiros antes de causar esse resultado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A tortura é crime material: depende de um resultado, que é o sofrimento físico ou mental. Se a execução já começou e o resultado não veio por motivo alheio à vontade do agente, há tentativa. Conseguir a confissão não é necessário para a consumação.",
+  "pegadinha": "Ligar a consumação à confissão obtida, que é só a finalidade do agente.",
+  "conhecimento": "Tortura é crime material: consuma-se com o sofrimento e admite tentativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x07-12",
+  "materia": "especial",
+  "aula": "especial-03",
+  "topico": "Tortura",
+  "subassunto": "Tortura da mulher",
+  "dificuldade": 5,
+  "raciocinio": "Procure no caso a ideia de repetição, como “por meses” ou “várias vezes”.",
+  "enunciado": "Um único episódio de intenso sofrimento físico imposto à mulher, no contexto de violência doméstica e familiar, já configura a modalidade de tortura criada em 2026 para proteger a mulher nesse ambiente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O inciso III do art. 1º usa a palavra “reiteradamente”: é preciso repetição. Um episódio isolado não completa essa modalidade, mas continua sendo crime, como lesão corporal ou outro. A lei também deixa claro que as penas das outras infrações se somam.",
+  "pegadinha": "Ver “intenso sofrimento” e “violência doméstica” e não sentir falta da repetição.",
+  "conhecimento": "Tortura da mulher (art. 1º, III): sofrimento intenso e reiterado na violência doméstica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-01",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Novas definições",
+  "subassunto": "Patrulhamento e policiamento",
+  "dificuldade": 5,
+  "raciocinio": "Ligue cada nome ao órgão que exerce a função.",
+  "enunciado": "No Anexo I do CTB, com a redação da Lei nº 14.599/2023, a função da polícia militar de prevenir e reprimir atos ligados à segurança pública no trânsito recebe o nome de policiamento ostensivo, ao passo que patrulhamento ostensivo designa a função da PRF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei separou os nomes. Patrulhamento ostensivo é a função da PRF. Policiamento ostensivo de trânsito é a função das polícias militares. Há ainda o patrulhamento viário, dos agentes de trânsito. O verbete “patrulhamento”, sozinho, foi revogado.",
+  "pegadinha": "Trocar os dois nomes, que parecem sinônimos.",
+  "conhecimento": "PRF patrulha; PM policia; agente de trânsito faz patrulhamento viário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-02",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Contran",
+  "subassunto": "Deliberação ad referendum",
+  "dificuldade": 5,
+  "raciocinio": "Separe o futuro (deixa de valer) do passado (o que já produziu).",
+  "enunciado": "A deliberação editada pelo presidente do Contran, em caso de urgência e relevante interesse público, perde a eficácia se não for aprovada pelo Plenário em 120 dias, mas os efeitos que já produziu ficam mantidos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que diz o art. 12, § 4º, I, do CTB, incluído pela Lei nº 14.599/2023. A deliberação deixa de valer dali para a frente. O que aconteceu enquanto ela valia continua de pé. E ela não pode ser reeditada.",
+  "pegadinha": "Pensar que a perda da eficácia apaga também o que já foi feito.",
+  "conhecimento": "120 dias sem aprovação: cai, mas os efeitos ficam.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-03",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Exame toxicológico",
+  "subassunto": "Art. 165-D",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a conduta punida é dirigir ou deixar de fazer o exame.",
+  "enunciado": "Um condutor da categoria E, com 50 anos, deixou passar 45 dias do vencimento do exame toxicológico periódico, sem dirigir nesse intervalo. Ainda assim, ele cometeu infração, e cabe ao órgão de trânsito de registro da sua CNH aplicar a multa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 165-D do CTB pune quem deixa de fazer o exame periódico após 30 dias do vencimento. Não exige que a pessoa esteja dirigindo. A multa é aplicada pelo órgão onde a CNH está registrada (parágrafo único). Quem dirige nessa situação responde pelo art. 165-B.",
+  "pegadinha": "Achar que sem dirigir nunca há infração de trânsito.",
+  "conhecimento": "165-B: dirigir sem o exame. 165-D: só deixar de fazer o periódico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-04",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Competências",
+  "subassunto": "Suspensão específica",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a suspensão veio dos pontos ou da própria infração.",
+  "enunciado": "Se a infração prevê de forma específica a suspensão do direito de dirigir e foi autuada por órgão executivo municipal de trânsito, o processo de suspensão não fica a cargo do órgão executivo estadual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O órgão estadual cuida da suspensão em dois casos: quando o condutor atinge o limite de pontos e quando a própria autuação foi estadual (art. 22, § 1º, do CTB). Se o município autuou, é ele que aplica a suspensão específica (art. 24, XXII).",
+  "pegadinha": "Pensar que toda suspensão passa pelo órgão estadual.",
+  "conhecimento": "Suspensão específica: aplica quem autuou. Suspensão por pontos: órgão estadual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-05",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Remoção",
+  "subassunto": "Veículo abandonado ou sinistrado",
+  "dificuldade": 5,
+  "raciocinio": "Veja qual dos dois veículos tem uma condição a mais.",
+  "enunciado": "O veículo em estado de abandono pode ser removido ao depósito ainda que não haja infração de trânsito, mas a remoção do veículo sinistrado, com esse fundamento, depende de não haver responsável por ele no local do sinistro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 279-A do CTB, incluído pela Lei nº 14.599/2023, dispensa a infração nos dois casos. Para o veículo sinistrado, porém, o § 1º traz uma condição a mais: só se remove quando não há responsável no local.",
+  "pegadinha": "Aplicar a mesma condição aos dois tipos de veículo.",
+  "conhecimento": "Abandonado: remove sem infração. Sinistrado: só sem responsável no local.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-06",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Fiscalização",
+  "subassunto": "Viatura sem identificação",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a lei exige identificação visível.",
+  "enunciado": "A viatura policial descaracterizada, estacionada em local proibido pela sinalização, não gera infração de estacionamento, porque a lei estende essa proteção a veículos sem identificação ostensiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 280, § 6º, do CTB, incluído pela Lei nº 14.599/2023, afasta as infrações de circulação, parada e estacionamento para veículos de polícia, de socorro de incêndio e salvamento, de fiscalização e operação de trânsito e ambulâncias, “ainda que não identificados ostensivamente”.",
+  "pegadinha": "Exigir que a viatura esteja pintada ou com luzes.",
+  "conhecimento": "Polícia, bombeiro, fiscalização e ambulância: sem essas infrações, mesmo descaracterizados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-07",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Competências",
+  "subassunto": "Edificação privada de uso coletivo",
+  "dificuldade": 5,
+  "raciocinio": "Pense em qual tipo de vaga a lei permite fiscalizar ali.",
+  "enunciado": "Com a Lei nº 14.599/2023, o órgão executivo de trânsito do município passou a poder fiscalizar e autuar, no estacionamento de um shopping center, todas as infrações de parada e estacionamento previstas no CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em edificação privada de uso coletivo, o município só autua o uso irregular de vagas reservadas, como as de idoso e de pessoa com deficiência (art. 24, § 3º, do CTB). As demais infrações de parada e estacionamento ficam de fora ali.",
+  "pegadinha": "Sair da regra geral do inciso VI e esquecer o limite do § 3º.",
+  "conhecimento": "Dentro do prédio privado de uso coletivo: só vagas reservadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-08",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Competências",
+  "subassunto": "Estacionamento é privativo do município",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a infração está em alguma lista privativa.",
+  "enunciado": "Em via sob circunscrição municipal, o órgão executivo estadual de trânsito pode autuar por estacionamento proibido sem depender de convênio, pois a competência para fiscalizar passou a ser concorrente entre estado e município.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A competência concorrente é a regra (art. 24-A do CTB), mas não alcança as listas privativas. O estacionamento proibido (art. 181) está na lista do município (art. 24, § 4º). O estado só pode autuar ali se receber a competência por convênio.",
+  "pegadinha": "Parar na regra geral do art. 24-A e esquecer as exceções.",
+  "conhecimento": "Art. 181: privativo do município. Para o estado agir, só com convênio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-09",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Multa",
+  "subassunto": "Desconto de 40%",
+  "dificuldade": 5,
+  "raciocinio": "Veja de quem a lei cobra os requisitos: do infrator ou do órgão.",
+  "enunciado": "O infrator que optou pelo sistema de notificação eletrônica, reconheceu a infração e abriu mão da defesa e do recurso só terá direito a pagar 60% da multa se o órgão que aplicou a penalidade também tiver aderido a esse sistema.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 284, § 6º, do CTB, incluído pela Lei nº 14.599/2023, garante o desconto mesmo quando o órgão não aderiu ao sistema. Basta que o infrator cumpra a parte dele: adesão antes do envio da notificação da autuação, reconhecimento e desistência de defesa e recurso.",
+  "pegadinha": "Achar que o desconto depende da escolha do órgão.",
+  "conhecimento": "Cumpriu os requisitos: paga 60%, com ou sem adesão do órgão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-10",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Exame toxicológico",
+  "subassunto": "Quem avisa o condutor",
+  "dificuldade": 5,
+  "raciocinio": "Uma coisa é avisar, outra é multar: veja quem faz cada uma.",
+  "enunciado": "Cabe ao órgão executivo de trânsito do estado de registro da CNH comunicar ao condutor, por notificação eletrônica e com 30 dias de antecedência, o vencimento do prazo para o exame toxicológico periódico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo de 30 dias e o meio eletrônico estão certos. O órgão está errado: quem avisa é o órgão máximo executivo de trânsito da União (art. 148-A, § 9º, do CTB).",
+  "pegadinha": "Confundir com a multa do art. 165-D, que é do órgão de registro da CNH.",
+  "conhecimento": "Aviso do exame: órgão da União. Multa do 165-D: órgão de registro da CNH.",
+  "origem": "inedita"
+ },
+ {
+  "id": "fx-especial-x08-11",
+  "materia": "transito",
+  "aula": "transito-03",
+  "topico": "Contran",
+  "subassunto": "Quem representa o ministro",
+  "dificuldade": 5,
+  "raciocinio": "Confira a categoria exigida do militar.",
+  "enunciado": "Nas reuniões do Contran, o ministro de Estado pode ser representado por servidor de nível igual ou superior ao CCE 17 ou, se a escolha recair sobre militar, por oficial superior das Forças Armadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Se o representante for militar, a lei exige oficial-general (art. 10, § 4º, do CTB). Oficial superior é outra categoria, que vai de major a coronel, abaixo de general. A parte do CCE 17 está certa.",
+  "pegadinha": "Ler “oficial superior” como se fosse o posto mais alto.",
+  "conhecimento": "Representante no Contran: CCE 17 ou mais, ou oficial-general.",
+  "origem": "inedita"
+ },
+ {
   "id": "fx-especial-x08-12",
   "materia": "transito",
   "aula": "transito-03",
@@ -5080,926 +6000,6 @@ export const FX_03: QuestaoCurso[] = [
   "explicacao": "Vazios urbanos são terrenos ou áreas mantidos com uso eventual à espera de valorização, caracterizando a especulação imobiliária. Já a gentrificação revitaliza e encarece áreas antes populares, atraindo grupos de renda mais alta ou estabelecimentos comerciais. Como a população de baixa renda não consegue arcar com o novo custo de vida, acaba deslocada para regiões ainda mais periféricas, aprofundando a segregação urbana.",
   "pegadinha": "Induz a pensar que o enobrecimento urbano da gentrificação melhora a qualidade de vida dos moradores originais do bairro.",
   "conhecimento": "Vazios urbanos refletem especulação imobiliária, e a gentrificação substitui moradores de baixa renda, acentuando a segregação urbana.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-01-12",
-  "materia": "geopolitica",
-  "aula": "geopolitica-02",
-  "topico": "Hierarquia urbana",
-  "subassunto": "Sobreposição das redes de influência e conceito de centro local",
-  "dificuldade": 5,
-  "raciocinio": "Confirmar que a rede urbana extrapola divisas estaduais e que o centro local atende apenas à própria população municipal.",
-  "enunciado": "Na classificação oficial da hierarquia urbana nacional, as redes de influência podem sobrepor-se às divisas estaduais, enquanto os centros locais caracterizam-se por centralidade restrita aos limites do próprio município, atendendo apenas aos seus habitantes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O estudo oficial das regiões de influência das cidades organiza a rede urbana pela intensidade das ligações de gestão, serviços e comércio, que muitas vezes atravessam limites entre estados diferentes. Na base dessa hierarquia ficam os centros locais, geralmente municípios de pequeno porte cuja oferta de serviços não atrai moradores de fora. Por isso, sua centralidade limita-se ao próprio território municipal, servindo apenas à população local.",
-  "pegadinha": "Usa a expressão restritiva “apenas aos seus habitantes” em uma afirmação correta e testa a ideia equivocada de que redes urbanas respeitam divisas estaduais.",
-  "conhecimento": "Na hierarquia urbana oficial, redes de influência podem cruzar fronteiras estaduais, e o centro local exerce centralidade restrita apenas ao próprio município.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x01-01",
-  "materia": "geopolitica",
-  "aula": "geopolitica-01",
-  "topico": "Formação territorial",
-  "subassunto": "Capitanias hereditárias, Governo-Geral e Capitanias da Coroa",
-  "dificuldade": 5,
-  "raciocinio": "O Governo-Geral de 1548 centralizou a coordenação colonial, mas as capitanias hereditárias coexistiram com as reais até retornarem totalmente à Coroa no século XVIII.",
-  "enunciado": "A instituição do Governo-Geral, em 1548, buscou centralizar a administração colonial e coordenar os donatários, extinguindo de imediato o regime de capitanias hereditárias mediante confisco integral pela Coroa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A criação do Governo-Geral em 1548, instalado no ano seguinte, teve realmente o objetivo de reforçar a presença real e coordenar os capitães donatários. Contudo, as capitanias hereditárias não foram extintas de imediato: elas coexistiram com as capitanias reais durante séculos. O retorno integral à Coroa só se completou no século XVIII, por compra ou confisco, culminando nas Capitanias da Coroa organizadas em 1759 em principais e subordinadas.",
-  "pegadinha": "Supor que a criação do Governo-Geral revogou instantaneamente todas as capitanias hereditárias.",
-  "conhecimento": "As capitanias hereditárias e as capitanias reais coexistiram até o século XVIII, quando todas voltaram à Coroa por compra ou confisco.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x01-02",
-  "materia": "geopolitica",
-  "aula": "geopolitica-01",
-  "topico": "Formação territorial",
-  "subassunto": "União Ibérica, entradas e bandeiras",
-  "dificuldade": 5,
-  "raciocinio": "Entre 1580 e 1640 o tratado de 1494 não foi revogado, mas perdeu efeito prático com o avanço das bandeiras particulares, enquanto as entradas oficiais em regra o respeitavam.",
-  "enunciado": "Na união das coroas ibéricas (1580–1640), o tratado de limites de 1494 não foi formalmente revogado, mas perdeu eficácia prática diante das bandeiras particulares que avançavam além do meridiano, em contraste com as entradas oficiais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Durante o período em que as duas coroas ibéricas estiveram sob o mesmo reinado, o limite fixado em 1494 perdeu seu sentido prático, embora o tratado não tenha sido formalmente revogado. Nesse contexto, as bandeiras eram expedições particulares que não respeitavam a linha divisória e ampliaram enormemente o território ocupado. Já as entradas eram organizadas com financiamento público e, em regra, procuravam respeitar o limite original.",
-  "pegadinha": "Achar que a união das coroas ibéricas revogou formalmente o tratado de 1494 ou confundir o caráter público das entradas com o particular das bandeiras.",
-  "conhecimento": "Na união dinástica (1580–1640), o tratado de 1494 permaneceu formalmente sem revogação, mas perdeu eficácia prática com a expansão bandeirante.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x01-03",
-  "materia": "geopolitica",
-  "aula": "geopolitica-01",
-  "topico": "Formação territorial",
-  "subassunto": "Império, município neutro e Proclamação da República",
-  "dificuldade": 5,
-  "raciocinio": "O Decreto nº 1/1889 transformou as províncias em estados e o antigo município neutro (criado em 1834, ainda no Império) no ente distrital.",
-  "enunciado": "Ao proclamar a República e introduzir o federalismo pelo Decreto nº 1/1889, o novo regime converteu as províncias imperiais em estados com as mesmas fronteiras e criou, naquele ato, a figura do município neutro para sediar a capital federal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O Decreto nº 1, de 15 de novembro de 1889, de fato instituiu o federalismo e transformou as vinte províncias do Império em estados, preservando suas fronteiras anteriores. O erro está na origem do município neutro: ele já havia sido criado em 1834, ainda no período imperial, ao desligar a cidade-sede da Corte de sua província. Com a República, esse município neutro deixou de existir nessa condição e foi transformado no ente distrital.",
-  "pegadinha": "Atribuir à Proclamação da República a criação do município neutro, quando ela na verdade o converteu no ente distrital.",
-  "conhecimento": "O município neutro surgiu em 1834, durante o Império, e foi transformado no ente distrital em 1889.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x01-04",
-  "materia": "geopolitica",
-  "aula": "geopolitica-01",
-  "topico": "Organização do Estado",
-  "subassunto": "Presidencialismo e investidura nos Três Poderes",
-  "dificuldade": 5,
-  "raciocinio": "No presidencialismo há acumulação de chefia de Estado e de Governo, e entre os Três Poderes apenas o Judiciário não tem titulares escolhidos por voto popular.",
-  "enunciado": "Pela Constituição vigente, o presidencialismo reúne no chefe do Poder Executivo federal as funções de chefe de Estado e de Governo, e apenas o Poder Judiciário prescinde de eleição popular para a investidura de seus titulares.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na Constituição Federal de 1988, o País adota o sistema presidencialista, no qual o chefe do Poder Executivo federal acumula as funções de chefe de Estado e de chefe de Governo (arts. 76 e 84), atuando de forma independente em relação ao Poder Legislativo bicameral (arts. 2º e 44). Entre os três Poderes da República, somente os titulares do Poder Judiciário não são escolhidos por eleição popular, ingressando na carreira por concurso público ou nomeação constitucional (arts. 93 e 101).",
-  "pegadinha": "Desconfiar da palavra “apenas” e esquecer que tanto o chefe do Executivo quanto os parlamentares do Legislativo são eleitos pela população, ao contrário dos juízes.",
-  "conhecimento": "O presidencialismo concentra chefia de Estado e de Governo no Executivo federal, e o Judiciário é o único Poder cujos titulares não são eleitos pelo povo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x01-05",
-  "materia": "geopolitica",
-  "aula": "geopolitica-01",
-  "topico": "Ciclos econômicos",
-  "subassunto": "Arquipélago econômico e cabotagem",
-  "dificuldade": 5,
-  "raciocinio": "Até a primeira metade do século XX, o território operou como células agroexportadoras isoladas ligadas quase só por cabotagem, fragilidade exposta na Segunda Guerra Mundial.",
-  "enunciado": "Até a primeira metade do século XX, o País estruturou-se como arquipélago de células agroexportadoras drenadas para portos e ligadas quase só por cabotagem, fragilidade exposta na Segunda Guerra Mundial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A sucessão de grandes ciclos voltados à exportação formou regiões quase autônomas, cada qual escoada por vias voltadas a um porto marítimo, sem integração terrestre consistente entre si. Até a primeira metade do século XX, a ligação entre essas “ilhas” econômicas fazia-se quase exclusivamente pela navegação costeira de cabotagem. Na Segunda Guerra Mundial, ataques de submarinos no litoral bastaram para cortar o contato entre o norte e o sul do território, comprovando esse isolamento interno.",
-  "pegadinha": "Achar que o modelo de “arquipélago econômico” terminou ainda no período colonial ou que já havia forte integração rodoviária nacional antes da segunda metade do século XX.",
-  "conhecimento": "O arquipélago agroexportador persistiu até meados do século XX, com comunicação quase restrita à cabotagem, vulnerabilidade revelada na Segunda Guerra Mundial.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x01-06",
-  "materia": "geopolitica",
-  "aula": "geopolitica-01",
-  "topico": "Ciclos econômicos",
-  "subassunto": "Pecuária extensiva e expansão interiorana",
-  "dificuldade": 5,
-  "raciocinio": "A pecuária, mais do que a mineração aurífera, dilatou e consolidou o interior de modo permanente, criando fazendas fixas, estradas boiadeiras e feiras.",
-  "enunciado": "No período colonial, a pecuária extensiva atuou como atividade induzida pelo açúcar e pela mineração ao ocupar o sertão e os campos meridionais, mas teve menor capacidade de dilatar e consolidar de modo duradouro o espaço interiorano do que o ciclo aurífero.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A pecuária realmente surgiu ligada ao abastecimento do litoral açucareiro e depois cresceu para atender às áreas de mineração, inclusive com a criação de mulas para transporte nos campos meridionais. Porém, ao contrário do que afirma o item, foi a pecuária — e não o ouro — o fator com maior capacidade de dilatar e consolidar o território interiorano. Enquanto o ouro entrou em colapso, as fazendas de gado permaneceram como pontos fixos, abrindo estradas boiadeiras e feiras que originaram diversas cidades.",
-  "pegadinha": "Inverter a relação histórica e atribuir ao ciclo do ouro maior poder de consolidação duradoura do interior do que à pecuária.",
-  "conhecimento": "A pecuária foi mais decisiva e duradoura do que o ciclo aurífero para dilatar, fixar e homogeneizar a ocupação do interior.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x01-07",
-  "materia": "geopolitica",
-  "aula": "geopolitica-01",
-  "topico": "Ciclos econômicos",
-  "subassunto": "Conquista colonial da Amazônia e ciclo da borracha",
-  "dificuldade": 5,
-  "raciocinio": "A conquista colonial amazônica ocorreu sem ciclo exportador (militares e missionários), e o ciclo da borracha entrou em crise após 1910 pela concorrência de plantações estrangeiras.",
-  "enunciado": "A conquista colonial da bacia amazônica prescindiu de ciclo econômico exportador, decorrendo de militares e missionários por defesa territorial, ao passo que o ciclo da borracha colapsou após 1910 pela concorrência de plantações estrangeiras.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Entre os séculos XVII e XVIII, a ocupação da bacia amazônica não foi motivada por um grande ciclo econômico exportador, mas pela vontade política de defender a foz contra corsários e disputar espaço com a outra coroa ibérica, por meio de fortes militares e missões religiosas. Bem mais tarde, entre o fim do século XIX e o início do século XX, o ciclo da borracha atingiu seu auge e impulsionou migrações internas, mas entrou em colapso após 1910 quando plantações organizadas no exterior passaram a ofertar o produto de forma mais regular e barata.",
-  "pegadinha": "Presumir que a conquista colonial da Amazônia dependeu de um ciclo econômico exportador ou que o declínio da borracha ocorreu pelo esgotamento das árvores nativas.",
-  "conhecimento": "Militares e jesuítas conquistaram a Amazônia colonial sem ciclo exportador, e o posterior ciclo da borracha declinou após 1910 frente a plantações estrangeiras.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x01-08",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Industrialização e integração territorial",
-  "subassunto": "Mercado interno nacional e disparidades regionais",
-  "dificuldade": 5,
-  "raciocinio": "A industrialização no Sudeste integrou o mercado interno, mas gerou competição desigual que reduziu a participação industrial relativa do Nordeste.",
-  "enunciado": "A industrialização acelerada no Sudeste, a partir das décadas de 1920 e 1930, rompeu o isolamento dos mercados regionais e formou um mercado interno nacional, promovendo em contrapartida a expansão equilibrada da participação industrial do Nordeste no conjunto do País.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A concentração industrial no Sudeste a partir dos anos 1920 e 1930 efetivamente quebrou o isolamento dos antigos mercados regionais e estruturou um mercado interno nacional. No entanto, esse processo não trouxe equilíbrio industrial entre as regiões. Como os manufaturados do Sudeste tinham escala e tecnologia superiores, a competição desigual limitou o avanço industrial do Sul e fez o Nordeste retroceder em sua participação industrial relativa, agravando a pobreza regional.",
-  "pegadinha": "Associar a formação do mercado interno nacional a uma distribuição equilibrada da indústria no Nordeste, quando houve retração relativa dessa região.",
-  "conhecimento": "A integração do mercado interno pela industrialização do Sudeste impôs concorrência desigual que reduziu a participação industrial relativa do Nordeste.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x01-09",
-  "materia": "geopolitica",
-  "aula": "geopolitica-01",
-  "topico": "Fronteiras",
-  "subassunto": "Formação histórica e extensões das fronteiras",
-  "dificuldade": 5,
-  "raciocinio": "A fronteira terrestre (15.719 km) supera a marítima (7.367 km), mas o período colonial delimitou apenas 17% dela, cabendo mais da metade ao Império e cerca de um terço à República.",
-  "enunciado": "Na conformação histórica das fronteiras terrestres nacionais, cuja extensão atual supera a da seção marítima, a maior parcela dos limites foi efetivamente delimitada ainda durante o período colonial, restando ao Império e à República apenas ajustes residuais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As fronteiras terrestres do País somam 15.719 km e superam de fato a extensão marítima de 7.367 km. Entretanto, os trechos efetivamente delimitados no período colonial correspondem a apenas 17% da atual seção terrestre. A maior parte — pouco mais da metade — foi fixada durante o Império, por acordos diplomáticos e desfechos de conflitos, enquanto aproximadamente um terço foi delimitado no início do período republicano.",
-  "pegadinha": "Confundir a expansão colonial do território com a delimitação efetiva das fronteiras, que ocorreu majoritariamente no Império e no início da República.",
-  "conhecimento": "O período colonial delimitou cerca de 17% das fronteiras terrestres atuais; o Império fixou mais da metade e a República, cerca de um terço.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x01-10",
-  "materia": "geopolitica",
-  "aula": "geopolitica-01",
-  "topico": "Fronteiras",
-  "subassunto": "Vigilância de fronteiras, Sisfron e Projeto Calha Norte",
-  "dificuldade": 5,
-  "raciocinio": "Os ilícitos fronteiriços ficam na esfera policial sem ameaçar a soberania nacional; o Sisfron e o Projeto Calha Norte (hoje em toda a região amazônica) ampliam a presença estatal.",
-  "enunciado": "Embora a falta de postos e efetivo sujeite as fronteiras terrestres a ilícitos restritos à esfera policial sem ameaça à soberania, o Estado implantou o Sisfron e o Projeto Calha Norte, hoje estendido a toda a região amazônica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A grande extensão territorial e a carência de postos, efetivo e tecnologia tornam as fronteiras terrestres vulneráveis a crimes diversos, mas esses ilícitos permanecem no âmbito policial e não colocam em risco a soberania do Estado. Para ampliar a presença pública e a integração regional, foram adotadas iniciativas como o Projeto Calha Norte — criado em 1985 em concepção militar para a área ao norte do grande rio amazônico e hoje abrangendo toda a região — e o Sisfron, voltado ao monitoramento com radares, drones e telecomunicações.",
-  "pegadinha": "Achar que os ilícitos fronteiriços ameaçam a soberania nacional ou que o Projeto Calha Norte ainda se limita à porção norte do rio principal.",
-  "conhecimento": "Os ilícitos na fronteira restringem-se à esfera policial sem ameaçar a soberania, e o Projeto Calha Norte hoje cobre toda a região amazônica ao lado do Sisfron.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x01-11",
-  "materia": "geopolitica",
-  "aula": "geopolitica-01",
-  "topico": "Fronteiras",
-  "subassunto": "Cooperação amazônica e terras indígenas na faixa de fronteira",
-  "dificuldade": 5,
-  "raciocinio": "O tratado amazônico de 1978 reúne os oito Estados soberanos sem o departamento ultramarino, mas a Constituição assegura (e não veda) a demarcação de terras indígenas na faixa de fronteira.",
-  "enunciado": "Enquanto o tratado de cooperação amazônica de 1978 reúne os oito Estados soberanos da região — excluído o departamento ultramarino vizinho —, a Constituição veda a demarcação de terras indígenas na faixa de fronteira por imperativo de defesa nacional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte está de acordo com a organização regional amazônica: o tratado firmado em 1978 reúne os oito Estados soberanos da bacia, sem incluir o departamento ultramarino europeu vizinho. Contudo, a Constituição Federal de 1988 (art. 231) não proíbe a demarcação de terras indígenas na faixa de fronteira; pelo contrário, reconhece e assegura essas demarcações, garantindo inclusive o livre trânsito aos povos cujos territórios se estendem pelos dois lados do limite internacional.",
-  "pegadinha": "Misturar a função de defesa da faixa de fronteira (art. 20, § 2º, da Constituição) com uma suposta proibição constitucional de demarcar terras indígenas nessa área.",
-  "conhecimento": "A Constituição de 1988 assegura a demarcação de terras indígenas na faixa de fronteira e admite o livre trânsito em territórios transfronteiriços.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x01-12",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Divisão regional",
-  "subassunto": "Regionalizações oficiais, geoeconômicas e meio técnico-científico-informacional",
-  "dificuldade": 5,
-  "raciocinio": "Há três recortes distintos: cinco grandes regiões oficiais (1970), três complexos geoeconômicos e quatro regiões pelo meio técnico-científico-informacional (com a Região Concentrada reunindo Sul e Sudeste).",
-  "enunciado": "Diferentemente da divisão oficial em cinco grandes regiões (1970) e dos três complexos geoeconômicos, o recorte pelo meio técnico-científico-informacional divide o País em quatro regiões e reúne Sul e Sudeste na Região Concentrada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A divisão regional oficial vigente desde 1970 agrupa os estados em cinco grandes regiões (Norte, Nordeste, Centro-Oeste, Sudeste e Sul) segundo traços físicos e socioeconômicos. Já a proposta geoeconômica adota três regiões (Amazônia, Centro-Sul e Nordeste) com base no processo histórico e na industrialização. Por fim, o recorte fundado no meio técnico-científico-informacional considera a distribuição desigual de técnicas, informações e finanças para estabelecer quatro regiões — Amazônia, Nordeste, Centro-Oeste e Região Concentrada —, juntando Sul e Sudeste nesta última.",
-  "pegadinha": "Confundir a Região Concentrada (Sul e Sudeste, no modelo de quatro regiões) com o Centro-Sul (do modelo de três complexos geoeconômicos).",
-  "conhecimento": "A regionalização pelo meio técnico-científico-informacional divide o País em quatro regiões e agrega Sul e Sudeste na Região Concentrada.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x02-01",
-  "materia": "geopolitica",
-  "aula": "geopolitica-02",
-  "topico": "Conceitos urbanos básicos",
-  "subassunto": "Município, cidade e aglomeração urbana",
-  "dificuldade": 5,
-  "raciocinio": "Diferenciar ente político-administrativo (município, que pode ter só área urbana) de cidade e aglomeração urbana (que ultrapassa um município).",
-  "enunciado": "Enquanto unidade político-administrativa da Federação, um município prescinde de zona rural, podendo compreender somente perímetro urbano, ao passo que a aglomeração urbana caracteriza-se por área urbanizada que ultrapassa os limites territoriais de um único município.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Município é uma divisão político-administrativa autônoma da Federação que normalmente possui zona urbana e zona rural, mas pode ser composto apenas por área urbana, sem campo. Já a cidade corresponde à área urbana de um município delimitada por perímetro urbano legal. Quando o espaço urbanizado cresce e ultrapassa a divisa de um único município, formando um conjunto mais extenso e complexo, tem-se uma aglomeração urbana.",
-  "pegadinha": "O candidato costuma desconfiar da palavra “somente” e achar que todo município precisa ter zona rural.",
-  "conhecimento": "Município não é sinônimo de cidade: pode ter somente área urbana, enquanto a aglomeração urbana abrange mais de um município.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x02-02",
-  "materia": "geopolitica",
-  "aula": "geopolitica-02",
-  "topico": "Urbanização e desigualdades regionais",
-  "subassunto": "Êxodo rural e ordem regional da urbanização",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a segunda região mais urbanizada desde o final dos anos 1960 é o Sul ou o Centro-Oeste.",
-  "enunciado": "No País, o êxodo rural decorreu tanto da repulsão no campo, ligada à mecanização agrícola e à concentração fundiária, quanto da atração industrial urbana, processo que consolidou a região Sul, desde o final da década de 1960, como a segunda mais urbanizada do território nacional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte descreve bem o êxodo rural, que uniu a expulsão do trabalhador do campo pela mecanização e concentração de terras à atração exercida pela indústria e pelos serviços urbanos. Porém, a segunda região mais urbanizada do País desde o final da década de 1960 é o Centro-Oeste, atrás apenas do Sudeste, e não o Sul. A região Sul teve urbanização lenta até 1970 porque sua estrutura agrária baseada na propriedade familiar segurou a saída da população do campo.",
-  "pegadinha": "A primeira parte verdadeira induz a aceitar o final, trocando o Centro-Oeste pela região Sul no segundo lugar de urbanização.",
-  "conhecimento": "A ordem das regiões mais urbanizadas no País é Sudeste, Centro-Oeste, Sul, Norte e Nordeste.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x02-03",
-  "materia": "geopolitica",
-  "aula": "geopolitica-02",
-  "topico": "Conurbação e regiões metropolitanas",
-  "subassunto": "Metrópole sem conurbação e requisito constitucional de municípios limítrofes",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a Constituição exige que os municípios de uma região metropolitana estadual sejam limítrofes.",
-  "enunciado": "A caracterização de uma metrópole independe da continuidade física da mancha urbana conurbada, bastando a interdependência de fluxos e serviços; todavia, a instituição estadual de região metropolitana igualmente prescinde de que os municípios agrupados sejam limítrofes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Uma metrópole não precisa ter suas áreas urbanas coladas fisicamente em conurbação, pois pode se caracterizar pela forte interdependência de fluxos econômicos e prestação de serviços. Contudo, nos termos do art. 25, § 3º, da Constituição Federal, os estados só podem instituir regiões metropolitanas mediante lei complementar e reunindo agrupamentos de municípios limítrofes. Esse requisito de vizinhança territorial é obrigatório para integrar funções públicas de interesse comum.",
-  "pegadinha": "Aproveitar a exceção verdadeira da metrópole sem conurbação para sugerir que a região metropolitana também dispensa municípios vizinhos.",
-  "conhecimento": "Pelo art. 25, § 3º, da Constituição Federal, a região metropolitana estadual exige lei complementar e municípios limítrofes.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x02-04",
-  "materia": "geopolitica",
-  "aula": "geopolitica-02",
-  "topico": "Dinâmica metropolitana",
-  "subassunto": "Megalópole e debate acadêmico sobre sua configuração",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a existência de uma megalópole nacional não é unânime entre os estudiosos.",
-  "enunciado": "A existência de uma megalópole plenamente configurada no País é controversa na geografia urbana, havendo corrente que a afasta diante de vazios urbanos sem conurbação contínua entre os principais polos metropolitanos, ainda que presentes intensos fluxos econômicos e populacionais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Megalópole é o conjunto de duas ou mais metrópoles integradas física e funcionalmente. Parte dos estudiosos defende que ela já existe no principal eixo urbano-industrial nacional em razão dos intensos fluxos de pessoas, capitais e mercadorias. Outra corrente, porém, contesta essa classificação por haver vazios urbanos entre os grandes polos, sem conurbação contínua nem infraestrutura de transporte e comunicação plenamente consolidada.",
-  "pegadinha": "Achar que os intensos fluxos entre as grandes metrópoles encerram a discussão e tornam a megalópole incontestável.",
-  "conhecimento": "Há divergência acadêmica sobre a efetiva consolidação de uma megalópole no País devido aos vazios urbanos entre os polos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x02-05",
-  "materia": "geopolitica",
-  "aula": "geopolitica-02",
-  "topico": "Rede urbana",
-  "subassunto": "Hierarquia urbana clássica versus contemporânea e fluxos",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se na rede urbana atual a hierarquia desapareceu ou se convive com fluxos diretos entre todos os níveis.",
-  "enunciado": "Na hierarquia urbana contemporânea, a persistência de distintos níveis de polarização e comando coexiste com o estabelecimento de fluxos materiais e imateriais diretos entre quaisquer patamares da rede, prescindindo da intermediação sequencial típica do modelo clássico.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No modelo clássico da hierarquia urbana, uma pequena localidade se ligava quase sempre apenas ao centro imediatamente superior, degrau por degrau, devido às limitações de transporte e comunicação. Na rede atual, continuam existindo níveis de comando e polarização entre as cidades. No entanto, com a internet e transportes mais modernos, qualquer nível pode estabelecer fluxos materiais e de informação diretamente com qualquer outro patamar, sem passar por degraus intermediários.",
-  "pegadinha": "Desconfiar de “quaisquer” ou imaginar que os fluxos diretos eliminaram a existência de níveis de comando na rede.",
-  "conhecimento": "A hierarquia urbana atual mantém níveis de polarização, mas permite fluxos diretos entre todos os patamares da rede.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x02-06",
-  "materia": "geopolitica",
-  "aula": "geopolitica-02",
-  "topico": "Rede urbana",
-  "subassunto": "Níveis hierárquicos, metrópole não capital e caráter não oficial do estudo",
-  "dificuldade": 5,
-  "raciocinio": "Checar se o estudo de regiões de influência das cidades constitui classificação oficial vinculada a política pública coordenada.",
-  "enunciado": "No estudo de referência das regiões de influência das cidades, o primeiro nível hierárquico admite centro urbano que não seja capital estadual, tratando-se de classificação oficial que orienta a política pública coordenada de desconcentração da rede urbana nacional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte é verdadeira, pois a atualização mais recente da pesquisa elevou ao primeiro nível hierárquico um polo interiorano que não é capital de estado, tornando-o a única metrópole nessa condição. O erro está no trecho final: esse levantamento serve apenas como referência técnica e subsídio para o planejamento. Não existe uma classificação legal oficial da rede urbana nacional, tampouco uma política pública coordenada dedicada à sua desconcentração.",
-  "pegadinha": "Misturar a novidade real da metrópole não capital com a falsa ideia de que a pesquisa cria uma classificação oficial e uma política pública coordenada.",
-  "conhecimento": "O estudo das regiões de influência das cidades é referência técnica, não classificação oficial, e admite metrópole que não seja capital estadual.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x02-07",
-  "materia": "geopolitica",
-  "aula": "geopolitica-02",
-  "topico": "Rede urbana",
-  "subassunto": "Cidades globais e independência frente à conurbação",
-  "dificuldade": 5,
-  "raciocinio": "Avaliar se o conceito de cidade global depende necessariamente de conurbação física ou do poder de influência mundial.",
-  "enunciado": "As cidades globais funcionam como centros de gestão de redes mundiais ao concentrar mercados financeiros, sedes de empresas transnacionais e serviços avançados, condição que exige necessariamente a prévia ocorrência de conurbação física entre municípios limítrofes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Cidades globais são realmente centros de comando e tomada de decisões em escala mundial, reunindo bolsas financeiras, sedes de grandes corporações e serviços altamente especializados. Entretanto, esse conceito está ligado à noção de poder e ao alcance internacional de influência da cidade. Ele não exige necessariamente que tenha ocorrido conurbação física ou metropolização prévia entre municípios vizinhos.",
-  "pegadinha": "Associar automaticamente a ideia de cidade global à existência obrigatória de grande mancha urbana conurbada.",
-  "conhecimento": "O conceito de cidade global define-se pelo poder e raio de influência mundial, não necessariamente pela conurbação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x02-08",
-  "materia": "geopolitica",
-  "aula": "geopolitica-02",
-  "topico": "Problemas urbanos",
-  "subassunto": "Gentrificação versus autossegregação urbana",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que melhorias urbanas podem gerar expulsão econômica (gentrificação), diferente da escolha voluntária da autossegregação.",
-  "enunciado": "A implantação de estações metroviárias e equipamentos culturais em bairros populares pode acentuar a segregação socioespacial por efeito da gentrificação, fenômeno distinto da autossegregação urbana por não resultar de escolha voluntária dos moradores deslocados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Quando áreas de baixo valor imobiliário recebem obras e equipamentos valorizados, como metrô e espaços culturais, os aluguéis e tributos sobem e empurram os antigos moradores de baixa renda para periferias mais baratas. Esse processo é chamado de gentrificação e pode agravar a desigualdade no acesso à cidade. Ele difere da autossegregação urbana, na qual famílias de alta renda escolhem voluntariamente viver afastadas em condomínios fechados.",
-  "pegadinha": "Achar que levar metrô e cultura a bairros populares sempre reduz a segregação socioespacial.",
-  "conhecimento": "A gentrificação expulsa a população local pela valorização imobiliária; a autossegregação é o isolamento voluntário de grupos de alta renda.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x02-09",
-  "materia": "geopolitica",
-  "aula": "geopolitica-02",
-  "topico": "Problemas urbanos",
-  "subassunto": "Ocupação de áreas de risco e deslizamento de encostas",
-  "dificuldade": 5,
-  "raciocinio": "Separar a natureza do deslizamento de encostas (fenômeno natural) do fator humano que o agrava (retirada da vegetação).",
-  "enunciado": "Agravado pela ocupação irregular decorrente da segregação socioespacial e pela retirada da cobertura vegetal, o deslizamento de encostas em áreas urbanas configura fenômeno exclusivamente antrópico, não ocorrendo como processo natural em terrenos de declividade acentuada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A falta de acesso à moradia digna leva famílias de baixa renda a ocupar encostas e margens de mananciais, retirando a vegetação que protegia o solo contra a força das chuvas. Isso intensifica o risco de tragédias com perdas de casas e vidas. Ainda assim, o deslizamento de encostas é, em sua origem, um fenômeno natural causado pela gravidade em áreas inclinadas, especialmente em climas tropicais chuvosos, sendo apenas agravado pela ação humana.",
-  "pegadinha": "Confundir o agravamento causado pela ocupação irregular com a origem exclusiva do fenômeno, negando seu caráter natural.",
-  "conhecimento": "O deslizamento de encostas é um fenômeno natural agravado pela ocupação irregular e supressão da vegetação.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x02-10",
-  "materia": "geopolitica",
-  "aula": "geopolitica-02",
-  "topico": "Mobilidade urbana",
-  "subassunto": "Movimento pendular, custos econômicos e eficácia das soluções viárias",
-  "dificuldade": 5,
-  "raciocinio": "Conferir os efeitos econômicos do trânsito caótico e a eficácia reduzida do rodízio e da ampliação de vias.",
-  "enunciado": "O congestionamento associado aos movimentos pendulares intermunicipais acarreta retração de investimentos produtivos e alta no preço das mercadorias, mostrando-se a ampliação viária e o rodízio de veículos medidas de eficácia limitada frente à expansão contínua da frota particular.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O deslocamento diário de trabalhadores e estudantes entre cidades distintas, chamado de movimento pendular, sobrecarrega as vias nos horários de pico. Os congestionamentos elevam o gasto com combustíveis e o frete de cargas, encarecendo mercadorias e desestimulando investimentos na cadeia produtiva. Medidas como rodízio e alargamento de vias têm efeito limitado porque a frota particular segue crescendo; a solução efetiva depende de transporte coletivo e integração entre modais.",
-  "pegadinha": "Subestimar os reflexos do trânsito urbano sobre o preço das mercadorias e achar que ampliar vias e adotar rodízio resolvem o problema.",
-  "conhecimento": "Congestionamentos encarecem fretes e retraem investimentos; sua solução estrutural exige transporte coletivo e integração intermodal.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x02-11",
-  "materia": "geopolitica",
-  "aula": "geopolitica-02",
-  "topico": "Saneamento básico",
-  "subassunto": "Política Nacional de Resíduos Sólidos e diferença entre aterro controlado e sanitário",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir aterro controlado (medidas mínimas) de aterro sanitário (drenagem de chorume e metano) junto aos prazos da lei.",
-  "enunciado": "Após prorrogação do prazo inicial de 2014 para escalonamento até 2 de agosto de 2024 conforme o porte municipal, a Política Nacional de Resíduos Sólidos impôs a substituição dos lixões por aterros controlados, estruturas providas de drenagem de chorume e captação de metano.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 54 da Lei nº 12.305/2010, com redação dada pela Lei nº 14.026/2020, de fato substituiu o prazo inicial de 2014 por metas escalonadas até 2 de agosto de 2024, segundo o porte populacional e outros critérios legais. O erro está em confundir aterro controlado com aterro sanitário. Apenas o aterro sanitário é a destinação adequada dotada de drenagem de chorume e captação de metano para proteger o solo e o lençol freático; o aterro controlado aplica apenas cuidados mínimos, como controle de volume e cobertura com cal ou terra.",
-  "pegadinha": "Usar os prazos corretos da legislação para mascarar a troca entre aterro controlado e aterro sanitário.",
-  "conhecimento": "Aterro sanitário drena chorume e metano protegendo o lençol freático; aterro controlado aplica apenas cuidados mínimos sem eliminar o passivo ambiental.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x02-12",
-  "materia": "geopolitica",
-  "aula": "geopolitica-02",
-  "topico": "Violência urbana",
-  "subassunto": "Causas multifatoriais e ausência de determinismo exclusivo da pobreza",
-  "dificuldade": 5,
-  "raciocinio": "Avaliar se a pobreza possui relação mecânica e exclusiva de causa e efeito com a criminalidade urbana.",
-  "enunciado": "A violência urbana resulta da convergência entre omissão estatal no provimento de direitos sociais, desigualdade socioeconômica e narcotráfico, inexistindo, contudo, relação direta e exclusiva de causa e efeito que vincule mecanicamente a pobreza à prática criminosa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A violência nas cidades decorre de fatores combinados, como a ausência ou omissão do poder público na oferta de direitos sociais constitucionais, a má distribuição de renda e a atuação do tráfico de drogas ilícitas. Embora a exclusão social seja fator relevante, não existe uma relação automática de causa e efeito entre ser pobre e cometer crimes. A criminalidade também ocorre em estratos sociais de alta renda, afastando qualquer vínculo exclusivo com a pobreza.",
-  "pegadinha": "Interpretar a parte final como negação do papel da desigualdade social na violência urbana.",
-  "conhecimento": "A violência urbana é multifatorial e não se explica por determinismo mecânico ou exclusivo entre pobreza e crime.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x03-01",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Divisão inter-regional do trabalho",
-  "subassunto": "Arquipélago econômico e caráter não estanque",
-  "dificuldade": 5,
-  "raciocinio": "Verificar a origem histórica como arquipélago exportador e o fato de todas as cinco macrorregiões combinarem indústria e setor primário.",
-  "enunciado": "Antes da industrialização no Sudeste, a economia operava como arquipélago voltado ao exterior; hoje, embora desigual, a divisão inter-regional não é estanque, coexistindo indústria e setor primário em todas as cinco macrorregiões.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No passado colonial e agroexportador, cada região produzia bens primários diretamente para fora, com pouca ligação entre si, formando o chamado “arquipélago econômico”. Com a industrialização iniciada no Sudeste, as regiões passaram a se integrar economicamente. Apesar de a divisão do trabalho continuar desigual e heterogênea, ela não é rígida ou estanque, pois todas as cinco grandes regiões oficiais possuem tanto atividades industriais quanto agropecuária e extrativismo.",
-  "pegadinha": "O uso da expressão “todas as cinco macrorregiões” induz o candidato a desconfiar de generalização indevida, quando o conceito admite coexistência produtiva com predominâncias distintas.",
-  "conhecimento": "A divisão inter-regional do trabalho reflete predominâncias produtivas, sem impedir a presença simultânea de indústria e atividades primárias em todas as regiões.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x03-02",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Regionalização do território nacional",
-  "subassunto": "Meio técnico-científico-informacional",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a comparação do grau de mecanização agrícola entre o Centro-Oeste e o Nordeste está na ordem correta.",
-  "enunciado": "A divisão fundada no meio técnico-científico-informacional reparte o território nacional em quatro regiões segundo técnicas, informações e finanças, distinguindo a Região Concentrada pela densidade técnica e o Centro-Oeste pela agricultura menos mecanizada que a nordestina.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A proposta de regionalização baseada no meio técnico-científico-informacional divide o território em quatro regiões (Amazônica, Nordeste, Centro-Oeste e Concentrada) conforme a distribuição desigual de técnicas, informações e finanças. A Região Concentrada realmente reúne a maior densidade técnica, industrial e financeira do País. A falha está no final: nessa classificação, o Nordeste apresenta agricultura menos mecanizada, ao passo que o Centro-Oeste destaca-se justamente por uma agricultura moderna e intensamente produtiva.",
-  "pegadinha": "A primeira parte descreve com precisão o critério e o número de regiões, escondendo a inversão entre Nordeste e Centro-Oeste na última cláusula.",
-  "conhecimento": "Na regionalização em quatro regiões do meio técnico-científico-informacional, o Centro-Oeste caracteriza-se por agricultura moderna e mais mecanizada que a do Nordeste.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x03-03",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Capitalismo informacional",
-  "subassunto": "Meio técnico-científico-informacional e território em rede",
-  "dificuldade": 5,
-  "raciocinio": "Relacionar a Terceira Revolução Industrial à difusão seletiva do conhecimento no território e à noção contemporânea de rede.",
-  "enunciado": "Vinculado à Terceira Revolução Industrial, o meio técnico-científico-informacional predomina nos países desenvolvidos e nas áreas modernas dos emergentes, sob lógica de redes que transcende a contiguidade física.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Terceira Revolução Industrial inaugurou o período informacional do capitalismo, marcado pela crescente incorporação de ciência e conhecimento aos produtos, aos serviços e ao próprio território. Esse meio técnico-científico-informacional concentra-se nos países desenvolvidos e nas porções mais modernas dos países emergentes, servindo de base aos fluxos globais. Nesse cenário, o território passa a funcionar em rede, conectando pontos distantes sob comando corporativo e financeiro, para além da simples vizinhança geográfica.",
-  "pegadinha": "O candidato pode achar equivocadamente que o meio técnico-científico-informacional restringe-se aos países desenvolvidos ou rejeitar a ideia de território sem contiguidade física.",
-  "conhecimento": "O meio técnico-científico-informacional sustenta os fluxos da globalização tanto nos países desenvolvidos quanto nas áreas mais modernas dos emergentes, operando em rede.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x03-04",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Disparidades econômicas e PIB",
-  "subassunto": "Crescimento zero e composição setorial",
-  "dificuldade": 5,
-  "raciocinio": "Separar o peso da agropecuária nas exportações da sua participação real na composição do Produto Interno Bruto.",
-  "enunciado": "No Produto Interno Bruto nacional, crescimento zero indica manutenção das riquezas frente ao período anterior; contudo, pelo peso exportador das commodities, a agropecuária supera a indústria na composição dessa riqueza, atrás apenas do setor de serviços.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O Produto Interno Bruto mede o total de riquezas produzidas em determinado período, de modo que crescimento zero significa apenas que o volume produzido se manteve no mesmo nível do período anterior. Entretanto, a ordem dos setores na composição dessa riqueza está invertida na parte final. Apesar do forte destaque agroexportador, o setor de serviços responde pela maior fatia do produto nacional, seguido pela indústria e, só em terceiro lugar, pela agropecuária.",
-  "pegadinha": "A menção verdadeira ao peso exportador das commodities tenta induzir o candidato a colocar a agropecuária acima da indústria na fatia do PIB.",
-  "conhecimento": "Na composição do Produto Interno Bruto nacional, a participação decrescente dos setores é serviços, indústria e agropecuária.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x03-05",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Políticas regionais e complexo nordestino",
-  "subassunto": "Mudanças produtivas e mensuração de renúncias fiscais",
-  "dificuldade": 5,
-  "raciocinio": "Avaliar as transformações recentes no complexo nordestino e o limite técnico para quantificar com exatidão os tributos renunciados.",
-  "enunciado": "No complexo nordestino, incentivos fiscais que atraem indústrias e polos fomentados pelo Estado alteram a estrutura rural ligada aos latifúndios, inexistindo mecanismos que meçam com exatidão os tributos renunciados, apurados apenas por estimativas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Nas últimas décadas, o complexo geoeconômico nordestino passou por mudanças estruturais relevantes, com a chegada de indústrias atraídas por benefícios tributários, o avanço da soja e a consolidação de polos produtivos apoiados pelo Estado que se contrapõem ao predomínio histórico dos latifúndios. Quanto às políticas regionais baseadas em renúncias e isenções fiscais, não existem instrumentos capazes de calcular com exatidão absoluta quanto deixou de ser arrecadado. Por isso, a mensuração desse impacto fiscal baseia-se apenas em estimativas.",
-  "pegadinha": "A afirmação de que não existe medição exata das renúncias fiscais, combinada ao advérbio “apenas”, parece um exagero falso para quem presume controle contábil exato pelo Estado.",
-  "conhecimento": "As renúncias fiscais usadas para o desenvolvimento regional não permitem medição exata da arrecadação perdida, sendo apuradas somente por estimativas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x03-06",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Desconcentração industrial e redes",
-  "subassunto": "Seletividade espacial e tendência das desigualdades",
-  "dificuldade": 5,
-  "raciocinio": "Distinguir a permanência da concentração industrial no Centro-Sul da tendência recente de lenta desconcentração.",
-  "enunciado": "As aglomerações industriais expressam seletividade espacial enquanto redes logísticas interligam sistemas produtivos dentro e fora do País; contudo, o contínuo aumento das desigualdades regionais resulta da concentração crescente da indústria no Centro-Sul.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As empresas escolhem locais com melhor infraestrutura, mão de obra e acesso a mercados, o que gera aglomerações industriais marcadas pela seletividade espacial e integradas por redes de transporte e logística. Todavia, a parte final erra a tendência histórica recente do território. Embora o Centro-Sul continue concentrando a maior parte da economia, ocorre uma lenta desconcentração industrial em direção a outras regiões, o que tem contribuído para diminuir — e não aumentar continuamente — as disparidades espaciais em relação ao passado.",
-  "pegadinha": "A constatação verdadeira de que o Centro-Sul ainda lidera a economia disfarça o erro de dizer que a concentração e as desigualdades estariam crescendo continuamente.",
-  "conhecimento": "O território nacional vive um processo lento de desconcentração industrial, reduzindo gradualmente as disparidades regionais históricas sem eliminar o protagonismo do Centro-Sul.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x03-07",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Globalização e neoliberalismo",
-  "subassunto": "Origem histórica e papel do Estado na fase atual",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a integração econômica contemporânea envolve estatização ou desestatização sob influência neoliberal.",
-  "enunciado": "Inexiste consenso sobre a origem da globalização, ora situada no século XV, ora consolidada somente nos anos 1990; em sua fase atual, a integração produtiva combina circulação de bens entre fábricas e crescente estatização induzida por fundos externos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Realmente não há acordo único entre os estudiosos sobre o marco inicial da globalização, existindo quem a relacione às navegações do século XV e quem a considere consolidada apenas a partir da década de 1990. Na fase atual, as cadeias produtivas internacionalizadas intensificam de fato a circulação de peças e mercadorias entre fábricas de diferentes países. O erro está em falar em “estatização”: como o pilar econômico da globalização contemporânea é o neoliberalismo, o movimento característico é a desestatização e a privatização, com menor intervenção direta do Estado.",
-  "pegadinha": "A troca de “desestatização” por “estatização” no final da frase passa despercebida por quem se concentra apenas na discussão sobre a origem da globalização.",
-  "conhecimento": "A internacionalização econômica contemporânea orienta-se por princípios neoliberais, favorecendo a desestatização e a maior participação de capitais privados e externos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x03-08",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Características da globalização",
-  "subassunto": "Comércio mundial, corporações e seletividade migratória",
-  "dificuldade": 5,
-  "raciocinio": "Conferir três traços estruturais da globalização contemporânea: ritmo do comércio, poder das transnacionais e filtragem migratória.",
-  "enunciado": "Na globalização atual, o comércio mundial cresce acima do produto global, combinando perda de poder estatal frente a corporações transnacionais e seletividade migratória, restritiva a baixa renda e permissiva a qualificados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A fase contemporânea da globalização caracteriza-se pela intensa expansão das trocas externas, fazendo o comércio mundial crescer em ritmo superior ao do próprio produto global. Ao mesmo tempo, grandes corporações transnacionais acumulam enorme capacidade de negociação e influência, reduzindo o poder de decisão dos Estados nacionais. Já os fluxos populacionais obedecem a uma forte seletividade: impõem-se barreiras rigorosas a trabalhadores de baixa renda, enquanto se facilita a entrada de profissionais altamente qualificados e investidores.",
-  "pegadinha": "A afirmação de que o comércio mundial cresce mais rápido que o produto global costuma soar inconsistente ao leigo, levando-o a marcar errado.",
-  "conhecimento": "A globalização atual articula expansão acelerada do comércio internacional, avanço do poder de corporações transnacionais e migrações internacionalmente seletivas.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x03-09",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Neoliberalismo",
-  "subassunto": "Livre circulação de capitais e mercado de trabalho",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se a doutrina neoliberal exige vínculo produtivo para os fluxos internacionais de capital ou se abrange capital financeiro especulativo.",
-  "enunciado": "A doutrina neoliberal defende a eliminação do protecionismo comercial, a flexibilização do mercado de trabalho e a livre circulação de capitais, desde que esses fluxos sejam aplicados exclusivamente em atividades produtivas e na geração direta de empregos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O ideário neoliberal de fato promove a abertura dos mercados internos contra o protecionismo e a flexibilização trabalhista para reduzir encargos e facilitar contratações e demissões. Também defende a livre entrada e saída de capitais entre os países. Contudo, essa liberdade de capitais não exige aplicação exclusiva na produção ou na criação de empregos: ao contrário, busca garantir que o dinheiro possa circular e ser remunerado livremente em operações financeiras, como bolsas de valores.",
-  "pegadinha": "A exigência de vinculação produtiva soa economicamente desejável, mas contraria o princípio neoliberal de ampla mobilidade inclusive para capitais financeiros e especulativos.",
-  "conhecimento": "Na concepção neoliberal, a livre circulação de capitais abarca aplicações financeiras e especulativas, sem restrição ao setor produtivo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x03-10",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Divisão Internacional do Trabalho",
-  "subassunto": "Evolução da primeira à terceira fase da DIT",
-  "dificuldade": 5,
-  "raciocinio": "Associar corretamente a transição ao trabalho assalariado na segunda fase e o endividamento externo ligado à industrialização na terceira fase.",
-  "enunciado": "Na segunda Divisão Internacional do Trabalho, o trabalho assalariado substituiu gradualmente o escravo para ampliar mercados consumidores; já na terceira, a industrialização financiada de países subdesenvolvidos gerou grandes dívidas externas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Com a Primeira Revolução Industrial, iniciou-se a segunda Divisão Internacional do Trabalho, na qual as potências industriais precisavam não apenas extrair matérias-primas, mas também formar mercados consumidores para seus manufaturados, impulsionando a substituição gradual do trabalho escravo pelo assalariado. Mais tarde, no pós-guerra, a terceira etapa marcou a industrialização gradual de vários países subdesenvolvidos mediante financiamento externo. Esse modelo permitiu exportar industrializados de baixo valor agregado, mas deixou grandes dívidas externas duradouras.",
-  "pegadinha": "A mistura de etapas históricas exige saber exatamente em qual fase ocorreu a pressão pelo trabalho assalariado e em qual surgiu o endividamento ligado à industrialização.",
-  "conhecimento": "A segunda DIT ligou-se à expansão do trabalho assalariado e dos mercados consumidores, enquanto a terceira associou a industrialização financiada de países subdesenvolvidos ao endividamento externo.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x03-11",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "O País na Divisão Internacional do Trabalho",
-  "subassunto": "Nova DIT, pauta exportadora e remessas externas",
-  "dificuldade": 5,
-  "raciocinio": "Diferenciar exceções pontuais de alta tecnologia da posição predominante de um país emergente na Nova DIT.",
-  "enunciado": "Exportar pontualmente bens de alta tecnologia, como aeronaves, não descaracteriza o papel predominante do País na Nova Divisão Internacional do Trabalho como exportador de commodities e indústria de baixa tecnologia, remetendo lucros, royalties e juros.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Nova Divisão Internacional do Trabalho não é uma regra absoluta e fechada, motivo pelo qual países emergentes podem exportar itens sofisticados, como aeronaves. Ainda assim, esses produtos representam pequena fatia da pauta exportadora nacional, que segue dominada por commodities agrícolas e minerais e por bens industriais de baixa intensidade tecnológica, como aço, papel, celulose e têxteis. Além disso, como país emergente receptor de filiais transnacionais e capitais externos, o País envia ao exterior remessas de lucros, royalties e juros de empréstimos.",
-  "pegadinha": "Citar a exportação de aeronaves de alta tecnologia tenta fazer o candidato acreditar que o País já superou o perfil típico de economia emergente na Nova DIT.",
-  "conhecimento": "Exceções tecnológicas na pauta exportadora não alteram a inserção predominante do País na Nova DIT como fornecedor de commodities e industrializados de baixa tecnologia e remetente de lucros e royalties.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x03-12",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Organização espacial e globalização",
-  "subassunto": "Globalização absoluta, circuitos da economia e assimetria",
-  "dificuldade": 5,
-  "raciocinio": "Reconhecer que existem áreas de globalização absoluta no território sem que isso signifique integração total ou simétrica do espaço nacional.",
-  "enunciado": "A existência de áreas de globalização absoluta no território nacional, voltadas a interesses de grandes multinacionais e articuladas ao circuito superior da economia, evidencia que todo o espaço do País se inseriu simetricamente nas dinâmicas de competição internacional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O território nacional possui de fato áreas chamadas de “globalização absoluta”, cuja infraestrutura de transporte, energia e comunicação organiza-se para atender a interesses de grandes multinacionais, como em polos do agronegócio exportador e da mineração ligados ao circuito superior, de alta tecnologia e finanças. Porém, isso não significa que todo o espaço nacional participe dessas dinâmicas nem que a integração seja simétrica. A globalização é profundamente desigual e seletiva, convivendo o circuito superior moderno com um circuito inferior de pequena escala e trabalho intensivo, além de áreas pouco integradas.",
-  "pegadinha": "O conceito de “globalização absoluta” parece exagerado e desvia a atenção do erro real, que é estender essa integração de forma simétrica a todo o território.",
-  "conhecimento": "A presença de áreas altamente integradas às multinacionais e ao circuito superior coexiste com profunda assimetria territorial e com o circuito inferior da economia.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x04-01",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Revoluções industriais",
-  "subassunto": "Energia e transporte",
-  "dificuldade": 5,
-  "raciocinio": "Associe cada inovação à fase de sua difusão.",
-  "enunciado": "A mecanização da fiação e o emprego do vapor no transporte de cargas caracterizaram a primeira revolução industrial, à qual também se associa a difusão do motor a explosão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O carvão alimentava as máquinas a vapor nas fábricas e nos transportes da primeira fase. O motor a explosão ganhou espaço na segunda, junto com a eletricidade.",
-  "pegadinha": "A mecanização dos transportes aparece em fases distintas.",
-  "conhecimento": "A difusão do motor a explosão pertence à segunda revolução industrial.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x04-02",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Revoluções industriais",
-  "subassunto": "Informática e conectividade",
-  "dificuldade": 5,
-  "raciocinio": "Distinga a informatização da conexão entre objetos.",
-  "enunciado": "Na passagem da terceira para a quarta revolução industrial, a novidade associada à internet das coisas reside na interconexão de equipamentos, e não no emprego industrial de microchips.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os microchips já integravam a transformação tecnológica da terceira fase. Na quarta, equipamentos conectados pela internet podem trocar informações entre si.",
-  "pegadinha": "Um componente usado na fase mais recente pode ter surgido na anterior.",
-  "conhecimento": "A internet das coisas amplia a conectividade entre dispositivos.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x04-03",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Organização do trabalho",
-  "subassunto": "Taylorismo e fordismo",
-  "dificuldade": 5,
-  "raciocinio": "Separe o controle dos gestos da organização da linha.",
-  "enunciado": "Em uma fábrica, a engenharia fixa o tempo de cada operação e as peças chegam por esteira a postos fixos. A adoção da linha fordista preserva, nesse caso, o controle taylorista do trabalho.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A engenharia continua a determinar o ritmo das tarefas por meio da medição dos tempos. A esteira organiza a sequência das operações e permite combinar os dois métodos.",
-  "pegadinha": "A introdução da esteira não elimina a divisão entre quem planeja e quem executa.",
-  "conhecimento": "A linha fordista pode incorporar a cronometragem taylorista.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x04-04",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Produção flexível",
-  "subassunto": "Polivalência e just in time",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o que orienta o ritmo de fabricação.",
-  "enunciado": "Uma unidade capacita operários para alternar funções e mantém a produção no ritmo máximo, absorvendo oscilações das vendas em estoques de produtos acabados. Essa política de reposição é compatível com o just in time.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A formação para várias tarefas é característica do toyotismo. No just in time, a fábrica ajusta a produção à demanda para reduzir os estoques. Produzir no máximo mesmo quando as vendas caem contraria essa lógica.",
-  "pegadinha": "A flexibilidade da equipe pode coexistir com uma política de estoques incompatível com o just in time.",
-  "conhecimento": "O just in time reduz o capital retido em estoques.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x04-05",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Industrialização e urbanização",
-  "subassunto": "Cafeicultura e mercado urbano",
-  "dificuldade": 5,
-  "raciocinio": "Compare os efeitos da expansão e da crise do café.",
-  "enunciado": "A expansão cafeeira favoreceu a indústria nacional pela infraestrutura de escoamento que legou, e a crise da cafeicultura voltou a favorecê-la ao ampliar a oferta urbana de mão de obra.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As fábricas aproveitaram as vias de transporte abertas para exportar café. Mais tarde, a perda de ocupações nas lavouras levou trabalhadores às cidades, onde também passaram a integrar o mercado consumidor.",
-  "pegadinha": "A prosperidade e a crise da mesma atividade favoreceram a indústria por caminhos diferentes.",
-  "conhecimento": "A cafeicultura contribuiu para a formação de capital e sua crise acelerou o êxodo rural.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x04-06",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Espaço urbano-industrial",
-  "subassunto": "Eixos de expansão metropolitana",
-  "dificuldade": 5,
-  "raciocinio": "Compare a localização pioneira com a expansão do pós-guerra.",
-  "enunciado": "No principal núcleo industrial do Sudeste, a expansão fabril para municípios vizinhos no pós-guerra acelerou a conurbação e reforçou a primazia dos eixos ferroviários na atração de novas plantas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As primeiras concentrações fabris acompanharam as ferrovias. No pós-guerra, as rodovias passaram a orientar a instalação de novas fábricas, enquanto as áreas urbanizadas vizinhas se uniam.",
-  "pegadinha": "O avanço para municípios vizinhos coincidiu com uma mudança no eixo de atração industrial.",
-  "conhecimento": "As rodovias ganharam importância na expansão metropolitana da indústria.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x04-07",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Indústria regional",
-  "subassunto": "Planejamento no Nordeste",
-  "dificuldade": 5,
-  "raciocinio": "Identifique a destinação setorial dos incentivos.",
-  "enunciado": "Na política de industrialização do Nordeste durante o regime militar, os incentivos públicos favoreceram prioritariamente os bens de consumo não duráveis, segmento expressivo da indústria regional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A região tinha forte presença de ramos como o de vestuário. Os incentivos privilegiaram os bens intermediários, como os produtos químicos utilizados em outras etapas industriais.",
-  "pegadinha": "A presença regional de um ramo não indica que ele tenha recebido prioridade no planejamento.",
-  "conhecimento": "O planejamento regional privilegiou insumos para outras indústrias.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x04-08",
-  "materia": "geopolitica",
-  "aula": "geopolitica-03",
-  "topico": "Reestruturação produtiva",
-  "subassunto": "Inovação de processo e emprego",
-  "dificuldade": 5,
-  "raciocinio": "Localize a mudança técnica e distinga as ocupações afetadas.",
-  "enunciado": "Uma fábrica que mantém inalterado o produto e automatiza uma etapa antes manual pode registrar inovação apenas de processo, com redução do emprego fabril e criação de vagas na manutenção especializada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A automação muda a forma de fabricar o bem. Pode haver menos postos na operação direta e mais demanda por técnicos para manter os equipamentos. O produto pode continuar igual.",
-  "pegadinha": "A criação de vagas técnicas pode ocorrer mesmo com queda no total de empregados.",
-  "conhecimento": "A inovação de processo pode alterar o perfil da mão de obra sem alterar o produto.",
-  "origem": "inedita"
- },
- {
-  "id": "fx-geopolitica-x04-09",
-  "materia": "geopolitica",
-  "aula": "geopolitica-04",
-  "topico": "Matriz de transportes",
-  "subassunto": "Origem e consolidação do rodoviarismo",
-  "dificuldade": 5,
-  "raciocinio": "Separe a opção política pelo modal do momento em que ele se tornou dominante.",
-  "enunciado": "A instalação das grandes montadoras estrangeiras no País marcou tanto a consolidação do predomínio rodoviário quanto o início da política de implantação de rodovias vinculada à industrialização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O governo já orientava a expansão dos transportes para as rodovias antes da chegada das grandes montadoras. A instalação delas intensificou os investimentos e consolidou essa escolha.",
-  "pegadinha": "O marco da consolidação foi tomado como o da decisão inicial.",
-  "conhecimento": "A política rodoviarista antecedeu a expansão da indústria automobilística.",
   "origem": "inedita"
  }
 ];
