@@ -2503,6 +2503,726 @@ export const FX_08: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-con-03-1-01",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Associação sindical, greve e direitos coletivos",
+  "subassunto": "unicidade em qualquer grau",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a expressão em qualquer grau no art. 8º, II.",
+  "enunciado": "A vedação de mais de uma organização sindical representativa da mesma categoria na mesma base territorial restringe-se às entidades de primeiro grau, não alcançando federações e confederações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Constituição proíbe mais de uma organização sindical, em qualquer grau, da mesma categoria na mesma base (art. 8º, II). Federações e confederações também estão sujeitas à unicidade.",
+  "pegadinha": "A primeira parte repete a regra e o erro está na restrição final.",
+  "conhecimento": "Unicidade sindical vale em qualquer grau.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-02",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Associação sindical, greve e direitos coletivos",
+  "subassunto": "anterioridade do registro",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual critério resolve o choque entre dois sindicatos.",
+  "enunciado": "Havendo dois sindicatos da mesma categoria profissional na mesma base territorial, a representação cabe ao que primeiro obteve o registro no órgão competente, ainda que o outro reúna mais filiados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para resolver o conflito entre dois sindicatos, vale a anterioridade do registro, e não o número de filiados. Por isso o registro serve para o Estado controlar a unicidade.",
+  "pegadinha": "O número de filiados parece decidir, mas não decide.",
+  "conhecimento": "Conflito de unicidade: vence o registro mais antigo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-03",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Associação sindical, greve e direitos coletivos",
+  "subassunto": "substituição processual",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o inciso III fala só em direitos coletivos.",
+  "enunciado": "O sindicato tem legitimidade para defender em juízo direitos individuais dos integrantes da categoria, e não apenas os coletivos, independentemente de autorização expressa dos substituídos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Cabe ao sindicato a defesa dos direitos coletivos ou individuais da categoria, inclusive em juízo (art. 8º, III). O STF reconhece legitimidade ampla, sem autorização de cada trabalhador (Tema 823).",
+  "pegadinha": "A exigência de autorização parece razoável, mas foi afastada.",
+  "conhecimento": "Sindicato defende direito individual da categoria sem autorização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-04",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Associação sindical, greve e direitos coletivos",
+  "subassunto": "estabilidade e extinção da empresa",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que a estabilidade protege: a pessoa ou a representação.",
+  "enunciado": "A estabilidade do dirigente sindical subsiste mesmo com a extinção da atividade empresarial na base territorial do sindicato, pois protege a pessoa eleita até um ano após o mandato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A estabilidade protege a representação sindical, não a pessoa. Se a atividade da empresa acaba na base do sindicato, não há mais quem representar, e a garantia deixa de existir.",
+  "pegadinha": "O prazo de um ano após o mandato é verdadeiro e distrai.",
+  "conhecimento": "Estabilidade sindical cai com a extinção da empresa na base.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-05",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Associação sindical, greve e direitos coletivos",
+  "subassunto": "contribuição sindical",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o que o STF decidiu sobre o fim da obrigatoriedade.",
+  "enunciado": "Após a reforma trabalhista, o desconto da contribuição sindical depende de autorização prévia e expressa do trabalhador, e o STF entendeu que o fim de sua compulsoriedade não ofende a autonomia sindical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Desde 2017, a contribuição sindical só é descontada de quem autoriza. O STF julgou a mudança válida: não fere a autonomia sindical nem é retrocesso social (ADI 5794).",
+  "pegadinha": "Parece que tirar a receita do sindicato ofenderia a autonomia.",
+  "conhecimento": "Contribuição sindical: só com autorização prévia e expressa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-06",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Associação sindical, greve e direitos coletivos",
+  "subassunto": "greve como direito de abstenção",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que o Estado precisa fazer para a greve acontecer.",
+  "enunciado": "Embora a adesão pacífica à greve não constitua, por si só, falta grave, a greve, por ser direito social, impõe ao Estado o dever de prestação positiva para viabilizar seu exercício.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A greve está entre os direitos sociais, mas não pede prestação do Estado. Aqui o Estado deve se abster e deixar os trabalhadores agirem. A primeira parte do item está correta.",
+  "pegadinha": "A ideia de que todo direito social exige prestação engana.",
+  "conhecimento": "Greve: o Estado se abstém, não presta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-07",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Associação sindical, greve e direitos coletivos",
+  "subassunto": "atividades essenciais",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a lista do art. 10 da Lei de Greve.",
+  "enunciado": "A compensação bancária e as atividades portuárias estão entre as atividades essenciais definidas em lei, nas quais deve ser garantida, durante a greve, a prestação dos serviços indispensáveis à comunidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 7.783/1989 lista as atividades essenciais, e nela estão a compensação bancária e as atividades portuárias. Nessas atividades, sindicatos, empregadores e trabalhadores devem garantir o atendimento das necessidades inadiáveis.",
+  "pegadinha": "Atividades portuárias foram incluídas depois e parecem estranhas à lista.",
+  "conhecimento": "Atividade essencial: greve com serviço mínimo garantido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-08",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Associação sindical, greve e direitos coletivos",
+  "subassunto": "greve do servidor e eficácia",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a norma precisa de lei para produzir efeitos.",
+  "enunciado": "Enquanto não editada lei específica, aplica-se ao servidor público civil, no que couber, a lei de greve do setor privado, o que confere à norma constitucional sobre greve no serviço público eficácia contida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A aplicação da lei do setor privado ao servidor é correta (decisão do STF em mandados de injunção). Mas a norma sobre greve do servidor é de eficácia limitada, pois depende de lei. Contida é a do setor privado.",
+  "pegadinha": "A primeira parte é verdadeira e o erro está na classificação final.",
+  "conhecimento": "Greve: privada é contida; do servidor é limitada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-09",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "exclusão do critério territorial",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as duas condições: pais estrangeiros e um a serviço.",
+  "enunciado": "Não adquire a nacionalidade originária pelo critério territorial a criança nascida no País, filha de pai estrangeiro a serviço do próprio Estado e de mãe estrangeira de outra nacionalidade, ainda que esta exerça só atividade privada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O critério do solo é afastado quando os dois pais são estrangeiros e pelo menos um está a serviço do seu país (art. 12, I, a). Não importa que a mãe seja de outra nacionalidade nem que não esteja a serviço.",
+  "pegadinha": "Parece que os dois pais precisariam estar a serviço.",
+  "conhecimento": "Solo afastado: ambos estrangeiros e um a serviço do seu país.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-10",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "competência para a opção",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar quem julga as causas de nacionalidade.",
+  "enunciado": "A opção pela nacionalidade, prevista para o nascido no estrangeiro de pai ou mãe nacional que venha a residir no País, é processada perante a Justiça estadual do domicílio do optante.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A opção de nacionalidade é causa da Justiça Federal (art. 109, X). É um procedimento judicial, mas não corre na Justiça estadual.",
+  "pegadinha": "A ideia de domicílio do optante leva à Justiça estadual.",
+  "conhecimento": "Opção de nacionalidade: Justiça Federal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-11",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "opção por representante",
+  "dificuldade": 5,
+  "raciocinio": "Ver o momento em que a opção pode ser feita.",
+  "enunciado": "Residente no País desde os oito anos, o filho de pai nacional nascido no estrangeiro e não registrado em repartição competente pode ter a opção formulada por seus representantes legais antes da maioridade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A opção só pode ser feita depois da maioridade. Ela é ato personalíssimo, que exige capacidade plena; os pais não podem optar pelo filho menor.",
+  "pegadinha": "A representação dos pais vale para muitos atos civis, mas não para este.",
+  "conhecimento": "Opção: só depois da maioridade e pelo próprio interessado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-12",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "condição suspensiva",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que acontece antes e depois dos 18 anos.",
+  "enunciado": "O filho de mãe nacional nascido no estrangeiro, sem registro e residente no País desde a infância, é tratado como nato até a maioridade, momento a partir do qual essa condição fica suspensa até a opção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Quem vem morar no País ainda menor já é considerado nato. Ao completar 18 anos, essa condição fica suspensa até que faça a opção. A maioridade funciona como condição suspensiva.",
+  "pegadinha": "Parece que só seria nato depois da opção.",
+  "conhecimento": "Menor residente é nato; na maioridade, suspende até optar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-13",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "prazo da opção",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a expressão em qualquer tempo na alínea c.",
+  "enunciado": "Para o nascido no estrangeiro de pai nacional que não foi registrado, a residência no País e a opção pela nacionalidade devem ocorrer no prazo de quatro anos contados da maioridade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Constituição permite a opção em qualquer tempo, depois de atingida a maioridade (art. 12, I, c). Não há prazo de quatro anos nem perda do direito pelo tempo.",
+  "pegadinha": "O prazo inventado parece dar segurança jurídica.",
+  "conhecimento": "Opção: em qualquer tempo, depois da maioridade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-14",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "registro na transição",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o que a EC 54/2007 restabeleceu.",
+  "enunciado": "Ao nascido no estrangeiro entre 1994 e 2007, filho de mãe nacional, a Constituição assegura o registro em repartição consular competente, ou em ofício de registro caso venha a residir no País.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 95 do ADCT, incluído pela EC 54/2007, garantiu o registro a quem nasceu no exterior nesse período. Pode ser feito na repartição diplomática ou consular, ou em ofício de registro se a pessoa vier morar no País.",
+  "pegadinha": "A regra de transição parece não existir na Constituição.",
+  "conhecimento": "ADCT 95: registro garantido aos nascidos entre 1994 e 2007.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-15",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "extradição do nato",
+  "dificuldade": 5,
+  "raciocinio": "Ver a quem a Constituição dirige a exceção do tráfico.",
+  "enunciado": "O nacional nato não pode ser extraditado, ressalvado o caso de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O nato nunca é extraditado (art. 5º, LI). A exceção do tráfico vale só para o naturalizado, junto com o crime comum praticado antes da naturalização.",
+  "pegadinha": "A exceção existe, mas é do naturalizado.",
+  "conhecimento": "Nato: nunca extraditado, sem exceção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-16",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "cargos privativos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir cada cargo na lista do § 3º.",
+  "enunciado": "Ministro do Superior Tribunal de Justiça e senador podem ser naturalizados, mas o presidente do Senado Federal deve ser nato, assim como o Ministro de Estado da Defesa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lista de cargos de nato é taxativa (art. 12, § 3º). Nela estão o presidente do Senado e o Ministro da Defesa, mas não o senador nem o ministro do STJ. Do Judiciário, só o ministro do STF precisa ser nato.",
+  "pegadinha": "Senador e STJ parecem exigir nato por serem altos cargos.",
+  "conhecimento": "Cargos de nato: lista taxativa do § 3º.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-17",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "Conselho da República",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o naturalizado tem lugar no Conselho.",
+  "enunciado": "As seis vagas do Conselho da República destinadas a cidadãos podem ser ocupadas por naturalizados há mais de dez anos, desde que tenham mais de trinta e cinco anos de idade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As seis vagas do Conselho da República são de cidadãos natos com mais de 35 anos (art. 89, VII). O prazo de mais de dez anos de naturalização é da regra da empresa jornalística, não do Conselho.",
+  "pegadinha": "A idade está certa e o prazo de dez anos vem de outra regra.",
+  "conhecimento": "Conselho da República: seis cidadãos natos com mais de 35 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-03-1-18",
+  "materia": "con",
+  "aula": "con-06",
+  "topico": "Nacionalidade originária",
+  "subassunto": "reaquisição após renúncia",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o § 5º incluído pela EC 131/2023.",
+  "enunciado": "O nato que formula pedido expresso de perda da nacionalidade perante autoridade competente pode, nos termos da lei, readquirir a nacionalidade originária, e não apenas a condição de naturalizado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Desde a EC 131/2023, a renúncia não impede o interessado de readquirir a nacionalidade originária, nos termos da lei (art. 12, § 5º). Ele volta a ser nato, não naturalizado.",
+  "pegadinha": "Parece que quem renuncia só poderia se naturalizar depois.",
+  "conhecimento": "Renúncia não impede readquirir a nacionalidade originária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-01",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "interdição e incapacidade",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem a lei civil considera absolutamente incapaz hoje.",
+  "enunciado": "O maior de dezoito anos interditado por enfermidade mental grave é absolutamente incapaz e, por isso, tem os direitos políticos suspensos com base na incapacidade civil absoluta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Desde o Estatuto da Pessoa com Deficiência, só o menor de 16 anos é absolutamente incapaz. O maior interditado pode ser relativamente incapaz, e a incapacidade relativa não suspende direitos políticos.",
+  "pegadinha": "A ideia antiga de interdição como incapacidade absoluta engana.",
+  "conhecimento": "Só a incapacidade absoluta suspende; hoje ela é só do menor de 16.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-02",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "prisão provisória",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a mudança de dezembro de 2026 no art. 15.",
+  "enunciado": "Desde a EC 142/2026, a prisão provisória suspende os direitos políticos durante o período de recolhimento, de modo que o preso solto antes da sentença volta a exercê-los.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A EC 142/2026 incluiu o inciso III-A no art. 15: a prisão provisória suspende os direitos políticos só enquanto durar o recolhimento. Solta a pessoa, os direitos voltam, mesmo sem sentença.",
+  "pegadinha": "Questões antigas dizem que o preso provisório vota normalmente.",
+  "conhecimento": "Prisão provisória: suspensão só durante o recolhimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-03",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "vereador condenado",
+  "dificuldade": 5,
+  "raciocinio": "Ver para quem a Constituição criou a exceção.",
+  "enunciado": "O vereador condenado criminalmente com trânsito em julgado só perde o mandato após deliberação da Câmara Municipal por maioria absoluta, regra idêntica à aplicável a deputados e senadores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A deliberação da Casa por maioria absoluta é exceção prevista só para deputados e senadores (art. 55, § 2º). Para o vereador, a suspensão dos direitos políticos leva à perda do mandato, e a Câmara apenas a declara.",
+  "pegadinha": "A regra dos parlamentares federais parece valer para todos.",
+  "conhecimento": "Votação da Casa: só para deputado e senador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-04",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "escusa de consciência",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pessoa cumpriu a prestação alternativa.",
+  "enunciado": "Quem invoca convicção filosófica para se eximir do serviço militar obrigatório, mas cumpre a prestação alternativa fixada em lei, não sofre perda nem suspensão dos direitos políticos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A privação dos direitos políticos ocorre quando a pessoa recusa a obrigação a todos imposta e também a prestação alternativa (art. 5º, VIII, e art. 15, IV). Cumprida a alternativa, nada se perde.",
+  "pegadinha": "A simples recusa do serviço militar parece bastar.",
+  "conhecimento": "Recusa só priva se também recusar a prestação alternativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-05",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "cancelamento da naturalização",
+  "dificuldade": 5,
+  "raciocinio": "Ver que tipo de decisão cancela a naturalização.",
+  "enunciado": "O cancelamento da naturalização por ato administrativo, em processo que apure fraude, acarreta a perda dos direitos políticos independentemente de decisão judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 15, I, exige cancelamento da naturalização por sentença transitada em julgado. Ato administrativo não basta, nem mesmo quando há fraude.",
+  "pegadinha": "A fraude é motivo real de cancelamento e distrai do erro.",
+  "conhecimento": "Cancelamento da naturalização: só por sentença definitiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-06",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "restabelecimento",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a volta depende de novo ato.",
+  "enunciado": "Na suspensão dos direitos políticos, cessada a causa, o restabelecimento é automático; na perda, a reaquisição não decorre do simples desaparecimento do motivo que a gerou.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para a doutrina, a suspensão é temporária e os direitos voltam sozinhos quando a causa acaba. A perda é por prazo indeterminado e a volta não é automática.",
+  "pegadinha": "As duas palavras parecem sinônimas.",
+  "conhecimento": "Suspensão volta sozinha; perda não.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-07",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "cassação vedada",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o art. 15 abre alguma exceção à vedação.",
+  "enunciado": "A Constituição admite, em caráter excepcional, a cassação dos direitos políticos de quem atente contra a ordem constitucional e o Estado Democrático, por decisão do STF.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É vedada a cassação de direitos políticos (art. 15, caput), sem exceção. O atentado contra a ordem constitucional é causa de cancelamento da naturalização por sentença, não de cassação.",
+  "pegadinha": "O atentado à ordem constitucional existe em outra regra e confunde.",
+  "conhecimento": "Cassação de direitos políticos é sempre proibida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-08",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "efeito automático",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a regra depende de alguma lei ou declaração.",
+  "enunciado": "A suspensão dos direitos políticos decorrente de condenação criminal transitada em julgado é efeito automático, que prescinde de menção expressa na sentença e de regulamentação legal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regra do art. 15, III, é autoaplicável: não depende de lei nem precisa constar da sentença. Com o trânsito em julgado, a suspensão ocorre sozinha.",
+  "pegadinha": "Parece que o juiz precisaria declarar a suspensão.",
+  "conhecimento": "Condenação definitiva suspende sem precisar de lei nem de menção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-09",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "sursis",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a pena já foi cumprida ou extinta.",
+  "enunciado": "Durante o período de prova da suspensão condicional da pena, o condenado por sentença transitada em julgado mantém os direitos políticos, pois a restrição só alcança quem está recolhido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A suspensão por condenação criminal dura enquanto durarem os efeitos da condenação, e o sursis não extingue a pena. Estar ou não recolhido só importa para a prisão provisória.",
+  "pegadinha": "O critério do recolhimento é da prisão provisória, não da condenação.",
+  "conhecimento": "Condenação definitiva suspende até o fim da pena, mesmo solto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-10",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "rol taxativo",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a expressão só se dará no art. 15.",
+  "enunciado": "As hipóteses de perda e de suspensão dos direitos políticos previstas na Constituição são taxativas, razão pela qual lei ordinária não pode instituir nova causa de suspensão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 15 diz que a perda ou a suspensão só se dará nos casos que ele lista. Por isso a lista é fechada e a lei não pode criar outra causa.",
+  "pegadinha": "O somente aqui é verdadeiro e parece exagero.",
+  "conhecimento": "Perda e suspensão: só os casos do art. 15.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-11",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "alcance da suspensão",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a restrição alcança também o voto.",
+  "enunciado": "A suspensão dos direitos políticos por improbidade administrativa atinge apenas a capacidade eleitoral passiva, preservado o direito de votar do condenado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem tem os direitos políticos suspensos não vota nem pode ser votado. A suspensão atinge a capacidade ativa e a passiva; só a inelegibilidade atinge apenas a passiva.",
+  "pegadinha": "Confunde suspensão com inelegibilidade, que só barra a candidatura.",
+  "conhecimento": "Suspensão tira o voto e a candidatura.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-12",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Perda e suspensão dos direitos políticos",
+  "subassunto": "deputado condenado",
+  "dificuldade": 5,
+  "raciocinio": "Ver a exceção do art. 55, § 2º.",
+  "enunciado": "Segundo o texto constitucional, o deputado federal condenado criminalmente com trânsito em julgado tem os direitos políticos suspensos, mas a perda do mandato depende de decisão da Câmara por maioria absoluta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 55, VI e § 2º, a perda do mandato do deputado condenado é decidida pela própria Casa, por maioria absoluta, com ampla defesa. É exceção à perda automática do mandato.",
+  "pegadinha": "A suspensão automática parece levar sempre à perda automática.",
+  "conhecimento": "Deputado e senador condenados: a Casa decide a perda do mandato.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-13",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Inelegibilidades",
+  "subassunto": "vice sem renúncia",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o vice exerceu o cargo do titular nos seis meses.",
+  "enunciado": "O vice-governador que não tenha sucedido nem substituído o titular nos seis meses anteriores ao pleito pode concorrer a deputado federal sem renunciar ao mandato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A renúncia seis meses antes é exigida dos chefes do Executivo (art. 14, § 6º). O vice só precisa sair se tiver sucedido ou substituído o titular nesse período.",
+  "pegadinha": "A regra da renúncia parece valer para o vice também.",
+  "conhecimento": "Vice concorre a outro cargo sem renunciar, se não assumiu nos 6 meses.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-14",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Inelegibilidades",
+  "subassunto": "ex-titular como vice",
+  "dificuldade": 5,
+  "raciocinio": "Ver se seria um terceiro período seguido na chapa.",
+  "enunciado": "O governador reeleito pode disputar o cargo de vice-governador no pleito imediatamente seguinte, desde que renuncie ao mandato até seis meses antes da eleição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem já exerceu dois mandatos seguidos como chefe do Executivo não pode ser candidato a vice desse cargo na eleição seguinte. A renúncia não afasta o impedimento.",
+  "pegadinha": "A renúncia de seis meses é regra real, mas de outra situação.",
+  "conhecimento": "Dois mandatos seguidos: não pode ser vice na eleição seguinte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-15",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Inelegibilidades",
+  "subassunto": "renúncia libera parentes",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o titular ainda poderia se reeleger.",
+  "enunciado": "O prefeito em primeiro mandato que renuncia seis meses antes do pleito permite que seu cônjuge concorra à prefeitura do mesmo município, o que não ocorreria se ele estivesse no segundo mandato consecutivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para o TSE, a renúncia do titular seis meses antes libera o cônjuge e os parentes, desde que o próprio titular pudesse disputar a reeleição. No segundo mandato seguido, isso não é possível.",
+  "pegadinha": "Parece que a renúncia sempre afastaria a inelegibilidade reflexa.",
+  "conhecimento": "Renúncia libera parentes só se o titular pudesse se reeleger.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-16",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Inelegibilidades",
+  "subassunto": "parente de senador",
+  "dificuldade": 5,
+  "raciocinio": "Ver de quem o parente é parente.",
+  "enunciado": "O filho de senador em exercício é inelegível para o cargo de deputado federal na mesma unidade da federação, em razão do parentesco com o titular do mandato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A inelegibilidade reflexa só atinge cônjuge e parentes de chefe do Executivo (art. 14, § 7º). Parente de senador ou deputado pode concorrer normalmente.",
+  "pegadinha": "Parece lógico estender a regra ao Legislativo.",
+  "conhecimento": "Reflexa: só parentes de Presidente, Governador e Prefeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-17",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Inelegibilidades",
+  "subassunto": "vice e cargo do titular",
+  "dificuldade": 5,
+  "raciocinio": "Ver em que cargo seriam os mandatos seguidos.",
+  "enunciado": "O vice-prefeito reeleito que substituiu o titular por alguns dias no primeiro ano do segundo mandato pode candidatar-se a prefeito no pleito seguinte.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O vice, reeleito ou não, pode disputar o cargo do titular na eleição seguinte, mesmo que o tenha substituído durante o mandato. Não há terceiro mandato no mesmo cargo.",
+  "pegadinha": "A substituição parece contar como mandato de prefeito.",
+  "conhecimento": "Vice reeleito pode disputar o cargo do titular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-05-1-18",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Inelegibilidades",
+  "subassunto": "militar e filiação",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o que a Constituição prevê para o militar com mais de dez anos.",
+  "enunciado": "Por ser vedada a filiação partidária ao militar da ativa, sua candidatura exige prévia transferência para a reserva, mesmo que ele conte mais de dez anos de serviço.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para o TSE, a falta de filiação do militar é suprida pelo registro da candidatura pelo partido, autorizado por ele. Com mais de dez anos, ele é agregado e só vai para a inatividade se eleito, na diplomação.",
+  "pegadinha": "A vedação de filiação é verdadeira e leva à conclusão errada.",
+  "conhecimento": "Militar: registro pelo partido supre a filiação.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-con-06-1-01",
   "materia": "con",
   "aula": "con-04",
@@ -5230,726 +5950,6 @@ export const FX_08: QuestaoCurso[] = [
   "explicacao": "A autorização é dada para um conjunto determinado. Por isso a troca do caminhão-trator é exceção. A resolução a permite em caso de pane ou de outro evento que impeça o uso, e só até o fim daquela viagem.",
   "pegadinha": "Achar que o novo caminhão-trator pode ficar no conjunto de vez.",
   "conhecimento": "Troca do caminhão-trator: só por evento que impeça o uso e só para completar a viagem.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-19",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "paletes e racks",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se a norma diz “paletes” ou “paletes ou racks”.",
-  "enunciado": "A CTVP destina-se ao transporte de veículos acabados e de cargas unitizadas, estas necessariamente sobre paletes, vedado o uso de racks, que são próprios da CTV.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A CTVP leva veículos acabados e cargas unitizadas sobre paletes ou sobre racks. As duas formas são aceitas. A CTV é a combinação feita para veículos e chassis.",
-  "pegadinha": "O conceito começa certo e erra ao proibir os racks.",
-  "conhecimento": "CTVP: veículos acabados mais carga em paletes ou racks. CTV: veículos e chassis.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-20",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "cinta frouxa e corda",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o equipamento existe e só está frouxo, ou se foi substituído.",
-  "enunciado": "Na fiscalização de uma cegonha, a cinta em bom estado, mas sem a tensão devida, caracteriza infração leve, enquanto o uso de corda no lugar do dispositivo de fixação caracteriza infração grave.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A resolução separa as duas falhas. O dispositivo sem tensão cai no art. 169 do CTB, que é infração leve. Trocar o dispositivo por corda cai no art. 230, IX, que é infração grave, pois falta o equipamento exigido.",
-  "pegadinha": "Tratar toda falha de amarração como infração grave.",
-  "conhecimento": "Sem tensão: leve (art. 169). Corda no lugar da cinta: grave (art. 230, IX).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-21",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "autorização não portada",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se a autorização existe.",
-  "enunciado": "O condutor de cegonha acima dos limites que tem autorização especial em vigor, mas não a leva consigo, comete infração da mesma natureza da cometida por quem circula sem que a autorização tenha sido expedida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem tem a autorização e não a leva comete a infração leve do art. 232. Quem circula sem autorização expedida comete a infração grave do art. 231, IV. São situações e naturezas diferentes.",
-  "pegadinha": "Nos dois casos o agente não vê a autorização, mas a lei os trata de modo diferente.",
-  "conhecimento": "Sem portar a AET: leve (art. 232). Sem AET expedida: grave (art. 231, IV).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-22",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "autorização vencida",
-  "dificuldade": 5,
-  "raciocinio": "Comparar a natureza, e não o inciso.",
-  "enunciado": "A cegonha de dimensões excedentes que circula com autorização especial vencida pratica infração grave, mesma natureza da infração aplicável à combinação que circula sem autorização expedida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A autorização vencida cai no art. 231, VI, do CTB, e a falta de autorização, no art. 231, IV. São incisos diferentes. As duas infrações, porém, são graves.",
-  "pegadinha": "Achar que a autorização vencida é falta mais leve, como a de não portar o documento.",
-  "conhecimento": "AET vencida ou com dados diferentes: art. 231, VI, grave. Sem AET: art. 231, IV, grave.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-23",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "laudo na renovação",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a exigência vale para os dois momentos.",
-  "enunciado": "O laudo técnico com anotação de responsabilidade técnica é requisito para conceder a autorização especial à combinação para transporte de veículos, mas não para renová-la, quando basta o CRLV atualizado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A resolução exige o laudo técnico tanto na concessão quanto na renovação. Ele mostra que a operação continua segura. O CRLV é outro documento do pedido e não substitui o laudo.",
-  "pegadinha": "Achar que renovar é um ato simples, sem nova prova de segurança.",
-  "conhecimento": "AET da cegonha: concedida ou renovada só depois do laudo técnico.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-24",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "planta dimensional",
-  "dificuldade": 5,
-  "raciocinio": "Pensar no que a autoridade precisa verificar.",
-  "enunciado": "A planta dimensional que acompanha o pedido de autorização especial da CTV deve ser feita na escala 1:50 e mostrar o equipamento carregado na condição mais desfavorável, com os balanços dianteiro e traseiro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A autoridade precisa avaliar o pior caso, e não o veículo vazio. Por isso a planta mostra o equipamento carregado na situação mais difícil. Ela traz as dimensões, a distância entre eixos e os balanços.",
-  "pegadinha": "Imaginar que a planta retrata o veículo vazio, como saiu de fábrica.",
-  "conhecimento": "Planta da AET: escala 1:50, com carga, na condição mais desfavorável.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-25",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "resistência das cintas na CTVP",
-  "dificuldade": 5,
-  "raciocinio": "Separar o que a cinta está prendendo.",
-  "enunciado": "Na CTVP, as cintas que contornam os paletes devem ter resistência à ruptura equivalente ao dobro do peso da carga, o mesmo critério usado para as cintas que prendem as rodas dos veículos transportados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "São dois critérios diferentes. As cintas das rodas precisam resistir ao dobro do peso do veículo. As cintas dos paletes ou racks têm valor fixo: ruptura de 20 toneladas-força, seja qual for a carga.",
-  "pegadinha": "A regra das rodas é verdadeira e foi estendida aos paletes.",
-  "conhecimento": "Cinta das rodas: dobro do peso do veículo. Cinta dos paletes da CTVP: 20 tf.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x12-1-26",
-  "materia": "transito",
-  "aula": "transito-15",
-  "topico": "Transporte de veículos (CTV e CTVP)",
-  "subassunto": "modelos do Anexo I",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o anexo obriga ou apenas exemplifica.",
-  "enunciado": "O fato de uma combinação para transporte de veículos não ter desenho idêntico entre os modelos do Anexo I da Resolução Contran 735/2018 não basta para considerá-la irregular.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os modelos do Anexo I são ilustrativos, segundo o art. 17. Eles servem para mostrar as dimensões máximas. O que define a regularidade é cumprir os limites e as exigências da resolução.",
-  "pegadinha": "Tratar o anexo como lista fechada de veículos permitidos.",
-  "conhecimento": "Modelos do Anexo I: só ilustrativos, para demonstrar as dimensões máximas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-01",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "percurso em vias diferentes",
-  "dificuldade": 5,
-  "raciocinio": "Separar o percurso pelas vias e ver quem responde por cada uma.",
-  "enunciado": "Se o percurso passa por via municipal e por rodovia federal, a autorização dada pela autoridade municipal não basta para levar passageiros em veículo de carga no trecho federal, que depende da autoridade com circunscrição sobre ele.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Cada autoridade só autoriza o transporte na via que está sob a sua circunscrição. Por isso um mesmo percurso pode exigir mais de uma autorização. A autorização municipal não alcança a rodovia federal.",
-  "pegadinha": "Achar que a autoridade do ponto de partida libera o trajeto inteiro.",
-  "conhecimento": "Cada autoridade com circunscrição autoriza o seu trecho (CTB, art. 108; Res. 508/2014).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-02",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "lotação somada",
-  "dificuldade": 5,
-  "raciocinio": "Somar os dois compartimentos antes de comparar com oito.",
-  "enunciado": "Um veículo de carga com PBT de 3.400 kg leva dois passageiros na cabine e sete na carroceria adaptada. Como a carroceria não passa de oito lugares, basta ao condutor a habilitação na categoria B.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A conta soma os passageiros da cabine e os da carroceria. São 2 + 7 = 9, sem contar o condutor. Passou de oito lugares, então são exigidos a categoria D e o curso especializado.",
-  "pegadinha": "Contar só os lugares da carroceria.",
-  "conhecimento": "Lotação para definir a categoria: cabine mais carroceria, sem o condutor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-03",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "passageiro em pé e criança",
-  "dificuldade": 5,
-  "raciocinio": "Comparar a medida administrativa, e não a gravidade.",
-  "enunciado": "No transporte autorizado de passageiros em veículo de carga, levar passageiro em pé sujeita o veículo à remoção, enquanto levar criança de oito anos no compartimento de carga sujeita o veículo à retenção até sanar a irregularidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As duas infrações são gravíssimas, mas a medida muda. O passageiro em pé cai no art. 230, II, que prevê remoção. A criança com menos de 10 anos cai no art. 168, que prevê retenção até a regularização.",
-  "pegadinha": "Aplicar a mesma medida aos dois casos, porque a natureza é igual.",
-  "conhecimento": "Em pé: art. 230, II, remoção. Menor de 10 anos: art. 168, retenção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-04",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "basculante adaptado",
-  "dificuldade": 5,
-  "raciocinio": "Ver primeiro se o tipo de veículo é aceito.",
-  "enunciado": "O veículo basculante pode receber autorização para levar passageiros, desde que, depois de adaptado com bancos, cintos, cobertura e proteção lateral, obtenha o Certificado de Segurança Veicular.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A resolução proíbe usar veículo basculante nesse transporte. A proibição não depende da adaptação nem do certificado. O mesmo vale para o boiadeiro e para a combinação de veículos.",
-  "pegadinha": "A lista de adaptações está correta e faz a proibição parecer superável.",
-  "conhecimento": "Passageiros: proibidos o basculante, o boiadeiro e a combinação de veículos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-05",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "precariedade da autorização",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o sentido de “título precário”.",
-  "enunciado": "Por ter natureza precária, a autorização para o transporte de passageiros em veículo de carga pode ser revista pela autoridade antes de vencido o prazo, ainda que o transportador já tenha adaptado o veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Precária é a autorização que não garante um direito definitivo. A autoridade pode revê-la conforme o interesse público. O gasto com a adaptação não torna a autorização intocável.",
-  "pegadinha": "Achar que o prazo fixado dá direito de usar a autorização até o fim.",
-  "conhecimento": "Autorização precária: pode ser revista a qualquer tempo pela autoridade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-06",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "encosto de cabeça",
-  "dificuldade": 5,
-  "raciocinio": "Conferir se algum item foi acrescentado à lista.",
-  "enunciado": "Na adaptação da carroceria, os bancos devem ter espuma, encosto, cinto de segurança e encosto de cabeça para cada passageiro, todos fixados na estrutura da carroceria.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A resolução pede bancos com espuma, encosto e cinto, presos na estrutura. O encosto de cabeça não está nessa lista. O item acrescentou uma exigência que a norma não faz.",
-  "pegadinha": "O encosto do banco existe na regra; o de cabeça, não.",
-  "conhecimento": "Bancos: espuma, encosto e cinto, fixados na estrutura da carroceria (Res. 508/2014).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-07",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "ferramentas dos trabalhadores",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a carga divide o mesmo ambiente com as pessoas.",
-  "enunciado": "A vedação de carga no mesmo ambiente dos passageiros não impede que o veículo leve as ferramentas dos trabalhadores, desde que em compartimento resistente e fixo, separado do espaço das pessoas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A norma quer evitar que objetos soltos atinjam as pessoas. Com compartimento próprio, resistente e fixo, as ferramentas ficam em ambiente separado. Nesse caso, a proibição não é desrespeitada.",
-  "pegadinha": "Ler a proibição como se nenhum material pudesse ir no veículo.",
-  "conhecimento": "Ferramentas: compartimento resistente, fixo e separado dos passageiros.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-08",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "itinerário diferente",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a viagem está dentro do que foi autorizado.",
-  "enunciado": "O transportador que tem autorização em vigor, mas leva os passageiros por itinerário diferente do autorizado, comete infração leve, por portar documento que não corresponde à viagem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Sair do itinerário autorizado equivale a transportar sem autorização. A conduta cai no art. 230, II, que é infração gravíssima, com multa e remoção. A autorização só cobre o trajeto nela descrito.",
-  "pegadinha": "Por haver autorização válida, a falha parece só de documento.",
-  "conhecimento": "Fora do itinerário autorizado: art. 230, II, gravíssima, com remoção.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-09",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "espaço e categoria",
-  "dificuldade": 5,
-  "raciocinio": "Primeiro achar a lotação, depois a categoria.",
-  "enunciado": "Um veículo de carga com PBT de 3.200 kg, sem passageiros na cabine, foi autorizado a levar o máximo de pessoas que cabe em 315 dm² de espaço útil na carroceria. Para conduzi-lo nessa lotação, exige-se a categoria D.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Cada pessoa precisa de 35 dm². A conta é 315 ÷ 35 = 9 pessoas. São mais de oito lugares, sem contar o condutor, o que exige a categoria D e o curso especializado. O peso baixo não muda isso.",
-  "pegadinha": "Parar no PBT de até 3.500 kg e responder categoria B.",
-  "conhecimento": "35 dm² por pessoa; acima de 8 lugares, categoria D com curso especializado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-10",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "excesso de passageiros",
-  "dificuldade": 5,
-  "raciocinio": "Ver se há um artigo específico para a conduta.",
-  "enunciado": "Levar mais pessoas do que o número autorizado na carroceria adaptada configura a mesma infração de quem faz o transporte sem autorização, pois o excesso torna sem efeito o documento expedido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O excesso tem infração própria: lotação excedente, do art. 231, VII, do CTB. O transporte sem autorização cai no art. 230, II. O excesso não apaga a autorização que existe.",
-  "pegadinha": "A ideia de perda de efeito parece lógica, mas a norma separa as condutas.",
-  "conhecimento": "Acima da lotação: art. 231, VII. Sem autorização: art. 230, II.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-11",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "certificado e vistoria",
-  "dificuldade": 5,
-  "raciocinio": "Contar as etapas até a liberação.",
-  "enunciado": "Depois de adaptado, o veículo de carga não pode iniciar o transporte de passageiros só com o Certificado de Segurança Veicular, pois ainda depende de vistoria da autoridade que concede a autorização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "São duas verificações. A instituição técnica licenciada emite o certificado. Depois, a autoridade que concede a autorização faz a vistoria do veículo. Uma não substitui a outra.",
-  "pegadinha": "Achar que o certificado técnico encerra o controle.",
-  "conhecimento": "Veículo adaptado: certificado de segurança mais vistoria da autoridade competente.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-12",
-  "materia": "transito",
-  "aula": "transito-16",
-  "topico": "Passageiros em veículo de carga",
-  "subassunto": "falta do curso especializado",
-  "dificuldade": 5,
-  "raciocinio": "Identificar o que falta: a categoria ou o curso.",
-  "enunciado": "Com categoria D, mas sem o curso especializado, o condutor que leva doze passageiros em veículo de carga adaptado comete a infração de conduzir com habilitação de categoria diferente da exigida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A categoria do condutor está certa. O que falta é o curso. O CTB tem inciso próprio para isso: art. 162, VII, infração gravíssima, com multa simples. A categoria diferente está no art. 162, III, com multa de duas vezes.",
-  "pegadinha": "As duas são gravíssimas, mas são infrações distintas.",
-  "conhecimento": "Sem o curso obrigatório: art. 162, VII. Categoria diferente: art. 162, III.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-13",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "contagem dos doze meses",
-  "dificuldade": 5,
-  "raciocinio": "Separar quando o ponto entra de como se conta o período.",
-  "enunciado": "Para abrir o processo de suspensão por pontos, o período de doze meses é apurado pelas datas em que as infrações foram cometidas, embora os pontos só sejam computados após encerrada a instância administrativa de cada multa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "São dois momentos diferentes. O ponto só entra depois que a defesa da multa se esgota. Mas a conta dos doze meses olha o dia em que cada infração aconteceu.",
-  "pegadinha": "Contar o período pela data em que os pontos foram lançados.",
-  "conhecimento": "Doze meses: datas das infrações. Pontos: só após encerrada a instância da multa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-14",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "curso preventivo",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a condição final existe mesmo para o curso.",
-  "enunciado": "O motorista profissional que soma trinta pontos em doze meses pode fazer o curso preventivo de reciclagem, desde que as infrações já estejam com a instância administrativa encerrada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A resolução dispensa essa exigência para o curso preventivo. Nem é preciso que os pontos estejam lançados no Renach. O curso existe para evitar a suspensão, e esperar o fim dos recursos tiraria sua utilidade.",
-  "pegadinha": "Levar para o curso a regra usada na abertura do processo de suspensão.",
-  "conhecimento": "Curso preventivo: atividade remunerada, de 30 a 39 pontos, sem exigir fim dos recursos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-15",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "início pela entrega",
-  "dificuldade": 5,
-  "raciocinio": "Ver qual dos dois fatos acontece antes.",
-  "enunciado": "Se o condutor não recorre da suspensão e entrega o documento físico antes de vencer o prazo, o cumprimento da penalidade começa na entrega, e não quinze dias depois do fim do prazo de recurso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A regra geral, sem recurso, é começar 15 dias corridos depois do prazo para recorrer. A entrega do documento antecipa esse início. Vale o que ocorrer primeiro.",
-  "pegadinha": "Aplicar os 15 dias mesmo quando o documento já foi entregue.",
-  "conhecimento": "Sem recurso: 15 dias corridos após o prazo, ou na entrega do documento, se vier antes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-16",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "documento furtado",
-  "dificuldade": 5,
-  "raciocinio": "Pensar no que a norma faz diante da omissão do condutor.",
-  "enunciado": "Se o condutor punido com a suspensão teve o documento físico furtado e não providenciou a segunda via, o cumprimento da penalidade só começa quando o novo documento for expedido e juntado ao processo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O condutor deve tirar a segunda via e juntá-la ao processo. Se não fizer isso, a suspensão começa mesmo assim, em 10 dias corridos. A falta do documento não adia a pena sem limite.",
-  "pegadinha": "Parece justo esperar o documento, mas isso deixaria a pena nas mãos do infrator.",
-  "conhecimento": "Documento perdido ou furtado sem segunda via: cumprimento em 10 dias corridos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-17",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "suspensão pelo toxicológico",
-  "dificuldade": 5,
-  "raciocinio": "Ver qual foi a origem da suspensão.",
-  "enunciado": "A suspensão decorrente de resultado positivo no exame toxicológico periódico é aplicada pelo órgão de registro da habilitação e, ao contrário da suspensão por pontos, não exige curso de reciclagem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A suspensão por exame positivo dura três meses. O CTB proíbe somar outras penalidades a ela, mesmo acessórias. Por isso não se exige a reciclagem, obrigatória na suspensão por pontos.",
-  "pegadinha": "Achar que toda suspensão termina com curso de reciclagem.",
-  "conhecimento": "Toxicológico positivo: 3 meses, pelo órgão de registro, sem reciclagem (art. 148-A, § 5º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-18",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "contraprova do toxicológico",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar sempre qual é o efeito do recurso.",
-  "enunciado": "O condutor da categoria E com resultado positivo no exame toxicológico periódico tem direito à contraprova e ao recurso administrativo, ficando a suspensão sobrestada até a decisão final.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O CTB garante a contraprova e o recurso, mas sem efeito suspensivo. Ou seja, a suspensão produz efeitos enquanto eles são analisados. A primeira parte está certa; a parte final, não.",
-  "pegadinha": "O direito ao recurso é verdadeiro e esconde o erro sobre o seu efeito.",
-  "conhecimento": "Contraprova e recurso no toxicológico: garantidos, sem efeito suspensivo (art. 148-A, § 4º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-19",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "início da prescrição",
-  "dificuldade": 5,
-  "raciocinio": "Ver a partir de quando o órgão já podia agir.",
-  "enunciado": "Na suspensão por acúmulo de pontos, a prescrição da pretensão punitiva começa no dia seguinte ao encerramento da instância administrativa da multa que completou a pontuação, e não na data da última infração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Enquanto a multa ainda pode ser discutida, os pontos não estão firmes. Só com o fim da instância da multa que completou a soma é possível abrir o processo. Por isso o prazo de cinco anos começa no dia seguinte.",
-  "pegadinha": "Usar a data da infração, que vale em outros casos.",
-  "conhecimento": "Pontos: a prescrição punitiva, de 5 anos, conta do fim da instância da multa que completou a soma.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-20",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "endereço desatualizado",
-  "dificuldade": 5,
-  "raciocinio": "Ver de quem foi a falha que causou a devolução.",
-  "enunciado": "A notificação de instauração do processo de suspensão devolvida porque o condutor não atualizou o endereço no Renach é inválida, devendo ser repetida por edital.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Cabe ao condutor manter o endereço em dia. Se a notificação volta por esse motivo, ela é válida para todos os efeitos. O edital fica para quando as tentativas por via postal e pessoal se esgotam.",
-  "pegadinha": "A ampla defesa faz parecer que a devolução sempre anula a notificação.",
-  "conhecimento": "Notificação devolvida por endereço desatualizado no Renach: válida.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-21",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "falta do curso após o prazo",
-  "dificuldade": 5,
-  "raciocinio": "Separar atos sobre o documento de atos de defesa.",
-  "enunciado": "Terminado o prazo da suspensão sem que o condutor tenha feito o curso de reciclagem, a restrição registrada no Renach impede a renovação do documento, mas não a apresentação de recurso administrativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A restrição impede devolver ou renovar o documento, emitir segunda via física e emitir a permissão internacional. O direito de recorrer não entra nessa lista, porque faz parte da defesa.",
-  "pegadinha": "Achar que a restrição bloqueia qualquer ato do condutor.",
-  "conhecimento": "Sem reciclagem: restrição impede devolução, renovação, 2ª via e PID, mas não o recurso.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-22",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "sinistro grave e novos exames",
-  "dificuldade": 5,
-  "raciocinio": "Procurar se a lei diz “deverá” ou “poderá”.",
-  "enunciado": "O condutor envolvido em sinistro grave deve ser submetido a novos exames, independentemente de decisão da autoridade de trânsito, da mesma forma que o condenado por delito de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para o condenado, os novos exames são obrigatórios. Para o envolvido em sinistro grave, eles dependem do juízo da autoridade executiva estadual de trânsito, com ampla defesa. O CTB usa “deverá” em um caso e “poderá” no outro.",
-  "pegadinha": "Os dois casos estão no mesmo artigo, mas com regras diferentes.",
-  "conhecimento": "Condenado: deverá fazer novos exames. Sinistro grave: poderá, a juízo da autoridade (art. 160).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-23",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "prescrição da pena e exames",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o efeito é penal ou administrativo.",
-  "enunciado": "O condenado por delito de trânsito deve ser submetido a novos exames para voltar a dirigir, ainda que se reconheça a prescrição com base na pena concretizada na sentença.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 160 do CTB diz que os novos exames independem do reconhecimento dessa prescrição. A prescrição afasta a pena criminal. A exigência de provar que sabe dirigir continua.",
-  "pegadinha": "Achar que a prescrição apaga todos os efeitos da condenação.",
-  "conhecimento": "Novos exames do condenado: exigidos mesmo com prescrição pela pena concretizada (art. 160).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-1-24",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Processo de suspensão e novos exames",
-  "subassunto": "mudança de estado",
-  "dificuldade": 5,
-  "raciocinio": "Ver quem abriu o processo.",
-  "enunciado": "Se o condutor transferir o prontuário para outro estado durante o processo de suspensão, o órgão de destino assume o processo e aplica a penalidade, por passar a ser o órgão de registro da habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O processo é concluído pelo órgão que o instaurou, mesmo com a transferência do prontuário. O órgão de destino não assume o caso. A mudança é permitida, pois o processo em curso não cria restrição no prontuário.",
-  "pegadinha": "Como a suspensão por pontos cabe ao órgão de registro, parece que o processo acompanha o prontuário.",
-  "conhecimento": "Conclui o processo o órgão que o instaurou, mesmo após a transferência do prontuário.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-01",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "prescrição na cassação",
-  "dificuldade": 5,
-  "raciocinio": "Ver o que causou a cassação.",
-  "enunciado": "Na cassação por dirigir com o direito suspenso, a prescrição punitiva conta-se da data do fato, ao passo que, na cassação por reincidência, começa no dia seguinte ao fim da instância administrativa da multa reincidente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Quem dirige suspenso já pratica, naquele dia, o fato que leva à cassação. Na reincidência, é preciso que a segunda multa se confirme. Por isso o início dos cinco anos é diferente em cada caso.",
-  "pegadinha": "Usar o mesmo início de prazo para as duas hipóteses.",
-  "conhecimento": "Dirigir suspenso: data do fato. Reincidência: dia seguinte ao fim da instância da multa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-02",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "excesso de velocidade repetido",
-  "dificuldade": 5,
-  "raciocinio": "Procurar a infração na lista do art. 263, II.",
-  "enunciado": "O condutor que, em oito meses, é autuado duas vezes por transitar em velocidade superior à máxima em mais de 50% sujeita-se à cassação, pois repetiu infração que prevê, por si só, a suspensão do direito de dirigir.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nem toda infração com suspensão específica leva à cassação quando se repete. A lista do art. 263, II, é fechada, e o art. 218 não está nela. Nesse caso, a reincidência aumenta a suspensão, que vai de 8 a 18 meses.",
-  "pegadinha": "Achar que repetir qualquer infração autossuspensiva gera cassação.",
-  "conhecimento": "Reincidência com cassação: art. 162, III, e arts. 163, 164, 165, 173, 174 e 175.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-03",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "qualquer veículo",
-  "dificuldade": 5,
-  "raciocinio": "Reparar na expressão “qualquer veículo”.",
-  "enunciado": "O condutor suspenso por infração cometida com automóvel que é flagrado pilotando motocicleta durante o período da penalidade fica sujeito à cassação, ainda que o veículo seja de categoria diversa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A suspensão atinge o direito de dirigir como um todo. O art. 263, I, do CTB fala em conduzir “qualquer veículo”. Trocar de veículo ou de categoria não afasta a cassação.",
-  "pegadinha": "Pensar que a suspensão vale só para a categoria do veículo da infração.",
-  "conhecimento": "Suspenso que conduz qualquer veículo: cassação (CTB, art. 263, I).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-x15-2-04",
-  "materia": "transito",
-  "aula": "transito-18",
-  "topico": "Cassação da habilitação",
-  "subassunto": "habilitação obtida por fraude",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o problema está na conduta ou na origem do documento.",
-  "enunciado": "Constatada, em processo administrativo, irregularidade na expedição da habilitação, a autoridade expedidora deve aplicar a cassação, podendo o titular pedir a reabilitação depois de dois anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O documento expedido com irregularidade é cancelado, e não cassado. A cassação é penalidade por conduta do condutor habilitado. O cancelamento desfaz um documento que nem deveria existir.",
-  "pegadinha": "Cancelamento e cassação retiram o documento, mas são institutos diferentes.",
-  "conhecimento": "Irregularidade na expedição: cancelamento pela autoridade expedidora (art. 263, § 1º).",
   "origem": "inedita"
  }
 ];

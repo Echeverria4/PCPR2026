@@ -272,4 +272,58 @@ export const PROVAS_POLICIAS: ProvaAnterior[] = [
         ),
       ),
   },
+  {
+    id: "pcpb22ag",
+    titulo: "PC-PB 2022",
+    subtitulo: "Agente de Investigação · prova de 20/2/2022",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Conhecimentos gerais", "total": 0}, {"nome": "Conhecimentos específicos", "total": 51}],
+    nomes: NOMES,
+    linguas: false,
+    formato: "multipla",
+    anulados: "A banca anulou 11 questões, que ficaram fora: 19, 20, 29, 31, 37, 45, 55, 68, 71, 72 e 75. Parte do caderno não está mais no site da banca, por isso faltam questões: 1 a 18.",
+    pagina: "https://www.cebraspe.org.br/concursos/PC_PB_21",
+    carregar: () =>
+      import("./pcpb22ag").then((m) =>
+        montarMultipla(
+          {
+            prefixo: "pol-prova-pcpb22ag",
+            prova: "PC-PB 2022 — Agente de Investigação",
+            banca: "Cebraspe",
+            aplicadaEm: "20/02/2022",
+            fonte: "Cebraspe — 2022 — PC-PB — Agente de Investigação — prova de 20/2/2022",
+            cadernos: { comum: "PC_PB_21" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
+  {
+    id: "pcpb22esc",
+    titulo: "PC-PB 2022",
+    subtitulo: "Escrivão de Polícia · prova de 20/2/2022",
+    banca: "Cebraspe",
+    blocos: [{"nome": "Conhecimentos gerais", "total": 0}, {"nome": "Conhecimentos específicos", "total": 59}],
+    nomes: NOMES,
+    linguas: false,
+    formato: "multipla",
+    anulados: "A banca anulou 1 questão, que ficou fora: 39. Parte do caderno não está mais no site da banca, por isso faltam questões: 1 a 20. Depois dos recursos, a banca mudou o gabarito: 52 (de B para A).",
+    pagina: "https://www.cebraspe.org.br/concursos/PC_PB_21",
+    carregar: () =>
+      import("./pcpb22esc").then((m) =>
+        montarMultipla(
+          {
+            prefixo: "pol-prova-pcpb22esc",
+            prova: "PC-PB 2022 — Escrivão de Polícia",
+            banca: "Cebraspe",
+            aplicadaEm: "20/02/2022",
+            fonte: "Cebraspe — 2022 — PC-PB — Escrivão de Polícia — prova de 20/2/2022",
+            cadernos: { comum: "PC_PB_21" },
+          },
+          m.TEXTOS,
+          m.BRUTO,
+        ),
+      ),
+  },
 ];

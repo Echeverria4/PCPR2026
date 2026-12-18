@@ -3,6 +3,691 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_10: QuestaoCurso[] = [
  {
+  "id": "mn-transito-09-2-02",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Fiscalização de velocidade",
+  "subassunto": "velocidade considerada",
+  "dificuldade": 5,
+  "enunciado": "Para definir se o excesso de velocidade é infração média, grave ou gravíssima, usa-se a velocidade medida pelo equipamento, reservando-se o desconto do erro máximo admitido para o cálculo do valor da multa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O desconto vem antes do enquadramento. Primeiro se subtrai o erro máximo admitido da velocidade medida. O resultado é a velocidade considerada, e é ela que se compara com o limite da via para saber a natureza da infração.",
+  "pegadinha": "O item começa certo ao citar o desconto, mas o coloca no momento errado.",
+  "conhecimento": "Velocidade considerada = velocidade medida menos o erro máximo admitido; é ela que define a infração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-03",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Fiscalização de velocidade",
+  "subassunto": "enquadramento pelo valor considerado",
+  "dificuldade": 5,
+  "enunciado": "Em rodovia com máxima de 100 km/h, o medidor registrou 127 km/h, e a velocidade considerada, após o desconto metrológico, foi de 118 km/h. A infração é média, embora a velocidade medida supere o limite em mais de 20%.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O que conta é a velocidade considerada: 118 km/h. Ela passa do limite em 18 km/h, ou seja, 18%. Excesso de até 20% é infração média. A medida bruta, de 127 km/h, não serve para enquadrar.",
+  "pegadinha": "Quem usa os 127 km/h chega a 27% e marca infração grave.",
+  "conhecimento": "Excesso de até 20% sobre o limite é infração média, calculado sobre a velocidade considerada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-04",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Fiscalização de velocidade",
+  "subassunto": "verificação metrológica",
+  "dificuldade": 5,
+  "enunciado": "É regular a autuação por excesso de velocidade feita com medidor cuja última verificação metrológica ocorreu há quatorze meses, desde que a data dessa verificação conste do auto de infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O medidor deve passar por verificação ao menos a cada doze meses. Com quatorze meses, o equipamento está irregular. Informar a data no auto é outra exigência, que não corrige o atraso.",
+  "pegadinha": "São duas exigências somadas: verificação em dia e data informada.",
+  "conhecimento": "O medidor de velocidade deve ser verificado no mínimo a cada doze meses, e a data da última verificação consta do auto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-05",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Fiscalização de velocidade",
+  "subassunto": "medidor portátil em rodovia",
+  "dificuldade": 5,
+  "enunciado": "Em trecho rural de rodovia, sem características urbanas e com máxima de 70 km/h, admite-se o medidor portátil, uma vez que o limite mínimo de 60 km/h para o uso desse equipamento alcança todas as vias rurais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nas vias rurais, a norma separa rodovia e estrada. Em rodovia, o portátil só pode ser usado se a máxima for de 80 km/h ou mais. O patamar de 60 km/h vale para estrada e para vias urbanas ou rurais com características urbanas.",
+  "pegadinha": "O número 60 existe na norma, mas não para rodovia rural comum.",
+  "conhecimento": "Medidor portátil: rodovia a partir de 80 km/h; estrada e via urbana a partir de 60 km/h.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-06",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Fiscalização de velocidade",
+  "subassunto": "controlador × redutor",
+  "dificuldade": 5,
+  "enunciado": "O medidor fixo do tipo redutor deve ter display e apoiar-se em estudo técnico anual, ao passo que o controlador, voltado ao limite máximo da via ou de ponto específico, sujeita-se a levantamento técnico bienal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O redutor fiscaliza uma redução pontual de velocidade em trecho crítico, por isso mostra a velocidade em painel e exige estudo todo ano. O controlador fiscaliza o limite da via, e seu levantamento técnico é feito a cada dois anos.",
+  "pegadinha": "As bancas costumam trocar os prazos de um pelo outro.",
+  "conhecimento": "Redutor: display obrigatório e estudo anual. Controlador: levantamento bienal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-07",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Fiscalização de velocidade",
+  "subassunto": "placa móvel",
+  "dificuldade": 5,
+  "enunciado": "Durante obra temporária em rodovia, a autoridade pode autuar o excesso de velocidade com base em placa de velocidade máxima instalada em suporte móvel, se ela estiver posicionada antes do medidor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Para fiscalizar excesso de velocidade, é vedado usar placa de velocidade máxima que não seja fixa. A posição antes do medidor não resolve o problema, porque a proibição é do suporte móvel.",
+  "pegadinha": "O item oferece uma condição razoável para tentar validar o que a norma proíbe.",
+  "conhecimento": "É vedada a fiscalização de velocidade com base em placa R-19 que não seja fixa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-08",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Fiscalização de velocidade",
+  "subassunto": "presença do agente",
+  "dificuldade": 5,
+  "enunciado": "A autuação registrada por medidor fixo independe da presença de agente no local, mas o medidor portátil somente pode ser operado pela autoridade de trânsito ou por seu agente, uniformizados e em ação de fiscalização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O fixo trabalha sozinho: a norma dispensa a autoridade e seus agentes no local. O portátil depende de quem o opera, que deve ser a autoridade ou o agente, com uniforme e de forma visível.",
+  "pegadinha": "O termo somente está certo aqui, porque a norma restringe mesmo quem opera o portátil.",
+  "conhecimento": "Fixo dispensa agente no local; portátil exige autoridade ou agente uniformizado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-09",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Fiscalização de velocidade",
+  "subassunto": "velocidade muito baixa",
+  "dificuldade": 5,
+  "enunciado": "Em rodovia com máxima de 110 km/h, com tempo bom e trânsito livre, o condutor que segue a 50 km/h pela faixa da direita comete infração média, por transitar abaixo da metade da velocidade máxima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A regra pune quem anda a menos da metade da máxima e atrapalha o trânsito. A própria lei, porém, ressalva quem está na faixa da direita. Como o condutor estava nela, não há essa infração.",
+  "pegadinha": "A conta está certa, pois 50 é menos que 55; o erro está na faixa usada.",
+  "conhecimento": "Andar abaixo da metade da máxima, atrapalhando o trânsito, é infração média, salvo na faixa da direita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-10",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Fiscalização de velocidade",
+  "subassunto": "limites sem sinalização",
+  "dificuldade": 5,
+  "raciocinio": "Ache o limite de cada veículo e só depois calcule a porcentagem de excesso.",
+  "enunciado": "Em rodovia de pista simples sem placa que regulamente a velocidade, um automóvel e um ônibus com velocidade considerada de 115 km/h cometem infrações de natureza distinta: média, no primeiro caso, e grave, no segundo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Sem placa, a máxima na pista simples é de 100 km/h para automóvel e de 90 km/h para ônibus. O automóvel passou 15%, o que é infração média. O ônibus passou cerca de 28%, e o excesso acima de 20% até 50% é infração grave.",
+  "pegadinha": "A mesma velocidade gera infrações diferentes porque o limite de cada veículo é diferente.",
+  "conhecimento": "Pista simples sem placa: 100 km/h para automóvel, caminhonete, camioneta e moto; 90 km/h para os demais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-11",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Fiscalização de velocidade",
+  "subassunto": "local do medidor fixo",
+  "dificuldade": 5,
+  "enunciado": "O medidor fixo pode ser afixado em passarela ou em poste de energia elétrica de modo não ostensivo, se houver placa com a velocidade máxima junto ao equipamento, pois a sinalização supre a falta de visibilidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A norma proíbe afixar o medidor fixo em árvore, marquise, passarela, poste de energia ou outra obra de engenharia de modo escondido ou não ostensivo. A placa junto ao equipamento é obrigatória, mas não autoriza esconder o medidor.",
+  "pegadinha": "Placa e visibilidade são exigências somadas, uma não compensa a outra.",
+  "conhecimento": "Medidor fixo não pode ficar velado, e a placa de velocidade não supre a ostensividade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-12",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Parada, estacionamento e desembarque",
+  "subassunto": "parada em local que proíbe estacionar",
+  "dificuldade": 5,
+  "enunciado": "Em trecho com placa que proíbe estacionar, mas não parar, o taxista encosta, embarca o passageiro que já o aguardava e segue viagem. Não há infração, visto que a imobilização durou apenas o necessário ao embarque.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Parada é a imobilização pelo tempo estritamente necessário ao embarque ou desembarque. A placa do local proíbe só o estacionamento. Como o taxista apenas parou, sua conduta é regular.",
+  "pegadinha": "Há outra placa que proíbe parar e estacionar; nela, a resposta mudaria.",
+  "conhecimento": "Onde só o estacionamento é proibido, a parada para embarque ou desembarque é permitida.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-13",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Parada, estacionamento e desembarque",
+  "subassunto": "espera ao volante",
+  "dificuldade": 5,
+  "enunciado": "Em local sinalizado com proibição de parar e estacionar, o condutor aguarda um amigo por dez minutos, ao volante e com o motor ligado. Como não deixou o veículo, responde por parada proibida, infração média, sem remoção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ficar mais do que o tempo de embarque ou desembarque é estacionar, mesmo com o condutor ao volante. Estacionar onde a placa proíbe parar e estacionar é infração grave, com remoção do veículo.",
+  "pegadinha": "Motor ligado e motorista no banco não transformam estacionamento em parada.",
+  "conhecimento": "O que separa parada de estacionamento é o tempo do embarque, e não a presença do condutor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-14",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Parada, estacionamento e desembarque",
+  "subassunto": "pista de rolamento de rodovia",
+  "dificuldade": 5,
+  "enunciado": "Na pista de rolamento de rodovia, a imobilização pelo tempo do desembarque é infração grave, punida com multa, ao passo que o estacionamento é infração gravíssima, com previsão de remoção do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas condutas são proibidas, com pesos diferentes. Parar na pista da rodovia é grave e gera multa. Estacionar ali é gravíssima, e a lei prevê também a remoção.",
+  "pegadinha": "O local é o mesmo; o que muda a natureza é o tempo de imobilização.",
+  "conhecimento": "Pista de rodovia: parar é grave; estacionar é gravíssima, com remoção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-15",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Parada, estacionamento e desembarque",
+  "subassunto": "contramão e remoção",
+  "dificuldade": 5,
+  "enunciado": "O veículo estacionado na contramão de direção, com o condutor ausente, sujeita-se à multa por infração média e à remoção, medida administrativa prevista para todas as hipóteses de estacionamento irregular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Estacionar na contramão é mesmo infração média, mas a lei prevê só a multa. Nas outras hipóteses do mesmo artigo há previsão de remoção. Por isso, é falso dizer que a medida vale para todas.",
+  "pegadinha": "É a única hipótese do artigo do estacionamento sem previsão de remoção.",
+  "conhecimento": "Estacionar na contramão é infração média punida só com multa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-16",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Parada, estacionamento e desembarque",
+  "subassunto": "guia rebaixada × fila dupla",
+  "dificuldade": 5,
+  "enunciado": "Estacionar diante de guia rebaixada destinada à entrada de veículos e estacionar em fila dupla são infrações de natureza distinta, média a primeira e grave a segunda, ambas com previsão de remoção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Bloquear a guia rebaixada é infração média. Estacionar ao lado de outro veículo, em fila dupla, é grave, porque ocupa a pista. Nos dois casos a lei prevê a remoção.",
+  "pegadinha": "A medida administrativa é igual, e isso leva a pensar que a natureza também seja.",
+  "conhecimento": "Guia rebaixada: média. Fila dupla: grave. Remoção nas duas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-17",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Parada, estacionamento e desembarque",
+  "subassunto": "distância da guia",
+  "dificuldade": 5,
+  "enunciado": "O automóvel estacionado a 80 centímetros da guia da calçada comete infração leve; se a distância for superior a um metro, a infração passa a média, mantida a previsão de remoção nos dois casos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está certa: de 50 centímetros a um metro, a infração é leve. Acima de um metro, porém, ela é grave, e não média. A remoção está prevista nas duas.",
+  "pegadinha": "A lei pula de leve para grave, sem passar por média.",
+  "conhecimento": "Afastado da guia de 50 cm a 1 m: leve. Mais de 1 m: grave.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-18",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Parada, estacionamento e desembarque",
+  "subassunto": "posição da motocicleta",
+  "dificuldade": 5,
+  "enunciado": "A motocicleta deve ser estacionada em posição perpendicular à guia da calçada e junto a ela, salvo sinalização que determine outra condição, enquanto o automóvel, em regra, fica paralelo ao bordo da pista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O veículo motorizado de duas rodas estaciona de frente ou de ré para a guia, formando um ângulo reto com ela. Os demais ficam paralelos ao bordo da pista. Nos dois casos, a sinalização pode prever posição diferente.",
+  "pegadinha": "Perpendicular é a regra das motos, e não uma exceção que dependa de placa.",
+  "conhecimento": "Duas rodas: perpendicular à guia. Demais veículos: paralelo ao bordo da pista. A sinalização pode mudar a regra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-19",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Parada, estacionamento e desembarque",
+  "subassunto": "abertura da porta",
+  "dificuldade": 5,
+  "enunciado": "O dever de certificar-se de que a abertura da porta não põe em perigo os usuários da via é imposto ao condutor, que responde também pela conduta dos passageiros, dispensados pela lei desse cuidado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei dirige esse dever ao condutor e aos passageiros. Nenhum deles pode abrir a porta, deixá-la aberta ou descer sem antes verificar se há perigo. O passageiro não foi dispensado.",
+  "pegadinha": "O início é verdadeiro; o erro é excluir os passageiros no final.",
+  "conhecimento": "Condutor e passageiros devem verificar o perigo antes de abrir a porta ou descer.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-20",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Parada, estacionamento e desembarque",
+  "subassunto": "ponto de ônibus sem pintura",
+  "dificuldade": 5,
+  "enunciado": "Comete infração média, com previsão de remoção, quem estaciona oito metros depois do marco do ponto de ônibus, ainda que não haja sinalização horizontal que delimite o espaço de embarque e desembarque.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Se não há pintura no chão, a lei mesma define o espaço: dez metros antes e dez metros depois do marco do ponto. Oito metros estão dentro desse intervalo. A infração é média, e a remoção está prevista.",
+  "pegadinha": "A falta da pintura não libera a vaga, porque a lei já fixa a distância.",
+  "conhecimento": "Ponto de ônibus sem sinalização horizontal: proibido estacionar dez metros antes e depois do marco.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-21",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Parada, estacionamento e desembarque",
+  "subassunto": "acostamento",
+  "dificuldade": 5,
+  "enunciado": "O condutor que, sem motivo de força maior, estaciona no acostamento da rodovia para almoçar comete infração média, ainda que o veículo fique totalmente fora da pista de rolamento, sujeitando-se à remoção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Estacionar no acostamento sem força maior é proibido, e a remoção está prevista. A natureza, porém, é leve. O item só erra nesse ponto.",
+  "pegadinha": "Compare: no acostamento é leve; na pista de rolamento da rodovia é gravíssima.",
+  "conhecimento": "Estacionar no acostamento, salvo força maior, é infração leve, com remoção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-22",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de veículo, equipamentos e fiscalização",
+  "subassunto": "transporte remunerado",
+  "dificuldade": 5,
+  "enunciado": "O condutor que cobra por viagens em automóvel não licenciado para o transporte remunerado de pessoas comete infração gravíssima, com remoção do veículo, salvo força maior ou permissão da autoridade competente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Cobrar pelo transporte de pessoas ou bens sem licença para esse fim é infração gravíssima, com multa e remoção. A lei ressalva a força maior e a permissão da autoridade competente.",
+  "pegadinha": "A natureza já foi média no passado; hoje é gravíssima, e a banca explora essa mudança.",
+  "conhecimento": "Transporte remunerado sem licença é infração gravíssima, com remoção do veículo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-23",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de veículo, equipamentos e fiscalização",
+  "subassunto": "característica alterada",
+  "dificuldade": 5,
+  "enunciado": "O condutor flagrado em automóvel com a suspensão rebaixada sem regularização, o que altera característica do veículo, comete infração gravíssima, sujeita à remoção do veículo como medida administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Conduzir veículo com a cor ou característica alterada é infração grave. A medida prevista é a retenção do veículo para regularização. Gravíssima com remoção é, por exemplo, a placa ilegível ou o veículo sem licenciamento.",
+  "pegadinha": "A retenção permite regularizar; a remoção leva o veículo ao depósito.",
+  "conhecimento": "Característica alterada: infração grave, com retenção para regularização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-24",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de veículo, equipamentos e fiscalização",
+  "subassunto": "antirradar × equipamento proibido",
+  "dificuldade": 5,
+  "enunciado": "Conduzir veículo com dispositivo antirradar é infração gravíssima, com previsão de remoção, enquanto conduzir veículo com equipamento ou acessório proibido, de modo geral, é infração grave, com retenção para regularização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O antirradar tem regra própria e mais severa, por servir para fugir da fiscalização. Os demais equipamentos proibidos ficam na regra geral, que é grave e permite regularizar o veículo.",
+  "pegadinha": "O antirradar também é um equipamento proibido, mas a regra especial prevalece.",
+  "conhecimento": "Antirradar: gravíssima e remoção. Equipamento proibido em geral: grave e retenção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-25",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de veículo, equipamentos e fiscalização",
+  "subassunto": "excesso de peso",
+  "dificuldade": 5,
+  "enunciado": "Constatado o excesso de peso, o pagamento imediato da multa, acrescida conforme a quantidade excedente, autoriza o caminhão a prosseguir viagem, dispensado o transbordo da carga que ultrapassou o limite.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O transbordo da carga excedente é condição para seguir viagem. Ele é feito por conta do proprietário e não afasta a multa. Pagar não troca uma coisa pela outra.",
+  "pegadinha": "A multa pune o passado; o transbordo tira o risco da via.",
+  "conhecimento": "Sem transbordo do excesso, o caminhão não prossegue, mesmo com a multa paga.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-2-26",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de veículo, equipamentos e fiscalização",
+  "subassunto": "pessoas fora do lugar",
+  "dificuldade": 5,
+  "enunciado": "Transportar passageiro em compartimento de carga, sem permissão nem força maior, é infração gravíssima, ao passo que conduzir pessoa na parte externa do veículo, sem autorização, é infração grave.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São duas condutas próximas, com pesos diferentes. Levar passageiro no compartimento de carga é gravíssima. Levar pessoa, animal ou carga na parte externa é grave, com retenção para transbordo.",
+  "pegadinha": "A parte externa parece mais perigosa, mas a lei a trata como grave.",
+  "conhecimento": "Passageiro no compartimento de carga: gravíssima. Pessoa na parte externa: grave.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-3-01",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de circulação e direção",
+  "subassunto": "distância do ciclista",
+  "dificuldade": 5,
+  "enunciado": "O condutor que ultrapassa um ciclista a um metro de distância lateral comete infração média, ainda que reduza a velocidade e conclua a manobra sem causar perigo, pois a lei exige um metro e cinquenta centímetros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ao passar ou ultrapassar bicicleta, o condutor deve guardar 1,5 metro de distância lateral. Quem fica abaixo disso comete infração média. Reduzir a velocidade é outro dever e não compensa a distância menor.",
+  "pegadinha": "A lei não pede perigo concreto, só o descumprimento da distância.",
+  "conhecimento": "Distância lateral mínima ao ultrapassar bicicleta: 1,5 metro; descumprir é infração média.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-3-02",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de circulação e direção",
+  "subassunto": "posição antes da conversão",
+  "dificuldade": 5,
+  "enunciado": "O condutor que sinaliza com antecedência, mas não desloca o veículo para a faixa mais à esquerda antes de entrar à esquerda, comete infração grave, a mesma prevista para quem muda de direção sem sinalizar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "São dois deveres com infrações diferentes. Não sinalizar a manobra é grave. Não deslocar o veículo com antecedência para a faixa do lado em que vai entrar é média. O condutor do caso sinalizou e só falhou no deslocamento.",
+  "pegadinha": "O item iguala duas condutas vizinhas que a lei pune com pesos diferentes.",
+  "conhecimento": "Deixar de sinalizar: grave. Deixar de se posicionar na faixa: média.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-3-03",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de circulação e direção",
+  "subassunto": "forçar passagem × linha contínua",
+  "dificuldade": 5,
+  "enunciado": "Forçar passagem entre veículos que, em sentidos opostos, estejam na iminência de se cruzar sujeita o condutor à multa multiplicada por dez e à suspensão, ao passo que ultrapassar pela contramão em linha contínua amarela prevê multa multiplicada por cinco.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Forçar passagem é a conduta mais grave: multa de dez vezes e suspensão do direito de dirigir. Ultrapassar pela contramão onde há linha contínua amarela prevê multa de cinco vezes. As duas são gravíssimas.",
+  "pegadinha": "A natureza é igual nas duas; o que muda é o multiplicador e a suspensão.",
+  "conhecimento": "Forçar passagem: dez vezes e suspensão. Ultrapassar em linha contínua: cinco vezes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-3-04",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de circulação e direção",
+  "subassunto": "passagem pela esquerda",
+  "dificuldade": 5,
+  "enunciado": "O condutor que circula pela faixa da esquerda na velocidade máxima da via e recebe pedido de passagem não é obrigado a liberar a faixa, pois quem vem atrás teria de cometer infração para ultrapassá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei manda dar passagem pela esquerda quando solicitado, sem ressalvar quem já está na velocidade máxima. Deixar de fazê-lo é infração média. A eventual infração do outro condutor é apurada à parte.",
+  "pegadinha": "O motivo parece justo, mas a lei não criou essa exceção.",
+  "conhecimento": "Deixar de dar passagem pela esquerda, quando solicitado, é infração média.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-3-05",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Embriaguez ao volante (crime)",
+  "subassunto": "concentração sem sinais",
+  "dificuldade": 5,
+  "enunciado": "O condutor que dirige de modo regular e não apresenta sinais de alteração comete o crime de embriaguez ao volante se o teste de etilômetro indicar valor considerado de 0,33 miligrama de álcool por litro de ar alveolar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei prevê duas formas separadas de constatar o crime: a concentração de álcool ou os sinais de alteração. No ar alveolar, basta 0,3 miligrama por litro. Como o valor foi de 0,33, os sinais são dispensáveis.",
+  "pegadinha": "A lei diz concentração ou sinais, e não as duas coisas juntas.",
+  "conhecimento": "Concentração de 0,3 mg/L de ar ou mais basta para o crime, mesmo sem sinais visíveis.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-3-06",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Embriaguez ao volante (crime)",
+  "subassunto": "sangue × ar alveolar",
+  "dificuldade": 5,
+  "enunciado": "Dois condutores sem sinais de alteração fizeram testes: o primeiro tinha 5 decigramas de álcool por litro de sangue, e o segundo, 0,3 miligrama por litro de ar alveolar. Nessa situação, somente o primeiro cometeu crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No sangue, o crime exige 6 decigramas por litro ou mais, e o primeiro tinha 5. No ar alveolar, exige 0,3 miligrama ou mais, e o segundo atingiu o limite. Foi o segundo, portanto, quem cometeu o crime.",
+  "pegadinha": "O número 5 parece maior que 0,3, mas as medidas são diferentes.",
+  "conhecimento": "Crime: 6 decigramas por litro de sangue ou 0,3 miligrama por litro de ar, incluído o próprio limite.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-3-07",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Embriaguez ao volante (crime)",
+  "subassunto": "infração sem crime",
+  "dificuldade": 5,
+  "enunciado": "O condutor sem sinais de alteração da capacidade psicomotora e com valor considerado de 0,2 miligrama de álcool por litro de ar alveolar responde pela infração gravíssima de dirigir sob influência de álcool, mas não pelo crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A infração administrativa se satisfaz com qualquer concentração, respeitada a margem do aparelho. O crime exige 0,3 miligrama por litro ou sinais de alteração. Com 0,2 e sem sinais, só existe a infração.",
+  "pegadinha": "Multa e suspensão podem ocorrer mesmo quando não há crime.",
+  "conhecimento": "Abaixo de 0,3 mg/L e sem sinais: infração administrativa, sem crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-3-08",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Embriaguez ao volante (crime)",
+  "subassunto": "via pública",
+  "dificuldade": 5,
+  "enunciado": "Diferentemente do crime de dirigir sem habilitação, cuja descrição legal menciona a via pública, o crime de embriaguez ao volante não traz em seu texto a exigência de que a condução ocorra nesse tipo de local.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A descrição do crime de dirigir sem habilitação diz em via pública. A do crime de embriaguez ao volante fala só em conduzir veículo automotor com a capacidade psicomotora alterada. A expressão saiu do texto quando a lei foi alterada.",
+  "pegadinha": "Muita gente lembra da redação antiga, que trazia a expressão.",
+  "conhecimento": "O texto atual do crime de embriaguez ao volante não menciona via pública.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-3-09",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Embriaguez ao volante (crime)",
+  "subassunto": "outras substâncias",
+  "dificuldade": 5,
+  "enunciado": "O motorista que dirige com fala arrastada e sem equilíbrio após usar cocaína responde pela infração administrativa, mas não pelo crime de embriaguez ao volante, pois a lei não fixa concentração mínima para essa substância.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O crime alcança o álcool e qualquer outra substância psicoativa que determine dependência. Para outras substâncias, a prova vem dos sinais de alteração ou de exames. A falta de um número mínimo não afasta o crime.",
+  "pegadinha": "É verdade que não há número mínimo para drogas, mas a conclusão é falsa.",
+  "conhecimento": "O crime abrange outra substância psicoativa que cause dependência, provada por sinais ou exames.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-3-10",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Embriaguez ao volante (crime)",
+  "subassunto": "penas do crime",
+  "dificuldade": 5,
+  "enunciado": "No crime de embriaguez ao volante, a multa é aplicada junto com a detenção, ao passo que a suspensão da habilitação só pode ser imposta quando o condenado for reincidente em crime de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei prevê três penas juntas para esse crime: detenção, multa e suspensão ou proibição da habilitação. A suspensão já cabe na primeira condenação. A regra da reincidência serve para crimes que não trazem essa pena no próprio texto.",
+  "pegadinha": "A regra do reincidente existe, mas não limita as penas deste crime.",
+  "conhecimento": "Embriaguez ao volante: detenção de seis meses a três anos, multa e suspensão ou proibição da habilitação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-3-11",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Embriaguez ao volante (crime)",
+  "subassunto": "recusa ao teste",
+  "dificuldade": 5,
+  "enunciado": "A recusa do condutor ao etilômetro não configura, por si só, o crime de embriaguez ao volante, mas o sujeita à mesma multa e ao mesmo prazo de suspensão previstos para quem dirige sob influência de álcool.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A recusa é infração administrativa própria: gravíssima, multa de dez vezes e suspensão por doze meses, como na infração de dirigir sob influência de álcool. Para haver crime, é preciso provar a alteração por outro meio.",
+  "pegadinha": "As consequências administrativas são iguais, mas a recusa não prova o crime.",
+  "conhecimento": "Recusar o teste: infração gravíssima, dez vezes e doze meses de suspensão; crime só com outra prova.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-transito-09-3-12",
   "materia": "transito",
   "aula": "transito-10",
