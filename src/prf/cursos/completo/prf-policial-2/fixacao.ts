@@ -2991,7 +2991,9 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-etica-x02-1-17",
   "mn-etica-x02-1-18",
   "mn-etica-x02-1-19",
-  "mn-etica-x02-1-20"
+  "mn-etica-x02-1-20",
+  "mn-etica-x02-2-01",
+  "mn-etica-x02-2-02"
  ],
  "etica-x03": [
   "cmp-adm-prf-etica-011",
@@ -5403,6 +5405,8 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-proc-x04-1-22",
   "mn-proc-x04-1-23",
   "mn-proc-x04-1-24",
+  "mn-proc-x04-2-01",
+  "mn-proc-x04-2-02",
   "-ce-cmp-pcpr-ti-317-1",
   "-ce-cmp-pcpr-ti-318-1",
   "-ce-cmp-pcpr-ti-350-1"

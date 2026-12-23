@@ -3,6 +3,46 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_11: QuestaoCurso[] = [
  {
+  "id": "mn-penal-geral-x03-1-12",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Invasão de dispositivo e violação de segredo",
+  "subassunto": "Ministério religioso",
+  "dificuldade": 5,
+  "raciocinio": "Lembre as quatro fontes de ciência do segredo; a religiosa entra como ministério.",
+  "enunciado": "O sacerdote que, sem justa causa, revela a terceiros segredo ouvido em confissão, capaz de causar dano, não comete violação de segredo profissional, por não exercer profissão nem ofício remunerado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O tipo inclui expressamente o ministério, que abrange a atividade religiosa. Assim, o sacerdote que revela, sem justa causa, segredo conhecido no exercício do ministério, com potencial de dano, comete o crime. A remuneração não é exigida.",
+  "pegadinha": "O item foca em profissão e ofício e esquece o ministério, que também está no tipo.",
+  "conhecimento": "Função, ministério, ofício ou profissão: o ministério religioso está incluído.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-13",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Suicídio, infanticídio e aborto",
+  "subassunto": "Induzimento ao suicídio: vítima menor",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que motivo torpe, egoístico ou fútil e vítima menor ou vulnerável dobram a pena.",
+  "enunciado": "Quem instiga adolescente de dezesseis anos a se suicidar tem a pena aumentada de um terço, causa de aumento prevista para o induzimento, a instigação ou o auxílio a suicídio quando a vítima é menor de idade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando a vítima é menor, mas tem catorze anos ou mais, ou tem a capacidade de resistência diminuída, a pena é duplicada. A mesma duplicação vale para motivo egoístico, torpe ou fútil. Se a vítima tem menos de catorze anos, a solução é outra: o agente pode responder por lesão gravíssima ou homicídio.",
+  "pegadinha": "A causa de aumento existe, mas a fração do item está errada.",
+  "conhecimento": "Vítima menor, de catorze a dezessete anos: pena duplicada.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-penal-geral-x03-1-14",
   "materia": "penal",
   "aula": "penal-06",
@@ -2140,6 +2180,46 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "O gatilho do inciso VII é o recebimento da denúncia pelo juiz, e não o oferecimento pelo Ministério Público. Enquanto a peça não for recebida, o réu solto e civilmente identificado não passa pela identificação criminal com base nesse inciso. A exceção é o flagrante pelos crimes da lista, que tem regra própria no § 2º do art. 5º.",
   "pegadinha": "Confundir oferecimento da denúncia com seu recebimento pelo juiz.",
   "conhecimento": "Inciso VII: identificação a partir do recebimento da denúncia, não do oferecimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-2-01",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Reclusão e menor potencial ofensivo",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a pena máxima e ignorar se a pena é de reclusão ou de detenção.",
+  "enunciado": "O crime punido com reclusão não é infração de menor potencial ofensivo, ainda que a pena máxima cominada seja de dois anos, porque a lei dos juizados criminais alcança apenas os crimes punidos com detenção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 61 da Lei nº 9.099/1995 considera de menor potencial ofensivo as contravenções e os crimes com pena máxima não superior a dois anos, cumulada ou não com multa. A lei não distingue reclusão de detenção: o critério é só a pena máxima.",
+  "pegadinha": "Usar a espécie de pena privativa de liberdade como critério, quando a lei olha apenas a pena máxima.",
+  "conhecimento": "Menor potencial ofensivo: contravenção ou crime com pena máxima de até dois anos, seja reclusão, seja detenção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-x04-2-02",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Termo circunstanciado",
+  "subassunto": "Contravenção em violência doméstica",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que, no ambiente doméstico contra a mulher, a vedação atinge qualquer infração penal.",
+  "enunciado": "A vedação à aplicação da lei dos juizados criminais nos casos de violência doméstica e familiar contra a mulher alcança também as contravenções penais, como as vias de fato, apuradas por inquérito, e não por termo circunstanciado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em violência doméstica e familiar contra a mulher, a Lei nº 9.099/1995 não se aplica, e há inquérito, não termo circunstanciado. O STJ firmou que essa vedação vale também para as contravenções, como as vias de fato, e não só para os crimes.",
+  "pegadinha": "Achar que, por falar a lei em crimes, a contravenção de vias de fato contra a mulher segue com termo circunstanciado.",
+  "conhecimento": "Violência doméstica contra a mulher: sem juizado e sem termo circunstanciado, inclusive nas contravenções.",
   "origem": "inedita"
  },
  {
@@ -5920,86 +6000,6 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "Encontre “inclina”. Para que a guia inclina a lanterna? Para os visitantes distinguirem os relevos. Nas duas versões, os visitantes distinguem os relevos e a guia inclina a lanterna. A oração é final porque indica o objetivo da guia.",
   "pegadinha": "O sujeito do infinitivo é diferente do sujeito da oração principal.",
   "conhecimento": "Uma oração final reduzida de infinitivo pode ter sujeito próprio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-10",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Conformativa e comparativa com como",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se o segundo verbo apresenta um critério ou uma ação semelhante.",
-  "enunciado": "“As amostras, como prescreve o protocolo, seguem em caixas opacas.” A oração intercalada tem o mesmo valor adverbial de “como treme uma folha ao vento” em “A agulha treme como treme uma folha ao vento”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “seguem” e “treme”. Segundo que orientação seguem as amostras? A do protocolo, o que indica conformidade. A que se compara o tremor da agulha? Ao de uma folha, o que indica comparação.",
-  "pegadinha": "A repetição de “como” encobre a diferença entre seguir um modelo e comparar movimentos.",
-  "conhecimento": "“Como” pode introduzir uma regra seguida na ação ou o segundo termo de uma comparação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-11",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Proporcional com variação inversa",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o que aumenta e o que diminui nas duas partes do período.",
-  "enunciado": "“Quanto mais densa ficava a névoa, menos nítidos pareciam os contornos da serra.” A oração que contém o verbo “ficava” classifica-se como adverbial proporcional, ainda que se omita “tanto” antes de “menos”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “ficava” e “pareciam”. O que acontecia com a nitidez a cada aumento da densidade da névoa? Ela diminuía. Essa variação em sentidos opostos indica proporção mesmo sem a palavra “tanto”.",
-  "pegadinha": "A presença de “mais” e “menos” pode sugerir uma simples comparação.",
-  "conhecimento": "A construção “quanto mais... menos” pode exprimir proporção inversa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-12",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Temporal e condicional com desde que",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o início de um período de uma exigência para obter acesso.",
-  "enunciado": "“Desde que o acervo chegou, a sala permanece aberta. O público pode consultar os mapas desde que use luvas.” A segunda ocorrência de “desde que” conserva o valor temporal da primeira.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “permanece” e “pode consultar”. Desde quando a sala permanece aberta? Desde a chegada do acervo, que marca o início de um período. Em que condição o público pode consultar os mapas? O uso de luvas é uma exigência, por isso a segunda oração é condicional.",
-  "pegadinha": "A mesma expressão liga um fato passado e uma exigência a ações no presente.",
-  "conhecimento": "“Desde que” pode marcar um ponto inicial no tempo ou introduzir uma condição.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-13",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Causal reduzida de infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se a falta de refrigeração explica a perda nas duas versões.",
-  "enunciado": "“Por não dispor de refrigeração, o depósito perdeu parte da colheita.” A relação entre a oração de infinitivo e a principal seria mantida com a redação “Como o depósito não dispunha de refrigeração, perdeu parte da colheita”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “perdeu”. Por que o depósito perdeu parte da colheita? Faltava refrigeração. A oração com “dispor” e a oração com “dispunha” indicam a mesma causa.",
-  "pegadinha": "A mudança de posição de “o depósito” pode encobrir a relação entre os fatos.",
-  "conhecimento": "Uma oração causal com “por” e infinitivo pode equivaler a uma oração iniciada por “como”.",
   "origem": "inedita"
  }
 ];

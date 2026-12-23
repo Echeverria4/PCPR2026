@@ -3,6 +3,86 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_12: QuestaoCurso[] = [
  {
+  "id": "mn-pt-08-5-10",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Conformativa e comparativa com como",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o segundo verbo apresenta um critério ou uma ação semelhante.",
+  "enunciado": "“As amostras, como prescreve o protocolo, seguem em caixas opacas.” A oração intercalada tem o mesmo valor adverbial de “como treme uma folha ao vento” em “A agulha treme como treme uma folha ao vento”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Observe “seguem” e “treme”. Segundo que orientação seguem as amostras? A do protocolo, o que indica conformidade. A que se compara o tremor da agulha? Ao de uma folha, o que indica comparação.",
+  "pegadinha": "A repetição de “como” encobre a diferença entre seguir um modelo e comparar movimentos.",
+  "conhecimento": "“Como” pode introduzir uma regra seguida na ação ou o segundo termo de uma comparação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-11",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Proporcional com variação inversa",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o que aumenta e o que diminui nas duas partes do período.",
+  "enunciado": "“Quanto mais densa ficava a névoa, menos nítidos pareciam os contornos da serra.” A oração que contém o verbo “ficava” classifica-se como adverbial proporcional, ainda que se omita “tanto” antes de “menos”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “ficava” e “pareciam”. O que acontecia com a nitidez a cada aumento da densidade da névoa? Ela diminuía. Essa variação em sentidos opostos indica proporção mesmo sem a palavra “tanto”.",
+  "pegadinha": "A presença de “mais” e “menos” pode sugerir uma simples comparação.",
+  "conhecimento": "A construção “quanto mais... menos” pode exprimir proporção inversa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-12",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Temporal e condicional com desde que",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o início de um período de uma exigência para obter acesso.",
+  "enunciado": "“Desde que o acervo chegou, a sala permanece aberta. O público pode consultar os mapas desde que use luvas.” A segunda ocorrência de “desde que” conserva o valor temporal da primeira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Observe “permanece” e “pode consultar”. Desde quando a sala permanece aberta? Desde a chegada do acervo, que marca o início de um período. Em que condição o público pode consultar os mapas? O uso de luvas é uma exigência, por isso a segunda oração é condicional.",
+  "pegadinha": "A mesma expressão liga um fato passado e uma exigência a ações no presente.",
+  "conhecimento": "“Desde que” pode marcar um ponto inicial no tempo ou introduzir uma condição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-13",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Causal reduzida de infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a falta de refrigeração explica a perda nas duas versões.",
+  "enunciado": "“Por não dispor de refrigeração, o depósito perdeu parte da colheita.” A relação entre a oração de infinitivo e a principal seria mantida com a redação “Como o depósito não dispunha de refrigeração, perdeu parte da colheita”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Encontre “perdeu”. Por que o depósito perdeu parte da colheita? Faltava refrigeração. A oração com “dispor” e a oração com “dispunha” indicam a mesma causa.",
+  "pegadinha": "A mudança de posição de “o depósito” pode encobrir a relação entre os fatos.",
+  "conhecimento": "Uma oração causal com “por” e infinitivo pode equivaler a uma oração iniciada por “como”.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-08-5-14",
   "materia": "pt",
   "aula": "pt-08",
@@ -4720,6 +4800,126 @@ export const FX_12: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-transito-02-1-01",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Preferência de passagem e cruzamentos",
+  "subassunto": "lote lindeiro",
+  "dificuldade": 5,
+  "raciocinio": "Posto à margem da pista é lote lindeiro; quem vem dele entra numa via onde outros já circulam, logo cede a vez a todos eles.",
+  "enunciado": "O condutor que deixa um posto de combustível à margem da rodovia para entrar na pista deve dar preferência aos veículos e também aos pedestres que já circulam por ela, mesmo que não haja placa nem semáforo no acesso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 36 do CTB manda quem entra na via vindo de lote lindeiro dar preferência aos veículos e pedestres que já transitam nela; a regra vale sem depender de sinalização.",
+  "pegadinha": "A ausência de sinal não muda nada; e a preferência alcança os pedestres, não só os veículos.",
+  "conhecimento": "Quem sai de imóvel ou área à beira da via espera: veículos e pedestres que já estão na via passam primeiro (art. 36).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-02-1-02",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Preferência de passagem e cruzamentos",
+  "subassunto": "emergência no cruzamento",
+  "dificuldade": 5,
+  "raciocinio": "O CTB dá a vez à viatura, mas exige dela velocidade reduzida e respeito às demais normas exatamente no cruzamento.",
+  "enunciado": "Com sirene e luz intermitente acionadas em serviço de urgência, a viatura policial passa a ter prioridade no cruzamento e, por essa prerrogativa, fica liberada de reduzir a velocidade e das demais normas de circulação ao atravessá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 29, VII, d, determina que a prioridade de passagem na via e no cruzamento se dê com velocidade reduzida, com os devidos cuidados de segurança e obedecidas as demais normas do CTB; prioridade não é dispensa de cautela.",
+  "pegadinha": "A primeira parte está certa; o erro está em transformar prioridade em licença para passar sem reduzir.",
+  "conhecimento": "Emergência em serviço de urgência tem prioridade, mas atravessa o cruzamento devagar e com cuidado (art. 29, VII, d).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-02-1-03",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação e de condutor",
+  "subassunto": "entregar a direção a suspenso",
+  "dificuldade": 5,
+  "raciocinio": "Condutor suspenso cai no 162, II (três vezes); o art. 163 copia essa natureza e essa multa para quem entregou o carro.",
+  "enunciado": "O proprietário que entrega a direção de seu carro a pessoa com o direito de dirigir suspenso comete infração gravíssima e fica sujeito à mesma multa aplicada a quem dirige nessa condição, ou seja, três vezes o valor básico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 163 manda aplicar a quem entrega a direção as mesmas infração e penalidade do inciso do art. 162 em que o condutor se encaixa; dirigir com o direito suspenso (162, II) é gravíssima com multa de três vezes.",
+  "pegadinha": "Não há multa própria e menor para quem entrega; o fator acompanha a situação de quem recebe o volante.",
+  "conhecimento": "Quem entrega a direção leva a pena do inciso do art. 162 em que o condutor se encaixa (art. 163).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-02-1-04",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação e de condutor",
+  "subassunto": "art. 166 sem fator",
+  "dificuldade": 5,
+  "raciocinio": "O condutor é habilitado, então o caso sai do art. 162 e cai no 166, que traz só multa simples.",
+  "enunciado": "Entregar a direção a pessoa habilitada que, por exaustão, não tem condições de dirigir com segurança sujeita quem entregou à multa de três vezes e à retenção do veículo, como na entrega a pessoa não habilitada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 166 prevê infração gravíssima com multa simples, sem fator multiplicador e sem medida administrativa; o regime da entrega a não habilitado (art. 163 com o 162) não se aplica a quem tem habilitação.",
+  "pegadinha": "A natureza gravíssima confunde; o que difere do art. 163 é o valor (sem fator) e a falta de retenção.",
+  "conhecimento": "Entregar a direção a habilitado sem condições físicas ou psíquicas: gravíssima, multa simples e nenhuma medida (art. 166).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-02-1-05",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "penalidades cumulativas",
+  "dificuldade": 5,
+  "raciocinio": "Há duas condutas distintas (art. 167 e art. 162, V), cada uma com sua multa, e o art. 266 manda somá-las.",
+  "enunciado": "Se, numa mesma abordagem, o condutor é flagrado dirigindo sem o cinto de segurança e com a habilitação vencida há mais de trinta dias, cada infração gera sua própria penalidade, e ambas são aplicadas cumulativamente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 266 do CTB determina que, cometidas duas ou mais infrações simultaneamente, as respectivas penalidades sejam aplicadas de forma cumulativa; uma não absorve a outra.",
+  "pegadinha": "Não vale a ideia de aplicar só a mais grave; o CTB não adota absorção entre infrações simultâneas.",
+  "conhecimento": "Infrações cometidas ao mesmo tempo: as penalidades se somam (art. 266).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-02-1-06",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "documento de porte sem pontos",
+  "dificuldade": 5,
+  "raciocinio": "Pontuação segue a natureza, salvo as exceções do § 4º; o art. 232 está na lista de exceções.",
+  "enunciado": "Conduzir o veículo sem o documento de porte obrigatório gera multa e retenção do veículo e, por ser infração de natureza leve, acrescenta três pontos ao prontuário do condutor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 259, § 4º, II, exclui da pontuação a infração do art. 232 (sem documento de porte obrigatório), mantidas a multa e a retenção; natureza e penalidade continuam, só os pontos não entram.",
+  "pegadinha": "A natureza leve e a retenção estão certas; o erro é ligar automaticamente a natureza aos pontos.",
+  "conhecimento": "Infrações de papel (arts. 221, 230 VII e XXI, 232, 233, 233-A, 240 e 241) não somam pontos ao condutor.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-transito-04-1-01",
   "materia": "transito",
   "aula": "transito-04",
@@ -5705,196 +5905,6 @@ export const FX_12: QuestaoCurso[] = [
   "explicacao": "Sem condutor habilitado no local, a retenção se transforma em remoção ao depósito (art. 270, § 4º). Os trinta dias são para regularizar a falha de veículo já liberado a pessoa habilitada.",
   "pegadinha": "O prazo de trinta dias existe, mas para outra situação.",
   "conhecimento": "Sem condutor habilitado no local: remoção ao depósito (art. 270, § 4º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-04",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "limite da cobrança da estada",
-  "dificuldade": 5,
-  "enunciado": "Um veículo que ficou nove meses no depósito só pode ter a estada cobrada, no máximo, pelo período correspondente a seis meses.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A cobrança é feita pelos dias em que o veículo ficou no depósito, mas tem teto de seis meses (art. 271, § 10). Os três meses restantes não podem ser cobrados.",
-  "pegadinha": "Aplicar só a primeira parte da regra, a do período integral.",
-  "conhecimento": "Despesas de remoção e estada: período integral em dias, até o limite de seis meses.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-05",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "notificação do proprietário ausente",
-  "dificuldade": 5,
-  "enunciado": "Não estando presente o proprietário no momento da remoção do veículo, a notificação sobre as providências para a restituição será feita diretamente por edital, no prazo de dez dias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo de dez dias está certo, mas a notificação vai primeiro por remessa postal ou meio tecnológico que garanta a ciência. O edital só é usado se essa tentativa falhar (art. 271, § 6º).",
-  "pegadinha": "O edital direto é a regra para o veículo licenciado no exterior.",
-  "conhecimento": "Proprietário ausente: notificação em dez dias, por via postal ou tecnológica; edital só depois.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-06",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "documento digital",
-  "dificuldade": 5,
-  "enunciado": "A apresentação da CNH apenas em meio digital não impede a medida administrativa de recolhimento do documento, que se efetiva por registro no Renach.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Não há papel para o agente guardar, mas a medida existe. Ela é feita no Renach para os documentos de habilitação e no Renavam para os documentos do veículo (art. 269, § 5º).",
-  "pegadinha": "Pensar que o documento digital impede a medida administrativa.",
-  "conhecimento": "Documento digital: recolhimento por registro no Renach ou no Renavam.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-07",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "transbordo da carga",
-  "dificuldade": 5,
-  "enunciado": "O transbordo da carga com peso excedente é feito à custa do embarcador e, uma vez realizado, afasta a multa por excesso de peso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem paga o transbordo é o proprietário do veículo, e a multa continua aplicável (art. 275). O transbordo serve apenas para que o veículo possa seguir viagem.",
-  "pegadinha": "Corrigir a irregularidade não apaga a infração já cometida.",
-  "conhecimento": "Transbordo: à custa do proprietário do veículo e sem prejuízo da multa (art. 275).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-08",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "veículo sinistrado sem responsável",
-  "dificuldade": 5,
-  "enunciado": "O veículo sinistrado, quando não houver responsável por ele no local, poderá ser removido para o depósito mesmo que não se constate infração de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 279-A autoriza a remoção do veículo abandonado ou sinistrado sem exigir infração. No caso do sinistrado, é preciso que não haja no local quem responda por ele.",
-  "pegadinha": "Ligar toda remoção a uma infração cometida.",
-  "conhecimento": "Veículo abandonado ou sinistrado: remoção independe de infração (art. 279-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-09",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "disco do registrador de velocidade",
-  "dificuldade": 5,
-  "enunciado": "Em sinistro com vítima, o policial que primeiro chegar ao local deve retirar o disco do registrador instantâneo de velocidade e tempo, para preservar a prova.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nessa situação, somente o perito oficial encarregado do levantamento pode retirar o disco ou a unidade armazenadora (art. 279). Ao policial cabe preservar o local e o equipamento.",
-  "pegadinha": "A finalidade de preservar a prova parece justificar a retirada.",
-  "conhecimento": "Sinistro com vítima: só o perito oficial retira o disco do registrador (art. 279).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-10",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "reparo fora do depósito",
-  "dificuldade": 5,
-  "enunciado": "Se o reparo exigido para a liberação não puder ser feito no depósito, o veículo removido será liberado para conserto na forma transportada, mediante autorização e com prazo para reapresentação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O veículo sai para ser consertado, mas não sai rodando. A autoridade autoriza o transporte e marca o prazo para que ele seja reapresentado (art. 271, § 3º).",
-  "pegadinha": "Supor que o veículo só sai depois de consertado.",
-  "conhecimento": "Reparo impossível no depósito: sai transportado, com autorização e prazo de reapresentação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-11",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "venda sem transferência",
-  "dificuldade": 5,
-  "enunciado": "Vendido o veículo e não transferida a propriedade em trinta dias, a medida administrativa prevista é o recolhimento do Certificado de Licenciamento Anual.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nesse caso, recolhe-se o Certificado de Registro (art. 273, II). O de Licenciamento Anual é recolhido, por exemplo, quando o prazo de licenciamento está vencido (art. 274, II).",
-  "pegadinha": "Trocar os dois certificados do veículo.",
-  "conhecimento": "Propriedade não transferida em trinta dias: recolhe-se o Certificado de Registro.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-12",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "excesso de peso nos eixos",
-  "dificuldade": 5,
-  "enunciado": "A infração é de responsabilidade do transportador se a carga de um único remetente, com peso corretamente declarado e dentro do limite total, causar excesso em um dos eixos por má distribuição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O transportador responde pelo excesso nos eixos (art. 257, § 5º). O embarcador só responderia se, além de único remetente, tivesse declarado peso menor que o aferido, o que não ocorreu.",
-  "pegadinha": "Ver “único remetente” e apontar logo o embarcador.",
-  "conhecimento": "Excesso nos eixos sem declaração a menor: responde o transportador.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-13",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "responsabilidade solidária",
-  "dificuldade": 5,
-  "enunciado": "Havendo responsabilidade solidária entre o proprietário e o condutor, é imposta uma só penalidade, cujo valor pode ser cobrado integralmente de qualquer um dos dois.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No CTB, a regra é outra. As penalidades são impostas aos dois ao mesmo tempo, e cada um responde, de per si, pela falta em comum (art. 257, § 1º).",
-  "pegadinha": "A frase descreve a solidariedade das dívidas, não a do CTB.",
-  "conhecimento": "Solidariedade no CTB: penalidades concomitantes, cada um responde por si.",
   "origem": "inedita"
  }
 ];

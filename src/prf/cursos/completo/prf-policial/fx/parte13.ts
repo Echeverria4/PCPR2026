@@ -3,6 +3,196 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_13: QuestaoCurso[] = [
  {
+  "id": "mn-transito-07-1-04",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "limite da cobrança da estada",
+  "dificuldade": 5,
+  "enunciado": "Um veículo que ficou nove meses no depósito só pode ter a estada cobrada, no máximo, pelo período correspondente a seis meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A cobrança é feita pelos dias em que o veículo ficou no depósito, mas tem teto de seis meses (art. 271, § 10). Os três meses restantes não podem ser cobrados.",
+  "pegadinha": "Aplicar só a primeira parte da regra, a do período integral.",
+  "conhecimento": "Despesas de remoção e estada: período integral em dias, até o limite de seis meses.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-05",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "notificação do proprietário ausente",
+  "dificuldade": 5,
+  "enunciado": "Não estando presente o proprietário no momento da remoção do veículo, a notificação sobre as providências para a restituição será feita diretamente por edital, no prazo de dez dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo de dez dias está certo, mas a notificação vai primeiro por remessa postal ou meio tecnológico que garanta a ciência. O edital só é usado se essa tentativa falhar (art. 271, § 6º).",
+  "pegadinha": "O edital direto é a regra para o veículo licenciado no exterior.",
+  "conhecimento": "Proprietário ausente: notificação em dez dias, por via postal ou tecnológica; edital só depois.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-06",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "documento digital",
+  "dificuldade": 5,
+  "enunciado": "A apresentação da CNH apenas em meio digital não impede a medida administrativa de recolhimento do documento, que se efetiva por registro no Renach.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Não há papel para o agente guardar, mas a medida existe. Ela é feita no Renach para os documentos de habilitação e no Renavam para os documentos do veículo (art. 269, § 5º).",
+  "pegadinha": "Pensar que o documento digital impede a medida administrativa.",
+  "conhecimento": "Documento digital: recolhimento por registro no Renach ou no Renavam.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-07",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "transbordo da carga",
+  "dificuldade": 5,
+  "enunciado": "O transbordo da carga com peso excedente é feito à custa do embarcador e, uma vez realizado, afasta a multa por excesso de peso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem paga o transbordo é o proprietário do veículo, e a multa continua aplicável (art. 275). O transbordo serve apenas para que o veículo possa seguir viagem.",
+  "pegadinha": "Corrigir a irregularidade não apaga a infração já cometida.",
+  "conhecimento": "Transbordo: à custa do proprietário do veículo e sem prejuízo da multa (art. 275).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-08",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "veículo sinistrado sem responsável",
+  "dificuldade": 5,
+  "enunciado": "O veículo sinistrado, quando não houver responsável por ele no local, poderá ser removido para o depósito mesmo que não se constate infração de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 279-A autoriza a remoção do veículo abandonado ou sinistrado sem exigir infração. No caso do sinistrado, é preciso que não haja no local quem responda por ele.",
+  "pegadinha": "Ligar toda remoção a uma infração cometida.",
+  "conhecimento": "Veículo abandonado ou sinistrado: remoção independe de infração (art. 279-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-09",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "disco do registrador de velocidade",
+  "dificuldade": 5,
+  "enunciado": "Em sinistro com vítima, o policial que primeiro chegar ao local deve retirar o disco do registrador instantâneo de velocidade e tempo, para preservar a prova.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nessa situação, somente o perito oficial encarregado do levantamento pode retirar o disco ou a unidade armazenadora (art. 279). Ao policial cabe preservar o local e o equipamento.",
+  "pegadinha": "A finalidade de preservar a prova parece justificar a retirada.",
+  "conhecimento": "Sinistro com vítima: só o perito oficial retira o disco do registrador (art. 279).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-10",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "reparo fora do depósito",
+  "dificuldade": 5,
+  "enunciado": "Se o reparo exigido para a liberação não puder ser feito no depósito, o veículo removido será liberado para conserto na forma transportada, mediante autorização e com prazo para reapresentação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O veículo sai para ser consertado, mas não sai rodando. A autoridade autoriza o transporte e marca o prazo para que ele seja reapresentado (art. 271, § 3º).",
+  "pegadinha": "Supor que o veículo só sai depois de consertado.",
+  "conhecimento": "Reparo impossível no depósito: sai transportado, com autorização e prazo de reapresentação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-11",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "venda sem transferência",
+  "dificuldade": 5,
+  "enunciado": "Vendido o veículo e não transferida a propriedade em trinta dias, a medida administrativa prevista é o recolhimento do Certificado de Licenciamento Anual.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nesse caso, recolhe-se o Certificado de Registro (art. 273, II). O de Licenciamento Anual é recolhido, por exemplo, quando o prazo de licenciamento está vencido (art. 274, II).",
+  "pegadinha": "Trocar os dois certificados do veículo.",
+  "conhecimento": "Propriedade não transferida em trinta dias: recolhe-se o Certificado de Registro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-12",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "excesso de peso nos eixos",
+  "dificuldade": 5,
+  "enunciado": "A infração é de responsabilidade do transportador se a carga de um único remetente, com peso corretamente declarado e dentro do limite total, causar excesso em um dos eixos por má distribuição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O transportador responde pelo excesso nos eixos (art. 257, § 5º). O embarcador só responderia se, além de único remetente, tivesse declarado peso menor que o aferido, o que não ocorreu.",
+  "pegadinha": "Ver “único remetente” e apontar logo o embarcador.",
+  "conhecimento": "Excesso nos eixos sem declaração a menor: responde o transportador.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-13",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "responsabilidade solidária",
+  "dificuldade": 5,
+  "enunciado": "Havendo responsabilidade solidária entre o proprietário e o condutor, é imposta uma só penalidade, cujo valor pode ser cobrado integralmente de qualquer um dos dois.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No CTB, a regra é outra. As penalidades são impostas aos dois ao mesmo tempo, e cada um responde, de per si, pela falta em comum (art. 257, § 1º).",
+  "pegadinha": "A frase descreve a solidariedade das dívidas, não a do CTB.",
+  "conhecimento": "Solidariedade no CTB: penalidades concomitantes, cada um responde por si.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-transito-07-1-14",
   "materia": "transito",
   "aula": "transito-08",

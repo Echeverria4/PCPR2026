@@ -2463,6 +2463,46 @@ export const FX_10: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-etica-x02-2-01",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Doutrinas éticas",
+  "subassunto": "Níveis do desenvolvimento moral",
+  "dificuldade": 5,
+  "raciocinio": "Encaixar cada motivação no seu nível, lembrando que o nível convencional gira em torno do grupo e da ordem.",
+  "enunciado": "Na teoria dos seis estágios do desenvolvimento moral, agir para ser visto como boa pessoa e agir para obedecer à lei e manter a ordem pertencem ao nível convencional, ao passo que agir para evitar castigo é próprio do nível pré-convencional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A teoria tem três níveis com dois estágios cada. Pré-convencional: evitar castigo e buscar interesse ou troca. Convencional: ser visto como boa pessoa e obedecer à lei para manter a ordem. Pós-convencional: contrato social e direitos, e princípios éticos universais.",
+  "pegadinha": "Pôr a obediência à lei no nível mais alto, quando ela fica no convencional.",
+  "conhecimento": "Pré-convencional: castigo e troca. Convencional: aprovação do grupo e lei. Pós-convencional: contrato social e princípios universais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-2-02",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Doutrinas éticas",
+  "subassunto": "Teorias fundamentalista e contratualista",
+  "dificuldade": 5,
+  "raciocinio": "Ligar contratualista a contrato (pacto entre pessoas) e fundamentalista a fundamento externo.",
+  "enunciado": "Na teoria ética contratualista, as regras morais vêm de uma fonte externa e superior, como um livro sagrado, enquanto, na teoria fundamentalista, a moral nasce de um pacto social firmado para tornar possível a convivência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A frase troca as duas teorias. Na fundamentalista, as regras vêm de uma fonte externa, como um livro sagrado. Na contratualista, a moral nasce de um pacto social feito para a convivência entre as pessoas.",
+  "pegadinha": "Confundir as duas por ambas tratarem de regras que vêm de fora da pessoa.",
+  "conhecimento": "Fundamentalista: fonte externa. Contratualista: pacto social.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-fisica-01-1-01",
   "materia": "fisica",
   "aula": "fisica-01",
@@ -5960,46 +6000,6 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "A violação de segredo profissional é crime próprio: só pratica quem soube do segredo em razão de função, ministério, ofício ou profissão. A confidência feita por amizade não tem esse vínculo. A revelação pode até gerar outras consequências, mas não esse crime.",
   "pegadinha": "A quebra de confiança parece grave o bastante para ser crime, mas falta o vínculo exigido pelo tipo.",
   "conhecimento": "Segredo profissional: a ciência tem de vir da função, do ministério, do ofício ou da profissão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-12",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Invasão de dispositivo e violação de segredo",
-  "subassunto": "Ministério religioso",
-  "dificuldade": 5,
-  "raciocinio": "Lembre as quatro fontes de ciência do segredo; a religiosa entra como ministério.",
-  "enunciado": "O sacerdote que, sem justa causa, revela a terceiros segredo ouvido em confissão, capaz de causar dano, não comete violação de segredo profissional, por não exercer profissão nem ofício remunerado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O tipo inclui expressamente o ministério, que abrange a atividade religiosa. Assim, o sacerdote que revela, sem justa causa, segredo conhecido no exercício do ministério, com potencial de dano, comete o crime. A remuneração não é exigida.",
-  "pegadinha": "O item foca em profissão e ofício e esquece o ministério, que também está no tipo.",
-  "conhecimento": "Função, ministério, ofício ou profissão: o ministério religioso está incluído.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-13",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Suicídio, infanticídio e aborto",
-  "subassunto": "Induzimento ao suicídio: vítima menor",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que motivo torpe, egoístico ou fútil e vítima menor ou vulnerável dobram a pena.",
-  "enunciado": "Quem instiga adolescente de dezesseis anos a se suicidar tem a pena aumentada de um terço, causa de aumento prevista para o induzimento, a instigação ou o auxílio a suicídio quando a vítima é menor de idade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quando a vítima é menor, mas tem catorze anos ou mais, ou tem a capacidade de resistência diminuída, a pena é duplicada. A mesma duplicação vale para motivo egoístico, torpe ou fútil. Se a vítima tem menos de catorze anos, a solução é outra: o agente pode responder por lesão gravíssima ou homicídio.",
-  "pegadinha": "A causa de aumento existe, mas a fração do item está errada.",
-  "conhecimento": "Vítima menor, de catorze a dezessete anos: pena duplicada.",
   "origem": "inedita"
  }
 ];
