@@ -3,6 +3,286 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_11: QuestaoCurso[] = [
  {
+  "id": "mn-penal-geral-x03-1-14",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Suicídio, infanticídio e aborto",
+  "subassunto": "Induzimento ao suicídio: líder de grupo",
+  "dificuldade": 5,
+  "raciocinio": "Separe o meio usado, internet ou transmissão, da posição do agente, líder ou administrador.",
+  "enunciado": "A pena do induzimento, da instigação ou do auxílio a suicídio ou a automutilação aumenta de metade se o agente é líder, coordenador ou administrador de grupo, de comunidade ou de rede virtual, ou por estes responsável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei prevê esse aumento de metade para quem comanda ou administra grupos e redes virtuais usados para estimular suicídio ou automutilação. Ele é distinto do aumento de até o dobro pelo uso da internet, da rede social ou da transmissão em tempo real.",
+  "pegadinha": "Há dois aumentos ligados ao ambiente virtual, e o item cobra o do líder, que é de metade.",
+  "conhecimento": "Líder ou administrador de grupo ou rede virtual: aumento de metade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-15",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Suicídio, infanticídio e aborto",
+  "subassunto": "Infanticídio culposo",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a mãe quis a morte; se não quis, sai do infanticídio e cai no homicídio culposo.",
+  "enunciado": "Não existe infanticídio culposo; segundo a doutrina majoritária, a mãe que, por descuido e sob influência do estado puerperal, causa a morte do recém-nascido logo após o parto responde por homicídio culposo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O infanticídio só é punido na forma dolosa, e a lei não prevê modalidade culposa. Como a morte culposa de alguém está prevista no homicídio culposo, a doutrina majoritária aplica esse tipo. Há posição minoritária que considera o fato atípico, por causa do estado puerperal.",
+  "pegadinha": "O estado puerperal faz pensar que tudo o que a mãe causar nesse período será infanticídio.",
+  "conhecimento": "Infanticídio: só doloso. Morte culposa do recém-nascido pela mãe: homicídio culposo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-16",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Suicídio, infanticídio e aborto",
+  "subassunto": "Infanticídio e erro sobre a pessoa",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte quem a mãe queria matar; se era o próprio filho, responde por infanticídio.",
+  "enunciado": "A mãe que, sob influência do estado puerperal, mata outro recém-nascido no berçário, supondo ser o próprio filho, responde por homicídio, pois a vítima efetiva não era seu filho, elementar do infanticídio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No erro sobre a pessoa, consideram-se as qualidades da vítima que o agente queria atingir, e não as da que foi atingida. Como a mãe queria matar o próprio filho, sob influência do estado puerperal, responde por infanticídio, ainda que tenha matado outra criança.",
+  "pegadinha": "A vítima real não ser filho da mãe parece afastar a elementar, mas a lei manda olhar a vítima visada.",
+  "conhecimento": "Erro sobre a pessoa: vale a vítima que se queria atingir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-17",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Suicídio, infanticídio e aborto",
+  "subassunto": "Infanticídio durante o parto",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o parto já tinha começado; se tinha, não é mais aborto.",
+  "enunciado": "A mãe que, sob influência do estado puerperal, mata o filho durante o trabalho de parto, antes mesmo da expulsão completa, comete infanticídio, e não aborto, pois o parto já se iniciou.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O infanticídio alcança a morte do filho durante o parto ou logo após. Depois que o parto começa, já não se fala em aborto, que é a interrupção da gravidez com morte do produto da concepção antes do parto. Por isso, a morte durante o trabalho de parto, sob influência do estado puerperal, é infanticídio.",
+  "pegadinha": "O filho ainda não ter saído por completo faz pensar em aborto.",
+  "conhecimento": "Antes do parto: aborto. Durante o parto ou logo após, sob estado puerperal: infanticídio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-18",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Suicídio, infanticídio e aborto",
+  "subassunto": "Aborto necessário praticado por enfermeira",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte quem fez o procedimento; se não foi médico, a base é o estado de necessidade.",
+  "enunciado": "A enfermeira que, sem médico disponível, interrompe a gravidez para salvar a gestante de perigo atual de morte é beneficiada pelo aborto necessário, causa específica de exclusão do crime prevista para essa situação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O aborto necessário, previsto no Código Penal, exige que seja feito por médico. A enfermeira não está nessa regra. Ela pode ficar sem punição, mas pelo estado de necessidade, excludente geral de ilicitude, se presentes o perigo atual e a falta de outro meio.",
+  "pegadinha": "O resultado, ficar sem pena, até pode ser o mesmo; o erro está no fundamento.",
+  "conhecimento": "Aborto necessário: só o médico. Outra pessoa: pode haver estado de necessidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-19",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Suicídio, infanticídio e aborto",
+  "subassunto": "Aborto necessário sem consentimento",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte qual é a hipótese; se é risco de vida da gestante, o consentimento não é exigido.",
+  "enunciado": "No aborto necessário, praticado por médico quando não há outro meio de salvar a vida da gestante, a lei não exige o consentimento dela nem de seu representante, ao contrário do que ocorre no aborto de gravidez resultante de estupro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A lei exige consentimento da gestante, ou do representante legal se ela for incapaz, apenas no aborto de gravidez resultante de estupro. No aborto necessário, a prioridade é salvar a vida da gestante, e o médico pode agir mesmo sem esse consentimento.",
+  "pegadinha": "Parece natural exigir consentimento sempre, mas a lei só o pede na hipótese de estupro.",
+  "conhecimento": "Aborto necessário: dispensa consentimento. Aborto por estupro: exige consentimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-20",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Suicídio, infanticídio e aborto",
+  "subassunto": "Aumento pelo resultado no aborto",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte quem sofreu o resultado e quem o causou; se foi a própria gestante, não há aumento.",
+  "enunciado": "A gestante que pratica autoaborto e, em razão dos meios empregados, sofre lesão corporal de natureza grave tem a pena aumentada de um terço, nos termos da forma majorada prevista para o crime de aborto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O aumento de um terço pela lesão grave e a duplicação pela morte só se aplicam ao aborto praticado por terceiro, com ou sem consentimento da gestante. A própria gestante não sofre esse aumento, pois o Direito Penal não pune a autolesão.",
+  "pegadinha": "O aumento existe, mas o item o aplica a quem a lei não alcança.",
+  "conhecimento": "Aumento por lesão grave ou morte: só para o terceiro que provoca o aborto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-21",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal",
+  "subassunto": "Perigo de vida",
+  "dificuldade": 5,
+  "raciocinio": "Procure no caso a prova do risco efetivo de morte; sem ela, não há essa qualificadora.",
+  "enunciado": "A qualificadora do perigo de vida na lesão corporal exige probabilidade concreta e imediata de morte, comprovada por perícia, não bastando que o golpe atinja região do corpo em que ferimentos costumam ser fatais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O perigo de vida é perigo concreto: precisa ficar demonstrado, em regra por laudo, que a vítima correu risco real e atual de morrer. A simples sede da lesão, como peito ou cabeça, não basta. Se não houver esse risco efetivo, a lesão não será grave por esse motivo.",
+  "pegadinha": "A região atingida impressiona, mas a lei pede o perigo real, e não o presumido.",
+  "conhecimento": "Perigo de vida: risco concreto de morte, provado por perícia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-22",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Lesão corporal",
+  "subassunto": "Ação penal na lesão culposa",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a lei citou duas lesões: a leve e a culposa.",
+  "enunciado": "A lesão corporal culposa é crime de ação penal pública incondicionada, sendo somente a lesão corporal dolosa de natureza leve dependente de representação da vítima, segundo a Lei dos Juizados Especiais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei dos Juizados Especiais exige representação tanto para a lesão corporal dolosa leve quanto para a lesão corporal culposa. A exceção mais conhecida é a lesão praticada com violência doméstica contra a mulher, que é de ação incondicionada.",
+  "pegadinha": "O item lembra da lesão leve e esquece a culposa, que está na mesma regra.",
+  "conhecimento": "Lesão leve dolosa e lesão culposa: as duas dependem de representação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-01",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Conflito aparente e classificação das normas penais",
+  "subassunto": "Normas permissivas",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte o que a norma faz: se autoriza a conduta, é permissiva; se só define um termo, é explicativa.",
+  "enunciado": "As normas que afastam a ilicitude, como a legítima defesa e o estrito cumprimento de dever legal, classificam-se como normas penais não incriminadoras explicativas, já que apenas esclarecem o alcance de conceitos usados nos tipos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As excludentes de ilicitude são normas não incriminadoras permissivas, também chamadas justificantes: autorizam uma conduta que, em tese, seria típica. Explicativas, ou complementares, são as que apenas esclarecem um conceito, como a definição de funcionário público. Nenhuma das duas cria crime ou comina pena, mas cada uma cumpre papel diferente.",
+  "pegadinha": "O item acerta ao dizer que são não incriminadoras e erra apenas a espécie.",
+  "conhecimento": "Excludente de ilicitude: norma permissiva. Definição legal de um termo: norma explicativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-02",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Conflito aparente e classificação das normas penais",
+  "subassunto": "Normas explicativas",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o trecho tem pena; sem pena e apenas com definição, é norma explicativa.",
+  "enunciado": "O dispositivo que define o que se compreende pela expressão casa, para fins do crime de violação de domicílio, é norma penal não incriminadora explicativa, ainda que esteja no mesmo artigo que descreve a conduta criminosa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O parágrafo que diz o que se entende por casa (compartimento habitado, aposento ocupado de habitação coletiva, compartimento fechado ao público onde alguém exerce profissão) não descreve conduta nem comina pena. Ele só esclarece o alcance do tipo. Por isso é norma explicativa, mesmo estando dentro do artigo incriminador.",
+  "pegadinha": "Estar no mesmo artigo do crime leva a crer que o trecho também é incriminador.",
+  "conhecimento": "A posição no texto não muda a natureza: quem só define termo é norma explicativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-03",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Conflito aparente e classificação das normas penais",
+  "subassunto": "Norma penal em branco homovitelina e heterovitelina",
+  "dificuldade": 5,
+  "raciocinio": "Primeiro veja a natureza do complemento, lei ou ato; se é lei, veja se vem do mesmo diploma ou de outro.",
+  "enunciado": "O crime de contrair casamento induzindo em erro essencial o outro contraente é norma penal em branco homogênea heterovitelina, pois o conceito de erro essencial provém de lei, porém de outro ramo do direito, a lei civil.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na norma penal em branco homogênea, o complemento tem a mesma natureza da norma penal: é lei. Se a lei que completa está no mesmo diploma, a norma é homovitelina; se está em diploma de outro ramo, como o Código Civil, é heterovitelina. No crime citado, o sentido de erro essencial vem da lei civil, daí a classificação.",
+  "pegadinha": "Heterovitelina não é o mesmo que heterogênea: esta usa ato infralegal, aquela usa lei de outro ramo.",
+  "conhecimento": "Homogênea: complemento é lei. Homovitelina: mesmo diploma. Heterovitelina: diploma de outro ramo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-04",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Conflito aparente e classificação das normas penais",
+  "subassunto": "Norma penal em branco heterogênea e reserva legal",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte quem define o núcleo do crime e a pena: se é a lei, a técnica é válida.",
+  "enunciado": "Prevalece na doutrina e na jurisprudência que a norma penal em branco heterogênea ofende a reserva legal, pois permite que a conduta proibida seja definida por ato infralegal, como portaria de órgão do Poder Executivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O entendimento dominante admite a norma penal em branco heterogênea: o núcleo da proibição e a pena estão na lei, e o ato infralegal só detalha um dado técnico e mutável, como a lista de substâncias proibidas da agência sanitária federal. O que a reserva legal não aceita é que o ato infralegal crie a conduta ou a pena.",
+  "pegadinha": "Parece lógico que uma portaria não possa interferir em crime, mas completar não é criar.",
+  "conhecimento": "A lei traz o núcleo e a pena; o ato infralegal só completa o dado técnico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x04-1-05",
+  "materia": "penal",
+  "aula": "penal-02",
+  "topico": "Conflito aparente e classificação das normas penais",
+  "subassunto": "Especialidade",
+  "dificuldade": 5,
+  "raciocinio": "Ache o elemento a mais: se o objeto é droga, o tipo especial afasta o geral.",
+  "enunciado": "A importação clandestina de cocaína configura tráfico de drogas, e não contrabando, ainda que a droga seja mercadoria de importação proibida, por aplicação do princípio da especialidade no conflito aparente de normas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O contrabando pune importar ou exportar mercadoria proibida, de forma genérica. O tráfico também traz o verbo importar, mas com um elemento a mais: o objeto é droga. Como o tipo do tráfico tem todos os elementos do contrabando e mais um elemento especializante, ele prevalece.",
+  "pegadinha": "A droga é, de fato, mercadoria proibida, o que faz parecer que os dois crimes concorrem.",
+  "conhecimento": "Importar droga: tráfico, norma especial. Importar outra mercadoria proibida: contrabando, norma geral.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-penal-geral-x04-1-06",
   "materia": "penal",
   "aula": "penal-02",
@@ -940,6 +1220,46 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "Na ação pública, o art. 385 do CPP permite ao juiz condenar ainda que o MP peça absolvição. Na ação privada exclusiva, a regra é outra: deixar de formular pedido de condenação nas alegações finais gera perempção (art. 60, III), com extinção da punibilidade.",
   "pegadinha": "A comparação com a ação pública, correta na primeira parte, induz ao erro.",
   "conhecimento": "Ação privada: sem pedido de condenação nas alegações finais, há perempção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-2-01",
+  "materia": "proc",
+  "aula": "proc-01",
+  "topico": "Atos, prazos e decisões judiciais",
+  "subassunto": "Decisões subjetivamente plúrimas e complexas",
+  "dificuldade": 5,
+  "raciocinio": "Ver se os membros do órgão têm a mesma função (plúrima) ou funções diferentes (complexa).",
+  "enunciado": "A decisão proferida por câmara ou turma de tribunal, órgão colegiado homogêneo, classifica-se como subjetivamente complexa, da mesma forma que a sentença do tribunal do júri.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Decisão de órgão colegiado homogêneo, como câmaras, turmas e seções dos tribunais, é subjetivamente plúrima. Subjetivamente complexa é a de órgão colegiado heterogêneo, como o júri, em que os jurados decidem sobre o crime e a autoria e o juiz presidente fixa a pena.",
+  "pegadinha": "Chamar de complexa toda decisão tomada por mais de uma pessoa.",
+  "conhecimento": "Plúrima: colegiado homogêneo. Complexa: colegiado heterogêneo, como o júri.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-06-2-02",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal e bancos de dados",
+  "subassunto": "Flagrante pelos crimes do inciso VII",
+  "dificuldade": 5,
+  "raciocinio": "Ligar o crime da lista do inciso VII ao § 2º do art. 5º, que trata do flagrante.",
+  "enunciado": "O preso em flagrante por crime contra a liberdade sexual é submetido à identificação criminal com coleta de material biológico para obtenção do perfil genético, ainda que apresente documento civil íntegro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Desde a Lei nº 15.295/2025, o art. 5º, § 2º, da Lei nº 12.037/2009 manda identificar criminalmente, com coleta de material biológico para o perfil genético, quem é preso em flagrante por um dos crimes do inciso VII do art. 3º, entre eles os crimes contra a liberdade sexual.",
+  "pegadinha": "Achar que, no flagrante, o documento civil íntegro afasta a identificação criminal e que o perfil genético só vem depois da denúncia.",
+  "conhecimento": "No flagrante pelos crimes do inciso VII, há identificação criminal com perfil genético mesmo com documento.",
   "origem": "inedita"
  },
  {
@@ -3140,6 +3460,66 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "“Como” é relativo quando retoma um termo de modo: “o modo como reagiu” = “o modo pelo qual reagiu”. “Modo” é o antecedente, e a oração “como o condutor reagiu à abordagem” é adjetiva. Sem antecedente, “como” passaria a conjunção ou advérbio.",
   "pegadinha": "Achar que só “que”, “o qual” e “cujo” são relativos.",
   "conhecimento": "“Como” depois de modo, maneira ou forma: relativo (= pelo qual).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-2-01",
+  "materia": "pt",
+  "aula": "pt-04",
+  "topico": "Pronomes demonstrativos, indefinidos e possessivos",
+  "subassunto": "Locução pronominal indefinida",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “qualquer pessoa que” e veja se o sentido se mantém.",
+  "enunciado": "Em “Quem quer que estacione sobre a calçada será autuado”, a expressão “quem quer que” é locução conjuntiva concessiva, com sentido equivalente ao de “ainda que”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Quem quer que” é locução pronominal indefinida: equivale a “qualquer pessoa que” e funciona como sujeito de “estacione”. Ela não liga orações com ideia de concessão. O sentido da frase é: qualquer pessoa que estacione ali será autuada.",
+  "pegadinha": "Confundir “quem quer que” com “ainda que” por causa do subjuntivo.",
+  "conhecimento": "Quem quer que, cada um, qualquer um, seja quem for: locuções pronominais indefinidas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-2-02",
+  "materia": "pt",
+  "aula": "pt-09",
+  "topico": "Dois-pontos, aspas, travessão e outros sinais",
+  "subassunto": "Dois-pontos explicativos",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o segundo trecho diz por que ou o que resultou.",
+  "enunciado": "Em “A rodovia foi interditada: havia óleo espalhado nas duas faixas”, os dois-pontos introduzem a consequência da interdição e poderiam ser substituídos por “portanto”, sem prejuízo do sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os dois-pontos abrem a explicação do fato anterior: o óleo nas faixas é o motivo da interdição. A troca possível é por “pois”. “Portanto” indicaria conclusão e inverteria a relação, apresentando o óleo como efeito da interdição.",
+  "pegadinha": "Ler como consequência o trecho que explica o motivo.",
+  "conhecimento": "Dois-pontos abrem explicação, citação ou enumeração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-05-2-03",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "Lembrar pronominal",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o pronome e a preposição aparecem juntos.",
+  "enunciado": "Na reescrita de “O condutor lembrou o horário da audiência” como “O condutor lembrou-se do horário da audiência”, mantém-se a correção, o que não ocorreria com “O condutor lembrou do horário da audiência”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Lembrar” e “esquecer” seguem o tudo ou nada: sem pronome, não há preposição (“lembrou o horário”); com pronome, entra o “de” (“lembrou-se do horário”). “Lembrou do horário” usa a preposição sem o pronome, e a norma-padrão não aceita essa mistura.",
+  "pegadinha": "Aceitar o “de” sem o pronome por ser comum na fala.",
+  "conhecimento": "Sem pronome e sem “de”, ou com pronome e com “de”.",
   "origem": "inedita"
  },
  {
@@ -5620,386 +6000,6 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "Encontre “perdeu”. Por que o depósito perdeu parte da colheita? Faltava refrigeração. A oração com “dispor” e a oração com “dispunha” indicam a mesma causa.",
   "pegadinha": "A mudança de posição de “o depósito” pode encobrir a relação entre os fatos.",
   "conhecimento": "Uma oração causal com “por” e infinitivo pode equivaler a uma oração iniciada por “como”.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-14",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Consecutiva com intensificador distante",
-  "dificuldade": 5,
-  "raciocinio": "Relacione o primeiro termo do período ao trecho que vem depois de “que”.",
-  "enunciado": "“Tal foi o acúmulo de areia junto aos pilares que o canal mudou de curso.” A oração “que o canal mudou de curso” associa-se a “Tal” e expressa a causa do fato apresentado na oração principal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “foi” e “mudou”. O que ocorreu em consequência do grande acúmulo de areia? O canal mudou de curso. A oração com “que” é consecutiva, pois apresenta esse resultado.",
-  "pegadinha": "A causa e o efeito pertencem ao mesmo período, mas a afirmação inverte a direção da relação.",
-  "conhecimento": "Na construção “tal... que”, a oração introduzida por “que” pode indicar consequência.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-15",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Concessiva reduzida de gerúndio",
-  "dificuldade": 5,
-  "raciocinio": "Confira se o fato anterior impediu a realização da ação principal.",
-  "enunciado": "“A peça estreou sem cortes, mesmo tendo recebido duras críticas no ensaio.” A substituição de “mesmo tendo recebido” por “embora tivesse recebido” converte a oração reduzida em desenvolvida sem alterar seu valor concessivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “estreou” e “tendo recebido”. Que fato anterior poderia ter levado a cortes? As críticas no ensaio. Nas duas versões, elas não impediram a apresentação integral. A concessão permanece, e a oração passa a ser desenvolvida, com “embora” e o verbo flexionado “tivesse”.",
-  "pegadinha": "O gerúndio pode sugerir uma circunstância de tempo mesmo quando vem precedido de “mesmo”.",
-  "conhecimento": "A oração concessiva apresenta um obstáculo que não impede o fato principal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-01",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Subjetiva com sujeito posposto",
-  "dificuldade": 5,
-  "raciocinio": "Teste qual trecho pode ocupar o lugar de “isso” antes de “surpreendeu”.",
-  "enunciado": "“Surpreendeu os técnicos do laboratório encontrar vestígios de sal na amostra.” A oração reduzida de infinitivo exerce a função de objeto direto de “surpreendeu”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “surpreendeu” e “encontrar”. O que surpreendeu os técnicos? Encontrar vestígios de sal na amostra. Em “isso surpreendeu os técnicos”, “isso” é o sujeito, daí a classificação da reduzida como substantiva subjetiva.",
-  "pegadinha": "A posição depois do verbo sugere um objeto.",
-  "conhecimento": "A reduzida de infinitivo que funciona como sujeito é substantiva subjetiva.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-02",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Adjetiva restritiva de particípio",
-  "dificuldade": 5,
-  "raciocinio": "Confira a que grupo se aplica a referência ao plantão.",
-  "enunciado": "“Dos relatos recebidos pelo plantão, só os mais recentes traziam a localização exata do acidente.” Em “que foram recebidos pelo plantão”, o pronome relativo introduz uma possível forma desenvolvida de “recebidos pelo plantão”, com valor restritivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “recebidos”, forma do verbo “receber”. De quais relatos se trata? Dos que foram recebidos pelo plantão. “Que” retoma “relatos”. A oração é adjetiva restritiva porque delimita o grupo de relatos.",
-  "pegadinha": "A seleção dos mais recentes ocorre dentro de um grupo já delimitado.",
-  "conhecimento": "A adjetiva restritiva de particípio delimita o sentido do nome anterior.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-03",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Concessiva de gerúndio",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se a informação intercalada contraria a expectativa criada pelo resultado.",
-  "enunciado": "“A ponte, mesmo suportando o peso dos caminhões, permaneceu interditada por falta de iluminação.” O segmento intercalado é uma oração adverbial reduzida de gerúndio equivalente a “embora suportasse o peso dos caminhões”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “suportando” e “permaneceu”. Que fato poderia favorecer a abertura da ponte? Ela suportava o peso dos caminhões. Como a interdição persistiu apesar disso, a oração é concessiva, valor mantido por “embora”.",
-  "pegadinha": "A proximidade de “ponte” pode sugerir uma simples descrição.",
-  "conhecimento": "A oração concessiva apresenta um fato que poderia impedir o resultado, mas não o impede.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-04",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Completiva nominal e objetiva indireta",
-  "dificuldade": 5,
-  "raciocinio": "Identifique a palavra cujo sentido o infinitivo completa.",
-  "enunciado": "“Persistia entre os moradores o receio de perder o último ônibus da noite.” A oração “de perder o último ônibus da noite” classifica-se como subordinada substantiva objetiva indireta reduzida de infinitivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “persistia” e “perder”. O que persistia? O receio. Receio de quê? A resposta completa o nome “receio”, por isso a reduzida é completiva nominal.",
-  "pegadinha": "A presença de “de” pode levar à escolha de um complemento verbal.",
-  "conhecimento": "A substantiva completiva nominal completa o sentido de um nome.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-05",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Gerúndio em locução verbal",
-  "dificuldade": 5,
-  "raciocinio": "Veja se há uma ação em curso ou duas ações distintas.",
-  "enunciado": "“Quando soou o alarme, os operadores já estavam acompanhando a trajetória da embarcação.” Além da oração temporal, o período contém uma oração principal e uma reduzida de gerúndio iniciada por “acompanhando”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “soou” e “estavam acompanhando”. Que ação os operadores realizavam? Eles acompanhavam a trajetória. “Estavam acompanhando” forma uma locução verbal, ou seja, um conjunto de verbos que expressa uma só ação. Há duas orações no período.",
-  "pegadinha": "Contar cada forma verbal separadamente cria uma terceira oração.",
-  "conhecimento": "Uma locução verbal conta como uma unidade na identificação das orações.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-06",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Predicativa com infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Separe o sujeito já expresso da informação dada sobre ele.",
-  "enunciado": "“O maior desafio da restauração era recuperar os tons originais sem luz natural.” A oração reduzida de infinitivo exerce, em relação a “O maior desafio da restauração”, a função de predicativo do sujeito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “era” e “recuperar”. Qual era o maior desafio da restauração? Recuperar os tons originais sem luz natural. Em “o maior desafio era isso”, “isso” diz em que consiste o desafio e funciona como predicativo, a informação dada sobre o sujeito.",
-  "pegadinha": "O infinitivo também pode ser sujeito em outras construções com “ser”.",
-  "conhecimento": "A reduzida substantiva predicativa identifica ou caracteriza o sujeito por meio de um verbo de ligação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-07",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Consequência e finalidade",
-  "dificuldade": 5,
-  "raciocinio": "Relacione o grau de intensidade ao fato expresso pelo infinitivo.",
-  "enunciado": "“O ruído das turbinas cresceu a ponto de encobrir os avisos do terminal.” A oração reduzida de infinitivo admite desenvolvimento por “para que encobrisse os avisos do terminal”, preservada a relação original.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “cresceu” e “encobrir”. Que resultado teve o aumento do ruído? Os avisos ficaram inaudíveis. A oração é consecutiva, pois indica o resultado, e “para que” introduziria uma finalidade.",
-  "pegadinha": "A reescrita transforma o efeito do ruído em objetivo.",
-  "conhecimento": "A oração consecutiva expressa o resultado de um fato ou de sua intensidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-08",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Causa expressa por gerúndio",
-  "dificuldade": 5,
-  "raciocinio": "Confira se a primeira oração explica a decisão tomada.",
-  "enunciado": "“Desconhecendo a profundidade do canal, o piloto julgou imprudente a travessia.” O desenvolvimento da reduzida por “Como desconhecia a profundidade do canal” preserva o valor adverbial da oração inicial.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “desconhecendo” e “julgou”. Por que o piloto considerou a travessia imprudente? Porque desconhecia a profundidade do canal. A oração é causal, e “como” no início mantém essa ideia de motivo.",
-  "pegadinha": "“Como” também pode introduzir uma comparação.",
-  "conhecimento": "Uma reduzida de gerúndio com valor de causa pode ser desenvolvida com “como” no início do período.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-09",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Objetiva direta com sujeito próprio",
-  "dificuldade": 5,
-  "raciocinio": "Distinga quem fez a declaração do sujeito da oração que expressa seu conteúdo.",
-  "enunciado": "“Em depoimento, a vigia afirmou ser falsa a assinatura no recibo.” A oração “ser falsa a assinatura no recibo” equivale, na função de objeto direto, a “que a assinatura no recibo era falsa”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “afirmou” e “ser”. A vigia afirmou o quê? Que a assinatura no recibo era falsa. A resposta completa “afirmou” diretamente e é o objeto direto. Na reduzida, “ser” está no infinitivo, com sujeito próprio, “a assinatura no recibo”.",
-  "pegadinha": "“A assinatura no recibo” é sujeito de “ser”, e a oração inteira completa “afirmou”.",
-  "conhecimento": "A substantiva objetiva direta reduzida de infinitivo pode ter sujeito diferente do sujeito da oração principal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-10",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Adjetiva explicativa de particípio",
-  "dificuldade": 5,
-  "raciocinio": "Observe se a informação sobre a origem seleciona parte do conjunto.",
-  "enunciado": "“As duas únicas cartas do acervo, escritas pelo mesmo viajante, descrevem rotas distintas.” Na forma desenvolvida “que foram escritas pelo mesmo viajante”, a oração reduzida de particípio mantém seu caráter restritivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “escritas” e “descrevem”. A informação sobre o viajante separa algumas cartas das demais? Ela vale para as duas únicas cartas do acervo. Entre vírgulas, a oração é explicativa, pois acrescenta um dado sobre ambas.",
-  "pegadinha": "O desenvolvimento é possível, mas a classificação proposta altera o alcance da informação.",
-  "conhecimento": "A adjetiva explicativa acrescenta uma informação sobre todo o conjunto já identificado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-11",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Final de infinitivo com sujeito expresso",
-  "dificuldade": 5,
-  "raciocinio": "Compare quem executa a ação principal com quem deve alcançar o objetivo.",
-  "enunciado": "“Para os visitantes distinguirem as camadas de tinta, a restauradora instalou uma lupa junto ao painel.” A oração inicial conserva sua função adverbial na forma “Para que os visitantes distinguissem as camadas de tinta”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “distinguirem” e “instalou”. Com que objetivo a restauradora instalou a lupa? Para que os visitantes distinguissem as camadas. A oração é final, pois indica o objetivo, e os visitantes são o sujeito de “distinguissem”.",
-  "pegadinha": "O sujeito expresso antes do infinitivo pode dificultar a identificação da finalidade.",
-  "conhecimento": "Na adverbial final, o desenvolvimento com “para que” conserva a ideia de objetivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-12",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Forma da substantiva reduzida",
-  "dificuldade": 5,
-  "raciocinio": "Identifique qual verbo inicia o trecho que pode ser trocado por “isso”.",
-  "enunciado": "“Decifrar o manuscrito exige paciência, mesmo estando intactas as páginas.” Das duas orações reduzidas do período, exerce função substantiva a de gerúndio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “decifrar”, “exige” e “estando”. O que exige paciência? Decifrar o manuscrito. Esse trecho é o sujeito e tem verbo no infinitivo. “Mesmo estando” indica uma concessão, algo que não elimina a necessidade de paciência.",
-  "pegadinha": "O sujeito expresso de “estando” pode desviar a atenção do sujeito de “exige”.",
-  "conhecimento": "Entre as formas reduzidas, só a de infinitivo pode constituir oração subordinada substantiva.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-13",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Particípio com valor condicional",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se o cálculo depende de uma hipótese ou de um fato dado como certo.",
-  "enunciado": "“A água do reservatório, mantido o consumo atual, duraria mais um mês.” A oração intercalada, reduzida de particípio, equivale, quanto ao sentido, a “já que o consumo atual foi mantido”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “mantido” e “duraria”. Em que condição a água do reservatório duraria mais um mês? Se o consumo atual fosse mantido. “Já que” apresenta como causa certa o que era uma hipótese.",
-  "pegadinha": "Uma projeção condicionada ao consumo passa a ter como base um fato consumado.",
-  "conhecimento": "A reduzida de particípio com valor condicional apresenta uma hipótese da qual depende o resultado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-6-14",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações reduzidas",
-  "subassunto": "Apositiva reduzida de infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Veja se o verbo principal já tem um complemento e o que o infinitivo esclarece.",
-  "enunciado": "“Do antigo regulamento os músicos conservaram uma única exigência — afinar os instrumentos antes do ensaio.” A oração reduzida de infinitivo exerce a função de aposto de “uma única exigência”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “conservaram” e “afinar”. Os músicos conservaram o quê? Uma única exigência. Qual era ela? “Afinar os instrumentos antes do ensaio” explica essa exigência e funciona como aposto, termo que esclarece outro.",
-  "pegadinha": "O objeto de “conservaram” já aparece antes do infinitivo.",
-  "conhecimento": "A substantiva apositiva reduzida de infinitivo esclarece um termo anterior.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-09-1-01",
-  "materia": "pt",
-  "aula": "pt-06",
-  "topico": "Correlação verbal",
-  "subassunto": "Posterioridade em relação ao passado",
-  "dificuldade": 5,
-  "raciocinio": "Tome o anúncio como referência para situar a partida.",
-  "enunciado": "Em “Na segunda-feira, o guia anunciou que a expedição partiria na sexta-feira”, a forma “partiria” indica fato posterior ao anúncio e necessariamente anterior ao momento em que se relata a fala do guia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O ponto de referência é o anúncio. A partida estava prevista para depois dele. Quem conta o episódio pode estar falando já na terça-feira, antes da partida prevista.",
-  "pegadinha": "Confundir a data do anúncio com a data do relato altera a linha do tempo.",
-  "conhecimento": "O futuro do pretérito pode situar um fato depois de outro passado sem fixar sua posição em relação ao presente.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-09-1-02",
-  "materia": "pt",
-  "aula": "pt-06",
-  "topico": "Correlação verbal",
-  "subassunto": "Condição futura com caso",
-  "dificuldade": 5,
-  "raciocinio": "Compare o modo e o tempo exigidos por cada abertura da condição.",
-  "enunciado": "No período “Se o rio subir durante a noite, retiraremos os equipamentos”, a redação “Caso o rio suba durante a noite” para a primeira oração preservaria a hipótese futura, sem exigir alteração em “retiraremos”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Com “se”, a condição futura aparece no futuro do subjuntivo, “subir”. Com “caso”, o presente do subjuntivo “suba” expressa a mesma possibilidade. A consequência continua no futuro.",
-  "pegadinha": "O nome do tempo “presente” pode sugerir que a subida já ocorre.",
-  "conhecimento": "Na condição futura, “caso” com presente do subjuntivo pode equivaler a “se” com futuro do subjuntivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-09-1-03",
-  "materia": "pt",
-  "aula": "pt-06",
-  "topico": "Correlação verbal",
-  "subassunto": "Anterioridade no subjuntivo",
-  "dificuldade": 5,
-  "raciocinio": "Localize a conferência em relação à expectativa de ontem.",
-  "enunciado": "Em “Ontem, ao abrir o depósito, eu esperava que o vigia já tivesse conferido os lacres”, o emprego de “tivesse conferido” situa a conferência esperada antes da abertura, sem assegurar que ela ocorreu.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A expectativa existia quando o depósito foi aberto. O que se esperava era que a conferência já estivesse pronta. A frase não informa se o vigia cumpriu a tarefa.",
-  "pegadinha": "Uma ação dada como concluída dentro de uma expectativa pode nem ter ocorrido.",
-  "conhecimento": "O mais-que-perfeito do subjuntivo pode indicar uma ação esperada como anterior a um marco passado.",
   "origem": "inedita"
  }
 ];

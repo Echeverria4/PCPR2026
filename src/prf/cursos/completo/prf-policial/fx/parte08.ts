@@ -3663,6 +3663,46 @@ export const FX_08: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-adm-05-3-01",
+  "materia": "adm-a",
+  "aula": "adm-a-07",
+  "topico": "Licitação: modalidades e critérios de julgamento",
+  "subassunto": "Leilão e seu critério",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a administração vende ou contrata.",
+  "enunciado": "Para alienar veículos apreendidos e não reclamados, a administração deve realizar leilão, modalidade em que se sagra vencedor o licitante que oferecer o maior retorno econômico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O leilão serve para alienar imóveis e móveis inservíveis ou legalmente apreendidos a quem oferecer o maior lance (art. 6º, XL, da Lei 14.133/2021). Maior retorno econômico é critério dos contratos de eficiência, em que a administração busca economia.",
+  "pegadinha": "Trocar o maior lance por outro critério que também fala em ganho.",
+  "conhecimento": "Leilão: alienação de bens, critério do maior lance.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-05-3-02",
+  "materia": "adm-a",
+  "aula": "adm-a-08",
+  "topico": "Licitação: fases e procedimentos auxiliares",
+  "subassunto": "Vigência da ata de registro de preços",
+  "dificuldade": 5,
+  "raciocinio": "Separe o prazo da ata do prazo do contrato.",
+  "enunciado": "A ata de registro de preços vigora por um ano, prorrogável por igual período se comprovado o preço vantajoso, e o contrato dela decorrente tem a vigência estabelecida na própria ata.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 84 da Lei 14.133/2021, a ata vale um ano e pode ser prorrogada por igual período, desde que o preço continue vantajoso; com a prorrogação, dura no máximo dois anos. O contrato que nasce da ata tem a vigência que ela prevê, e não a vigência da ata.",
+  "pegadinha": "Confundir a vigência da ata com a do contrato dela decorrente.",
+  "conhecimento": "Ata: 1 ano + 1 ano se o preço for vantajoso; contrato segue o que a ata prevê.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-adm-06-1-01",
   "materia": "adm-a",
   "aula": "adm-a-09",
@@ -5960,46 +6000,6 @@ export const FX_08: QuestaoCurso[] = [
   "explicacao": "A legalidade usa lei em sentido amplo, que inclui todo ato normativo, até os infralegais. Quem exige lei formal é a reserva legal, para as matérias que a Constituição entrega só à lei.",
   "pegadinha": "O item troca a legalidade pela reserva legal.",
   "conhecimento": "Legalidade: lei em sentido amplo. Reserva legal: lei formal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-07",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Igualdade, vida e legalidade",
-  "subassunto": "algemas",
-  "dificuldade": 5,
-  "raciocinio": "Ver se alguma hipótese dispensa o registro.",
-  "enunciado": "Diante de fundado receio de fuga, o uso de algemas é lícito e dispensa justificativa por escrito, exigida apenas nos casos de resistência à prisão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Súmula Vinculante 11 exige justificativa escrita em todas as hipóteses: resistência, fundado receio de fuga ou perigo à integridade física. Sem ela, há responsabilidade do agente e nulidade do ato.",
-  "pegadinha": "As hipóteses estão certas e o erro está na dispensa.",
-  "conhecimento": "Algema: sempre com justificativa por escrito (SV 11).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-08",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Igualdade, vida e legalidade",
-  "subassunto": "legítima defesa da honra",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a ADPF 779.",
-  "enunciado": "A tese da legítima defesa da honra não pode ser invocada pela defesa em crimes contra a mulher, por ofender a dignidade da pessoa humana, a proteção à vida e a igualdade de gênero.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O STF declarou inconstitucional essa tese (ADPF 779). Ela não é legítima defesa de verdade. Seu uso no processo, inclusive no júri, é proibido.",
-  "pegadinha": "A palavra legítima defesa faz pensar em excludente válida.",
-  "conhecimento": "Legítima defesa da honra: tese inconstitucional (ADPF 779).",
   "origem": "inedita"
  }
 ];

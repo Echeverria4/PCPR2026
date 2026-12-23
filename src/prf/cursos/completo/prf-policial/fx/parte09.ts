@@ -3,6 +3,46 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_09: QuestaoCurso[] = [
  {
+  "id": "mn-con-02-2-07",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Igualdade, vida e legalidade",
+  "subassunto": "algemas",
+  "dificuldade": 5,
+  "raciocinio": "Ver se alguma hipótese dispensa o registro.",
+  "enunciado": "Diante de fundado receio de fuga, o uso de algemas é lícito e dispensa justificativa por escrito, exigida apenas nos casos de resistência à prisão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula Vinculante 11 exige justificativa escrita em todas as hipóteses: resistência, fundado receio de fuga ou perigo à integridade física. Sem ela, há responsabilidade do agente e nulidade do ato.",
+  "pegadinha": "As hipóteses estão certas e o erro está na dispensa.",
+  "conhecimento": "Algema: sempre com justificativa por escrito (SV 11).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-08",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Igualdade, vida e legalidade",
+  "subassunto": "legítima defesa da honra",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a ADPF 779.",
+  "enunciado": "A tese da legítima defesa da honra não pode ser invocada pela defesa em crimes contra a mulher, por ofender a dignidade da pessoa humana, a proteção à vida e a igualdade de gênero.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF declarou inconstitucional essa tese (ADPF 779). Ela não é legítima defesa de verdade. Seu uso no processo, inclusive no júri, é proibido.",
+  "pegadinha": "A palavra legítima defesa faz pensar em excludente válida.",
+  "conhecimento": "Legítima defesa da honra: tese inconstitucional (ADPF 779).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-con-02-2-09",
   "materia": "con",
   "aula": "con-03",
@@ -300,6 +340,66 @@ export const FX_09: QuestaoCurso[] = [
   "explicacao": "Para o STF, dar identidade falsa à polícia é crime, mesmo para se defender (Tema 478). O acusado pode ficar calado ou negar os fatos, mas não pode mentir sobre quem é.",
   "pegadinha": "A garantia contra a autoincriminação parece cobrir a mentira.",
   "conhecimento": "Falsa identidade perante a polícia é crime, mesmo em autodefesa (Tema 478).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-3-01",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Propriedade, herança e propriedade intelectual",
+  "subassunto": "Imagem e voz em obra coletiva",
+  "dificuldade": 5,
+  "raciocinio": "Lembre o trecho “inclusive nas atividades desportivas”.",
+  "enunciado": "Atleta que integra equipe em competição transmitida pela televisão tem assegurada, nos termos da lei, a proteção à reprodução de sua imagem e voz, ainda que sua participação se dê em obra coletiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, XXVIII, “a”, assegura, nos termos da lei, a proteção às participações individuais em obras coletivas e à reprodução da imagem e voz humanas, inclusive nas atividades desportivas. A obra coletiva não apaga a proteção de quem dela participa.",
+  "pegadinha": "Achar que a obra coletiva absorve a proteção individual.",
+  "conhecimento": "Art. 5º, XXVIII, a: participação em obra coletiva e imagem e voz, inclusive no esporte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-3-02",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Igualdade, vida e legalidade",
+  "subassunto": "Cotas raciais",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que igualdade material trata os desiguais de forma desigual.",
+  "enunciado": "As cotas raciais são admitidas no ingresso em universidades públicas, mas o STF as considera incompatíveis com a igualdade quando aplicadas aos concursos públicos para cargos efetivos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O STF reconheceu a validade das cotas raciais nas universidades públicas e também nos concursos públicos, como ação afirmativa ligada à igualdade material. Nos concursos, admite ainda a heteroidentificação para conferir a autodeclaração. O erro está em excluir os concursos.",
+  "pegadinha": "Achar que o mérito do concurso impede a ação afirmativa.",
+  "conhecimento": "Cotas raciais: válidas na universidade e no concurso público.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-3-03",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias processuais constitucionais",
+  "subassunto": "Prisão sem ordem judicial",
+  "dificuldade": 5,
+  "raciocinio": "Recorde a ressalva final do inciso LXI.",
+  "enunciado": "Militar pode ser preso, sem flagrante e sem ordem judicial, por transgressão militar, exceção que a Constituição também prevê para o crime propriamente militar definido em lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 5º, LXI, ninguém será preso senão em flagrante ou por ordem escrita e fundamentada da autoridade judiciária competente. O mesmo inciso ressalva a transgressão militar e o crime propriamente militar, definidos em lei. As duas exceções estão no texto.",
+  "pegadinha": "Lembrar só da transgressão e esquecer o crime propriamente militar.",
+  "conhecimento": "Art. 5º, LXI: flagrante ou ordem judicial, salvo transgressão militar e crime propriamente militar.",
   "origem": "inedita"
  },
  {
@@ -4833,6 +4933,126 @@ export const FX_09: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-especial-08-3-01",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Normas gerais de circulação e ultrapassagem",
+  "subassunto": "Ultrapassagem de coletivo parado",
+  "dificuldade": 5,
+  "raciocinio": "Ler o art. 31 e ver que a norma traz duas condutas ligadas por ou.",
+  "enunciado": "O condutor que pretende ultrapassar veículo de transporte coletivo parado em embarque ou desembarque de passageiros deve, em qualquer caso, parar o veículo até o fim da movimentação dos passageiros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 31 do CTB dá duas condutas ao condutor: reduzir a velocidade, dirigindo com atenção redobrada, ou parar o veículo, sempre com vistas à segurança dos pedestres. A parada não é a única saída prevista na norma.",
+  "pegadinha": "Transformar a alternativa da lei (reduzir ou parar) em obrigação única de parar.",
+  "conhecimento": "Coletivo parado em embarque ou desembarque: reduzir a velocidade com atenção redobrada ou parar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-3-02",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Luzes e buzina",
+  "subassunto": "Buzina prolongada e sucessiva",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o aviso só é lícito em toque breve e que a forma prolongada é punida a qualquer pretexto.",
+  "enunciado": "O condutor que usa a buzina de forma prolongada e sucessiva comete infração leve, ainda que o faça em horário permitido e com a intenção de advertir um pedestre.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 227, II, do CTB pune o uso da buzina prolongada e sucessivamente a qualquer pretexto. Assim, nem o horário nem a finalidade de aviso afastam a infração, que é leve, como todas as hipóteses de uso irregular da buzina.",
+  "pegadinha": "Achar que a intenção de advertir o pedestre torna lícito qualquer toque de buzina.",
+  "conhecimento": "Buzina prolongada e sucessiva é infração leve a qualquer pretexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-3-03",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "Recolhimento de animais soltos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a lista de medidas administrativas do art. 269 e a condição para a restituição.",
+  "enunciado": "O recolhimento de animais soltos nas vias e na faixa de domínio é medida administrativa, e a restituição deles ao proprietário depende do pagamento das multas e dos encargos devidos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 269, X, do CTB inclui entre as medidas administrativas o recolhimento de animais que se encontrem soltos nas vias e na faixa de domínio das vias de circulação, restituindo-os aos seus proprietários após o pagamento de multas e encargos devidos.",
+  "pegadinha": "Achar que o recolhimento de animais é penalidade ou que a devolução é imediata e gratuita.",
+  "conhecimento": "Animal solto na via ou na faixa de domínio é recolhido e só volta ao dono depois de pagos multas e encargos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-3-04",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de circulação e direção",
+  "subassunto": "Distância lateral da bicicleta e distância de segurança",
+  "dificuldade": 5,
+  "raciocinio": "Separar o art. 201 (bicicleta, média) do art. 192 (distância de segurança, grave).",
+  "enunciado": "Deixar de guardar a distância lateral de um metro e cinquenta centímetros ao ultrapassar bicicleta é infração média, ao passo que deixar de guardar a distância de segurança frontal em relação aos demais veículos é infração grave.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 201 do CTB pune como média a falta da distância lateral de 1,5 m ao passar ou ultrapassar bicicleta. Já o art. 192 trata como grave deixar de guardar distância de segurança lateral e frontal entre o seu veículo e os demais e em relação ao bordo da pista.",
+  "pegadinha": "Supor que a infração ligada ao ciclista, por proteger usuário mais frágil, seja a mais grave das duas.",
+  "conhecimento": "Bicicleta sem 1,5 m de afastamento: média. Distância de segurança entre veículos: grave.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-3-05",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de veículo, equipamentos e fiscalização",
+  "subassunto": "Limpador de para-brisa sob chuva",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que os incisos VII a XIX do art. 230 são graves e o XXII é médio.",
+  "enunciado": "Conduzir o veículo sob chuva sem acionar o limpador de para-brisa é infração média, de mesma natureza da condução com lâmpada queimada ou com defeito no sistema de iluminação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 230 do CTB, conduzir sem acionar o limpador de para-brisa sob chuva (inciso XIX) é infração grave, com retenção do veículo para regularização. A lâmpada queimada ou o defeito na iluminação (inciso XXII) é que configura infração média.",
+  "pegadinha": "Agrupar o limpador com a lâmpada queimada por parecerem falhas simples do veículo.",
+  "conhecimento": "Limpador desligado sob chuva: grave, com retenção. Lâmpada queimada: média.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-3-06",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Crimes de trânsito: disposições gerais e penas",
+  "subassunto": "Prazo para entregar a habilitação",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o art. 293, § 1º: 48 horas, contadas da intimação após o trânsito em julgado.",
+  "enunciado": "Transitada em julgado a sentença que impôs a suspensão da habilitação, o condenado será intimado a entregar à autoridade judiciária a Permissão para Dirigir ou a carteira de habilitação no prazo de cinco dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Segundo o art. 293, § 1º, do CTB, depois do trânsito em julgado da sentença condenatória, o réu é intimado a entregar a Permissão para Dirigir ou a carteira de habilitação à autoridade judiciária em quarenta e oito horas.",
+  "pegadinha": "Trocar o prazo de 48 horas por um prazo em dias, comum em outras regras processuais.",
+  "conhecimento": "Após o trânsito em julgado, o documento de habilitação é entregue ao juiz em 48 horas.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-especial-09-1-01",
   "materia": "transito",
   "aula": "transito-04",
@@ -5730,226 +5950,6 @@ export const FX_09: QuestaoCurso[] = [
   "explicacao": "O art. 145 traz os requisitos gerais, como idade e curso especializado. O art. 145-A soma outros dois para a ambulância: treinamento especializado e reciclagem a cada 5 anos. Os requisitos se acumulam.",
   "pegadinha": "Achar que o curso feito uma vez vale para sempre.",
   "conhecimento": "Ambulância: requisitos do art. 145, mais treinamento e reciclagem a cada 5 anos (art. 145-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-26",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Habilitação: categorias e requisitos",
-  "subassunto": "autorização para ciclomotor",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o veículo tem motor.",
-  "enunciado": "Compete aos Municípios conceder a autorização para conduzir veículos de propulsão humana e de tração animal, bem como regulamentar a autorização para conduzir ciclomotores.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A bicicleta e a carroça ficam mesmo com os Municípios, pelo art. 141, § 1º. Já a autorização para conduzir ciclomotores é regulamentada pelo Contran. O ciclomotor tem motor e segue a regra nacional.",
-  "pegadinha": "Pôr o ciclomotor junto com a bicicleta por ser um veículo pequeno.",
-  "conhecimento": "Propulsão humana e tração animal: Município; ciclomotor: regras do Contran (art. 141).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-01",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes contra a flora, poluição e outros ambientais",
-  "subassunto": "plantas ornamentais: forma culposa",
-  "dificuldade": 5,
-  "raciocinio": "Procurar se o tipo tem parágrafo de forma culposa.",
-  "enunciado": "O motorista que, por descuido ao manobrar o caminhão, destrói plantas de ornamentação de uma praça pública pode responder por crime ambiental na modalidade culposa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 49 da Lei nº 9.605/1998 pune quem destrói ou danifica plantas de ornamentação de logradouros públicos. O parágrafo único prevê a forma culposa, com pena de um a seis meses, ou multa.",
-  "pegadinha": "Achar que dano a planta de praça só é crime se for intencional.",
-  "conhecimento": "Plantas ornamentais de logradouro público: crime doloso e também culposo (art. 49).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-02",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes contra a flora, poluição e outros ambientais",
-  "subassunto": "desmatamento para subsistência",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a finalidade é a sobrevivência imediata da família.",
-  "enunciado": "O desmatamento de floresta nativa em terra devoluta, sem autorização do órgão competente, configura crime ainda que seja necessário à subsistência imediata pessoal do agente e de sua família.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 50-A pune quem desmata floresta em terras públicas ou devolutas sem autorização. Mas o § 1º diz que não é crime a conduta necessária à subsistência imediata pessoal do agente ou de sua família.",
-  "pegadinha": "Esquecer a exclusão expressa da subsistência.",
-  "conhecimento": "Desmatar terra pública ou devoluta: crime, salvo para subsistência imediata do agente ou da família (art. 50-A, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-03",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes contra a flora, poluição e outros ambientais",
-  "subassunto": "transporte de produto perigoso",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a lei pune a conduta em si ou só o resultado.",
-  "enunciado": "Transportar produto perigoso em desacordo com as exigências estabelecidas em lei ou regulamento configura crime ambiental punido com reclusão, ainda que não ocorra vazamento nem dano.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 56 pune quem transporta produto ou substância tóxica, perigosa ou nociva fora das exigências legais, com reclusão de um a quatro anos e multa. É crime de perigo: não depende de dano.",
-  "pegadinha": "Exigir vazamento ou dano para haver crime.",
-  "conhecimento": "Art. 56: transporte irregular de produto perigoso é crime, mesmo sem acidente.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-04",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes contra a flora, poluição e outros ambientais",
-  "subassunto": "produto perigoso: forma culposa",
-  "dificuldade": 5,
-  "raciocinio": "Procurar o parágrafo do crime culposo no artigo.",
-  "enunciado": "O transporte de substância tóxica em desacordo com as normas só é punível a título de dolo, de modo que o motorista que age por negligência responde apenas na esfera administrativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 56, § 3º, prevê a forma culposa: detenção de seis meses a um ano e multa. Por isso, o motorista negligente também pode responder criminalmente.",
-  "pegadinha": "Supor que o crime de produto perigoso não tem forma culposa.",
-  "conhecimento": "Produto perigoso: há crime doloso (reclusão) e culposo (detenção) no art. 56.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-05",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes contra a flora, poluição e outros ambientais",
-  "subassunto": "poluição hídrica qualificada",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o parágrafo traz uma pena nova.",
-  "enunciado": "A poluição hídrica que torna necessária a interrupção do abastecimento público de água de uma comunidade recebe a mesma pena da forma simples do crime de poluição, apenas com aumento de um sexto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "É poluição qualificada (art. 54, § 2º, III), com pena própria de reclusão de um a cinco anos e multa. A forma simples tem reclusão de um a quatro anos.",
-  "pegadinha": "Tratar a qualificadora como simples causa de aumento.",
-  "conhecimento": "Poluição que interrompe o abastecimento de água: forma qualificada, reclusão de 1 a 5 anos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-06",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes contra a flora, poluição e outros ambientais",
-  "subassunto": "omissão de medidas de precaução",
-  "dificuldade": 5,
-  "raciocinio": "Ver a qual parágrafo o § 3º remete a pena.",
-  "enunciado": "Incorre nas penas da poluição qualificada quem deixa de adotar, quando assim o exigir a autoridade competente, medidas de precaução em caso de risco de dano ambiental grave ou irreversível.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 54, § 3º, dá a quem se omite diante da exigência da autoridade as mesmas penas do § 2º: reclusão de um a cinco anos e multa. A omissão é punida como a poluição qualificada.",
-  "pegadinha": "Achar que omissão tem pena menor que a poluição comum.",
-  "conhecimento": "Não adotar a precaução exigida pela autoridade: mesma pena da poluição qualificada (art. 54, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-07",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes contra a flora, poluição e outros ambientais",
-  "subassunto": "aumento por morte na poluição",
-  "dificuldade": 5,
-  "raciocinio": "Ordenar os resultados do menos grave ao mais grave.",
-  "enunciado": "Nos crimes dolosos de poluição, se do fato resultar a morte de uma pessoa, a pena é aumentada de um terço até a metade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 58 prevê aumento até o dobro se resultar morte. O aumento de um terço até a metade é para lesão corporal grave, e o de um sexto a um terço, para dano irreversível ao meio ambiente.",
-  "pegadinha": "Trocar a fração da morte pela da lesão grave.",
-  "conhecimento": "Art. 58: dano irreversível, 1/6 a 1/3; lesão grave, 1/3 até a metade; morte, até o dobro.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-08",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes contra a flora, poluição e outros ambientais",
-  "subassunto": "laudo ambiental falso",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a lei fala em inclusive por omissão.",
-  "enunciado": "O engenheiro que apresenta ao órgão ambiental, em processo de licenciamento, laudo parcialmente falso por omissão de informações comete crime punido com reclusão, que admite também a forma culposa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 69-A pune quem apresenta estudo, laudo ou relatório total ou parcialmente falso ou enganoso, inclusive por omissão, com reclusão de três a seis anos. O § 1º prevê a forma culposa, com detenção de um a três anos.",
-  "pegadinha": "Achar que a omissão de dados não basta para o crime.",
-  "conhecimento": "Laudo ambiental falso ou omisso: reclusão de 3 a 6 anos; culposo, detenção de 1 a 3 anos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-09",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes contra a flora, poluição e outros ambientais",
-  "subassunto": "madeira de lei",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar quem define o que é madeira de lei.",
-  "enunciado": "Cortar madeira de lei para fins energéticos, em desacordo com as determinações legais, configura crime cuja classificação da madeira como de lei depende de laudo pericial em cada caso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 45 fala em madeira de lei assim classificada por ato do Poder Público. A classificação vem de ato oficial, e não de perícia caso a caso.",
-  "pegadinha": "Trocar o ato do Poder Público por laudo pericial.",
-  "conhecimento": "Madeira de lei: definida por ato do Poder Público (art. 45).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-10-1-10",
-  "materia": "especial",
-  "aula": "especial-01",
-  "topico": "Crimes contra a flora, poluição e outros ambientais",
-  "subassunto": "licença concedida por negligência",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o art. 67 tem forma culposa.",
-  "enunciado": "O funcionário público que, por negligência, concede licença ambiental em desacordo com as normas comete o crime previsto na lei ambiental em sua forma culposa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 67 pune o funcionário que concede licença, autorização ou permissão em desacordo com as normas ambientais. O parágrafo único prevê a forma culposa, com detenção de três meses a um ano, sem prejuízo da multa.",
-  "pegadinha": "Achar que o erro do funcionário sem intenção é só falta disciplinar.",
-  "conhecimento": "Licença ambiental indevida: crime do funcionário, doloso ou culposo (art. 67).",
   "origem": "inedita"
  }
 ];

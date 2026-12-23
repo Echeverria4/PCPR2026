@@ -344,7 +344,9 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-adm-05-2-04",
   "mn-adm-05-2-05",
   "mn-adm-05-2-06",
-  "mn-adm-05-2-07"
+  "mn-adm-05-2-07",
+  "mn-adm-05-3-01",
+  "mn-adm-05-3-02"
  ],
  "adm-06": [
   "pol-adm-a-09-01",
@@ -776,7 +778,10 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-con-02-2-20",
   "mn-con-02-2-21",
   "mn-con-02-2-22",
-  "mn-con-02-2-23"
+  "mn-con-02-2-23",
+  "mn-con-02-3-01",
+  "mn-con-02-3-02",
+  "mn-con-02-3-03"
  ],
  "con-03": [
   "cmp-adm-prf-con-007",
@@ -2169,7 +2174,13 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-especial-08-2-22",
   "mn-especial-08-2-23",
   "mn-especial-08-2-24",
-  "mn-especial-08-2-25"
+  "mn-especial-08-2-25",
+  "mn-especial-08-3-01",
+  "mn-especial-08-3-02",
+  "mn-especial-08-3-03",
+  "mn-especial-08-3-04",
+  "mn-especial-08-3-05",
+  "mn-especial-08-3-06"
  ],
  "especial-09": [
   "pol-transito-04-07",
@@ -2388,7 +2399,8 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-especial-12-1-13",
   "mn-especial-12-1-14",
   "mn-especial-12-1-15",
-  "mn-especial-12-1-16"
+  "mn-especial-12-1-16",
+  "mn-especial-12-2-01"
  ],
  "especial-x01": [
   "pol-especial-07-01",
@@ -3383,7 +3395,8 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-geopolitica-x02-1-12",
   "mn-geopolitica-x02-1-13",
   "mn-geopolitica-x02-1-14",
-  "mn-geopolitica-x02-1-15"
+  "mn-geopolitica-x02-1-15",
+  "mn-geopolitica-x02-2-01"
  ],
  "geopolitica-x03": [
   "pol-geopolitica-03-01",
@@ -5128,7 +5141,9 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-proc-06-1-22",
   "mn-proc-06-1-23",
   "mn-proc-06-1-24",
-  "mn-proc-06-1-25"
+  "mn-proc-06-1-25",
+  "mn-proc-06-2-01",
+  "mn-proc-06-2-02"
  ],
  "proc-07": [
   "fx-proc-07-01",
@@ -5657,6 +5672,9 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-pt-05-1-22",
   "mn-pt-05-1-23",
   "mn-pt-05-1-24",
+  "mn-pt-05-2-01",
+  "mn-pt-05-2-02",
+  "mn-pt-05-2-03",
   "-ce-pol-pt-12-06-1",
   "-ce-cmp-adm-prf-pt-050-1",
   "-ce-pol-pt-04-05-1",
@@ -6536,6 +6554,7 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-rlm-05-2-20",
   "mn-rlm-05-2-21",
   "mn-rlm-05-2-22",
+  "mn-rlm-05-3-01",
   "-ce-pol-rlm-05-02-1",
   "-ce-pol-rlm-05-02-2"
  ],

@@ -3,6 +3,386 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_12: QuestaoCurso[] = [
  {
+  "id": "mn-pt-08-5-14",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Consecutiva com intensificador distante",
+  "dificuldade": 5,
+  "raciocinio": "Relacione o primeiro termo do período ao trecho que vem depois de “que”.",
+  "enunciado": "“Tal foi o acúmulo de areia junto aos pilares que o canal mudou de curso.” A oração “que o canal mudou de curso” associa-se a “Tal” e expressa a causa do fato apresentado na oração principal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “foi” e “mudou”. O que ocorreu em consequência do grande acúmulo de areia? O canal mudou de curso. A oração com “que” é consecutiva, pois apresenta esse resultado.",
+  "pegadinha": "A causa e o efeito pertencem ao mesmo período, mas a afirmação inverte a direção da relação.",
+  "conhecimento": "Na construção “tal... que”, a oração introduzida por “que” pode indicar consequência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-15",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Concessiva reduzida de gerúndio",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o fato anterior impediu a realização da ação principal.",
+  "enunciado": "“A peça estreou sem cortes, mesmo tendo recebido duras críticas no ensaio.” A substituição de “mesmo tendo recebido” por “embora tivesse recebido” converte a oração reduzida em desenvolvida sem alterar seu valor concessivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “estreou” e “tendo recebido”. Que fato anterior poderia ter levado a cortes? As críticas no ensaio. Nas duas versões, elas não impediram a apresentação integral. A concessão permanece, e a oração passa a ser desenvolvida, com “embora” e o verbo flexionado “tivesse”.",
+  "pegadinha": "O gerúndio pode sugerir uma circunstância de tempo mesmo quando vem precedido de “mesmo”.",
+  "conhecimento": "A oração concessiva apresenta um obstáculo que não impede o fato principal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-01",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Subjetiva com sujeito posposto",
+  "dificuldade": 5,
+  "raciocinio": "Teste qual trecho pode ocupar o lugar de “isso” antes de “surpreendeu”.",
+  "enunciado": "“Surpreendeu os técnicos do laboratório encontrar vestígios de sal na amostra.” A oração reduzida de infinitivo exerce a função de objeto direto de “surpreendeu”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “surpreendeu” e “encontrar”. O que surpreendeu os técnicos? Encontrar vestígios de sal na amostra. Em “isso surpreendeu os técnicos”, “isso” é o sujeito, daí a classificação da reduzida como substantiva subjetiva.",
+  "pegadinha": "A posição depois do verbo sugere um objeto.",
+  "conhecimento": "A reduzida de infinitivo que funciona como sujeito é substantiva subjetiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-02",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Adjetiva restritiva de particípio",
+  "dificuldade": 5,
+  "raciocinio": "Confira a que grupo se aplica a referência ao plantão.",
+  "enunciado": "“Dos relatos recebidos pelo plantão, só os mais recentes traziam a localização exata do acidente.” Em “que foram recebidos pelo plantão”, o pronome relativo introduz uma possível forma desenvolvida de “recebidos pelo plantão”, com valor restritivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “recebidos”, forma do verbo “receber”. De quais relatos se trata? Dos que foram recebidos pelo plantão. “Que” retoma “relatos”. A oração é adjetiva restritiva porque delimita o grupo de relatos.",
+  "pegadinha": "A seleção dos mais recentes ocorre dentro de um grupo já delimitado.",
+  "conhecimento": "A adjetiva restritiva de particípio delimita o sentido do nome anterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-03",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Concessiva de gerúndio",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a informação intercalada contraria a expectativa criada pelo resultado.",
+  "enunciado": "“A ponte, mesmo suportando o peso dos caminhões, permaneceu interditada por falta de iluminação.” O segmento intercalado é uma oração adverbial reduzida de gerúndio equivalente a “embora suportasse o peso dos caminhões”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “suportando” e “permaneceu”. Que fato poderia favorecer a abertura da ponte? Ela suportava o peso dos caminhões. Como a interdição persistiu apesar disso, a oração é concessiva, valor mantido por “embora”.",
+  "pegadinha": "A proximidade de “ponte” pode sugerir uma simples descrição.",
+  "conhecimento": "A oração concessiva apresenta um fato que poderia impedir o resultado, mas não o impede.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-04",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Completiva nominal e objetiva indireta",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a palavra cujo sentido o infinitivo completa.",
+  "enunciado": "“Persistia entre os moradores o receio de perder o último ônibus da noite.” A oração “de perder o último ônibus da noite” classifica-se como subordinada substantiva objetiva indireta reduzida de infinitivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Encontre “persistia” e “perder”. O que persistia? O receio. Receio de quê? A resposta completa o nome “receio”, por isso a reduzida é completiva nominal.",
+  "pegadinha": "A presença de “de” pode levar à escolha de um complemento verbal.",
+  "conhecimento": "A substantiva completiva nominal completa o sentido de um nome.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-05",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Gerúndio em locução verbal",
+  "dificuldade": 5,
+  "raciocinio": "Veja se há uma ação em curso ou duas ações distintas.",
+  "enunciado": "“Quando soou o alarme, os operadores já estavam acompanhando a trajetória da embarcação.” Além da oração temporal, o período contém uma oração principal e uma reduzida de gerúndio iniciada por “acompanhando”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “soou” e “estavam acompanhando”. Que ação os operadores realizavam? Eles acompanhavam a trajetória. “Estavam acompanhando” forma uma locução verbal, ou seja, um conjunto de verbos que expressa uma só ação. Há duas orações no período.",
+  "pegadinha": "Contar cada forma verbal separadamente cria uma terceira oração.",
+  "conhecimento": "Uma locução verbal conta como uma unidade na identificação das orações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-06",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Predicativa com infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Separe o sujeito já expresso da informação dada sobre ele.",
+  "enunciado": "“O maior desafio da restauração era recuperar os tons originais sem luz natural.” A oração reduzida de infinitivo exerce, em relação a “O maior desafio da restauração”, a função de predicativo do sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “era” e “recuperar”. Qual era o maior desafio da restauração? Recuperar os tons originais sem luz natural. Em “o maior desafio era isso”, “isso” diz em que consiste o desafio e funciona como predicativo, a informação dada sobre o sujeito.",
+  "pegadinha": "O infinitivo também pode ser sujeito em outras construções com “ser”.",
+  "conhecimento": "A reduzida substantiva predicativa identifica ou caracteriza o sujeito por meio de um verbo de ligação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-07",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Consequência e finalidade",
+  "dificuldade": 5,
+  "raciocinio": "Relacione o grau de intensidade ao fato expresso pelo infinitivo.",
+  "enunciado": "“O ruído das turbinas cresceu a ponto de encobrir os avisos do terminal.” A oração reduzida de infinitivo admite desenvolvimento por “para que encobrisse os avisos do terminal”, preservada a relação original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Encontre “cresceu” e “encobrir”. Que resultado teve o aumento do ruído? Os avisos ficaram inaudíveis. A oração é consecutiva, pois indica o resultado, e “para que” introduziria uma finalidade.",
+  "pegadinha": "A reescrita transforma o efeito do ruído em objetivo.",
+  "conhecimento": "A oração consecutiva expressa o resultado de um fato ou de sua intensidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-08",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Causa expressa por gerúndio",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a primeira oração explica a decisão tomada.",
+  "enunciado": "“Desconhecendo a profundidade do canal, o piloto julgou imprudente a travessia.” O desenvolvimento da reduzida por “Como desconhecia a profundidade do canal” preserva o valor adverbial da oração inicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “desconhecendo” e “julgou”. Por que o piloto considerou a travessia imprudente? Porque desconhecia a profundidade do canal. A oração é causal, e “como” no início mantém essa ideia de motivo.",
+  "pegadinha": "“Como” também pode introduzir uma comparação.",
+  "conhecimento": "Uma reduzida de gerúndio com valor de causa pode ser desenvolvida com “como” no início do período.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-09",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Objetiva direta com sujeito próprio",
+  "dificuldade": 5,
+  "raciocinio": "Distinga quem fez a declaração do sujeito da oração que expressa seu conteúdo.",
+  "enunciado": "“Em depoimento, a vigia afirmou ser falsa a assinatura no recibo.” A oração “ser falsa a assinatura no recibo” equivale, na função de objeto direto, a “que a assinatura no recibo era falsa”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “afirmou” e “ser”. A vigia afirmou o quê? Que a assinatura no recibo era falsa. A resposta completa “afirmou” diretamente e é o objeto direto. Na reduzida, “ser” está no infinitivo, com sujeito próprio, “a assinatura no recibo”.",
+  "pegadinha": "“A assinatura no recibo” é sujeito de “ser”, e a oração inteira completa “afirmou”.",
+  "conhecimento": "A substantiva objetiva direta reduzida de infinitivo pode ter sujeito diferente do sujeito da oração principal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-10",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Adjetiva explicativa de particípio",
+  "dificuldade": 5,
+  "raciocinio": "Observe se a informação sobre a origem seleciona parte do conjunto.",
+  "enunciado": "“As duas únicas cartas do acervo, escritas pelo mesmo viajante, descrevem rotas distintas.” Na forma desenvolvida “que foram escritas pelo mesmo viajante”, a oração reduzida de particípio mantém seu caráter restritivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “escritas” e “descrevem”. A informação sobre o viajante separa algumas cartas das demais? Ela vale para as duas únicas cartas do acervo. Entre vírgulas, a oração é explicativa, pois acrescenta um dado sobre ambas.",
+  "pegadinha": "O desenvolvimento é possível, mas a classificação proposta altera o alcance da informação.",
+  "conhecimento": "A adjetiva explicativa acrescenta uma informação sobre todo o conjunto já identificado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-11",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Final de infinitivo com sujeito expresso",
+  "dificuldade": 5,
+  "raciocinio": "Compare quem executa a ação principal com quem deve alcançar o objetivo.",
+  "enunciado": "“Para os visitantes distinguirem as camadas de tinta, a restauradora instalou uma lupa junto ao painel.” A oração inicial conserva sua função adverbial na forma “Para que os visitantes distinguissem as camadas de tinta”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Encontre “distinguirem” e “instalou”. Com que objetivo a restauradora instalou a lupa? Para que os visitantes distinguissem as camadas. A oração é final, pois indica o objetivo, e os visitantes são o sujeito de “distinguissem”.",
+  "pegadinha": "O sujeito expresso antes do infinitivo pode dificultar a identificação da finalidade.",
+  "conhecimento": "Na adverbial final, o desenvolvimento com “para que” conserva a ideia de objetivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-12",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Forma da substantiva reduzida",
+  "dificuldade": 5,
+  "raciocinio": "Identifique qual verbo inicia o trecho que pode ser trocado por “isso”.",
+  "enunciado": "“Decifrar o manuscrito exige paciência, mesmo estando intactas as páginas.” Das duas orações reduzidas do período, exerce função substantiva a de gerúndio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Encontre “decifrar”, “exige” e “estando”. O que exige paciência? Decifrar o manuscrito. Esse trecho é o sujeito e tem verbo no infinitivo. “Mesmo estando” indica uma concessão, algo que não elimina a necessidade de paciência.",
+  "pegadinha": "O sujeito expresso de “estando” pode desviar a atenção do sujeito de “exige”.",
+  "conhecimento": "Entre as formas reduzidas, só a de infinitivo pode constituir oração subordinada substantiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-13",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Particípio com valor condicional",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o cálculo depende de uma hipótese ou de um fato dado como certo.",
+  "enunciado": "“A água do reservatório, mantido o consumo atual, duraria mais um mês.” A oração intercalada, reduzida de particípio, equivale, quanto ao sentido, a “já que o consumo atual foi mantido”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “mantido” e “duraria”. Em que condição a água do reservatório duraria mais um mês? Se o consumo atual fosse mantido. “Já que” apresenta como causa certa o que era uma hipótese.",
+  "pegadinha": "Uma projeção condicionada ao consumo passa a ter como base um fato consumado.",
+  "conhecimento": "A reduzida de particípio com valor condicional apresenta uma hipótese da qual depende o resultado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-6-14",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações reduzidas",
+  "subassunto": "Apositiva reduzida de infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o verbo principal já tem um complemento e o que o infinitivo esclarece.",
+  "enunciado": "“Do antigo regulamento os músicos conservaram uma única exigência — afinar os instrumentos antes do ensaio.” A oração reduzida de infinitivo exerce a função de aposto de “uma única exigência”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “conservaram” e “afinar”. Os músicos conservaram o quê? Uma única exigência. Qual era ela? “Afinar os instrumentos antes do ensaio” explica essa exigência e funciona como aposto, termo que esclarece outro.",
+  "pegadinha": "O objeto de “conservaram” já aparece antes do infinitivo.",
+  "conhecimento": "A substantiva apositiva reduzida de infinitivo esclarece um termo anterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-01",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Posterioridade em relação ao passado",
+  "dificuldade": 5,
+  "raciocinio": "Tome o anúncio como referência para situar a partida.",
+  "enunciado": "Em “Na segunda-feira, o guia anunciou que a expedição partiria na sexta-feira”, a forma “partiria” indica fato posterior ao anúncio e necessariamente anterior ao momento em que se relata a fala do guia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O ponto de referência é o anúncio. A partida estava prevista para depois dele. Quem conta o episódio pode estar falando já na terça-feira, antes da partida prevista.",
+  "pegadinha": "Confundir a data do anúncio com a data do relato altera a linha do tempo.",
+  "conhecimento": "O futuro do pretérito pode situar um fato depois de outro passado sem fixar sua posição em relação ao presente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-02",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Condição futura com caso",
+  "dificuldade": 5,
+  "raciocinio": "Compare o modo e o tempo exigidos por cada abertura da condição.",
+  "enunciado": "No período “Se o rio subir durante a noite, retiraremos os equipamentos”, a redação “Caso o rio suba durante a noite” para a primeira oração preservaria a hipótese futura, sem exigir alteração em “retiraremos”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Com “se”, a condição futura aparece no futuro do subjuntivo, “subir”. Com “caso”, o presente do subjuntivo “suba” expressa a mesma possibilidade. A consequência continua no futuro.",
+  "pegadinha": "O nome do tempo “presente” pode sugerir que a subida já ocorre.",
+  "conhecimento": "Na condição futura, “caso” com presente do subjuntivo pode equivaler a “se” com futuro do subjuntivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-09-1-03",
+  "materia": "pt",
+  "aula": "pt-06",
+  "topico": "Correlação verbal",
+  "subassunto": "Anterioridade no subjuntivo",
+  "dificuldade": 5,
+  "raciocinio": "Localize a conferência em relação à expectativa de ontem.",
+  "enunciado": "Em “Ontem, ao abrir o depósito, eu esperava que o vigia já tivesse conferido os lacres”, o emprego de “tivesse conferido” situa a conferência esperada antes da abertura, sem assegurar que ela ocorreu.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A expectativa existia quando o depósito foi aberto. O que se esperava era que a conferência já estivesse pronta. A frase não informa se o vigia cumpriu a tarefa.",
+  "pegadinha": "Uma ação dada como concluída dentro de uma expectativa pode nem ter ocorrido.",
+  "conhecimento": "O mais-que-perfeito do subjuntivo pode indicar uma ação esperada como anterior a um marco passado.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-09-1-04",
   "materia": "pt",
   "aula": "pt-06",
@@ -2420,6 +2800,26 @@ export const FX_12: QuestaoCurso[] = [
   "explicacao": "Ideia: Imagine duas fileiras de pessoas. Se você tirar da maior as pessoas que sobram, restam duas fileiras iguais.\nFórmula: Total = aprovados + reprovados. Excesso = aprovados − reprovados. As duas contagens estão em veículos, logo retirar o excesso do total deixa duas vezes a quantidade de reprovados.\nPasso 1: Use 9 partes para o total e 5 para o excesso. Retire a sobra. 9 − 5 = 4 partes.\nPasso 2: Divida o restante entre os dois grupos iguais. 4 ÷ 2 = 2 partes de reprovados.\nPasso 3: Desconte os reprovados do total. 9 − 2 = 7 partes de aprovados.\nConclusão: A razão entre aprovados e reprovados é 7/2, como afirmado.\nRegra rápida: Subtrair a diferença da soma produz o dobro da menor quantidade.",
   "pegadinha": "O excesso representa a diferença entre os grupos, não o grupo maior.",
   "conhecimento": "Subtrair a diferença da soma produz o dobro da menor quantidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-3-01",
+  "materia": "rlm",
+  "aula": "rlm-05",
+  "topico": "Trabalho conjunto e torneiras",
+  "subassunto": "Achar o tempo de um a partir do trabalho parcial",
+  "dificuldade": 5,
+  "raciocinio": "Calcular quanto foi feito junto, achar o ritmo da primeira pelo restante e subtrair do ritmo conjunto.",
+  "enunciado": "Duas impressoras, com ritmos constantes, fazem juntas um serviço em 12 h. Elas trabalharam juntas por 4 h, e, em seguida, a primeira, sozinha, concluiu o restante em 10 h. Nessa situação, a segunda impressora, sozinha, faria todo o serviço em 60 h.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: trate o serviço inteiro como 1. Cada máquina faz uma fração dele por hora, e as frações das duas se somam quando trabalham juntas.\nFórmula: trabalho feito = ritmo × tempo; ritmo conjunto = ritmo da primeira + ritmo da segunda.\nPasso 1: juntas, o ritmo é 1/12 por hora; em 4 h fizeram 4/12 = 1/3 do serviço.\nPasso 2: faltaram 2/3, feitos pela primeira em 10 h; ritmo da primeira = (2/3) ÷ 10 = 1/15 por hora.\nPasso 3: ritmo da segunda = 1/12 − 1/15 = 5/60 − 4/60 = 1/60 por hora.\nConclusão: com ritmo de 1/60 por hora, a segunda faria o serviço todo em 60 h.\nRegra rápida: ache primeiro o ritmo de quem terminou sozinho; o da outra é a diferença para o ritmo conjunto.",
+  "pegadinha": "Dividir o restante pelo tempo total, ou somar tempos em vez de ritmos.",
+  "conhecimento": "O ritmo conjunto é a soma dos ritmos individuais.",
   "origem": "inedita"
  },
  {
@@ -5495,386 +5895,6 @@ export const FX_12: QuestaoCurso[] = [
   "explicacao": "No CTB, a regra é outra. As penalidades são impostas aos dois ao mesmo tempo, e cada um responde, de per si, pela falta em comum (art. 257, § 1º).",
   "pegadinha": "A frase descreve a solidariedade das dívidas, não a do CTB.",
   "conhecimento": "Solidariedade no CTB: penalidades concomitantes, cada um responde por si.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-14",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "indicação do principal condutor",
-  "dificuldade": 5,
-  "enunciado": "A indicação do principal condutor pelo proprietário só produz a inscrição do nome no Renavam depois de aceita pela pessoa indicada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O proprietário pode indicar, mas ninguém vira principal condutor sem concordar. Depois da aceitação, o nome entra em campo próprio do cadastro do veículo (art. 257, § 10).",
-  "pegadinha": "Tratar a indicação como ato só do proprietário.",
-  "conhecimento": "Principal condutor: indicação do proprietário e aceitação do indicado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-15",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "exclusão do principal condutor",
-  "dificuldade": 5,
-  "enunciado": "Uma vez inscrito no Renavam, o principal condutor só pode ser excluído do cadastro a pedido do proprietário do veículo ou em razão da transferência da propriedade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O próprio principal condutor também pode pedir a exclusão. Ela ocorre ainda quando outro principal condutor é indicado (art. 257, § 11).",
-  "pegadinha": "As duas hipóteses citadas são verdadeiras, mas não são as únicas.",
-  "conhecimento": "Exclusão: venda do veículo, pedido do condutor ou do proprietário e nova indicação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-16",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "condutor sem categoria compatível",
-  "dificuldade": 5,
-  "enunciado": "Cabe ao proprietário a responsabilidade pela infração referente à falta de habilitação compatível daquele que conduz o seu veículo, quando ela for exigida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 257, § 2º, coloca a habilitação legal e compatível dos condutores entre os deveres do proprietário. Antes de entregar o veículo, ele deve conferir se a categoria do documento serve.",
-  "pegadinha": "Achar que tudo o que envolve a CNH é só do condutor.",
-  "conhecimento": "Habilitação compatível de quem conduz: dever do proprietário (art. 257, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-17",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "início do prazo de indicação",
-  "dificuldade": 5,
-  "enunciado": "Quando a identificação do infrator não é imediata, o proprietário tem trinta dias, contados da data da infração, para apresentá-lo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "São trinta dias, mas contados da notificação da autuação (art. 257, § 7º). Se a contagem começasse na data da infração, o prazo poderia acabar antes de o proprietário saber da autuação.",
-  "pegadinha": "O número está certo; o início da contagem, não.",
-  "conhecimento": "Indicação do condutor: trinta dias da notificação da autuação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-18",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "condutor identificado na abordagem",
-  "dificuldade": 5,
-  "enunciado": "Se o condutor for identificado na abordagem, a empresa proprietária do veículo não se sujeita à nova multa por falta de identificação do infrator.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A nova multa pune a pessoa jurídica que deixa de apresentar o infrator desconhecido (art. 257, § 8º). Se o agente já identificou o condutor no local, não há nada a indicar.",
-  "pegadinha": "Aplicar a nova multa a toda infração com veículo de empresa.",
-  "conhecimento": "Multa por não indicar condutor: só quando o infrator não foi identificado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-19",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Responsabilidade pelas infrações",
-  "subassunto": "licenciamento atrasado",
-  "dificuldade": 5,
-  "enunciado": "Se o veículo sem licenciamento for conduzido por pessoa que não seja a sua proprietária, a infração caberá ao condutor, por ter sido praticada na direção do veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O licenciamento é condição prévia para o veículo circular, e cuidar dela é dever do proprietário (art. 257, § 2º). Ao condutor cabem os atos de direção, como avançar o sinal.",
-  "pegadinha": "O veículo estava em movimento, mas a falha é anterior à direção.",
-  "conhecimento": "Regularização prévia do veículo: responde o proprietário.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-20",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "avaliação psicológica do suspenso",
-  "dificuldade": 5,
-  "enunciado": "O condutor suspenso do direito de dirigir deve, só por esse motivo, submeter-se tanto ao curso de reciclagem quanto à avaliação psicológica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A suspensão obriga ao curso, mas não à avaliação psicológica. Esta é exigida de quem contribuiu para sinistro grave, foi condenado por delito de trânsito ou põe em risco a segurança do trânsito.",
-  "pegadinha": "Estender a avaliação a todos os casos de reciclagem.",
-  "conhecimento": "Avaliação psicológica: incisos III, IV e V do art. 268; a suspensão fica de fora.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-21",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "condutor que põe em risco o trânsito",
-  "dificuldade": 5,
-  "enunciado": "A submissão ao curso de reciclagem do condutor que esteja colocando em risco a segurança do trânsito prescinde de suspensão do direito de dirigir e é acompanhada de avaliação psicológica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 268, V, permite o curso a qualquer tempo nessa hipótese, sem suspensão, pontos ou condenação. O parágrafo único acrescenta a avaliação psicológica.",
-  "pegadinha": "Exigir suspensão anterior para impor o curso.",
-  "conhecimento": "Risco à segurança do trânsito: reciclagem a qualquer tempo, com avaliação psicológica.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-22",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "sinistro grave e processo judicial",
-  "dificuldade": 5,
-  "enunciado": "O condutor que tenha contribuído para sinistro grave só pode ser submetido ao curso de reciclagem depois de concluído o processo judicial sobre o fato.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 268, III, manda aplicar o curso independentemente de processo judicial. O que importa é ter contribuído para o sinistro grave.",
-  "pegadinha": "Misturar com a hipótese da condenação por delito de trânsito.",
-  "conhecimento": "Sinistro grave com contribuição do condutor: reciclagem sem esperar a Justiça.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-23",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "nova opção pelo curso preventivo",
-  "dificuldade": 5,
-  "enunciado": "O motorista profissional que optar pelo curso preventivo de reciclagem não poderá fazer nova opção por ele no período de doze meses.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O curso preventivo elimina os pontos e evita a suspensão. Para que não seja usado sem limite, o CTB impede nova opção dentro de doze meses (art. 261, § 7º).",
-  "pegadinha": "Pensar que o curso pode ser refeito sempre que os pontos voltarem.",
-  "conhecimento": "Curso preventivo: uma opção a cada período de doze meses.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-24",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "pontos na advertência",
-  "dificuldade": 5,
-  "enunciado": "A penalidade de advertência por escrito dispensa o infrator do pagamento da multa, mas mantém o registro dos pontos da infração no prontuário.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A advertência entra no lugar da multa e não gera pontos. Ela é registrada apenas para que se saiba que o infrator já recebeu o benefício.",
-  "pegadinha": "Achar que o benefício alcança só o valor da multa.",
-  "conhecimento": "Advertência por escrito: sem multa e sem pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-25",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Curso de reciclagem e advertência por escrito",
-  "subassunto": "devolução da CNH",
-  "dificuldade": 5,
-  "enunciado": "Cumprido o prazo da suspensão, a CNH só é devolvida ao condutor depois de realizado também o curso de reciclagem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O CTB exige as duas coisas: cumprir a penalidade e fazer o curso (art. 261, § 2º). Terminado só o prazo, o condutor continua sem poder dirigir.",
-  "pegadinha": "Considerar que o fim do prazo, sozinho, encerra a restrição.",
-  "conhecimento": "Devolução da CNH: prazo cumprido e curso de reciclagem feito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-01",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "passageiro de ônibus sem cinto",
-  "dificuldade": 5,
-  "enunciado": "Em linha regular interestadual de ônibus, a infração praticada pelo passageiro que viaja sem o cinto de segurança não gera pontos para o condutor do veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 259, § 4º, I, retira do condutor os pontos das infrações praticadas por passageiros do transporte rodoviário de longa distância. A infração existe, mas a pontuação não recai sobre ele.",
-  "pegadinha": "No carro particular, a falta do cinto do passageiro gera pontos ao condutor.",
-  "conhecimento": "Infração do passageiro de ônibus de longa distância: sem pontos para o condutor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-02",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "pontos e multa agravada",
-  "dificuldade": 5,
-  "enunciado": "A infração gravíssima punida com multa multiplicada por três gera vinte e um pontos no prontuário do condutor, pois o fator multiplicador também se aplica à pontuação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O fator multiplicador atinge só o valor da multa. A infração gravíssima vale sete pontos, qualquer que seja o agravamento da multa (arts. 258, § 2º, e 259).",
-  "pegadinha": "Multiplicar os pontos junto com o dinheiro.",
-  "conhecimento": "Fator multiplicador altera o valor da multa, nunca os pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-03",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "quando a multa é agravada",
-  "dificuldade": 5,
-  "enunciado": "O enquadramento de uma infração como gravíssima não basta, por si só, para que a multa seja multiplicada, pois o fator precisa estar previsto no CTB para aquela infração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Há infrações gravíssimas com multa simples, como transportar criança sem as normas de segurança. O fator multiplicador só vale onde o próprio artigo o prevê (art. 258, § 2º).",
-  "pegadinha": "Associar toda gravíssima à multa multiplicada.",
-  "conhecimento": "Multa agravada depende de previsão expressa no artigo da infração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-04",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "objeto atirado do veículo",
-  "dificuldade": 5,
-  "enunciado": "O condutor que atira uma lata vazia pela janela do carro comete infração leve, desde que nenhum outro usuário da via seja atingido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Atirar do veículo ou abandonar na via objetos ou substâncias é infração média (art. 172). A lei não exige que alguém seja atingido nem reduz a natureza quando não há dano.",
-  "pegadinha": "A condição sobre o dano foi inventada e parece razoável.",
-  "conhecimento": "Atirar ou abandonar objetos na via: infração média (art. 172).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-05",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "soma de pontos",
-  "dificuldade": 5,
-  "enunciado": "Um condutor identificado que cometeu uma infração grave, uma infração média e, em outra data, disputou corrida na via soma nove pontos no prontuário em razão dessas três infrações.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A grave vale cinco pontos e a média vale quatro, o que dá nove. Disputar corrida é gravíssima, mas já é punida de forma específica com a suspensão e, por isso, não soma pontos (art. 259, § 4º, III).",
-  "pegadinha": "Somar os sete pontos da gravíssima e chegar a dezesseis.",
-  "conhecimento": "Infração punida de forma específica com suspensão não gera pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-06",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "quem arrecada a multa",
-  "dificuldade": 5,
-  "enunciado": "A multa por infração cometida em rodovia federal, com veículo registrado em outra unidade da Federação, é imposta e arrecadada pelo órgão executivo de trânsito do local de registro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem impõe e arrecada é o órgão com circunscrição sobre a via onde a infração ocorreu (art. 260). O órgão de registro do veículo pode ser comunicado e notificar o proprietário.",
-  "pegadinha": "Dar importância ao registro do veículo, e não ao local da infração.",
-  "conhecimento": "Multa: impõe e arrecada quem tem circunscrição sobre a via da infração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-07",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "veículo licenciado no exterior",
-  "dificuldade": 5,
-  "enunciado": "A multa por infração cometida com veículo licenciado no exterior, em trânsito no território nacional, deve ser paga antes da saída do País, respeitado o princípio da reciprocidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a regra do art. 260, § 4º. Depois que o veículo cruza a fronteira, a cobrança ficaria muito difícil, e por isso o pagamento vem antes.",
-  "pegadinha": "Supor que a multa é enviada ao país de origem.",
-  "conhecimento": "Veículo do exterior: multa paga antes de sair do País, com reciprocidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-09-1-08",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "conceito de infração de trânsito",
-  "dificuldade": 5,
-  "enunciado": "Constitui infração de trânsito somente a inobservância de preceito do próprio CTB, não alcançando o descumprimento da legislação complementar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 161 inclui as duas coisas: os preceitos do Código e os da legislação complementar. O infrator fica sujeito às penalidades e às medidas indicadas em cada artigo.",
-  "pegadinha": "A palavra “somente” restringe o que a lei ampliou.",
-  "conhecimento": "Infração: descumprir preceito do CTB ou da legislação complementar (art. 161).",
   "origem": "inedita"
  }
 ];

@@ -3,6 +3,226 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_10: QuestaoCurso[] = [
  {
+  "id": "mn-especial-09-2-26",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação: categorias e requisitos",
+  "subassunto": "autorização para ciclomotor",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o veículo tem motor.",
+  "enunciado": "Compete aos Municípios conceder a autorização para conduzir veículos de propulsão humana e de tração animal, bem como regulamentar a autorização para conduzir ciclomotores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A bicicleta e a carroça ficam mesmo com os Municípios, pelo art. 141, § 1º. Já a autorização para conduzir ciclomotores é regulamentada pelo Contran. O ciclomotor tem motor e segue a regra nacional.",
+  "pegadinha": "Pôr o ciclomotor junto com a bicicleta por ser um veículo pequeno.",
+  "conhecimento": "Propulsão humana e tração animal: Município; ciclomotor: regras do Contran (art. 141).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-01",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "plantas ornamentais: forma culposa",
+  "dificuldade": 5,
+  "raciocinio": "Procurar se o tipo tem parágrafo de forma culposa.",
+  "enunciado": "O motorista que, por descuido ao manobrar o caminhão, destrói plantas de ornamentação de uma praça pública pode responder por crime ambiental na modalidade culposa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 49 da Lei nº 9.605/1998 pune quem destrói ou danifica plantas de ornamentação de logradouros públicos. O parágrafo único prevê a forma culposa, com pena de um a seis meses, ou multa.",
+  "pegadinha": "Achar que dano a planta de praça só é crime se for intencional.",
+  "conhecimento": "Plantas ornamentais de logradouro público: crime doloso e também culposo (art. 49).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-02",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "desmatamento para subsistência",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a finalidade é a sobrevivência imediata da família.",
+  "enunciado": "O desmatamento de floresta nativa em terra devoluta, sem autorização do órgão competente, configura crime ainda que seja necessário à subsistência imediata pessoal do agente e de sua família.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 50-A pune quem desmata floresta em terras públicas ou devolutas sem autorização. Mas o § 1º diz que não é crime a conduta necessária à subsistência imediata pessoal do agente ou de sua família.",
+  "pegadinha": "Esquecer a exclusão expressa da subsistência.",
+  "conhecimento": "Desmatar terra pública ou devoluta: crime, salvo para subsistência imediata do agente ou da família (art. 50-A, § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-03",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "transporte de produto perigoso",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei pune a conduta em si ou só o resultado.",
+  "enunciado": "Transportar produto perigoso em desacordo com as exigências estabelecidas em lei ou regulamento configura crime ambiental punido com reclusão, ainda que não ocorra vazamento nem dano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 56 pune quem transporta produto ou substância tóxica, perigosa ou nociva fora das exigências legais, com reclusão de um a quatro anos e multa. É crime de perigo: não depende de dano.",
+  "pegadinha": "Exigir vazamento ou dano para haver crime.",
+  "conhecimento": "Art. 56: transporte irregular de produto perigoso é crime, mesmo sem acidente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-04",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "produto perigoso: forma culposa",
+  "dificuldade": 5,
+  "raciocinio": "Procurar o parágrafo do crime culposo no artigo.",
+  "enunciado": "O transporte de substância tóxica em desacordo com as normas só é punível a título de dolo, de modo que o motorista que age por negligência responde apenas na esfera administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 56, § 3º, prevê a forma culposa: detenção de seis meses a um ano e multa. Por isso, o motorista negligente também pode responder criminalmente.",
+  "pegadinha": "Supor que o crime de produto perigoso não tem forma culposa.",
+  "conhecimento": "Produto perigoso: há crime doloso (reclusão) e culposo (detenção) no art. 56.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-05",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "poluição hídrica qualificada",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o parágrafo traz uma pena nova.",
+  "enunciado": "A poluição hídrica que torna necessária a interrupção do abastecimento público de água de uma comunidade recebe a mesma pena da forma simples do crime de poluição, apenas com aumento de um sexto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "É poluição qualificada (art. 54, § 2º, III), com pena própria de reclusão de um a cinco anos e multa. A forma simples tem reclusão de um a quatro anos.",
+  "pegadinha": "Tratar a qualificadora como simples causa de aumento.",
+  "conhecimento": "Poluição que interrompe o abastecimento de água: forma qualificada, reclusão de 1 a 5 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-06",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "omissão de medidas de precaução",
+  "dificuldade": 5,
+  "raciocinio": "Ver a qual parágrafo o § 3º remete a pena.",
+  "enunciado": "Incorre nas penas da poluição qualificada quem deixa de adotar, quando assim o exigir a autoridade competente, medidas de precaução em caso de risco de dano ambiental grave ou irreversível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 54, § 3º, dá a quem se omite diante da exigência da autoridade as mesmas penas do § 2º: reclusão de um a cinco anos e multa. A omissão é punida como a poluição qualificada.",
+  "pegadinha": "Achar que omissão tem pena menor que a poluição comum.",
+  "conhecimento": "Não adotar a precaução exigida pela autoridade: mesma pena da poluição qualificada (art. 54, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-07",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "aumento por morte na poluição",
+  "dificuldade": 5,
+  "raciocinio": "Ordenar os resultados do menos grave ao mais grave.",
+  "enunciado": "Nos crimes dolosos de poluição, se do fato resultar a morte de uma pessoa, a pena é aumentada de um terço até a metade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 58 prevê aumento até o dobro se resultar morte. O aumento de um terço até a metade é para lesão corporal grave, e o de um sexto a um terço, para dano irreversível ao meio ambiente.",
+  "pegadinha": "Trocar a fração da morte pela da lesão grave.",
+  "conhecimento": "Art. 58: dano irreversível, 1/6 a 1/3; lesão grave, 1/3 até a metade; morte, até o dobro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-08",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "laudo ambiental falso",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei fala em inclusive por omissão.",
+  "enunciado": "O engenheiro que apresenta ao órgão ambiental, em processo de licenciamento, laudo parcialmente falso por omissão de informações comete crime punido com reclusão, que admite também a forma culposa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 69-A pune quem apresenta estudo, laudo ou relatório total ou parcialmente falso ou enganoso, inclusive por omissão, com reclusão de três a seis anos. O § 1º prevê a forma culposa, com detenção de um a três anos.",
+  "pegadinha": "Achar que a omissão de dados não basta para o crime.",
+  "conhecimento": "Laudo ambiental falso ou omisso: reclusão de 3 a 6 anos; culposo, detenção de 1 a 3 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-09",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "madeira de lei",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar quem define o que é madeira de lei.",
+  "enunciado": "Cortar madeira de lei para fins energéticos, em desacordo com as determinações legais, configura crime cuja classificação da madeira como de lei depende de laudo pericial em cada caso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 45 fala em madeira de lei assim classificada por ato do Poder Público. A classificação vem de ato oficial, e não de perícia caso a caso.",
+  "pegadinha": "Trocar o ato do Poder Público por laudo pericial.",
+  "conhecimento": "Madeira de lei: definida por ato do Poder Público (art. 45).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-1-10",
+  "materia": "especial",
+  "aula": "especial-01",
+  "topico": "Crimes contra a flora, poluição e outros ambientais",
+  "subassunto": "licença concedida por negligência",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o art. 67 tem forma culposa.",
+  "enunciado": "O funcionário público que, por negligência, concede licença ambiental em desacordo com as normas comete o crime previsto na lei ambiental em sua forma culposa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 67 pune o funcionário que concede licença, autorização ou permissão em desacordo com as normas ambientais. O parágrafo único prevê a forma culposa, com detenção de três meses a um ano, sem prejuízo da multa.",
+  "pegadinha": "Achar que o erro do funcionário sem intenção é só falta disciplinar.",
+  "conhecimento": "Licença ambiental indevida: crime do funcionário, doloso ou culposo (art. 67).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-especial-10-1-11",
   "materia": "especial",
   "aula": "especial-01",
@@ -600,6 +820,26 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "O art. 112, § 5º, da LEP diz que o tráfico privilegiado não é hediondo nem equiparado. Por isso segue os percentuais comuns de progressão.",
   "pegadinha": "Tratar todo tráfico como equiparado a hediondo.",
   "conhecimento": "Tráfico privilegiado não é hediondo: percentuais comuns (art. 112, § 5º, LEP).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-12-2-01",
+  "materia": "especial",
+  "aula": "especial-04",
+  "topico": "Documentos de identificação pessoal",
+  "subassunto": "Rol exemplificativo de documentos",
+  "dificuldade": 5,
+  "raciocinio": "Ler a palavra inclusive no art. 1º e aplicar o prazo de cinco dias a qualquer documento de identificação.",
+  "enunciado": "Por não constarem do rol expresso da lei de retenção de documentos, a carteira nacional de habilitação e o passaporte podem ser retidos por empresa privada além de cinco dias, sem ordem judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lista do art. 1º da Lei nº 5.553/1968 é só de exemplos (o texto usa a palavra inclusive). A proibição alcança qualquer documento de identificação pessoal, o que abrange a habilitação e o passaporte; passados os cinco dias, só a ordem judicial autoriza a retenção.",
+  "pegadinha": "Tratar a lista do art. 1º como fechada, deixando de fora a habilitação e o passaporte.",
+  "conhecimento": "A proibição vale para qualquer documento de identificação; a lista da lei apenas exemplifica.",
   "origem": "inedita"
  },
  {
@@ -3403,6 +3643,26 @@ export const FX_10: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-geopolitica-x02-2-01",
+  "materia": "geopolitica",
+  "aula": "geopolitica-02",
+  "topico": "Problemas urbanos e mobilidade",
+  "subassunto": "Componentes do saneamento básico",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as cinco frentes do saneamento e ver que a frase exclui duas delas.",
+  "enunciado": "O saneamento básico abrange o abastecimento de água, a coleta e o tratamento de esgotos e a destinação final dos resíduos sólidos, mas não inclui a drenagem das águas da chuva nem o controle de vetores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O conceito de saneamento básico reúne cinco frentes: abastecimento de água; coleta, tratamento e destino final dos esgotos; coleta, tratamento e destino adequado dos resíduos sólidos; drenagem das águas da chuva; e controle de vetores, como ratos e insetos transmissores de doenças.",
+  "pegadinha": "Lembrar só de água, esgoto e lixo e esquecer a drenagem e o controle de vetores.",
+  "conhecimento": "Saneamento básico: água, esgoto, resíduos sólidos, drenagem da chuva e controle de vetores.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-info-03-1-01",
   "materia": "info",
   "aula": "info-10",
@@ -4420,6 +4680,26 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "Houve continuidade normativo-típica: o art. 337-E do CP sucedeu o antigo art. 89 da Lei 8.666/1993, e a conduta não deixou de ser crime, o que afasta a abolitio criminis. Como a pena nova (reclusão de 4 a 8 anos) é mais grave que a antiga (detenção de 3 a 5 anos), ela não retroage aos fatos anteriores.",
   "pegadinha": "A revogação do artigo antigo sugere abolitio criminis.",
   "conhecimento": "Contratação direta ilegal: continuidade normativo-típica; a pena nova, mais grave, não retroage.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-12-2-01",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Crimes contra a administração da Justiça e as finanças públicas",
+  "subassunto": "Motim de presos",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem pode cometer o crime, se exige resultado e o que acontece com a violência empregada.",
+  "enunciado": "O motim de presos só pode ser praticado por pessoas presas, em grupo, e exige a efetiva perturbação da ordem ou da disciplina da prisão; se houver violência, a pena a ela correspondente se soma à do motim.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No art. 354 do Código Penal, os presos se amotinam e perturbam a ordem ou a disciplina da prisão: só presos podem cometer, em concurso de várias pessoas, e o crime é material. A pena é de detenção de seis meses a dois anos, além da pena correspondente à violência.",
+  "pegadinha": "Achar que o simples ajuste entre os presos, sem perturbar a ordem da prisão, já consuma o motim.",
+  "conhecimento": "Motim: crime próprio de presos, coletivo, material e com soma da pena da violência.",
   "origem": "inedita"
  },
  {
@@ -5720,286 +6000,6 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "Quando a vítima é menor, mas tem catorze anos ou mais, ou tem a capacidade de resistência diminuída, a pena é duplicada. A mesma duplicação vale para motivo egoístico, torpe ou fútil. Se a vítima tem menos de catorze anos, a solução é outra: o agente pode responder por lesão gravíssima ou homicídio.",
   "pegadinha": "A causa de aumento existe, mas a fração do item está errada.",
   "conhecimento": "Vítima menor, de catorze a dezessete anos: pena duplicada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-14",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Suicídio, infanticídio e aborto",
-  "subassunto": "Induzimento ao suicídio: líder de grupo",
-  "dificuldade": 5,
-  "raciocinio": "Separe o meio usado, internet ou transmissão, da posição do agente, líder ou administrador.",
-  "enunciado": "A pena do induzimento, da instigação ou do auxílio a suicídio ou a automutilação aumenta de metade se o agente é líder, coordenador ou administrador de grupo, de comunidade ou de rede virtual, ou por estes responsável.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei prevê esse aumento de metade para quem comanda ou administra grupos e redes virtuais usados para estimular suicídio ou automutilação. Ele é distinto do aumento de até o dobro pelo uso da internet, da rede social ou da transmissão em tempo real.",
-  "pegadinha": "Há dois aumentos ligados ao ambiente virtual, e o item cobra o do líder, que é de metade.",
-  "conhecimento": "Líder ou administrador de grupo ou rede virtual: aumento de metade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-15",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Suicídio, infanticídio e aborto",
-  "subassunto": "Infanticídio culposo",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se a mãe quis a morte; se não quis, sai do infanticídio e cai no homicídio culposo.",
-  "enunciado": "Não existe infanticídio culposo; segundo a doutrina majoritária, a mãe que, por descuido e sob influência do estado puerperal, causa a morte do recém-nascido logo após o parto responde por homicídio culposo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O infanticídio só é punido na forma dolosa, e a lei não prevê modalidade culposa. Como a morte culposa de alguém está prevista no homicídio culposo, a doutrina majoritária aplica esse tipo. Há posição minoritária que considera o fato atípico, por causa do estado puerperal.",
-  "pegadinha": "O estado puerperal faz pensar que tudo o que a mãe causar nesse período será infanticídio.",
-  "conhecimento": "Infanticídio: só doloso. Morte culposa do recém-nascido pela mãe: homicídio culposo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-16",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Suicídio, infanticídio e aborto",
-  "subassunto": "Infanticídio e erro sobre a pessoa",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte quem a mãe queria matar; se era o próprio filho, responde por infanticídio.",
-  "enunciado": "A mãe que, sob influência do estado puerperal, mata outro recém-nascido no berçário, supondo ser o próprio filho, responde por homicídio, pois a vítima efetiva não era seu filho, elementar do infanticídio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No erro sobre a pessoa, consideram-se as qualidades da vítima que o agente queria atingir, e não as da que foi atingida. Como a mãe queria matar o próprio filho, sob influência do estado puerperal, responde por infanticídio, ainda que tenha matado outra criança.",
-  "pegadinha": "A vítima real não ser filho da mãe parece afastar a elementar, mas a lei manda olhar a vítima visada.",
-  "conhecimento": "Erro sobre a pessoa: vale a vítima que se queria atingir.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-17",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Suicídio, infanticídio e aborto",
-  "subassunto": "Infanticídio durante o parto",
-  "dificuldade": 5,
-  "raciocinio": "Veja se o parto já tinha começado; se tinha, não é mais aborto.",
-  "enunciado": "A mãe que, sob influência do estado puerperal, mata o filho durante o trabalho de parto, antes mesmo da expulsão completa, comete infanticídio, e não aborto, pois o parto já se iniciou.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O infanticídio alcança a morte do filho durante o parto ou logo após. Depois que o parto começa, já não se fala em aborto, que é a interrupção da gravidez com morte do produto da concepção antes do parto. Por isso, a morte durante o trabalho de parto, sob influência do estado puerperal, é infanticídio.",
-  "pegadinha": "O filho ainda não ter saído por completo faz pensar em aborto.",
-  "conhecimento": "Antes do parto: aborto. Durante o parto ou logo após, sob estado puerperal: infanticídio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-18",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Suicídio, infanticídio e aborto",
-  "subassunto": "Aborto necessário praticado por enfermeira",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte quem fez o procedimento; se não foi médico, a base é o estado de necessidade.",
-  "enunciado": "A enfermeira que, sem médico disponível, interrompe a gravidez para salvar a gestante de perigo atual de morte é beneficiada pelo aborto necessário, causa específica de exclusão do crime prevista para essa situação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O aborto necessário, previsto no Código Penal, exige que seja feito por médico. A enfermeira não está nessa regra. Ela pode ficar sem punição, mas pelo estado de necessidade, excludente geral de ilicitude, se presentes o perigo atual e a falta de outro meio.",
-  "pegadinha": "O resultado, ficar sem pena, até pode ser o mesmo; o erro está no fundamento.",
-  "conhecimento": "Aborto necessário: só o médico. Outra pessoa: pode haver estado de necessidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-19",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Suicídio, infanticídio e aborto",
-  "subassunto": "Aborto necessário sem consentimento",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte qual é a hipótese; se é risco de vida da gestante, o consentimento não é exigido.",
-  "enunciado": "No aborto necessário, praticado por médico quando não há outro meio de salvar a vida da gestante, a lei não exige o consentimento dela nem de seu representante, ao contrário do que ocorre no aborto de gravidez resultante de estupro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei exige consentimento da gestante, ou do representante legal se ela for incapaz, apenas no aborto de gravidez resultante de estupro. No aborto necessário, a prioridade é salvar a vida da gestante, e o médico pode agir mesmo sem esse consentimento.",
-  "pegadinha": "Parece natural exigir consentimento sempre, mas a lei só o pede na hipótese de estupro.",
-  "conhecimento": "Aborto necessário: dispensa consentimento. Aborto por estupro: exige consentimento.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-20",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Suicídio, infanticídio e aborto",
-  "subassunto": "Aumento pelo resultado no aborto",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte quem sofreu o resultado e quem o causou; se foi a própria gestante, não há aumento.",
-  "enunciado": "A gestante que pratica autoaborto e, em razão dos meios empregados, sofre lesão corporal de natureza grave tem a pena aumentada de um terço, nos termos da forma majorada prevista para o crime de aborto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O aumento de um terço pela lesão grave e a duplicação pela morte só se aplicam ao aborto praticado por terceiro, com ou sem consentimento da gestante. A própria gestante não sofre esse aumento, pois o Direito Penal não pune a autolesão.",
-  "pegadinha": "O aumento existe, mas o item o aplica a quem a lei não alcança.",
-  "conhecimento": "Aumento por lesão grave ou morte: só para o terceiro que provoca o aborto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-21",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Lesão corporal",
-  "subassunto": "Perigo de vida",
-  "dificuldade": 5,
-  "raciocinio": "Procure no caso a prova do risco efetivo de morte; sem ela, não há essa qualificadora.",
-  "enunciado": "A qualificadora do perigo de vida na lesão corporal exige probabilidade concreta e imediata de morte, comprovada por perícia, não bastando que o golpe atinja região do corpo em que ferimentos costumam ser fatais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O perigo de vida é perigo concreto: precisa ficar demonstrado, em regra por laudo, que a vítima correu risco real e atual de morrer. A simples sede da lesão, como peito ou cabeça, não basta. Se não houver esse risco efetivo, a lesão não será grave por esse motivo.",
-  "pegadinha": "A região atingida impressiona, mas a lei pede o perigo real, e não o presumido.",
-  "conhecimento": "Perigo de vida: risco concreto de morte, provado por perícia.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-22",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Lesão corporal",
-  "subassunto": "Ação penal na lesão culposa",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que a lei citou duas lesões: a leve e a culposa.",
-  "enunciado": "A lesão corporal culposa é crime de ação penal pública incondicionada, sendo somente a lesão corporal dolosa de natureza leve dependente de representação da vítima, segundo a Lei dos Juizados Especiais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Lei dos Juizados Especiais exige representação tanto para a lesão corporal dolosa leve quanto para a lesão corporal culposa. A exceção mais conhecida é a lesão praticada com violência doméstica contra a mulher, que é de ação incondicionada.",
-  "pegadinha": "O item lembra da lesão leve e esquece a culposa, que está na mesma regra.",
-  "conhecimento": "Lesão leve dolosa e lesão culposa: as duas dependem de representação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-01",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Conflito aparente e classificação das normas penais",
-  "subassunto": "Normas permissivas",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte o que a norma faz: se autoriza a conduta, é permissiva; se só define um termo, é explicativa.",
-  "enunciado": "As normas que afastam a ilicitude, como a legítima defesa e o estrito cumprimento de dever legal, classificam-se como normas penais não incriminadoras explicativas, já que apenas esclarecem o alcance de conceitos usados nos tipos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As excludentes de ilicitude são normas não incriminadoras permissivas, também chamadas justificantes: autorizam uma conduta que, em tese, seria típica. Explicativas, ou complementares, são as que apenas esclarecem um conceito, como a definição de funcionário público. Nenhuma das duas cria crime ou comina pena, mas cada uma cumpre papel diferente.",
-  "pegadinha": "O item acerta ao dizer que são não incriminadoras e erra apenas a espécie.",
-  "conhecimento": "Excludente de ilicitude: norma permissiva. Definição legal de um termo: norma explicativa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-02",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Conflito aparente e classificação das normas penais",
-  "subassunto": "Normas explicativas",
-  "dificuldade": 5,
-  "raciocinio": "Veja se o trecho tem pena; sem pena e apenas com definição, é norma explicativa.",
-  "enunciado": "O dispositivo que define o que se compreende pela expressão casa, para fins do crime de violação de domicílio, é norma penal não incriminadora explicativa, ainda que esteja no mesmo artigo que descreve a conduta criminosa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O parágrafo que diz o que se entende por casa (compartimento habitado, aposento ocupado de habitação coletiva, compartimento fechado ao público onde alguém exerce profissão) não descreve conduta nem comina pena. Ele só esclarece o alcance do tipo. Por isso é norma explicativa, mesmo estando dentro do artigo incriminador.",
-  "pegadinha": "Estar no mesmo artigo do crime leva a crer que o trecho também é incriminador.",
-  "conhecimento": "A posição no texto não muda a natureza: quem só define termo é norma explicativa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-03",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Conflito aparente e classificação das normas penais",
-  "subassunto": "Norma penal em branco homovitelina e heterovitelina",
-  "dificuldade": 5,
-  "raciocinio": "Primeiro veja a natureza do complemento, lei ou ato; se é lei, veja se vem do mesmo diploma ou de outro.",
-  "enunciado": "O crime de contrair casamento induzindo em erro essencial o outro contraente é norma penal em branco homogênea heterovitelina, pois o conceito de erro essencial provém de lei, porém de outro ramo do direito, a lei civil.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na norma penal em branco homogênea, o complemento tem a mesma natureza da norma penal: é lei. Se a lei que completa está no mesmo diploma, a norma é homovitelina; se está em diploma de outro ramo, como o Código Civil, é heterovitelina. No crime citado, o sentido de erro essencial vem da lei civil, daí a classificação.",
-  "pegadinha": "Heterovitelina não é o mesmo que heterogênea: esta usa ato infralegal, aquela usa lei de outro ramo.",
-  "conhecimento": "Homogênea: complemento é lei. Homovitelina: mesmo diploma. Heterovitelina: diploma de outro ramo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-04",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Conflito aparente e classificação das normas penais",
-  "subassunto": "Norma penal em branco heterogênea e reserva legal",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte quem define o núcleo do crime e a pena: se é a lei, a técnica é válida.",
-  "enunciado": "Prevalece na doutrina e na jurisprudência que a norma penal em branco heterogênea ofende a reserva legal, pois permite que a conduta proibida seja definida por ato infralegal, como portaria de órgão do Poder Executivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O entendimento dominante admite a norma penal em branco heterogênea: o núcleo da proibição e a pena estão na lei, e o ato infralegal só detalha um dado técnico e mutável, como a lista de substâncias proibidas da agência sanitária federal. O que a reserva legal não aceita é que o ato infralegal crie a conduta ou a pena.",
-  "pegadinha": "Parece lógico que uma portaria não possa interferir em crime, mas completar não é criar.",
-  "conhecimento": "A lei traz o núcleo e a pena; o ato infralegal só completa o dado técnico.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x04-1-05",
-  "materia": "penal",
-  "aula": "penal-02",
-  "topico": "Conflito aparente e classificação das normas penais",
-  "subassunto": "Especialidade",
-  "dificuldade": 5,
-  "raciocinio": "Ache o elemento a mais: se o objeto é droga, o tipo especial afasta o geral.",
-  "enunciado": "A importação clandestina de cocaína configura tráfico de drogas, e não contrabando, ainda que a droga seja mercadoria de importação proibida, por aplicação do princípio da especialidade no conflito aparente de normas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O contrabando pune importar ou exportar mercadoria proibida, de forma genérica. O tráfico também traz o verbo importar, mas com um elemento a mais: o objeto é droga. Como o tipo do tráfico tem todos os elementos do contrabando e mais um elemento especializante, ele prevalece.",
-  "pegadinha": "A droga é, de fato, mercadoria proibida, o que faz parecer que os dois crimes concorrem.",
-  "conhecimento": "Importar droga: tráfico, norma especial. Importar outra mercadoria proibida: contrabando, norma geral.",
   "origem": "inedita"
  }
 ];

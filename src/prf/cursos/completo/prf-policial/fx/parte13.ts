@@ -3,6 +3,386 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_13: QuestaoCurso[] = [
  {
+  "id": "mn-transito-07-1-14",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "indicação do principal condutor",
+  "dificuldade": 5,
+  "enunciado": "A indicação do principal condutor pelo proprietário só produz a inscrição do nome no Renavam depois de aceita pela pessoa indicada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O proprietário pode indicar, mas ninguém vira principal condutor sem concordar. Depois da aceitação, o nome entra em campo próprio do cadastro do veículo (art. 257, § 10).",
+  "pegadinha": "Tratar a indicação como ato só do proprietário.",
+  "conhecimento": "Principal condutor: indicação do proprietário e aceitação do indicado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-15",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "exclusão do principal condutor",
+  "dificuldade": 5,
+  "enunciado": "Uma vez inscrito no Renavam, o principal condutor só pode ser excluído do cadastro a pedido do proprietário do veículo ou em razão da transferência da propriedade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O próprio principal condutor também pode pedir a exclusão. Ela ocorre ainda quando outro principal condutor é indicado (art. 257, § 11).",
+  "pegadinha": "As duas hipóteses citadas são verdadeiras, mas não são as únicas.",
+  "conhecimento": "Exclusão: venda do veículo, pedido do condutor ou do proprietário e nova indicação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-16",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "condutor sem categoria compatível",
+  "dificuldade": 5,
+  "enunciado": "Cabe ao proprietário a responsabilidade pela infração referente à falta de habilitação compatível daquele que conduz o seu veículo, quando ela for exigida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 257, § 2º, coloca a habilitação legal e compatível dos condutores entre os deveres do proprietário. Antes de entregar o veículo, ele deve conferir se a categoria do documento serve.",
+  "pegadinha": "Achar que tudo o que envolve a CNH é só do condutor.",
+  "conhecimento": "Habilitação compatível de quem conduz: dever do proprietário (art. 257, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-17",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "início do prazo de indicação",
+  "dificuldade": 5,
+  "enunciado": "Quando a identificação do infrator não é imediata, o proprietário tem trinta dias, contados da data da infração, para apresentá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "São trinta dias, mas contados da notificação da autuação (art. 257, § 7º). Se a contagem começasse na data da infração, o prazo poderia acabar antes de o proprietário saber da autuação.",
+  "pegadinha": "O número está certo; o início da contagem, não.",
+  "conhecimento": "Indicação do condutor: trinta dias da notificação da autuação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-18",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "condutor identificado na abordagem",
+  "dificuldade": 5,
+  "enunciado": "Se o condutor for identificado na abordagem, a empresa proprietária do veículo não se sujeita à nova multa por falta de identificação do infrator.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A nova multa pune a pessoa jurídica que deixa de apresentar o infrator desconhecido (art. 257, § 8º). Se o agente já identificou o condutor no local, não há nada a indicar.",
+  "pegadinha": "Aplicar a nova multa a toda infração com veículo de empresa.",
+  "conhecimento": "Multa por não indicar condutor: só quando o infrator não foi identificado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-19",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Responsabilidade pelas infrações",
+  "subassunto": "licenciamento atrasado",
+  "dificuldade": 5,
+  "enunciado": "Se o veículo sem licenciamento for conduzido por pessoa que não seja a sua proprietária, a infração caberá ao condutor, por ter sido praticada na direção do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O licenciamento é condição prévia para o veículo circular, e cuidar dela é dever do proprietário (art. 257, § 2º). Ao condutor cabem os atos de direção, como avançar o sinal.",
+  "pegadinha": "O veículo estava em movimento, mas a falha é anterior à direção.",
+  "conhecimento": "Regularização prévia do veículo: responde o proprietário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-20",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Curso de reciclagem e advertência por escrito",
+  "subassunto": "avaliação psicológica do suspenso",
+  "dificuldade": 5,
+  "enunciado": "O condutor suspenso do direito de dirigir deve, só por esse motivo, submeter-se tanto ao curso de reciclagem quanto à avaliação psicológica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A suspensão obriga ao curso, mas não à avaliação psicológica. Esta é exigida de quem contribuiu para sinistro grave, foi condenado por delito de trânsito ou põe em risco a segurança do trânsito.",
+  "pegadinha": "Estender a avaliação a todos os casos de reciclagem.",
+  "conhecimento": "Avaliação psicológica: incisos III, IV e V do art. 268; a suspensão fica de fora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-21",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Curso de reciclagem e advertência por escrito",
+  "subassunto": "condutor que põe em risco o trânsito",
+  "dificuldade": 5,
+  "enunciado": "A submissão ao curso de reciclagem do condutor que esteja colocando em risco a segurança do trânsito prescinde de suspensão do direito de dirigir e é acompanhada de avaliação psicológica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 268, V, permite o curso a qualquer tempo nessa hipótese, sem suspensão, pontos ou condenação. O parágrafo único acrescenta a avaliação psicológica.",
+  "pegadinha": "Exigir suspensão anterior para impor o curso.",
+  "conhecimento": "Risco à segurança do trânsito: reciclagem a qualquer tempo, com avaliação psicológica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-22",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Curso de reciclagem e advertência por escrito",
+  "subassunto": "sinistro grave e processo judicial",
+  "dificuldade": 5,
+  "enunciado": "O condutor que tenha contribuído para sinistro grave só pode ser submetido ao curso de reciclagem depois de concluído o processo judicial sobre o fato.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 268, III, manda aplicar o curso independentemente de processo judicial. O que importa é ter contribuído para o sinistro grave.",
+  "pegadinha": "Misturar com a hipótese da condenação por delito de trânsito.",
+  "conhecimento": "Sinistro grave com contribuição do condutor: reciclagem sem esperar a Justiça.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-23",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Curso de reciclagem e advertência por escrito",
+  "subassunto": "nova opção pelo curso preventivo",
+  "dificuldade": 5,
+  "enunciado": "O motorista profissional que optar pelo curso preventivo de reciclagem não poderá fazer nova opção por ele no período de doze meses.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O curso preventivo elimina os pontos e evita a suspensão. Para que não seja usado sem limite, o CTB impede nova opção dentro de doze meses (art. 261, § 7º).",
+  "pegadinha": "Pensar que o curso pode ser refeito sempre que os pontos voltarem.",
+  "conhecimento": "Curso preventivo: uma opção a cada período de doze meses.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-24",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Curso de reciclagem e advertência por escrito",
+  "subassunto": "pontos na advertência",
+  "dificuldade": 5,
+  "enunciado": "A penalidade de advertência por escrito dispensa o infrator do pagamento da multa, mas mantém o registro dos pontos da infração no prontuário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A advertência entra no lugar da multa e não gera pontos. Ela é registrada apenas para que se saiba que o infrator já recebeu o benefício.",
+  "pegadinha": "Achar que o benefício alcança só o valor da multa.",
+  "conhecimento": "Advertência por escrito: sem multa e sem pontos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-25",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Curso de reciclagem e advertência por escrito",
+  "subassunto": "devolução da CNH",
+  "dificuldade": 5,
+  "enunciado": "Cumprido o prazo da suspensão, a CNH só é devolvida ao condutor depois de realizado também o curso de reciclagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O CTB exige as duas coisas: cumprir a penalidade e fazer o curso (art. 261, § 2º). Terminado só o prazo, o condutor continua sem poder dirigir.",
+  "pegadinha": "Considerar que o fim do prazo, sozinho, encerra a restrição.",
+  "conhecimento": "Devolução da CNH: prazo cumprido e curso de reciclagem feito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-01",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "passageiro de ônibus sem cinto",
+  "dificuldade": 5,
+  "enunciado": "Em linha regular interestadual de ônibus, a infração praticada pelo passageiro que viaja sem o cinto de segurança não gera pontos para o condutor do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 259, § 4º, I, retira do condutor os pontos das infrações praticadas por passageiros do transporte rodoviário de longa distância. A infração existe, mas a pontuação não recai sobre ele.",
+  "pegadinha": "No carro particular, a falta do cinto do passageiro gera pontos ao condutor.",
+  "conhecimento": "Infração do passageiro de ônibus de longa distância: sem pontos para o condutor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-02",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "pontos e multa agravada",
+  "dificuldade": 5,
+  "enunciado": "A infração gravíssima punida com multa multiplicada por três gera vinte e um pontos no prontuário do condutor, pois o fator multiplicador também se aplica à pontuação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O fator multiplicador atinge só o valor da multa. A infração gravíssima vale sete pontos, qualquer que seja o agravamento da multa (arts. 258, § 2º, e 259).",
+  "pegadinha": "Multiplicar os pontos junto com o dinheiro.",
+  "conhecimento": "Fator multiplicador altera o valor da multa, nunca os pontos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-03",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "quando a multa é agravada",
+  "dificuldade": 5,
+  "enunciado": "O enquadramento de uma infração como gravíssima não basta, por si só, para que a multa seja multiplicada, pois o fator precisa estar previsto no CTB para aquela infração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Há infrações gravíssimas com multa simples, como transportar criança sem as normas de segurança. O fator multiplicador só vale onde o próprio artigo o prevê (art. 258, § 2º).",
+  "pegadinha": "Associar toda gravíssima à multa multiplicada.",
+  "conhecimento": "Multa agravada depende de previsão expressa no artigo da infração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-04",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "objeto atirado do veículo",
+  "dificuldade": 5,
+  "enunciado": "O condutor que atira uma lata vazia pela janela do carro comete infração leve, desde que nenhum outro usuário da via seja atingido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Atirar do veículo ou abandonar na via objetos ou substâncias é infração média (art. 172). A lei não exige que alguém seja atingido nem reduz a natureza quando não há dano.",
+  "pegadinha": "A condição sobre o dano foi inventada e parece razoável.",
+  "conhecimento": "Atirar ou abandonar objetos na via: infração média (art. 172).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-05",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "soma de pontos",
+  "dificuldade": 5,
+  "enunciado": "Um condutor identificado que cometeu uma infração grave, uma infração média e, em outra data, disputou corrida na via soma nove pontos no prontuário em razão dessas três infrações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A grave vale cinco pontos e a média vale quatro, o que dá nove. Disputar corrida é gravíssima, mas já é punida de forma específica com a suspensão e, por isso, não soma pontos (art. 259, § 4º, III).",
+  "pegadinha": "Somar os sete pontos da gravíssima e chegar a dezesseis.",
+  "conhecimento": "Infração punida de forma específica com suspensão não gera pontos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-06",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "quem arrecada a multa",
+  "dificuldade": 5,
+  "enunciado": "A multa por infração cometida em rodovia federal, com veículo registrado em outra unidade da Federação, é imposta e arrecadada pelo órgão executivo de trânsito do local de registro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem impõe e arrecada é o órgão com circunscrição sobre a via onde a infração ocorreu (art. 260). O órgão de registro do veículo pode ser comunicado e notificar o proprietário.",
+  "pegadinha": "Dar importância ao registro do veículo, e não ao local da infração.",
+  "conhecimento": "Multa: impõe e arrecada quem tem circunscrição sobre a via da infração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-07",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "veículo licenciado no exterior",
+  "dificuldade": 5,
+  "enunciado": "A multa por infração cometida com veículo licenciado no exterior, em trânsito no território nacional, deve ser paga antes da saída do País, respeitado o princípio da reciprocidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 260, § 4º. Depois que o veículo cruza a fronteira, a cobrança ficaria muito difícil, e por isso o pagamento vem antes.",
+  "pegadinha": "Supor que a multa é enviada ao país de origem.",
+  "conhecimento": "Veículo do exterior: multa paga antes de sair do País, com reciprocidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-09-1-08",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "conceito de infração de trânsito",
+  "dificuldade": 5,
+  "enunciado": "Constitui infração de trânsito somente a inobservância de preceito do próprio CTB, não alcançando o descumprimento da legislação complementar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 161 inclui as duas coisas: os preceitos do Código e os da legislação complementar. O infrator fica sujeito às penalidades e às medidas indicadas em cada artigo.",
+  "pegadinha": "A palavra “somente” restringe o que a lei ampliou.",
+  "conhecimento": "Infração: descumprir preceito do CTB ou da legislação complementar (art. 161).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-transito-09-1-09",
   "materia": "transito",
   "aula": "transito-09",
