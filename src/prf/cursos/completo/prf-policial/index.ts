@@ -85,6 +85,8 @@ function comProvasTreino(banco: BancoCurso): BancoCurso {
 const NO_SINGULAR: [RegExp, string][] = [
   [/julgue os itens a seguir/gi, "julgue o item a seguir"],
   [/julgue os itens que se seguem/gi, "julgue o item que se segue"],
+  [/julgue os itens que seguem/gi, "julgue o item que segue"],
+  [/julgue os itens de \d+ a \d+/gi, "julgue o item a seguir"],
   [/julgue os seguintes itens/gi, "julgue o seguinte item"],
   [/julgue os próximos itens/gi, "julgue o próximo item"],
   [/julgue os itens seguintes/gi, "julgue o item seguinte"],

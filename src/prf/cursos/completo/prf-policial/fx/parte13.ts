@@ -3,6 +3,277 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_13: QuestaoCurso[] = [
  {
+  "id": "mn-transito-01-2-12",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Preferência de passagem e cruzamentos",
+  "subassunto": "infração por não dar preferência",
+  "dificuldade": 5,
+  "enunciado": "Deixar de dar preferência ao veículo que vem da direita, em interseção não sinalizada, é infração da mesma natureza que a cometida por quem desrespeita a placa “dê a preferência”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 215 reúne as duas situações e prevê, para ambas, infração grave e multa. Não é preciso haver placa para existir a infração.",
+  "pegadinha": "Achar que sem placa a falta é mais leve.",
+  "conhecimento": "Deixar de dar preferência (art. 215): infração grave, com ou sem placa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-2-13",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Preferência de passagem e cruzamentos",
+  "subassunto": "mudança de direção",
+  "dificuldade": 5,
+  "enunciado": "Durante a conversão, o condutor deve ceder passagem aos pedestres e ciclistas e aos veículos que transitem em sentido contrário pela pista da via da qual vai sair.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 38, parágrafo único. Quem muda de direção corta o caminho dos outros. Por isso espera os que seguem em sentido contrário, os pedestres e os ciclistas.",
+  "pegadinha": "Esquecer que o ciclista também está na regra.",
+  "conhecimento": "Quem converte cede passagem a pedestres, ciclistas e veículos em sentido contrário (art. 38, parágrafo único).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-2-14",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Preferência de passagem e cruzamentos",
+  "subassunto": "conversão à direita com sinal vermelho",
+  "dificuldade": 5,
+  "enunciado": "Diante do semáforo vermelho, a conversão à direita é permitida somente onde houver sinalização indicativa que a autorize, mantidos os deveres de prudência e de respeito à travessia de pedestres.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 44-A criou essa permissão, mas só onde uma placa autoriza. Mesmo assim, o condutor continua obrigado a cumprir os arts. 44, 45 e 70, que tratam de prudência, de não bloquear o cruzamento e de pedestres.",
+  "pegadinha": "Entender que a permissão vale em todo semáforo.",
+  "conhecimento": "Direita livre no vermelho só com sinalização que permita (art. 44-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-2-15",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Preferência de passagem e cruzamentos",
+  "subassunto": "semáforo apagado",
+  "dificuldade": 5,
+  "enunciado": "No cruzamento de duas vias arteriais com o semáforo apagado por falta de energia e sem outra sinalização, comete infração média o condutor que não dá passagem ao veículo que vem pela direita.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com o semáforo apagado, a interseção fica não sinalizada e vale a preferência de quem vem pela direita. Não respeitá-la é infração grave, e não média (art. 215, I, b).",
+  "pegadinha": "A conduta está certa; o erro está só na natureza da infração.",
+  "conhecimento": "Não dar preferência a quem vem da direita em local não sinalizado: infração grave.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-2-16",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Preferência de passagem e cruzamentos",
+  "subassunto": "veículos sobre trilhos",
+  "dificuldade": 5,
+  "enunciado": "A preferência de passagem dos veículos que se deslocam sobre trilhos é absoluta e prescinde da observância das normas de circulação por parte de seus condutores.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 29, XII, dá preferência aos veículos sobre trilhos, mas respeitadas as normas de circulação. A preferência existe; o caráter absoluto, não.",
+  "pegadinha": "Só a palavra “absoluta” e o seu complemento tornam o item errado.",
+  "conhecimento": "Veículo sobre trilhos: preferência, respeitadas as normas de circulação (art. 29, XII).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-2-17",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Preferência de passagem e cruzamentos",
+  "subassunto": "placa contra a regra da direita",
+  "dificuldade": 5,
+  "enunciado": "Na aproximação de um cruzamento, João encontra uma placa “dê a preferência” voltada para a sua via. Se o outro veículo vier pela sua esquerda, a preferência será de João.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A placa manda João ceder a passagem a quem circula pela outra via, venha da direita ou da esquerda. A regra da direita só vale em local não sinalizado.",
+  "pegadinha": "Continuar aplicando a regra da direita onde já existe placa.",
+  "conhecimento": "Havendo placa, ela prevalece sobre a regra da direita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-2-18",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Preferência de passagem e cruzamentos",
+  "subassunto": "alcance das regras legais de preferência",
+  "dificuldade": 5,
+  "enunciado": "As regras de preferência fundadas na circulação por rodovia, na circulação em rotatória e na aproximação pela direita aplicam-se somente aos locais não sinalizados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 29, III, começa exatamente assim: “se aproximarem de local não sinalizado”. Se há semáforo ou placa, é a sinalização que diz quem passa.",
+  "pegadinha": "Desconfiar do “somente”, que aqui é fiel à lei.",
+  "conhecimento": "Art. 29, III: regras para local não sinalizado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-2-19",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Preferência de passagem e cruzamentos",
+  "subassunto": "parada na área do cruzamento",
+  "dificuldade": 5,
+  "enunciado": "O condutor que para o veículo na área do cruzamento de vias, prejudicando a circulação de veículos e pedestres, comete infração grave, sujeita a multa e remoção do veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Parar na área de cruzamento, prejudicando a circulação, é infração média, punida com multa (art. 182, VII). Não há previsão de remoção para essa parada.",
+  "pegadinha": "Trocar a parada (média) pelo estacionamento, que tem regra mais severa.",
+  "conhecimento": "Parar na área de cruzamento: infração média e multa (art. 182, VII).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-2-20",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Preferência de passagem e cruzamentos",
+  "subassunto": "cruzamento de estradas",
+  "dificuldade": 5,
+  "enunciado": "No cruzamento não sinalizado de duas estradas, tem preferência o veículo que vem pela direita, ainda que o outro circule pela via mais larga e de maior movimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Estrada não é rodovia, e não há rotatória no caso. Resta a regra da direita. Largura e movimento da via não contam para a preferência.",
+  "pegadinha": "Dar preferência à via que “parece” principal.",
+  "conhecimento": "Sem rodovia e sem rotatória, a preferência é de quem vem pela direita.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-02-1-01",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Preferência de passagem e cruzamentos",
+  "subassunto": "lote lindeiro",
+  "dificuldade": 5,
+  "raciocinio": "Posto à margem da pista é lote lindeiro; quem vem dele entra numa via onde outros já circulam, logo cede a vez a todos eles.",
+  "enunciado": "O condutor que deixa um posto de combustível à margem da rodovia para entrar na pista deve dar preferência aos veículos e também aos pedestres que já circulam por ela, mesmo que não haja placa nem semáforo no acesso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 36 do CTB manda quem entra na via vindo de lote lindeiro dar preferência aos veículos e pedestres que já transitam nela; a regra vale sem depender de sinalização.",
+  "pegadinha": "A ausência de sinal não muda nada; e a preferência alcança os pedestres, não só os veículos.",
+  "conhecimento": "Quem sai de imóvel ou área à beira da via espera: veículos e pedestres que já estão na via passam primeiro (art. 36).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-02-1-02",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Preferência de passagem e cruzamentos",
+  "subassunto": "emergência no cruzamento",
+  "dificuldade": 5,
+  "raciocinio": "O CTB dá a vez à viatura, mas exige dela velocidade reduzida e respeito às demais normas exatamente no cruzamento.",
+  "enunciado": "Com sirene e luz intermitente acionadas em serviço de urgência, a viatura policial passa a ter prioridade no cruzamento e, por essa prerrogativa, fica liberada de reduzir a velocidade e das demais normas de circulação ao atravessá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 29, VII, d, determina que a prioridade de passagem na via e no cruzamento se dê com velocidade reduzida, com os devidos cuidados de segurança e obedecidas as demais normas do CTB; prioridade não é dispensa de cautela.",
+  "pegadinha": "A primeira parte está certa; o erro está em transformar prioridade em licença para passar sem reduzir.",
+  "conhecimento": "Emergência em serviço de urgência tem prioridade, mas atravessa o cruzamento devagar e com cuidado (art. 29, VII, d).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-02-1-03",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação e de condutor",
+  "subassunto": "entregar a direção a suspenso",
+  "dificuldade": 5,
+  "raciocinio": "Condutor suspenso cai no 162, II (três vezes); o art. 163 copia essa natureza e essa multa para quem entregou o carro.",
+  "enunciado": "O proprietário que entrega a direção de seu carro a pessoa com o direito de dirigir suspenso comete infração gravíssima e fica sujeito à mesma multa aplicada a quem dirige nessa condição, ou seja, três vezes o valor básico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 163 manda aplicar a quem entrega a direção as mesmas infração e penalidade do inciso do art. 162 em que o condutor se encaixa; dirigir com o direito suspenso (162, II) é gravíssima com multa de três vezes.",
+  "pegadinha": "Não há multa própria e menor para quem entrega; o fator acompanha a situação de quem recebe o volante.",
+  "conhecimento": "Quem entrega a direção leva a pena do inciso do art. 162 em que o condutor se encaixa (art. 163).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-02-1-04",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação e de condutor",
+  "subassunto": "art. 166 sem fator",
+  "dificuldade": 5,
+  "raciocinio": "O condutor é habilitado, então o caso sai do art. 162 e cai no 166, que traz só multa simples.",
+  "enunciado": "Entregar a direção a pessoa habilitada que, por exaustão, não tem condições de dirigir com segurança sujeita quem entregou à multa de três vezes e à retenção do veículo, como na entrega a pessoa não habilitada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 166 prevê infração gravíssima com multa simples, sem fator multiplicador e sem medida administrativa; o regime da entrega a não habilitado (art. 163 com o 162) não se aplica a quem tem habilitação.",
+  "pegadinha": "A natureza gravíssima confunde; o que difere do art. 163 é o valor (sem fator) e a falta de retenção.",
+  "conhecimento": "Entregar a direção a habilitado sem condições físicas ou psíquicas: gravíssima, multa simples e nenhuma medida (art. 166).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-02-1-05",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "penalidades cumulativas",
+  "dificuldade": 5,
+  "raciocinio": "Há duas condutas distintas (art. 167 e art. 162, V), cada uma com sua multa, e o art. 266 manda somá-las.",
+  "enunciado": "Se, numa mesma abordagem, o condutor é flagrado dirigindo sem o cinto de segurança e com a habilitação vencida há mais de trinta dias, cada infração gera sua própria penalidade, e ambas são aplicadas cumulativamente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 266 do CTB determina que, cometidas duas ou mais infrações simultaneamente, as respectivas penalidades sejam aplicadas de forma cumulativa; uma não absorve a outra.",
+  "pegadinha": "Não vale a ideia de aplicar só a mais grave; o CTB não adota absorção entre infrações simultâneas.",
+  "conhecimento": "Infrações cometidas ao mesmo tempo: as penalidades se somam (art. 266).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-transito-02-1-06",
   "materia": "transito",
   "aula": "transito-09",

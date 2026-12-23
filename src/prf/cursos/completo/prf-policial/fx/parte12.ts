@@ -1463,6 +1463,286 @@ export const FX_12: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-pt-08-7-01",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "Locução verbal com mais de um auxiliar",
+  "dificuldade": 5,
+  "raciocinio": "Juntar os auxiliares ao verbo principal e contar quantos núcleos verbais sobram.",
+  "enunciado": "No período “A equipe deve ter concluído a vistoria antes do amanhecer”, há duas orações, uma vez que o trecho apresenta mais de uma forma verbal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Deve ter concluído” é uma locução verbal só: “deve” e “ter” são auxiliares, e “concluído” é o verbo principal. Uma locução forma uma oração. Logo, o período é simples.",
+  "pegadinha": "Contar as palavras verbais (deve, ter, concluído) em vez de contar as locuções.",
+  "conhecimento": "Cada verbo sozinho ou cada locução verbal forma uma oração; auxiliar não abre oração nova.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-7-02",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "Período misto",
+  "dificuldade": 5,
+  "raciocinio": "Separar as orações pelos verbos e perguntar se cada uma depende de outra.",
+  "enunciado": "Em “O agente parou o caminhão e verificou se a carga estava amarrada”, o período é composto por coordenação e por subordinação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Há três orações. “O agente parou o caminhão” e “verificou” estão ligadas por “e”, sem uma depender da outra: coordenação. “Se a carga estava amarrada” completa o sentido de “verificou”: subordinação. Os dois processos juntos formam o período misto.",
+  "pegadinha": "Ver só o “e” e classificar o período como composto apenas por coordenação.",
+  "conhecimento": "Período misto tem, ao mesmo tempo, orações coordenadas e oração subordinada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-7-03",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "Dependência de sentido × dependência sintática",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a oração funciona como sujeito, complemento ou adjunto da outra e observar a conjunção.",
+  "enunciado": "No período “Choveu forte durante a madrugada, portanto a rodovia foi interditada”, a segunda oração é subordinada à primeira, pois seu sentido depende do fato expresso antes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Portanto” é conjunção coordenativa conclusiva. A segunda oração tem sentido ligado à primeira, mas não exerce função sintática dentro dela. Por isso as duas são coordenadas, e o período é composto por coordenação.",
+  "pegadinha": "Achar que toda oração que conclui ou retoma a anterior é subordinada.",
+  "conhecimento": "Subordinação é dependência sintática (uma oração é termo da outra), não simples ligação de sentido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-7-04",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "Oração reduzida de particípio",
+  "dificuldade": 5,
+  "raciocinio": "Procurar formas nominais do verbo e testar se o trecho pode ser desenvolvido com conjunção.",
+  "enunciado": "Em “Encerrada a operação, os policiais retornaram à base”, o período é composto, embora a primeira parte não traga conjunção nem verbo flexionado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Encerrada a operação” tem verbo no particípio e forma uma oração reduzida com ideia de tempo: “quando a operação foi encerrada”. Com “retornaram”, são duas orações. Período composto.",
+  "pegadinha": "Pensar que só há oração quando aparece verbo conjugado ou conjunção.",
+  "conhecimento": "Oração reduzida (de infinitivo, gerúndio ou particípio) também conta como oração, mesmo sem conjunção.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-7-05",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "Contagem de orações com tempo composto",
+  "dificuldade": 5,
+  "raciocinio": "Agrupar auxiliar e verbo principal antes de contar os núcleos verbais.",
+  "enunciado": "No período “Quando chegou ao posto, o motorista disse que tinha perdido os documentos e pediu ajuda”, há cinco orações, número igual ao de formas verbais do trecho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As formas são “chegou”, “disse”, “tinha”, “perdido” e “pediu”, mas “tinha perdido” é uma locução (tempo composto). As orações são quatro: “Quando chegou ao posto”, “o motorista disse”, “que tinha perdido os documentos” e “pediu ajuda”.",
+  "pegadinha": "Contar o auxiliar e o particípio do tempo composto como orações diferentes.",
+  "conhecimento": "Número de orações = verbos sozinhos + locuções verbais; o tempo composto conta como um só núcleo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-7-06",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "Voz passiva com locução",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o particípio está sozinho (oração reduzida) ou acompanhado de auxiliar (locução).",
+  "enunciado": "Em “Os documentos do veículo foram apreendidos ainda no acostamento”, há uma só oração, pois a forma “foram apreendidos” constitui locução verbal de voz passiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na voz passiva analítica, o verbo “ser” é auxiliar e o particípio é o verbo principal. “Foram apreendidos” é uma locução, um núcleo verbal só. Logo, o período é simples.",
+  "pegadinha": "Contar “foram” e “apreendidos” como dois verbos e achar que o período é composto.",
+  "conhecimento": "Ser + particípio (voz passiva analítica) forma uma única locução verbal, logo uma única oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-7-07",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "Oração principal interrompida pela subordinada",
+  "dificuldade": 5,
+  "raciocinio": "Achar a palavra que abre a subordinada, retirar a oração e ver o que sobra.",
+  "enunciado": "Em “O condutor que ultrapassou pelo acostamento foi autuado”, a oração principal é “O condutor que ultrapassou pelo acostamento”, e a subordinada é “foi autuado”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A subordinada é “que ultrapassou pelo acostamento”: ela caracteriza “condutor” e fica encaixada no meio da principal. A principal é “O condutor foi autuado”, que se lê pulando a subordinada.",
+  "pegadinha": "Cortar o período onde aparece o segundo verbo, sem perceber a oração encaixada.",
+  "conhecimento": "A subordinada pode vir encaixada no meio da principal; a principal se reconstrói sem ela.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-7-08",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "Oração principal sem sentido completo",
+  "dificuldade": 5,
+  "raciocinio": "Separar as orações e notar que a subordinada é um termo da principal.",
+  "enunciado": "Em “É necessário que o condutor apresente a habilitação”, a oração principal, “É necessário”, não tem sentido completo sem a oração subordinada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“É necessário” deixa a pergunta: necessário o quê? A resposta é a oração “que o condutor apresente a habilitação”, que funciona como sujeito da principal. Em período composto, nem a principal precisa ter sentido completo sozinha.",
+  "pegadinha": "Achar que a oração principal é sempre a que faz sentido sozinha.",
+  "conhecimento": "Em período composto, a oração não precisa ter sentido completo, nem mesmo a principal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-7-09",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "Coordenadas sem conjunção",
+  "dificuldade": 5,
+  "raciocinio": "Testar a independência sintática das orações, e não a presença de conjunção.",
+  "enunciado": "No período “O caminhão freou, derrapou e tombou na curva”, apenas a última oração é coordenada, por ser a única introduzida por conjunção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As três orações são coordenadas, pois nenhuma depende da outra. “O caminhão freou” e “derrapou” são coordenadas assindéticas (sem conjunção); “e tombou na curva” é coordenada sindética aditiva.",
+  "pegadinha": "Achar que só é coordenada a oração que começa com conjunção.",
+  "conhecimento": "Há coordenação com ou sem conjunção: sem conjunção, assindética; com conjunção, sindética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-7-10",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "Período só com subordinação",
+  "dificuldade": 5,
+  "raciocinio": "Ver de qual oração cada uma depende e procurar orações independentes ligadas entre si.",
+  "enunciado": "Em “O delegado afirmou que o suspeito fugiu quando a viatura chegou”, o período é composto apenas por subordinação, ainda que contenha três orações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“O delegado afirmou” é a principal. “Que o suspeito fugiu” completa “afirmou”. “Quando a viatura chegou” indica o tempo de “fugiu”. Cada oração depende de outra e não há coordenação. Período composto por subordinação.",
+  "pegadinha": "Achar que três orações obrigam a haver coordenação ou que o período é misto.",
+  "conhecimento": "Uma subordinada pode depender de outra subordinada; o período continua composto só por subordinação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-7-11",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "Oração intercalada × aposto",
+  "dificuldade": 5,
+  "raciocinio": "Contar os verbos do período antes de olhar a pontuação.",
+  "enunciado": "Em “A operação, informou o inspetor, terminará ao anoitecer”, o período é simples, pois o trecho entre vírgulas funciona apenas como aposto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O trecho “informou o inspetor” tem verbo próprio e forma uma oração intercalada; não explica “operação”, só indica quem deu a informação. Com “A operação terminará ao anoitecer”, são duas orações. Período composto.",
+  "pegadinha": "Confundir a oração intercalada com aposto por causa das vírgulas.",
+  "conhecimento": "Trecho com verbo próprio entre vírgulas forma oração (intercalada); o período passa a ser composto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-7-12",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "Locução com auxiliar de início de ação",
+  "dificuldade": 5,
+  "raciocinio": "Testar se o primeiro verbo perdeu o sentido próprio e só ajuda o segundo.",
+  "enunciado": "Em “O agente começou a preencher o auto de infração”, há uma única oração, pois “começou a preencher” funciona como locução verbal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Começou” é auxiliar que marca o início da ação, e “preencher” é o verbo principal. Os dois formam uma locução, que conta como um só núcleo verbal. O período é simples.",
+  "pegadinha": "Ver o infinitivo e achar que há oração reduzida.",
+  "conhecimento": "Auxiliar + infinitivo (começar a, dever, poder) forma locução verbal: uma oração só.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-7-13",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "Sujeito próprio não garante independência",
+  "dificuldade": 5,
+  "raciocinio": "Fazer a pergunta ao verbo da primeira oração: se a segunda responde, ela é termo da primeira.",
+  "enunciado": "Em “Ninguém sabia onde o veículo estava estacionado”, as duas orações são sintaticamente independentes, já que cada uma possui sujeito próprio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "“Onde o veículo estava estacionado” completa o sentido de “sabia”: sabia o quê? Ela é complemento do verbo da outra oração, por isso é subordinada. Ter sujeito próprio não torna uma oração independente.",
+  "pegadinha": "Usar a presença de sujeito em cada oração como prova de coordenação.",
+  "conhecimento": "Oração subordinada pode ter sujeito próprio; o que a torna subordinada é exercer função na principal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-7-14",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "Coordenada explicativa depois de imperativo",
+  "dificuldade": 5,
+  "raciocinio": "Observar o modo do verbo da primeira oração e o papel do “pois”.",
+  "enunciado": "No período “Reduza a velocidade, pois a pista está molhada”, as duas orações são coordenadas, de modo que o período é composto por coordenação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Depois de verbo no imperativo, “pois” introduz a explicação do pedido: é conjunção coordenativa explicativa. Uma oração não exerce função na outra. Período composto por coordenação.",
+  "pegadinha": "Ler “pois” como causal (subordinativa) e classificar o período como subordinado.",
+  "conhecimento": "“Pois” depois de ordem ou pedido (imperativo) é explicativo, portanto coordenativo.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-09-1-01",
   "materia": "pt",
   "aula": "pt-06",
@@ -5686,277 +5966,6 @@ export const FX_12: QuestaoCurso[] = [
   "explicacao": "Quem entra na via vindo de um lote lindeiro deve dar preferência aos veículos e pedestres que já transitam por ela (art. 36). A regra da direita vale para o cruzamento de vias, e não para a saída de garagem.",
   "pegadinha": "Aplicar a regra da direita a quem nem estava na via.",
   "conhecimento": "Quem sai de lote lindeiro dá preferência a quem já está na via (art. 36).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-12",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "infração por não dar preferência",
-  "dificuldade": 5,
-  "enunciado": "Deixar de dar preferência ao veículo que vem da direita, em interseção não sinalizada, é infração da mesma natureza que a cometida por quem desrespeita a placa “dê a preferência”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 215 reúne as duas situações e prevê, para ambas, infração grave e multa. Não é preciso haver placa para existir a infração.",
-  "pegadinha": "Achar que sem placa a falta é mais leve.",
-  "conhecimento": "Deixar de dar preferência (art. 215): infração grave, com ou sem placa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-13",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "mudança de direção",
-  "dificuldade": 5,
-  "enunciado": "Durante a conversão, o condutor deve ceder passagem aos pedestres e ciclistas e aos veículos que transitem em sentido contrário pela pista da via da qual vai sair.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a regra do art. 38, parágrafo único. Quem muda de direção corta o caminho dos outros. Por isso espera os que seguem em sentido contrário, os pedestres e os ciclistas.",
-  "pegadinha": "Esquecer que o ciclista também está na regra.",
-  "conhecimento": "Quem converte cede passagem a pedestres, ciclistas e veículos em sentido contrário (art. 38, parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-14",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "conversão à direita com sinal vermelho",
-  "dificuldade": 5,
-  "enunciado": "Diante do semáforo vermelho, a conversão à direita é permitida somente onde houver sinalização indicativa que a autorize, mantidos os deveres de prudência e de respeito à travessia de pedestres.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 44-A criou essa permissão, mas só onde uma placa autoriza. Mesmo assim, o condutor continua obrigado a cumprir os arts. 44, 45 e 70, que tratam de prudência, de não bloquear o cruzamento e de pedestres.",
-  "pegadinha": "Entender que a permissão vale em todo semáforo.",
-  "conhecimento": "Direita livre no vermelho só com sinalização que permita (art. 44-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-15",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "semáforo apagado",
-  "dificuldade": 5,
-  "enunciado": "No cruzamento de duas vias arteriais com o semáforo apagado por falta de energia e sem outra sinalização, comete infração média o condutor que não dá passagem ao veículo que vem pela direita.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Com o semáforo apagado, a interseção fica não sinalizada e vale a preferência de quem vem pela direita. Não respeitá-la é infração grave, e não média (art. 215, I, b).",
-  "pegadinha": "A conduta está certa; o erro está só na natureza da infração.",
-  "conhecimento": "Não dar preferência a quem vem da direita em local não sinalizado: infração grave.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-16",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "veículos sobre trilhos",
-  "dificuldade": 5,
-  "enunciado": "A preferência de passagem dos veículos que se deslocam sobre trilhos é absoluta e prescinde da observância das normas de circulação por parte de seus condutores.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 29, XII, dá preferência aos veículos sobre trilhos, mas respeitadas as normas de circulação. A preferência existe; o caráter absoluto, não.",
-  "pegadinha": "Só a palavra “absoluta” e o seu complemento tornam o item errado.",
-  "conhecimento": "Veículo sobre trilhos: preferência, respeitadas as normas de circulação (art. 29, XII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-17",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "placa contra a regra da direita",
-  "dificuldade": 5,
-  "enunciado": "Na aproximação de um cruzamento, João encontra uma placa “dê a preferência” voltada para a sua via. Se o outro veículo vier pela sua esquerda, a preferência será de João.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A placa manda João ceder a passagem a quem circula pela outra via, venha da direita ou da esquerda. A regra da direita só vale em local não sinalizado.",
-  "pegadinha": "Continuar aplicando a regra da direita onde já existe placa.",
-  "conhecimento": "Havendo placa, ela prevalece sobre a regra da direita.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-18",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "alcance das regras legais de preferência",
-  "dificuldade": 5,
-  "enunciado": "As regras de preferência fundadas na circulação por rodovia, na circulação em rotatória e na aproximação pela direita aplicam-se somente aos locais não sinalizados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 29, III, começa exatamente assim: “se aproximarem de local não sinalizado”. Se há semáforo ou placa, é a sinalização que diz quem passa.",
-  "pegadinha": "Desconfiar do “somente”, que aqui é fiel à lei.",
-  "conhecimento": "Art. 29, III: regras para local não sinalizado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-19",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "parada na área do cruzamento",
-  "dificuldade": 5,
-  "enunciado": "O condutor que para o veículo na área do cruzamento de vias, prejudicando a circulação de veículos e pedestres, comete infração grave, sujeita a multa e remoção do veículo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Parar na área de cruzamento, prejudicando a circulação, é infração média, punida com multa (art. 182, VII). Não há previsão de remoção para essa parada.",
-  "pegadinha": "Trocar a parada (média) pelo estacionamento, que tem regra mais severa.",
-  "conhecimento": "Parar na área de cruzamento: infração média e multa (art. 182, VII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-20",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "cruzamento de estradas",
-  "dificuldade": 5,
-  "enunciado": "No cruzamento não sinalizado de duas estradas, tem preferência o veículo que vem pela direita, ainda que o outro circule pela via mais larga e de maior movimento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Estrada não é rodovia, e não há rotatória no caso. Resta a regra da direita. Largura e movimento da via não contam para a preferência.",
-  "pegadinha": "Dar preferência à via que “parece” principal.",
-  "conhecimento": "Sem rodovia e sem rotatória, a preferência é de quem vem pela direita.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-02-1-01",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "lote lindeiro",
-  "dificuldade": 5,
-  "raciocinio": "Posto à margem da pista é lote lindeiro; quem vem dele entra numa via onde outros já circulam, logo cede a vez a todos eles.",
-  "enunciado": "O condutor que deixa um posto de combustível à margem da rodovia para entrar na pista deve dar preferência aos veículos e também aos pedestres que já circulam por ela, mesmo que não haja placa nem semáforo no acesso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 36 do CTB manda quem entra na via vindo de lote lindeiro dar preferência aos veículos e pedestres que já transitam nela; a regra vale sem depender de sinalização.",
-  "pegadinha": "A ausência de sinal não muda nada; e a preferência alcança os pedestres, não só os veículos.",
-  "conhecimento": "Quem sai de imóvel ou área à beira da via espera: veículos e pedestres que já estão na via passam primeiro (art. 36).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-02-1-02",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "emergência no cruzamento",
-  "dificuldade": 5,
-  "raciocinio": "O CTB dá a vez à viatura, mas exige dela velocidade reduzida e respeito às demais normas exatamente no cruzamento.",
-  "enunciado": "Com sirene e luz intermitente acionadas em serviço de urgência, a viatura policial passa a ter prioridade no cruzamento e, por essa prerrogativa, fica liberada de reduzir a velocidade e das demais normas de circulação ao atravessá-lo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 29, VII, d, determina que a prioridade de passagem na via e no cruzamento se dê com velocidade reduzida, com os devidos cuidados de segurança e obedecidas as demais normas do CTB; prioridade não é dispensa de cautela.",
-  "pegadinha": "A primeira parte está certa; o erro está em transformar prioridade em licença para passar sem reduzir.",
-  "conhecimento": "Emergência em serviço de urgência tem prioridade, mas atravessa o cruzamento devagar e com cuidado (art. 29, VII, d).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-02-1-03",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "entregar a direção a suspenso",
-  "dificuldade": 5,
-  "raciocinio": "Condutor suspenso cai no 162, II (três vezes); o art. 163 copia essa natureza e essa multa para quem entregou o carro.",
-  "enunciado": "O proprietário que entrega a direção de seu carro a pessoa com o direito de dirigir suspenso comete infração gravíssima e fica sujeito à mesma multa aplicada a quem dirige nessa condição, ou seja, três vezes o valor básico.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 163 manda aplicar a quem entrega a direção as mesmas infração e penalidade do inciso do art. 162 em que o condutor se encaixa; dirigir com o direito suspenso (162, II) é gravíssima com multa de três vezes.",
-  "pegadinha": "Não há multa própria e menor para quem entrega; o fator acompanha a situação de quem recebe o volante.",
-  "conhecimento": "Quem entrega a direção leva a pena do inciso do art. 162 em que o condutor se encaixa (art. 163).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-02-1-04",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações de habilitação e de condutor",
-  "subassunto": "art. 166 sem fator",
-  "dificuldade": 5,
-  "raciocinio": "O condutor é habilitado, então o caso sai do art. 162 e cai no 166, que traz só multa simples.",
-  "enunciado": "Entregar a direção a pessoa habilitada que, por exaustão, não tem condições de dirigir com segurança sujeita quem entregou à multa de três vezes e à retenção do veículo, como na entrega a pessoa não habilitada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 166 prevê infração gravíssima com multa simples, sem fator multiplicador e sem medida administrativa; o regime da entrega a não habilitado (art. 163 com o 162) não se aplica a quem tem habilitação.",
-  "pegadinha": "A natureza gravíssima confunde; o que difere do art. 163 é o valor (sem fator) e a falta de retenção.",
-  "conhecimento": "Entregar a direção a habilitado sem condições físicas ou psíquicas: gravíssima, multa simples e nenhuma medida (art. 166).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-02-1-05",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "penalidades cumulativas",
-  "dificuldade": 5,
-  "raciocinio": "Há duas condutas distintas (art. 167 e art. 162, V), cada uma com sua multa, e o art. 266 manda somá-las.",
-  "enunciado": "Se, numa mesma abordagem, o condutor é flagrado dirigindo sem o cinto de segurança e com a habilitação vencida há mais de trinta dias, cada infração gera sua própria penalidade, e ambas são aplicadas cumulativamente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 266 do CTB determina que, cometidas duas ou mais infrações simultaneamente, as respectivas penalidades sejam aplicadas de forma cumulativa; uma não absorve a outra.",
-  "pegadinha": "Não vale a ideia de aplicar só a mais grave; o CTB não adota absorção entre infrações simultâneas.",
-  "conhecimento": "Infrações cometidas ao mesmo tempo: as penalidades se somam (art. 266).",
   "origem": "inedita"
  }
 ];
