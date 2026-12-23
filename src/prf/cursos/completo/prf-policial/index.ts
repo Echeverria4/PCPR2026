@@ -35,6 +35,7 @@ import { QUESTOES_FX } from "./fx";
 import { QUESTOES_ENVIADAS } from "./enviadas";
 import { comTopicoUnico } from "./topicos";
 import { comLeiNova } from "./leiNova";
+import { EXPLICACOES_EXATAS } from "./explicacoesExatas";
 import { QUESTOES_DEPEN20 } from "./treino/depen20";
 import { QUESTOES_PCSE21 } from "./treino/pcse21";
 import { QUESTOES_PCAL21 } from "./treino/pcal21";
@@ -114,7 +115,13 @@ function soCertoErrado(banco: BancoCurso): BancoCurso {
     const m = /^ce-(.+)-\d+$/.exec(q.id);
     if (m) trocadas.add(m[1]);
   }
-  return { ...banco, questoes: banco.questoes.filter((q) => q.origem === "prova" || !trocadas.has(q.id)).map(umItemSo).map(comTopicoUnico).map(comLeiNova) };
+  return { ...banco, questoes: banco.questoes.filter((q) => q.origem === "prova" || !trocadas.has(q.id)).map(umItemSo).map(comTopicoUnico).map(comLeiNova).map(comExplicacaoExata) };
+}
+
+/** Exatas (Física e RLM): explicação didática passo a passo (gerar_ex.py); o resto do item fica igual. */
+function comExplicacaoExata(q: BancoCurso["questoes"][number]): BancoCurso["questoes"][number] {
+  const explicacao = EXPLICACOES_EXATAS[q.id];
+  return explicacao ? { ...q, explicacao } : q;
 }
 
 /** Cada matéria entra aqui quando o lote dela fica pronto. */
