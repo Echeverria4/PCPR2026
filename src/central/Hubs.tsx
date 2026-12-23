@@ -8,32 +8,9 @@ interface HubProps {
   onAbrir: AbrirCurso;
 }
 
-const n = (v: number) => v.toLocaleString("pt-BR");
-
 function Brasao({ curso }: { curso: CursoId }) {
   const src = BRASOES[curso];
   return src ? <img className="cx-hub-brasao" src={src} alt="" aria-hidden="true" /> : null;
-}
-
-function Progresso({ feitos, total, rotulo }: { feitos: number; total: number; rotulo: string }) {
-  const p = total > 0 ? Math.min(100, (feitos / total) * 100) : 0;
-  return (
-    <div className="cx-hub-progresso">
-      <div
-        className="cx-kpi-barra"
-        role="progressbar"
-        aria-label={rotulo}
-        aria-valuemin={0}
-        aria-valuemax={total}
-        aria-valuenow={feitos}
-      >
-        <span style={{ width: `${p}%` }} />
-      </div>
-      <span>
-        {n(feitos)} de {n(total)} {rotulo}
-      </span>
-    </div>
-  );
 }
 
 function CartaoCurso({

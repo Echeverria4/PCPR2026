@@ -5,10 +5,6 @@ export function formatarSegundos(totalSegundos: number): string {
   return `${min}:${String(seg).padStart(2, "0")}`;
 }
 
-export function formatarMs(ms: number): string {
-  return formatarSegundos(ms / 1000);
-}
-
 /** "h:mm:ss" para o relógio regressivo do simulado. */
 export function formatarRelogio(ms: number): string {
   const total = Math.max(0, Math.floor(ms / 1000));

@@ -19,8 +19,6 @@
 /** Paleta fixa dos ramos; a cor acompanha sempre emoji e rótulo, nunca vai sozinha. */
 export type CorRamo = "azul" | "verde" | "ouro" | "roxo" | "laranja" | "rosa";
 
-export const CORES_RAMO: CorRamo[] = ["azul", "verde", "ouro", "roxo", "laranja", "rosa"];
-
 export interface RamoMapa {
   rotulo: string;
   emoji: string;

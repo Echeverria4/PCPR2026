@@ -159,5 +159,3 @@ export function comLeiNova<T extends Question<string>>(q: T): T {
   return { ...q, ...campos, prova: { ...q.prova, observacao: undefined, pendencia: aviso } };
 }
 
-/** Ids trocados, para conferir se todos existem no banco. */
-export const IDS_LEI_NOVA = Object.keys(TROCAS);

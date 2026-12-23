@@ -1,4 +1,3 @@
-import type { CursoId } from "../data/cursos";
 import { PRF_NOMES, type MateriaPrfId } from "../data/prf";
 import type { AttemptRecord } from "../lib/types";
 // Só leitura do localStorage: nenhum banco de questões entra no pacote da Central.
@@ -590,5 +589,3 @@ export function quando(ms: number, agora: number): string {
   return `${new Date(ms).toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" })}, ${hora}`;
 }
 
-/** O curso que a Central abre: só os que têm id de curso do app. */
-export const comoCursoId = (c: CursoEstudo): CursoId => c;

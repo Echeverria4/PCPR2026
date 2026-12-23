@@ -20,12 +20,10 @@ import { FORA_DA_PROVA, MATERIAL_ARSENAL, MATERIAL_DOSSIE, MATERIAL_MANUAL, type
 import { OFICIAL } from "./oficial";
 import {
   atualizarTema,
-  contaFeitas,
   feitasNaSemana,
   lerProgresso,
   salvarPassoGuia,
   salvarPassoOficial,
-  semanaDe,
   temaDaSemana,
   TOTAL_TEMAS,
   type EstadoTema,
@@ -71,7 +69,6 @@ const REGRAS: Bloco[] = [
 
 const dataCurta = (d: Date) => d.toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" });
 const contarPalavras = (s: string) => s.split(/\s+/).filter(Boolean).length;
-const juntar = (ns: number[]) => (ns.length > 1 ? `${ns.slice(0, -1).join(", ")} e ${ns[ns.length - 1]}` : `${ns[0]}`);
 const numero = (v: number) => v.toLocaleString("pt-BR", { maximumFractionDigits: 2 });
 
 /** A nota de conteúdo (NC) da autoavaliação; indefinida enquanto faltar resposta a um critério. */
@@ -95,16 +92,6 @@ function notaDe(e: EstadoTema): number | undefined {
 
 /** No tema já feito, a nota guardada acompanha a autoavaliação revista. */
 const comNota = (e: EstadoTema): EstadoTema => (e.feitaEm ? { ...e, nota: notaDe(e) } : e);
-
-function statusTema(e: EstadoTema | undefined): { rotulo: string; classe: string } {
-  if (e?.feitaEm) {
-    const nota = e.nota !== undefined ? ` · nota ${numero(e.nota)}/${NOTA_MAXIMA}` : "";
-    return { rotulo: `Feita em ${dataCurta(new Date(e.feitaEm))}${nota}`, classe: "pi-status-ok" };
-  }
-  if (e?.passo && e.passo > PASSOS_TEMA) return { rotulo: "Falta marcar como feita", classe: "pi-status-visto" };
-  if (e?.passo) return { rotulo: `Em andamento: passo ${e.passo} de ${PASSOS_TEMA}`, classe: "pi-status-visto" };
-  return { rotulo: "Novo", classe: "pi-status-novo" };
-}
 
 /** O botão principal: continuar o tema começado, fazer o da semana ou, com a meta cumprida, adiantar o próximo. */
 function chamada(p: ProgressoRedacao): { n: number; rotulo: string } | null {

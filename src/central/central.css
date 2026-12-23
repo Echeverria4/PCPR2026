@@ -1051,13 +1051,6 @@
   color: var(--texto-fraco);
 }
 
-.cx-hub-progresso span {
-  display: block;
-  margin-top: 6px;
-  font-size: 0.85rem;
-  color: var(--texto-fraco);
-}
-
 .cx-hub-nota {
   margin: 10px 0 0;
   font-size: 0.85rem;
