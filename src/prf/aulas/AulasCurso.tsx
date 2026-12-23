@@ -884,6 +884,11 @@ export function ResumoRapido({ resumo }: { resumo: ResumoAula }) {
           <li key={`item-${i}`} className="prf-resumo-item">
             <b className="prf-resumo-termo">{it.termo}</b>
             <span className="prf-resumo-faz">{it.faz}</span>
+            {it.entenda && (
+              <span className="prf-resumo-entenda">
+                <span className="prf-resumo-rotulo">Entenda:</span> {it.entenda}
+              </span>
+            )}
             {it.pista && (
               <span className="prf-resumo-pista">
                 <span className="prf-resumo-rotulo">Como identificar:</span> {it.pista}

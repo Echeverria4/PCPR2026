@@ -8506,6 +8506,14 @@ button.prf-bloco-link {
   color: var(--texto);
 }
 
+.prf-resumo-entenda {
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--texto);
+  padding-left: 8px;
+  border-left: 2px solid var(--verde);
+}
+
 .prf-resumo-cuidado {
   margin: 0;
   padding: 10px 12px;
@@ -11706,6 +11714,15 @@ button.prf-mapa-ramo-topo:hover { background: var(--poster-marinho-2); }
   background: rgba(255, 255, 255, 0.07);
   font-weight: 600;
   overflow-wrap: anywhere;
+}
+
+.prf-exemplo-porque {
+  margin: 0;
+  padding: 8px 12px;
+  border-left: 3px solid var(--ouro-forte);
+  border-radius: 6px;
+  background: rgba(242, 193, 78, 0.08);
+  line-height: 1.5;
 }
 
 .prf-exemplo-resposta {

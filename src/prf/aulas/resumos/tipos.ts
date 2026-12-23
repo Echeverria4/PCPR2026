@@ -3,6 +3,8 @@ export interface ItemResumo {
   termo: string;
   faz: string;
   pista?: string;
+  /** Exatas: uma linha de intuição (por que a fórmula faz sentido), em palavras simples. */
+  entenda?: string;
   /** Abre um bloco novo no resumo, com este subtítulo (resumos longos ficam divididos em partes). */
   parte?: string;
 }
@@ -42,4 +44,6 @@ export interface ExemploResolvido {
   problema: string;
   passos: PassoExemplo[];
   resposta: string;
+  /** Por que a conta funciona: a lógica por trás dos passos (aparece junto com a resposta). */
+  porque?: string;
 }

@@ -159,6 +159,25 @@ export function comExemplos(aulas: AulaEscrita[], exemplos: Record<string, Exemp
   return aulas.map((a) => (exemplos[a.aula] ? { ...a, resumo: { ...a.resumo, exemplos: exemplos[a.aula] } } : a));
 }
 
+/**
+ * Exatas: junta a linha de intuição dos termos (aula -> termo -> texto) e o "por que funciona" dos exemplos
+ * (aula -> título -> texto), escritos à parte e gerados pela fila (didaticaExatas.ts). O resto do resumo fica igual.
+ */
+export function comDidatica(
+  aulas: AulaEscrita[],
+  entenda: Record<string, Record<string, string>>,
+  porque: Record<string, Record<string, string>>,
+): AulaEscrita[] {
+  return aulas.map((a) => {
+    const e = entenda[a.aula];
+    const p = porque[a.aula];
+    if (!e && !p) return a;
+    const itens = e ? a.resumo.itens.map((it) => (e[it.termo] ? { ...it, entenda: e[it.termo] } : it)) : a.resumo.itens;
+    const exemplos = p && a.resumo.exemplos ? a.resumo.exemplos.map((x) => (p[x.titulo] ? { ...x, porque: p[x.titulo] } : x)) : a.resumo.exemplos;
+    return { ...a, resumo: { ...a.resumo, itens, exemplos } };
+  });
+}
+
 /** Junta às aulas a lista de fórmulas de cada uma, escrita à parte (a mesma lista vai para o mapa mental). */
 export function comFormulas(aulas: AulaEscrita[], formulas: Record<string, Formula[]>): AulaEscrita[] {
   return aulas.map((a) => (formulas[a.aula] ? { ...a, resumo: { ...a.resumo, formulas: formulas[a.aula] } } : a));

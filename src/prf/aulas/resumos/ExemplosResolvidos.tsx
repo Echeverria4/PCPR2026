@@ -33,6 +33,11 @@ function Exemplo({ exemplo }: { exemplo: ExemploResolvido }) {
           <span className="prf-resumo-rotulo">Resposta:</span> {exemplo.resposta}
         </p>
       )}
+      {fim && exemplo.porque && (
+        <p className="prf-exemplo-porque">
+          <span className="prf-resumo-rotulo">Por que funciona:</span> {exemplo.porque}
+        </p>
+      )}
       <div className="prf-exemplo-acoes">
         {fim ? (
           <button type="button" className="prf-exemplo-link" onClick={() => setVistos(0)}>
