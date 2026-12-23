@@ -3,6 +3,566 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_12: QuestaoCurso[] = [
  {
+  "id": "mn-pt-08-4-02",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Aposto e vocativo",
+  "subassunto": "Vocativo antes do sujeito posposto",
+  "dificuldade": 5,
+  "raciocinio": "Reconstrua a ordem direta sem o chamamento.",
+  "enunciado": "“Faltam, senhores conselheiros, os pareceres das comissões.” A transposição de “senhores conselheiros” para o início do período, seguida de vírgula, manteria o termo fora do sujeito e do predicado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Parta de “faltam”. O que falta? Faltam os pareceres das comissões. “Senhores conselheiros” chama os ouvintes em ambas as posições. Esse chamamento é o vocativo e fica fora do que se declara sobre os pareceres.",
+  "pegadinha": "A posição logo após o verbo pode sugerir um sujeito posposto.",
+  "conhecimento": "O vocativo independe da posição e não integra o sujeito nem o predicado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-03",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Aposto e vocativo",
+  "subassunto": "Aposto enumerativo intercalado",
+  "dificuldade": 5,
+  "raciocinio": "Procure o termo geral que abrange os dois nomes.",
+  "enunciado": "“Das duas fontes de luz — a lua e a fogueira — restava apenas o clarão da segunda.” O segmento entre travessões constitui aposto enumerativo de “duas fontes de luz”, ainda que o clarão mencionado seja atribuído a uma só delas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Encontre “restava”. O que restava? Apenas o clarão da fogueira. Já os travessões indicam quais eram as duas fontes de luz. A lista que detalha esse conjunto é o aposto enumerativo.",
+  "pegadinha": "A referência final a uma fonte pode esconder o alcance da lista.",
+  "conhecimento": "O aposto enumerativo apresenta os elementos de um conjunto anunciado antes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-04",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Aposto e vocativo",
+  "subassunto": "Predicativo do objeto e aposto",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o cargo resulta de uma escolha expressa pelo verbo.",
+  "enunciado": "“Por voto secreto, os músicos elegeram a flautista representante do grupo.” A expressão “representante do grupo”, por designar a mesma pessoa que “a flautista”, exerce a função de aposto especificativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Observe “elegeram”. Quem os músicos elegeram e para qual função? Elegeram a flautista para representar o grupo. O cargo atribuído a ela pelo voto é predicativo do objeto, termo que indica o que ela passou a ser.",
+  "pegadinha": "Duas expressões podem designar a mesma pessoa sem formar um aposto.",
+  "conhecimento": "O predicativo do objeto atribui por meio do verbo uma condição ao alvo da ação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-05",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Aposto e vocativo",
+  "subassunto": "Aposto distributivo e enumeração",
+  "dificuldade": 5,
+  "raciocinio": "Veja se os trechos retomam nomes já dados ou apresentam os integrantes de um conjunto.",
+  "enunciado": "“O arquivo conserva uma carta e um diário, aquela em papel de seda, este em capa de couro.” Os segmentos iniciados por “aquela” e “este” formam um aposto enumerativo de “uma carta e um diário”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “conserva”. O arquivo conserva o quê? Uma carta e um diário. “Aquela” retoma a carta e “este” retoma o diário, cada qual com um detalhe próprio. Essa divisão caracteriza o aposto distributivo.",
+  "pegadinha": "Os dois objetos já estão identificados antes dos demonstrativos.",
+  "conhecimento": "O aposto distributivo retoma separadamente os elementos anteriores e atribui a cada um uma informação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-06",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Aposto e vocativo",
+  "subassunto": "Aposto oracional ligado a sujeito posposto",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o que surgiu do conteúdo apresentado depois dos dois-pontos.",
+  "enunciado": "“Do debate surgiu uma proposta: que os próprios moradores escolhessem o trajeto da linha.” A oração iniciada por “que” exerce a função de aposto de um termo que figura como sujeito de “surgiu”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Comece por “surgiu”. O que surgiu do debate? Uma proposta, sujeito que vem depois do verbo. O trecho com “escolhessem” diz qual foi a proposta. Como tem verbo e explica esse nome, é um aposto oracional.",
+  "pegadinha": "O termo explicado vem depois do verbo e pode parecer seu complemento.",
+  "conhecimento": "Uma oração pode funcionar como aposto de um sujeito posposto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-07",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Aposto e vocativo",
+  "subassunto": "Vocativo e aposto no mesmo período",
+  "dificuldade": 5,
+  "raciocinio": "Separe o destinatário da mensagem da pessoa mencionada nela.",
+  "enunciado": "“Seu pedido, senhora, já está com a supervisora, minha substituta no plantão.” A expressão “minha substituta no plantão” funciona como aposto explicativo do vocativo “senhora”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “está”. Com quem está o pedido? Com a supervisora, identificada como substituta de quem fala. “Senhora” chama a destinatária e é o vocativo. O aposto final explica quem é a supervisora.",
+  "pegadinha": "A frase menciona uma mulher e se dirige a outra.",
+  "conhecimento": "O vocativo chama o interlocutor e o aposto explicativo esclarece o termo a que se refere.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-08",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Aposto e vocativo",
+  "subassunto": "Aposto especificativo e adjunto adnominal",
+  "dificuldade": 5,
+  "raciocinio": "Compare o nome individual da embarcação com a indicação de seu material.",
+  "enunciado": "“Ao lado da canoa de alumínio atracou a lancha Aurora.” Na identificação das embarcações, apenas “Aurora” exerce função de aposto especificativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Procure “atracou”. Qual embarcação atracou? A lancha de nome Aurora. “Aurora” individualiza a lancha e é aposto especificativo. “De alumínio” indica o material da canoa e é adjunto adnominal, termo que caracteriza um nome.",
+  "pegadinha": "O material também distingue uma embarcação das demais.",
+  "conhecimento": "O aposto especificativo dá nome ao ser e a expressão de material atua como adjunto adnominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-09",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Aposto e vocativo",
+  "subassunto": "Aposto comparativo",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o termo que ganha uma imagem figurada e o que fornece essa imagem.",
+  "enunciado": "“Sob a neblina, os faróis dos caminhões, dois pares de olhos insones, varriam a pista.” O aposto comparativo associa a imagem dos olhos aos faróis, embora “caminhões” seja o substantivo mais próximo da expressão intercalada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Encontre “varriam”. O que varria a pista? Os faróis dos caminhões. A imagem dos olhos compara os faróis a partes de um rosto. Essa comparação entre vírgulas forma o aposto comparativo.",
+  "pegadinha": "A proximidade de “caminhões” pode desviar a atenção da fonte de luz.",
+  "conhecimento": "O aposto comparativo aproxima o termo retomado de outra imagem por semelhança.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-10",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Aposto e vocativo",
+  "subassunto": "Aposto resumidor e alcance da retomada",
+  "dificuldade": 5,
+  "raciocinio": "Reconstitua a lista completa antes do pronome.",
+  "enunciado": "“O mapa, as notas e o diário do guia — nada esclareceu o mistério.” Na retomada feita pelo aposto resumidor “nada”, “guia” figura como quarto elemento da enumeração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Observe “esclareceu”. O que poderia esclarecer o mistério? O mapa, as notas e o diário. “Do guia” indica a quem pertencia o diário. O aposto resumidor “nada” reúne os três recursos.",
+  "pegadinha": "O último substantivo faz parte do terceiro elemento da lista.",
+  "conhecimento": "O aposto resumidor reúne em um termo o conjunto dos elementos enumerados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-11",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Aposto e vocativo",
+  "subassunto": "Vocativo intercalado entre termos do predicado",
+  "dificuldade": 5,
+  "raciocinio": "Retire a expressão entre vírgulas e identifique quem recebe a mensagem.",
+  "enunciado": "“Nós reservamos, ó jovens leitores, a primeira edição do jornal para vocês.” Por se referir aos destinatários indicados por “vocês”, o vocativo “ó jovens leitores” integra o predicado de “reservamos”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ache “reservamos”. Para quem reservamos a edição? “Para vocês” já dá a resposta. “Ó jovens leitores” chama os ouvintes e é vocativo. Mesmo no meio do predicado, o chamamento fica fora dele.",
+  "pegadinha": "O pronome e o chamamento podem apontar para as mesmas pessoas.",
+  "conhecimento": "O vocativo não integra o predicado mesmo quando aparece entre termos dele.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-12",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Aposto e vocativo",
+  "subassunto": "Aposto explicativo e predicativo do sujeito",
+  "dificuldade": 5,
+  "raciocinio": "Separe o nome dado ao fenômeno da classificação feita com o verbo.",
+  "enunciado": "“A ressaca, fenômeno de forte agitação do mar, foi o maior obstáculo ao resgate.” A função de aposto explicativo cabe a “fenômeno de forte agitação do mar”, embora também “o maior obstáculo ao resgate” se refira à ressaca.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Observe “foi”. O que a ressaca foi para o resgate? O maior obstáculo, classificação ligada ao sujeito pelo verbo e chamada de predicativo. O trecho entre vírgulas explica diretamente o que é a ressaca e funciona como aposto.",
+  "pegadinha": "As duas expressões dão informações sobre o mesmo fenômeno.",
+  "conhecimento": "O aposto explica diretamente um nome e o predicativo atribui uma característica por meio do verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-13",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adjetivas",
+  "subassunto": "Alcance de duas orações adjetivas",
+  "dificuldade": 5,
+  "raciocinio": "Delimite o grupo definido antes da primeira vírgula.",
+  "enunciado": "“As pontes que ainda recebem tráfego pesado, que datam do século passado, passarão por vistoria.” A informação sobre a idade das pontes tem caráter explicativo e abrange todo o grupo delimitado pela primeira oração adjetiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Observe “recebem” e “datam”. Quais pontes passarão por vistoria? As que ainda recebem tráfego pesado. A segunda oração, entre vírgulas, informa que todas as pontes desse grupo datam do século passado. Ela é explicativa porque acrescenta um dado ao grupo já definido.",
+  "pegadinha": "A explicação incide sobre um grupo já delimitado.",
+  "conhecimento": "Uma adjetiva explicativa pode acrescentar informação a um conjunto delimitado por uma restritiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-14",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adjetivas",
+  "subassunto": "Relativo com função de objeto indireto",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o que foi enviado de quem recebeu o envio.",
+  "enunciado": "“Na sala permaneceu a intérprete a quem o diretor enviara o roteiro.” Na oração restritiva, “a quem” representa a intérprete e exerce a função de objeto direto de “enviara”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Observe “enviara”. O diretor enviara o quê e a quem? Enviara o roteiro para a intérprete. O roteiro é o objeto direto, aquilo que ele enviou. “A quem” indica a destinatária e é objeto indireto, complemento ligado ao verbo por preposição.",
+  "pegadinha": "Tanto o material enviado quanto a destinatária completam o mesmo verbo.",
+  "conhecimento": "O relativo precedido de preposição pode representar o destinatário da ação como objeto indireto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-15",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adjetivas",
+  "subassunto": "Onde e função da oração inteira",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o lugar de uma ação do nome delimitado pela oração.",
+  "enunciado": "“O relatório descreve os galpões onde dormiam os viajantes.” A oração introduzida por “onde” exerce a função de adjunto adverbial de lugar de “descreve”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Separe “descreve” de “dormiam”. Onde os viajantes dormiam? Nos galpões. A oração inteira indica quais galpões o relatório descreve. Ela é adjunto adnominal, termo que delimita um nome.",
+  "pegadinha": "A ideia de lugar dentro da oração pode ser atribuída ao verbo de fora.",
+  "conhecimento": "A oração adjetiva introduzida por “onde” modifica o nome de lugar que a antecede.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-16",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adjetivas",
+  "subassunto": "Preposição e limites da oração relativa",
+  "dificuldade": 5,
+  "raciocinio": "Reconstrua as duas ações com o mesmo nome e localize a preposição.",
+  "enunciado": "“Da verba de que dispunha o laboratório restou uma fração.” Das duas ocorrências da preposição “de”, uma em “Da” e outra em “de que”, apenas a segunda integra a oração adjetiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “restou” e “dispunha”. De que verba restou uma fração? Da verba disponível para o laboratório. Na oração adjetiva, leia “o laboratório dispunha da verba”. O “de” que aparece antes de “que” acompanha o verbo “dispunha” e o primeiro está em “Da”, fora dessa oração.",
+  "pegadinha": "A mesma preposição aparece em dois pontos ligados ao mesmo nome.",
+  "conhecimento": "A preposição ligada ao verbo da oração adjetiva pode vir antes do relativo que a introduz.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-17",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adjetivas",
+  "subassunto": "Cujo e nome modificado pela oração",
+  "dificuldade": 5,
+  "raciocinio": "Separe o nome retomado pelo relativo do nome que vem logo depois dele.",
+  "enunciado": "“Entre os desenhos da coleção, preferi aquele cujas cores o tempo suavizou.” A oração “cujas cores o tempo suavizou” restringe o sentido do substantivo “cores”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “suavizou”. O tempo suavizou as cores de quê? De um desenho. A oração identifica qual desenho foi escolhido e modifica “aquele”, palavra que representa o desenho. “Cores” fica dentro dessa oração.",
+  "pegadinha": "O substantivo vizinho de “cujas” pode ser confundido com o termo anterior que a oração delimita.",
+  "conhecimento": "Uma adjetiva restritiva pode delimitar um pronome que ocupa o lugar de um substantivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-18",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adjetivas",
+  "subassunto": "Adjetiva reduzida de infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Compare a forma do verbo nas duas maneiras de identificar o pioneiro.",
+  "enunciado": "“Naquela expedição, coube a um guia a honra de ser o primeiro a avistar o vale.” A substituição de “a avistar o vale” por “que avistou o vale” daria forma desenvolvida à oração adjetiva que modifica “primeiro”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Observe “avistar”. O primeiro a fazer o quê? A avistar o vale. A oração é reduzida porque traz o infinitivo “avistar”, forma que dá nome à ação. Com o relativo “que” e o verbo “avistou”, ela passa à forma desenvolvida.",
+  "pegadinha": "Há dois infinitivos próximos, mas é “avistar” que indica em que o guia foi o primeiro.",
+  "conhecimento": "A adjetiva reduzida de infinitivo pode corresponder a uma desenvolvida com relativo e verbo flexionado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-19",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adjetivas",
+  "subassunto": "Funções distintas de relativos com o mesmo antecedente",
+  "dificuldade": 5,
+  "raciocinio": "Reponha o nome antes de um verbo e depois do outro.",
+  "enunciado": "“Respeito o silêncio que precede o concerto e que o primeiro acorde rompe.” Dos dois pronomes relativos que retomam “silêncio”, apenas o segundo desempenha a função de objeto direto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Examine “precede” e “rompe”. O que precede o concerto? O silêncio, sujeito da primeira ação. O primeiro acorde rompe o quê? Rompe o silêncio, objeto direto ou alvo da segunda ação.",
+  "pegadinha": "O mesmo nome ocupa posições diferentes nas duas ações.",
+  "conhecimento": "Relativos com o mesmo antecedente podem exercer funções diferentes em suas orações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-20",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adjetivas",
+  "subassunto": "Vírgulas e alcance da negação",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a quais exemplares a negativa se aplica após a mudança.",
+  "enunciado": "“Não foram a leilão os livros do acervo que continham dedicatórias.” Com a inserção de vírgula após “acervo”, a oração adjetiva passaria a explicativa e a presença de dedicatória continuaria a restringir o alcance da negativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “foram” e “continham”. Quais livros ficaram fora do leilão? Na leitura original, os que tinham dedicatórias. Com a vírgula, a oração final explica que todos os livros do acervo tinham dedicatórias. A negativa passa a abranger o acervo inteiro.",
+  "pegadinha": "A negativa vem antes do grupo delimitado pela oração.",
+  "conhecimento": "Uma adjetiva explicativa no fim do período acrescenta informação sobre todo o grupo já identificado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-01",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações substantivas",
+  "subassunto": "Subjetiva dentro de predicativa",
+  "dificuldade": 5,
+  "raciocinio": "Separe o que se afirma sobre “o certo” daquilo que ficou claro.",
+  "enunciado": "“O certo é que ficou claro que o alerta chegou tarde.” A oração “que o alerta chegou tarde” exerce a função de sujeito dentro de uma oração substantiva predicativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “é” e “ficou”. O que ficou claro? Que o alerta chegou tarde. Essa oração é o sujeito de “ficou claro”. O trecho inteiro a partir do primeiro “que” diz o que é “o certo” e funciona como predicativo desse sujeito.",
+  "pegadinha": "A oração mais curta faz parte de outra com função diferente.",
+  "conhecimento": "A subjetiva exerce a função de sujeito e pode integrar uma predicativa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-02",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações substantivas",
+  "subassunto": "Conjunção integrante se e objeto direto",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o destinatário da pergunta e o conteúdo perguntado.",
+  "enunciado": "“Aos passageiros do último ônibus perguntou o fiscal se o letreiro estava aceso.” A conjunção integrante “se” introduz uma oração substantiva que funciona como objeto indireto de “perguntou”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “perguntou”. O fiscal perguntou o quê? Se o letreiro estava aceso. Essa oração é o objeto direto, o conteúdo da pergunta. O objeto indireto indica a quem ele perguntou, “aos passageiros do último ônibus”.",
+  "pegadinha": "O destinatário aparece antes do verbo e longe da oração que contém a pergunta.",
+  "conhecimento": "A conjunção integrante “se” pode introduzir uma oração que completa diretamente um verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-03",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações substantivas",
+  "subassunto": "Objetiva indireta e completiva nominal encaixada",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a que palavra se liga cada trecho iniciado por “de”.",
+  "enunciado": "“Os moradores desistiram de exigir a garantia de que o poço seria reaberto.” A oração “de que o poço seria reaberto” integra uma oração objetiva indireta e exerce, ela própria, a função de objeto indireto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Comece por “desistiram”. De que os moradores desistiram? De exigir a garantia de que o poço seria reaberto. Dentro dessa resposta, pergunte de que se dá garantia. A última oração completa o nome “garantia” e é completiva nominal.",
+  "pegadinha": "A função do trecho maior foi atribuída também à oração que ele contém.",
+  "conhecimento": "A objetiva indireta completa um verbo com preposição e a completiva nominal completa um nome.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-04",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações substantivas",
+  "subassunto": "Apositiva reduzida de infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Procure o termo que já indica aquilo que restava.",
+  "enunciado": "“Aos restauradores restava uma saída — reconstituir o desenho a partir de fotografias.” A oração de infinitivo exerce função de aposto do sujeito de “restava”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “restava”. O que restava aos restauradores? Uma saída, que é o sujeito. “Reconstituir o desenho a partir de fotografias” especifica essa saída e funciona como aposto, uma explicação do sujeito.",
+  "pegadinha": "O infinitivo aparece depois de um verbo que também admite uma oração como sujeito.",
+  "conhecimento": "Uma oração apositiva pode explicar o sujeito e apresentar o verbo no infinitivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-05",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações substantivas",
+  "subassunto": "Agente da passiva e sujeito oracional",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o conteúdo anunciado de quem fez o anúncio.",
+  "enunciado": "“Foi anunciado por quem coordenava o resgate que a busca prosseguiria durante a noite.” O trecho “por quem coordenava o resgate” exerce a função de agente da passiva da oração principal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Parta de “foi anunciado”. O que foi anunciado? Que a busca prosseguiria durante a noite. Quem fez o anúncio? O trecho “por quem coordenava o resgate” identifica quem praticou a ação, o agente da passiva.",
+  "pegadinha": "Há duas orações depois de “foi anunciado”, mas só uma identifica o autor do anúncio.",
+  "conhecimento": "O agente da passiva pode ser expresso por uma oração iniciada por “por quem”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-06",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações substantivas",
+  "subassunto": "Subjetiva com verbo de reação",
+  "dificuldade": 5,
+  "raciocinio": "Separe quem sente o espanto daquilo que o provoca.",
+  "enunciado": "“Espantou os pesquisadores, já na primeira coleta, que houvesse peixes naquela lagoa.” A oração introduzida por “que” classifica-se como substantiva objetiva direta de “espantou”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Encontre “espantou”. O que espantou os pesquisadores? Que houvesse peixes naquela lagoa. Essa oração é subjetiva, pois ocupa o lugar de sujeito. “Os pesquisadores” é o objeto direto e indica quem sentiu o espanto.",
+  "pegadinha": "O grupo de pessoas aparece antes da oração que indica a causa do espanto.",
+  "conhecimento": "A oração que funciona como sujeito pode vir depois do objeto direto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-07",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Comparativa com verbo subentendido",
+  "dificuldade": 5,
+  "raciocinio": "Recupere o verbo depois de “quanto” e identifique os termos confrontados.",
+  "enunciado": "“No ensaio, a cortina de tecido reteve tanta poeira quanto a tela metálica.” Com a repetição de “reteve” logo após “quanto”, ficaria explícito o verbo de uma oração subordinada adverbial proporcional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “reteve”. Quanta poeira a cortina reteve? Tanta quanto reteve a tela. Comparam-se as quantidades retidas pelos dois materiais, sem indicar que uma varia com a outra. A oração é comparativa.",
+  "pegadinha": "A sequência “tanta... quanto” sugere uma relação entre grandezas que variam juntas.",
+  "conhecimento": "A oração comparativa pode ter o verbo subentendido quando ele já aparece na principal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-08",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Condicional com se e caso",
+  "dificuldade": 5,
+  "raciocinio": "Confira a forma que o verbo assume com cada conector na hipótese futura.",
+  "enunciado": "“O arquivo, se vier a público o diário de bordo, abrirá uma nova sala de consulta.” A substituição de “se vier” por “caso venha” preservaria a correção gramatical e o valor condicional da oração intercalada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “abrirá” e “vier”. Em que hipótese o arquivo abrirá a sala? Na de o diário vir a público. Para expressar essa condição futura, usa-se “se vier” ou “caso venha”.",
+  "pegadinha": "A equivalência de sentido entre os conectores pode levar à manutenção indevida de “vier”.",
+  "conhecimento": "Na hipótese futura, a troca de “se” por “caso” pode exigir a passagem do futuro para o presente do subjuntivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-5-09",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações adverbiais",
+  "subassunto": "Final reduzida e sujeito da ação pretendida",
+  "dificuldade": 5,
+  "raciocinio": "Compare quem executa a ação principal com quem deve alcançar o objetivo.",
+  "enunciado": "“Para que os visitantes distingam os relevos, a guia inclina a lanterna.” A reescrita “Para os visitantes distinguirem os relevos, a guia inclina a lanterna” mantém o valor final da oração inicial e o sujeito de “distinguir”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Encontre “inclina”. Para que a guia inclina a lanterna? Para os visitantes distinguirem os relevos. Nas duas versões, os visitantes distinguem os relevos e a guia inclina a lanterna. A oração é final porque indica o objetivo da guia.",
+  "pegadinha": "O sujeito do infinitivo é diferente do sujeito da oração principal.",
+  "conhecimento": "Uma oração final reduzida de infinitivo pode ter sujeito próprio.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-08-5-10",
   "materia": "pt",
   "aula": "pt-08",
@@ -5373,538 +5933,6 @@ export const FX_12: QuestaoCurso[] = [
   "explicacao": "A PRF só aplica a suspensão prevista de forma específica para a infração, como nas infrações autossuspensivas (art. 20, XII). A suspensão por pontos é do órgão executivo de trânsito que mantém o registro da habilitação.",
   "pegadinha": "Saber que a PRF suspende e esquecer em que casos.",
   "conhecimento": "PRF: suspensão específica da infração, não a decorrente de pontos (art. 20, XII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-01",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "parada obrigatória à frente",
-  "dificuldade": 5,
-  "enunciado": "A placa que avisa “parada obrigatória à frente” classifica-se como de advertência e, por si só, não obriga o condutor a parar no ponto em que ela está instalada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Essa placa avisa que adiante existe uma parada obrigatória. Quem manda parar é a outra, a octogonal com a palavra “PARE”, que é de regulamentação e vale no local onde está.",
-  "pegadinha": "O nome “parada obrigatória” leva a pensar em placa de regulamentação.",
-  "conhecimento": "Advertência avisa do que vem à frente; regulamentação manda.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-02",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "placas sobre ciclistas",
-  "dificuldade": 5,
-  "enunciado": "As placas “passagem sinalizada de ciclistas” e “circulação exclusiva de ciclistas” classificam-se, ambas, como placas de advertência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira avisa que há ciclistas atravessando e é de advertência. A segunda impõe quem pode circular ali e, por isso, é de regulamentação.",
-  "pegadinha": "O mesmo assunto, ciclistas, aparece em dois tipos de placa.",
-  "conhecimento": "Passagem sinalizada: advertência. Circulação exclusiva: regulamentação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-03",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "duplo sentido de circulação",
-  "dificuldade": 5,
-  "enunciado": "As placas que informam o sentido de circulação da via e o duplo sentido de circulação são de regulamentação, ainda que pareçam ter caráter apenas informativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Elas dizem em que sentido se pode circular. Quem anda no sentido contrário descumpre uma ordem. Por isso são de regulamentação, e não de indicação.",
-  "pegadinha": "Confundir informar a regra com apenas orientar o caminho.",
-  "conhecimento": "Placas de sentido de circulação são de regulamentação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-04",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "cores das placas de indicação",
-  "dificuldade": 5,
-  "enunciado": "Nas placas de indicação, o fundo marrom identifica os serviços auxiliares, como posto de abastecimento e hospital, e o fundo azul identifica os atrativos turísticos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As cores foram trocadas. O azul é dos serviços auxiliares, e o marrom é dos atrativos turísticos. O verde costuma ser usado na orientação de destino nas rodovias.",
-  "pegadinha": "As duas cores existem; só mudaram de lugar.",
-  "conhecimento": "Azul: serviços auxiliares. Marrom: atrativos turísticos. Verde: destino.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-05",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "Cruz de Santo André",
-  "dificuldade": 5,
-  "enunciado": "A Cruz de Santo André, utilizada em passagem de nível, é sinal de advertência que não segue a forma padrão desse tipo de placa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A forma padrão da advertência é a quadrada, com uma diagonal na vertical. A Cruz de Santo André tem forma de X e, mesmo assim, é de advertência.",
-  "pegadinha": "Excluir a cruz da advertência por não ter a forma de losango.",
-  "conhecimento": "Cruz de Santo André: advertência com forma própria, em X.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-06",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "placas educativas",
-  "dificuldade": 5,
-  "enunciado": "As placas que indicam atrativos turísticos e as placas educativas classificam-se como de indicação, ao passo que as de identificação de rodovia classificam-se como de regulamentação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As três são placas de indicação. Identificar a rodovia é orientar o usuário, e não impor uma ordem. A regulamentação traz obrigações, proibições e restrições.",
-  "pegadinha": "Duas das três classificações estão certas; o erro está na última.",
-  "conhecimento": "Identificação de rodovia, atrativos turísticos e educativas: todas de indicação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-07",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "advertência em obras",
-  "dificuldade": 5,
-  "enunciado": "Na sinalização temporária de obras, as placas de advertência utilizam fundo laranja, em lugar do amarelo da sinalização permanente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A cor laranja avisa que a situação é temporária. A advertência comum, permanente, continua com fundo amarelo e símbolo preto.",
-  "pegadinha": "Lembrar só do amarelo como cor da advertência.",
-  "conhecimento": "Advertência temporária de obras: fundo laranja.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-08",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "tarja vermelha",
-  "dificuldade": 5,
-  "enunciado": "Excetuadas as placas de parada obrigatória e de dê a preferência, as placas de regulamentação têm forma circular, fundo branco, orla vermelha e tarja vermelha na diagonal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A forma circular, o fundo branco e a orla vermelha são a regra. A tarja na diagonal aparece só nas placas que proíbem. As de obrigação, como a de sentido obrigatório, não têm tarja.",
-  "pegadinha": "Três características corretas escondem a quarta, que não é geral.",
-  "conhecimento": "Tarja vermelha: só nas placas de proibição.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-09",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização vertical",
-  "subassunto": "mensagens variáveis",
-  "dificuldade": 5,
-  "enunciado": "Um painel eletrônico que informa ao condutor, por mensagens que se alteram conforme as condições do trânsito, pode integrar a sinalização vertical.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A sinalização vertical transmite mensagens de caráter permanente e, eventualmente, variável. O que a define é a posição vertical, ao lado da pista ou suspenso sobre ela, e não a placa fixa.",
-  "pegadinha": "Achar que painel eletrônico é sempre sinalização luminosa.",
-  "conhecimento": "Sinalização vertical: mensagem permanente e, eventualmente, variável.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-10",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "estacionamento de uso coletivo",
-  "dificuldade": 5,
-  "enunciado": "A instalação da sinalização de trânsito no estacionamento de um supermercado aberto ao público cabe ao órgão municipal de trânsito, por se tratar de via terrestre para os efeitos do CTB.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O estacionamento de uso coletivo é mesmo tratado como via terrestre. Porém a responsabilidade pela instalação da sinalização ali é do proprietário (art. 80, § 3º).",
-  "pegadinha": "O motivo apresentado é verdadeiro, mas não muda o responsável.",
-  "conhecimento": "Estacionamento privado de uso coletivo e condomínio: sinaliza o proprietário (art. 80, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-11",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "publicidade ao longo da via",
-  "dificuldade": 5,
-  "enunciado": "A instalação de painel publicitário ao longo da via, sem contato com a sinalização, depende de prévia aprovação do órgão com circunscrição sobre a via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 83 não proíbe a publicidade ao longo da via. Ele exige aprovação prévia. O que é proibido é colocar publicidade sobre o sinal ou junto dele (art. 82).",
-  "pegadinha": "Confundir com a proibição total de publicidade na própria placa.",
-  "conhecimento": "Publicidade ao longo da via: permitida com aprovação prévia (art. 83).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-12",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "quem autoriza a sinalização experimental",
-  "dificuldade": 5,
-  "enunciado": "Cabe ao Contran autorizar, em caráter experimental e por período prefixado, a utilização de sinalização não prevista no CTB.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem autoriza é o órgão máximo executivo de trânsito da União (art. 80, § 2º). O caráter experimental e o período prefixado estão de acordo com a lei.",
-  "pegadinha": "O texto antigo da lei citava o Contran, e muitos materiais ainda repetem isso.",
-  "conhecimento": "Sinalização experimental: autoriza o órgão máximo executivo de trânsito da União.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-13",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "sinalização de vagas reservadas",
-  "dificuldade": 5,
-  "enunciado": "As vagas de estacionamento regulamentado devem ter, além da placa que indica a sua destinação, placa com os dados sobre a infração por estacionamento indevido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a exigência do art. 86-A, que vale, por exemplo, para vagas de pessoa idosa e de pessoa com deficiência. São duas informações: para quem é a vaga e qual a infração de quem a usa sem direito.",
-  "pegadinha": "Achar que basta a placa com o símbolo da vaga.",
-  "conhecimento": "Vaga regulamentada: placa da destinação e placa com os dados da infração (art. 86-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-14",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "efeito da sinalização insuficiente",
-  "dificuldade": 5,
-  "enunciado": "Constatada a insuficiência da sinalização no local da infração, a multa aplicada deve ser convertida em advertência por escrito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Com sinalização insuficiente ou incorreta, nenhuma sanção é aplicada (art. 90). A advertência por escrito também é penalidade e, por isso, não pode substituir a multa nesse caso.",
-  "pegadinha": "A conversão parece uma solução justa, mas não existe na lei.",
-  "conhecimento": "Sinalização insuficiente ou incorreta: não se aplica sanção alguma (art. 90).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-15",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Implantação da sinalização e sinalização experimental",
-  "subassunto": "decisão sobre o pedido experimental",
-  "dificuldade": 5,
-  "enunciado": "Diante do pedido de uso de sinalização experimental, o órgão máximo executivo de trânsito da União pode autorizar o uso, autorizar somente testes ou proibir a sinalização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A regulamentação dá essas três saídas. Autorizar testes é um passo menor do que autorizar o uso na via pelo prazo pedido.",
-  "pegadinha": "Pensar que a resposta só pode ser sim ou não.",
-  "conhecimento": "Pedido experimental: autorizar o uso, autorizar testes ou proibir.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-16",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "obstáculo na calçada",
-  "dificuldade": 5,
-  "enunciado": "O obstáculo à livre circulação que não possa ser retirado deve ser devida e imediatamente sinalizado, ainda que esteja na calçada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 94 trata da via e também da calçada. Primeiro se retira o obstáculo. Se isso não for possível, ele precisa ser sinalizado na hora.",
-  "pegadinha": "Achar que a regra só protege os veículos.",
-  "conhecimento": "Obstáculo na via ou na calçada: retirar ou, se impossível, sinalizar de imediato (art. 94).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-17",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "multa e responsabilidade civil e penal",
-  "dificuldade": 5,
-  "enunciado": "A multa aplicada a quem inicia evento na via sem a permissão prévia exclui a responsabilização civil pelos mesmos fatos, mas não a penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A multa é aplicada independentemente das cominações cíveis e penais (art. 95, § 3º). Assim, o responsável pode pagar a multa, indenizar os danos e ainda responder pelo crime, se houver.",
-  "pegadinha": "Só metade da afirmação é verdadeira.",
-  "conhecimento": "Multa do art. 95 não afasta responsabilidade civil nem penal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-18",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "multa diária até regularizar",
-  "dificuldade": 5,
-  "enunciado": "Além da multa pelo descumprimento das regras sobre obras na via, incide multa diária no mesmo valor, contada a partir do prazo final concedido pela autoridade de trânsito, até a regularização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 95, § 3º, prevê as duas. A multa diária não corre desde o primeiro dia da obra. Ela começa quando termina o prazo dado pela autoridade para regularizar.",
-  "pegadinha": "Contar a multa diária desde o início da obra.",
-  "conhecimento": "Multa diária: começa após o prazo final concedido pela autoridade (art. 95, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-19",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "projeto de polo atrativo de trânsito",
-  "dificuldade": 5,
-  "enunciado": "O projeto de edificação que possa transformar-se em polo atrativo de trânsito pode ser aprovado sem previsão de área para estacionamento, desde que indique as vias de acesso e conte com a anuência do órgão de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 93 exige três coisas juntas: anuência prévia do órgão com circunscrição sobre a via, área para estacionamento e indicação das vias de acesso adequadas. Uma não substitui a outra.",
-  "pegadinha": "Dois requisitos verdadeiros são usados para dispensar o terceiro.",
-  "conhecimento": "Polo atrativo: anuência prévia, estacionamento e vias de acesso (art. 93).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-20",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "normas de engenharia de tráfego",
-  "dificuldade": 5,
-  "enunciado": "As normas e os regulamentos adotados em todo o território nacional na implementação das soluções de Engenharia de Tráfego são estabelecidos pelo Contran.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a regra do art. 91. O órgão local escolhe e executa a solução na sua via, mas segue os padrões fixados pelo Contran.",
-  "pegadinha": "Atribuir a norma ao órgão rodoviário, que só a executa.",
-  "conhecimento": "Padrões nacionais de Engenharia de Tráfego: Contran (art. 91).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-21",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "multa ao servidor",
-  "dificuldade": 5,
-  "enunciado": "O servidor público responsável pela aprovação de projeto de polo atrativo de trânsito em desacordo com o CTB não se sujeita à multa diária, prevista apenas para as irregularidades em obras e eventos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 95, § 4º, alcança quem descumpre o próprio art. 95 e também os arts. 93 e 94. Como o polo atrativo está no art. 93, o servidor responsável paga multa diária de 50% do dia de vencimento ou remuneração.",
-  "pegadinha": "A multa fica no artigo das obras, mas alcança os dois anteriores.",
-  "conhecimento": "Servidor: multa diária de 50% do dia de remuneração, nos casos dos arts. 93, 94 e 95.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-22",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "fixação do valor da multa",
-  "dificuldade": 5,
-  "enunciado": "Na fixação da multa pelo descumprimento das regras sobre obras e eventos na via, consideram-se a dimensão da obra ou do evento e o prejuízo causado ao trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O CTB dá um valor mínimo e um máximo. Para escolher o valor, a autoridade olha o tamanho da obra ou do evento e quanto o trânsito foi prejudicado (art. 95, § 3º).",
-  "pegadinha": "Procurar critérios como reincidência ou renda, que não estão na regra.",
-  "conhecimento": "Critérios da multa: dimensão da obra ou evento e prejuízo ao trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-23",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "quem avisa a comunidade",
-  "dificuldade": 5,
-  "enunciado": "Em caso de interdição programada da via, cabe ao responsável pela obra avisar a comunidade, pelos meios de comunicação social, com quarenta e oito horas de antecedência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo e o meio estão certos, mas o aviso é dever da autoridade de trânsito com circunscrição sobre a via (art. 95, § 2º). O responsável pela obra tem o dever de sinalizar.",
-  "pegadinha": "Passar ao executor da obra uma tarefa da autoridade.",
-  "conhecimento": "Sinaliza: o responsável pela obra. Avisa a comunidade: a autoridade de trânsito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-24",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "evento em rodovia federal",
-  "dificuldade": 5,
-  "enunciado": "A permissão prévia para evento que possa interromper a circulação em uma rodovia federal deve ser dada pelo órgão com circunscrição sobre a rodovia, não bastando a autorização do município em que o trecho se localiza.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 95 exige permissão de quem tem circunscrição sobre a via. Na rodovia federal, esse órgão é da União. O município não decide sobre ela, mesmo que o trecho passe pelo seu território.",
-  "pegadinha": "Confundir o lugar do evento com quem responde pela via.",
-  "conhecimento": "A permissão é do órgão com circunscrição sobre a via (art. 95).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-05-1-25",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Obras, eventos e engenharia de tráfego",
-  "subassunto": "natureza da punição",
-  "dificuldade": 5,
-  "enunciado": "Iniciar obra que perturbe a circulação sem permissão prévia é infração gravíssima, com registro de sete pontos na habilitação do responsável pela execução.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 95, § 3º, prevê uma multa própria, entre R$ 81,35 e R$ 488,10, além da multa diária. Não há classificação em leve, média, grave ou gravíssima nem pontos na habilitação.",
-  "pegadinha": "Usar a tabela de infrações dos condutores para quem executa obra.",
-  "conhecimento": "Obra sem permissão: multa própria de R$ 81,35 a R$ 488,10, sem pontos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-01",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Processo de habilitação e exames",
-  "subassunto": "quem pode aplicar os exames",
-  "dificuldade": 5,
-  "enunciado": "Os exames de habilitação, inclusive o de direção veicular, podem ser aplicados por entidades privadas credenciadas pelo órgão executivo de trânsito, conforme as normas do Contran.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O credenciamento de entidades públicas ou privadas é possível para os exames de habilitação, mas o art. 148 deixa de fora justamente o de direção veicular.",
-  "pegadinha": "A palavra “inclusive” ocupa o lugar de “exceto”.",
-  "conhecimento": "Exames podem ser credenciados, exceto o de direção veicular (art. 148).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-02",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "retenção de transporte coletivo",
-  "dificuldade": 5,
-  "enunciado": "A critério do agente, pode deixar de ser retido de imediato o ônibus que transporta passageiros, desde que ofereça condições de segurança para circular em via pública.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 270, § 5º, evita que os passageiros fiquem parados na via. A mesma regra vale para produto perigoso ou perecível. Sem segurança para circular, o veículo fica retido.",
-  "pegadinha": "Achar que a retenção é sempre automática.",
-  "conhecimento": "Coletivo com passageiros, carga perigosa ou perecível: retenção imediata pode ser dispensada, se houver segurança.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-07-1-03",
-  "materia": "transito",
-  "aula": "transito-08",
-  "topico": "Medidas administrativas",
-  "subassunto": "falta de condutor habilitado",
-  "dificuldade": 5,
-  "enunciado": "Se nenhum condutor habilitado se apresentar no local, o veículo em condições de segurança permanecerá retido na via, sob a guarda do agente, até o prazo de trinta dias para a regularização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Sem condutor habilitado no local, a retenção se transforma em remoção ao depósito (art. 270, § 4º). Os trinta dias são para regularizar a falha de veículo já liberado a pessoa habilitada.",
-  "pegadinha": "O prazo de trinta dias existe, mas para outra situação.",
-  "conhecimento": "Sem condutor habilitado no local: remoção ao depósito (art. 270, § 4º).",
   "origem": "inedita"
  }
 ];

@@ -4063,6 +4063,66 @@ export const FX_08: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-adm-06-2-01",
+  "materia": "adm-a",
+  "aula": "adm-a-09",
+  "topico": "Controle administrativo",
+  "subassunto": "Controle hierárquico e controle finalístico",
+  "dificuldade": 5,
+  "raciocinio": "Conferir que o controle hierárquico é interno e independe de lei específica, enquanto a tutela decorre de vinculação e depende dos limites legais.",
+  "enunciado": "Enquanto o controle hierárquico é sempre interno e prescinde de previsão legal específica, o controle finalístico, também denominado tutela, decorre de vinculação e somente pode ser exercido nos limites estabelecidos em lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O controle hierárquico acontece entre chefe e subordinado dentro do mesmo órgão ou pessoa jurídica, por isso é sempre interno e independe de lei específica para existir. Já o controle finalístico, também chamado de tutela ou supervisão ministerial, é feito pela administração direta sobre entidades da administração indireta, como autarquias. Como entre elas não há subordinação, mas apenas vinculação, esse controle depende de lei que defina quem controla e até onde pode ir.",
+  "pegadinha": "Usar sempre, somente e o verbo prescinde em um item certo para confundir quem associa termos restritivos a erro ou confunde prescindir com precisar.",
+  "conhecimento": "O controle hierárquico é sempre interno e prescinde de previsão legal específica, ao passo que o controle finalístico (tutela) baseia-se na vinculação e exige previsão legal que lhe fixe os limites.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-06-2-02",
+  "materia": "adm-a",
+  "aula": "adm-a-09",
+  "topico": "Controle administrativo",
+  "subassunto": "Decadência da autotutela em efeitos patrimoniais contínuos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o prazo de cinco anos e o marco inicial do art. 54, § 1º, da Lei 9.784/1999: percepção do primeiro pagamento, não da última parcela.",
+  "enunciado": "Concedida vantagem mensal por ato ilegal a servidor de boa-fé, sem impugnação prévia à validade, a Administração federal pode anulá-lo seis anos após o primeiro pagamento, pois, em efeitos patrimoniais contínuos, a decadência conta-se da última parcela.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 54 da Lei 9.784/1999, a Administração federal tem prazo decadencial de cinco anos para anular atos ilegais que geram efeitos favoráveis aos destinatários, salvo se ficar comprovada má-fé. Quando o ato produz efeitos patrimoniais contínuos, como uma vantagem paga todo mês, o § 1º do mesmo artigo determina que os cinco anos correm a partir do recebimento do primeiro pagamento, e não da última parcela. Como passaram seis anos sem impugnação e o servidor agiu de boa-fé, o direito de anular já decaiu.",
+  "pegadinha": "Trocar o marco inicial do prazo decadencial de primeiro pagamento para última parcela, explorando a intuição de que um pagamento mensal renova o prazo todo mês.",
+  "conhecimento": "Na esfera federal, a decadência quinquenal para anular ato ilegal favorável com efeitos patrimoniais contínuos conta-se da percepção do primeiro pagamento, salvo má-fé (Lei 9.784/1999, art. 54, caput e § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-06-2-03",
+  "materia": "adm-a",
+  "aula": "adm-a-09",
+  "topico": "Controle administrativo",
+  "subassunto": "Finalidades constitucionais do sistema de controle interno",
+  "dificuldade": 5,
+  "raciocinio": "Confirmar no art. 74, caput e inciso II, da Constituição Federal que o controle interno integrado dos três Poderes também avalia entidades privadas que aplicam recursos públicos.",
+  "enunciado": "O sistema de controle interno, mantido de forma integrada pelos três Poderes, tem entre suas finalidades constitucionais avaliar, quanto à eficácia e à eficiência, os resultados da aplicação de recursos públicos por entidades de direito privado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Conforme o art. 74 da Constituição Federal, os Poderes Legislativo, Executivo e Judiciário devem manter, de forma integrada, um sistema de controle interno. Entre as finalidades previstas no inciso II desse artigo está comprovar a legalidade e avaliar os resultados, quanto à eficácia e à eficiência, não só da gestão nos órgãos e entidades federais, mas também da aplicação de recursos públicos por entidades de direito privado. Mesmo sendo controle interno, ele acompanha o dinheiro público entregue a instituições privadas.",
+  "pegadinha": "Induzir o candidato a marcar errado por imaginar que o sistema de controle interno não alcança entidades de direito privado ou não funciona de forma integrada entre os três Poderes.",
+  "conhecimento": "Os três Poderes mantêm de forma integrada sistema de controle interno com a finalidade de avaliar, quanto à eficácia e à eficiência, a aplicação de recursos públicos inclusive por entidades de direito privado (CF, art. 74, caput e II).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-adm-a-15-1-01",
   "materia": "adm-a",
   "aula": "adm-a-15",
@@ -4900,6 +4960,66 @@ export const FX_08: QuestaoCurso[] = [
   "explicacao": "A lei se dirige apenas aos ocupantes do cargo de policial rodoviário federal. Os servidores administrativos do plano especial de cargos não estão incluídos.",
   "pegadinha": "A indenização de fronteira alcança o plano especial, o que confunde.",
   "conhecimento": "Destinatários: só os ocupantes do cargo de policial rodoviário federal (Lei 13.712/2018, art. 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-carreira-01-2-01",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Lei da carreira (Lei 9.654/1998)",
+  "subassunto": "atribuições específicas",
+  "dificuldade": 5,
+  "raciocinio": "A lei descreve cada classe em termos amplos e delega o detalhe a dois ministros juntos, como diz o item.",
+  "enunciado": "A Lei 9.654/1998 descreve só as atribuições gerais de cada classe da carreira de PRF, e as atribuições específicas ficam a cargo de ato conjunto dos Ministros de Estado responsáveis pelo Planejamento e pela Justiça.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º-A, § 2º, da Lei 9.654/1998 remete as atribuições específicas das classes a ato conjunto dos Ministros do Planejamento e da Justiça; a lei fixa apenas as gerais, no § 1º.",
+  "pegadinha": "A troca comum é atribuir o detalhamento ao Diretor-Geral ou a ato só do Ministro da Justiça; a lei exige ato conjunto.",
+  "conhecimento": "Atribuições gerais: na lei (art. 2º-A, § 1º). Específicas: ato conjunto dos Ministros do Planejamento e da Justiça (§ 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-carreira-01-2-02",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Lei da carreira (Lei 9.654/1998)",
+  "subassunto": "CNH como requisito legal",
+  "dificuldade": 5,
+  "raciocinio": "O texto da lei fala em diploma e nos requisitos do edital; a CNH, embora sempre cobrada, vem do edital.",
+  "enunciado": "Para o ingresso na carreira de PRF, a Lei 9.654/1998 exige expressamente diploma de curso superior em nível de graduação reconhecido pelo Ministério da Educação e carteira nacional de habilitação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º da Lei 9.654/1998 exige o diploma de graduação reconhecido pelo MEC e remete os demais requisitos ao edital; a habilitação para dirigir não está escrita na lei, entra pelo edital.",
+  "pegadinha": "O diploma está certo; o erro é dizer que a lei menciona a CNH de forma expressa.",
+  "conhecimento": "Na lei: diploma de graduação reconhecido pelo MEC. CNH: requisito do edital, não da Lei 9.654/1998.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-carreira-01-2-03",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Lei da carreira (Lei 9.654/1998)",
+  "subassunto": "Segunda Classe soma a Terceira",
+  "dificuldade": 5,
+  "raciocinio": "Execução e controle são da Segunda Classe, e o socorro às vítimas vem da Terceira, que ela também exerce.",
+  "enunciado": "Ao integrante da Segunda Classe cabem a execução e o controle de atividades administrativas e operacionais, sem prejuízo das atribuições da Terceira Classe, como o atendimento e o socorro às vítimas de acidentes rodoviários.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 2º-A, § 1º, III, dá à Segunda Classe execução e controle administrativo e operacional, somados às atribuições da Terceira Classe (inciso IV), que incluem atendimento e socorro às vítimas.",
+  "pegadinha": "A Segunda Classe não fica só no escritório: tem controle operacional e mantém o trabalho de rua da Terceira.",
+  "conhecimento": "As atribuições se acumulam de baixo para cima: quem sobe de classe não perde as funções da classe anterior.",
   "origem": "inedita"
  },
  {
@@ -5880,126 +6000,6 @@ export const FX_08: QuestaoCurso[] = [
   "explicacao": "A Constituição garante o direito de herança no art. 5º, XXX. Mas quem regula como a herança é dividida e transmitida é o direito privado, como o Código Civil.",
   "pegadinha": "Direito fundamental parece dispensar regulação por lei.",
   "conhecimento": "Herança: garantida na Constituição, regulada pela lei civil (CF, art. 5º, XXX).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-01",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Igualdade, vida e legalidade",
-  "subassunto": "na lei × perante a lei",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar a quem cada uma se dirige.",
-  "enunciado": "A igualdade na lei tem como destinatário o legislador, ao passo que a igualdade perante a lei se dirige aos juízes e às demais autoridades que aplicam a norma.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O legislador não pode criar leis que discriminem sem razoabilidade pessoas na mesma situação. Quem aplica a lei não pode tratar de forma desigual quem a lei tratou igual. São dois destinatários diferentes.",
-  "pegadinha": "As duas expressões parecem sinônimas.",
-  "conhecimento": "Na lei: legislador. Perante a lei: quem aplica a lei.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-02",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Igualdade, vida e legalidade",
-  "subassunto": "isonomia e vencimentos",
-  "dificuldade": 5,
-  "raciocinio": "Ver quem tem a função de legislar.",
-  "enunciado": "Constatada a diferença de remuneração entre servidores que exercem funções equivalentes, o Judiciário pode estender a uma categoria o reajuste que a lei concedeu apenas à outra, com fundamento na isonomia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Súmula Vinculante 37 proíbe o Judiciário de aumentar vencimentos de servidores com base na isonomia. Se fizesse isso, estaria legislando e ofenderia a separação dos Poderes.",
-  "pegadinha": "A igualdade parece justificar a correção pelo juiz.",
-  "conhecimento": "SV 37: o Judiciário não aumenta vencimentos com base na isonomia.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-03",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Igualdade, vida e legalidade",
-  "subassunto": "anencefalia",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar a posição do STF na ADPF 54.",
-  "enunciado": "Na gravidez de feto anencéfalo, a gestante pode realizar a antecipação terapêutica do parto sem autorização judicial, conduta que não configura o crime de aborto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Para o STF, o feto anencéfalo é inviável e não é titular do direito à vida. Há só um conflito aparente de direitos. O diagnóstico deve ser feito por profissional habilitado (ADPF 54).",
-  "pegadinha": "A falta de autorização do juiz parece tornar a conduta ilícita.",
-  "conhecimento": "Anencefalia: antecipação do parto sem autorização judicial e sem crime.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-04",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Igualdade, vida e legalidade",
-  "subassunto": "células-tronco",
-  "dificuldade": 5,
-  "raciocinio": "Ver a origem dos embriões.",
-  "enunciado": "A pesquisa com células-tronco obtidas de embriões produzidos por fertilização in vitro e não utilizados nesse procedimento é inconstitucional, por violar o direito à vida e a dignidade da pessoa humana.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O STF julgou legítima essa pesquisa. Os embriões não usados na fertilização podem servir à ciência sem ofender a vida nem a dignidade (ADI 3510).",
-  "pegadinha": "A proteção da vida intrauterina sugere a proibição.",
-  "conhecimento": "Pesquisa com células-tronco de embriões não usados é constitucional (ADI 3510).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-05",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Igualdade, vida e legalidade",
-  "subassunto": "reserva relativa",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a lei fixou as bases.",
-  "enunciado": "Há reserva legal relativa quando a lei formal fixa os parâmetros da matéria e admite que ato infralegal da Administração complete sua disciplina.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na reserva absoluta, a matéria inteira precisa de lei formal, como a remuneração de servidor. Na relativa, a lei traça as bases e um ato infralegal completa. Essa divisão olha para o vínculo imposto ao legislador.",
-  "pegadinha": "O ato infralegal parece incompatível com qualquer reserva legal.",
-  "conhecimento": "Absoluta: tudo por lei formal. Relativa: lei fixa parâmetros, ato infralegal completa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-2-06",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Igualdade, vida e legalidade",
-  "subassunto": "lei em sentido formal",
-  "dificuldade": 5,
-  "raciocinio": "Separar legalidade de reserva legal.",
-  "enunciado": "O princípio da legalidade do art. 5º, II, emprega o termo lei em sentido estritamente formal, de modo que só a lei aprovada pelo Poder Legislativo pode criar obrigações ao particular, excluídos os atos infralegais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A legalidade usa lei em sentido amplo, que inclui todo ato normativo, até os infralegais. Quem exige lei formal é a reserva legal, para as matérias que a Constituição entrega só à lei.",
-  "pegadinha": "O item troca a legalidade pela reserva legal.",
-  "conhecimento": "Legalidade: lei em sentido amplo. Reserva legal: lei formal.",
   "origem": "inedita"
  }
 ];

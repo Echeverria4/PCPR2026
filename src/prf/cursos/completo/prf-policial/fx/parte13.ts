@@ -3,6 +3,538 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_13: QuestaoCurso[] = [
  {
+  "id": "mn-transito-05-1-01",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "parada obrigatória à frente",
+  "dificuldade": 5,
+  "enunciado": "A placa que avisa “parada obrigatória à frente” classifica-se como de advertência e, por si só, não obriga o condutor a parar no ponto em que ela está instalada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Essa placa avisa que adiante existe uma parada obrigatória. Quem manda parar é a outra, a octogonal com a palavra “PARE”, que é de regulamentação e vale no local onde está.",
+  "pegadinha": "O nome “parada obrigatória” leva a pensar em placa de regulamentação.",
+  "conhecimento": "Advertência avisa do que vem à frente; regulamentação manda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-02",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "placas sobre ciclistas",
+  "dificuldade": 5,
+  "enunciado": "As placas “passagem sinalizada de ciclistas” e “circulação exclusiva de ciclistas” classificam-se, ambas, como placas de advertência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira avisa que há ciclistas atravessando e é de advertência. A segunda impõe quem pode circular ali e, por isso, é de regulamentação.",
+  "pegadinha": "O mesmo assunto, ciclistas, aparece em dois tipos de placa.",
+  "conhecimento": "Passagem sinalizada: advertência. Circulação exclusiva: regulamentação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-03",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "duplo sentido de circulação",
+  "dificuldade": 5,
+  "enunciado": "As placas que informam o sentido de circulação da via e o duplo sentido de circulação são de regulamentação, ainda que pareçam ter caráter apenas informativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Elas dizem em que sentido se pode circular. Quem anda no sentido contrário descumpre uma ordem. Por isso são de regulamentação, e não de indicação.",
+  "pegadinha": "Confundir informar a regra com apenas orientar o caminho.",
+  "conhecimento": "Placas de sentido de circulação são de regulamentação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-04",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "cores das placas de indicação",
+  "dificuldade": 5,
+  "enunciado": "Nas placas de indicação, o fundo marrom identifica os serviços auxiliares, como posto de abastecimento e hospital, e o fundo azul identifica os atrativos turísticos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As cores foram trocadas. O azul é dos serviços auxiliares, e o marrom é dos atrativos turísticos. O verde costuma ser usado na orientação de destino nas rodovias.",
+  "pegadinha": "As duas cores existem; só mudaram de lugar.",
+  "conhecimento": "Azul: serviços auxiliares. Marrom: atrativos turísticos. Verde: destino.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-05",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "Cruz de Santo André",
+  "dificuldade": 5,
+  "enunciado": "A Cruz de Santo André, utilizada em passagem de nível, é sinal de advertência que não segue a forma padrão desse tipo de placa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A forma padrão da advertência é a quadrada, com uma diagonal na vertical. A Cruz de Santo André tem forma de X e, mesmo assim, é de advertência.",
+  "pegadinha": "Excluir a cruz da advertência por não ter a forma de losango.",
+  "conhecimento": "Cruz de Santo André: advertência com forma própria, em X.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-06",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "placas educativas",
+  "dificuldade": 5,
+  "enunciado": "As placas que indicam atrativos turísticos e as placas educativas classificam-se como de indicação, ao passo que as de identificação de rodovia classificam-se como de regulamentação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As três são placas de indicação. Identificar a rodovia é orientar o usuário, e não impor uma ordem. A regulamentação traz obrigações, proibições e restrições.",
+  "pegadinha": "Duas das três classificações estão certas; o erro está na última.",
+  "conhecimento": "Identificação de rodovia, atrativos turísticos e educativas: todas de indicação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-07",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "advertência em obras",
+  "dificuldade": 5,
+  "enunciado": "Na sinalização temporária de obras, as placas de advertência utilizam fundo laranja, em lugar do amarelo da sinalização permanente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A cor laranja avisa que a situação é temporária. A advertência comum, permanente, continua com fundo amarelo e símbolo preto.",
+  "pegadinha": "Lembrar só do amarelo como cor da advertência.",
+  "conhecimento": "Advertência temporária de obras: fundo laranja.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-08",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "tarja vermelha",
+  "dificuldade": 5,
+  "enunciado": "Excetuadas as placas de parada obrigatória e de dê a preferência, as placas de regulamentação têm forma circular, fundo branco, orla vermelha e tarja vermelha na diagonal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A forma circular, o fundo branco e a orla vermelha são a regra. A tarja na diagonal aparece só nas placas que proíbem. As de obrigação, como a de sentido obrigatório, não têm tarja.",
+  "pegadinha": "Três características corretas escondem a quarta, que não é geral.",
+  "conhecimento": "Tarja vermelha: só nas placas de proibição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-09",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "mensagens variáveis",
+  "dificuldade": 5,
+  "enunciado": "Um painel eletrônico que informa ao condutor, por mensagens que se alteram conforme as condições do trânsito, pode integrar a sinalização vertical.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A sinalização vertical transmite mensagens de caráter permanente e, eventualmente, variável. O que a define é a posição vertical, ao lado da pista ou suspenso sobre ela, e não a placa fixa.",
+  "pegadinha": "Achar que painel eletrônico é sempre sinalização luminosa.",
+  "conhecimento": "Sinalização vertical: mensagem permanente e, eventualmente, variável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-10",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Implantação da sinalização e sinalização experimental",
+  "subassunto": "estacionamento de uso coletivo",
+  "dificuldade": 5,
+  "enunciado": "A instalação da sinalização de trânsito no estacionamento de um supermercado aberto ao público cabe ao órgão municipal de trânsito, por se tratar de via terrestre para os efeitos do CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O estacionamento de uso coletivo é mesmo tratado como via terrestre. Porém a responsabilidade pela instalação da sinalização ali é do proprietário (art. 80, § 3º).",
+  "pegadinha": "O motivo apresentado é verdadeiro, mas não muda o responsável.",
+  "conhecimento": "Estacionamento privado de uso coletivo e condomínio: sinaliza o proprietário (art. 80, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-11",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Implantação da sinalização e sinalização experimental",
+  "subassunto": "publicidade ao longo da via",
+  "dificuldade": 5,
+  "enunciado": "A instalação de painel publicitário ao longo da via, sem contato com a sinalização, depende de prévia aprovação do órgão com circunscrição sobre a via.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 83 não proíbe a publicidade ao longo da via. Ele exige aprovação prévia. O que é proibido é colocar publicidade sobre o sinal ou junto dele (art. 82).",
+  "pegadinha": "Confundir com a proibição total de publicidade na própria placa.",
+  "conhecimento": "Publicidade ao longo da via: permitida com aprovação prévia (art. 83).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-12",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Implantação da sinalização e sinalização experimental",
+  "subassunto": "quem autoriza a sinalização experimental",
+  "dificuldade": 5,
+  "enunciado": "Cabe ao Contran autorizar, em caráter experimental e por período prefixado, a utilização de sinalização não prevista no CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem autoriza é o órgão máximo executivo de trânsito da União (art. 80, § 2º). O caráter experimental e o período prefixado estão de acordo com a lei.",
+  "pegadinha": "O texto antigo da lei citava o Contran, e muitos materiais ainda repetem isso.",
+  "conhecimento": "Sinalização experimental: autoriza o órgão máximo executivo de trânsito da União.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-13",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Implantação da sinalização e sinalização experimental",
+  "subassunto": "sinalização de vagas reservadas",
+  "dificuldade": 5,
+  "enunciado": "As vagas de estacionamento regulamentado devem ter, além da placa que indica a sua destinação, placa com os dados sobre a infração por estacionamento indevido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a exigência do art. 86-A, que vale, por exemplo, para vagas de pessoa idosa e de pessoa com deficiência. São duas informações: para quem é a vaga e qual a infração de quem a usa sem direito.",
+  "pegadinha": "Achar que basta a placa com o símbolo da vaga.",
+  "conhecimento": "Vaga regulamentada: placa da destinação e placa com os dados da infração (art. 86-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-14",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Implantação da sinalização e sinalização experimental",
+  "subassunto": "efeito da sinalização insuficiente",
+  "dificuldade": 5,
+  "enunciado": "Constatada a insuficiência da sinalização no local da infração, a multa aplicada deve ser convertida em advertência por escrito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com sinalização insuficiente ou incorreta, nenhuma sanção é aplicada (art. 90). A advertência por escrito também é penalidade e, por isso, não pode substituir a multa nesse caso.",
+  "pegadinha": "A conversão parece uma solução justa, mas não existe na lei.",
+  "conhecimento": "Sinalização insuficiente ou incorreta: não se aplica sanção alguma (art. 90).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-15",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Implantação da sinalização e sinalização experimental",
+  "subassunto": "decisão sobre o pedido experimental",
+  "dificuldade": 5,
+  "enunciado": "Diante do pedido de uso de sinalização experimental, o órgão máximo executivo de trânsito da União pode autorizar o uso, autorizar somente testes ou proibir a sinalização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A regulamentação dá essas três saídas. Autorizar testes é um passo menor do que autorizar o uso na via pelo prazo pedido.",
+  "pegadinha": "Pensar que a resposta só pode ser sim ou não.",
+  "conhecimento": "Pedido experimental: autorizar o uso, autorizar testes ou proibir.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-16",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "obstáculo na calçada",
+  "dificuldade": 5,
+  "enunciado": "O obstáculo à livre circulação que não possa ser retirado deve ser devida e imediatamente sinalizado, ainda que esteja na calçada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 94 trata da via e também da calçada. Primeiro se retira o obstáculo. Se isso não for possível, ele precisa ser sinalizado na hora.",
+  "pegadinha": "Achar que a regra só protege os veículos.",
+  "conhecimento": "Obstáculo na via ou na calçada: retirar ou, se impossível, sinalizar de imediato (art. 94).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-17",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "multa e responsabilidade civil e penal",
+  "dificuldade": 5,
+  "enunciado": "A multa aplicada a quem inicia evento na via sem a permissão prévia exclui a responsabilização civil pelos mesmos fatos, mas não a penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A multa é aplicada independentemente das cominações cíveis e penais (art. 95, § 3º). Assim, o responsável pode pagar a multa, indenizar os danos e ainda responder pelo crime, se houver.",
+  "pegadinha": "Só metade da afirmação é verdadeira.",
+  "conhecimento": "Multa do art. 95 não afasta responsabilidade civil nem penal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-18",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "multa diária até regularizar",
+  "dificuldade": 5,
+  "enunciado": "Além da multa pelo descumprimento das regras sobre obras na via, incide multa diária no mesmo valor, contada a partir do prazo final concedido pela autoridade de trânsito, até a regularização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 95, § 3º, prevê as duas. A multa diária não corre desde o primeiro dia da obra. Ela começa quando termina o prazo dado pela autoridade para regularizar.",
+  "pegadinha": "Contar a multa diária desde o início da obra.",
+  "conhecimento": "Multa diária: começa após o prazo final concedido pela autoridade (art. 95, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-19",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "projeto de polo atrativo de trânsito",
+  "dificuldade": 5,
+  "enunciado": "O projeto de edificação que possa transformar-se em polo atrativo de trânsito pode ser aprovado sem previsão de área para estacionamento, desde que indique as vias de acesso e conte com a anuência do órgão de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 93 exige três coisas juntas: anuência prévia do órgão com circunscrição sobre a via, área para estacionamento e indicação das vias de acesso adequadas. Uma não substitui a outra.",
+  "pegadinha": "Dois requisitos verdadeiros são usados para dispensar o terceiro.",
+  "conhecimento": "Polo atrativo: anuência prévia, estacionamento e vias de acesso (art. 93).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-20",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "normas de engenharia de tráfego",
+  "dificuldade": 5,
+  "enunciado": "As normas e os regulamentos adotados em todo o território nacional na implementação das soluções de Engenharia de Tráfego são estabelecidos pelo Contran.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a regra do art. 91. O órgão local escolhe e executa a solução na sua via, mas segue os padrões fixados pelo Contran.",
+  "pegadinha": "Atribuir a norma ao órgão rodoviário, que só a executa.",
+  "conhecimento": "Padrões nacionais de Engenharia de Tráfego: Contran (art. 91).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-21",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "multa ao servidor",
+  "dificuldade": 5,
+  "enunciado": "O servidor público responsável pela aprovação de projeto de polo atrativo de trânsito em desacordo com o CTB não se sujeita à multa diária, prevista apenas para as irregularidades em obras e eventos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 95, § 4º, alcança quem descumpre o próprio art. 95 e também os arts. 93 e 94. Como o polo atrativo está no art. 93, o servidor responsável paga multa diária de 50% do dia de vencimento ou remuneração.",
+  "pegadinha": "A multa fica no artigo das obras, mas alcança os dois anteriores.",
+  "conhecimento": "Servidor: multa diária de 50% do dia de remuneração, nos casos dos arts. 93, 94 e 95.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-22",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "fixação do valor da multa",
+  "dificuldade": 5,
+  "enunciado": "Na fixação da multa pelo descumprimento das regras sobre obras e eventos na via, consideram-se a dimensão da obra ou do evento e o prejuízo causado ao trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O CTB dá um valor mínimo e um máximo. Para escolher o valor, a autoridade olha o tamanho da obra ou do evento e quanto o trânsito foi prejudicado (art. 95, § 3º).",
+  "pegadinha": "Procurar critérios como reincidência ou renda, que não estão na regra.",
+  "conhecimento": "Critérios da multa: dimensão da obra ou evento e prejuízo ao trânsito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-23",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "quem avisa a comunidade",
+  "dificuldade": 5,
+  "enunciado": "Em caso de interdição programada da via, cabe ao responsável pela obra avisar a comunidade, pelos meios de comunicação social, com quarenta e oito horas de antecedência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo e o meio estão certos, mas o aviso é dever da autoridade de trânsito com circunscrição sobre a via (art. 95, § 2º). O responsável pela obra tem o dever de sinalizar.",
+  "pegadinha": "Passar ao executor da obra uma tarefa da autoridade.",
+  "conhecimento": "Sinaliza: o responsável pela obra. Avisa a comunidade: a autoridade de trânsito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-24",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "evento em rodovia federal",
+  "dificuldade": 5,
+  "enunciado": "A permissão prévia para evento que possa interromper a circulação em uma rodovia federal deve ser dada pelo órgão com circunscrição sobre a rodovia, não bastando a autorização do município em que o trecho se localiza.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 95 exige permissão de quem tem circunscrição sobre a via. Na rodovia federal, esse órgão é da União. O município não decide sobre ela, mesmo que o trecho passe pelo seu território.",
+  "pegadinha": "Confundir o lugar do evento com quem responde pela via.",
+  "conhecimento": "A permissão é do órgão com circunscrição sobre a via (art. 95).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-05-1-25",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "natureza da punição",
+  "dificuldade": 5,
+  "enunciado": "Iniciar obra que perturbe a circulação sem permissão prévia é infração gravíssima, com registro de sete pontos na habilitação do responsável pela execução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 95, § 3º, prevê uma multa própria, entre R$ 81,35 e R$ 488,10, além da multa diária. Não há classificação em leve, média, grave ou gravíssima nem pontos na habilitação.",
+  "pegadinha": "Usar a tabela de infrações dos condutores para quem executa obra.",
+  "conhecimento": "Obra sem permissão: multa própria de R$ 81,35 a R$ 488,10, sem pontos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-01",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Processo de habilitação e exames",
+  "subassunto": "quem pode aplicar os exames",
+  "dificuldade": 5,
+  "enunciado": "Os exames de habilitação, inclusive o de direção veicular, podem ser aplicados por entidades privadas credenciadas pelo órgão executivo de trânsito, conforme as normas do Contran.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O credenciamento de entidades públicas ou privadas é possível para os exames de habilitação, mas o art. 148 deixa de fora justamente o de direção veicular.",
+  "pegadinha": "A palavra “inclusive” ocupa o lugar de “exceto”.",
+  "conhecimento": "Exames podem ser credenciados, exceto o de direção veicular (art. 148).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-02",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "retenção de transporte coletivo",
+  "dificuldade": 5,
+  "enunciado": "A critério do agente, pode deixar de ser retido de imediato o ônibus que transporta passageiros, desde que ofereça condições de segurança para circular em via pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 270, § 5º, evita que os passageiros fiquem parados na via. A mesma regra vale para produto perigoso ou perecível. Sem segurança para circular, o veículo fica retido.",
+  "pegadinha": "Achar que a retenção é sempre automática.",
+  "conhecimento": "Coletivo com passageiros, carga perigosa ou perecível: retenção imediata pode ser dispensada, se houver segurança.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-07-1-03",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Medidas administrativas",
+  "subassunto": "falta de condutor habilitado",
+  "dificuldade": 5,
+  "enunciado": "Se nenhum condutor habilitado se apresentar no local, o veículo em condições de segurança permanecerá retido na via, sob a guarda do agente, até o prazo de trinta dias para a regularização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Sem condutor habilitado no local, a retenção se transforma em remoção ao depósito (art. 270, § 4º). Os trinta dias são para regularizar a falha de veículo já liberado a pessoa habilitada.",
+  "pegadinha": "O prazo de trinta dias existe, mas para outra situação.",
+  "conhecimento": "Sem condutor habilitado no local: remoção ao depósito (art. 270, § 4º).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-transito-07-1-04",
   "materia": "transito",
   "aula": "transito-08",

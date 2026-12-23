@@ -3,6 +3,126 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_10: QuestaoCurso[] = [
  {
+  "id": "mn-especial-09-2-20",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "exigências locais",
+  "dificuldade": 5,
+  "raciocinio": "Comparar os arts. 139 e 139-B.",
+  "enunciado": "Estados e Municípios podem aplicar ao motofrete as exigências de seus próprios regulamentos, possibilidade que o CTB não reconhece aos Municípios quanto ao transporte de escolares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira parte está no art. 139-B. Mas o art. 139 diz o mesmo para o transporte de escolares: as regras do CTB não tiram a competência municipal de aplicar as exigências dos seus regulamentos. O Município pode exigir mais nos dois casos.",
+  "pegadinha": "A regra do motofrete está certa e faz parecer que só vale para ele.",
+  "conhecimento": "O Município pode ter exigências próprias para escolares (art. 139) e para motofrete (art. 139-B).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-21",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação: categorias e requisitos",
+  "subassunto": "automóvel com reboque",
+  "dificuldade": 5,
+  "raciocinio": "Olhar o peso e a quantidade de reboques.",
+  "enunciado": "Respeitada a capacidade máxima de tração, o condutor da categoria B pode dirigir automóvel que puxa um único reboque de 2.000 kg de peso bruto total, sem necessidade de habilitar-se na categoria E.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 143, § 4º, permite isso aos condutores das categorias B, C e D. A unidade que puxa tem de caber na categoria do condutor. O reboque precisa ter menos de 6.000 kg de peso bruto total e lotação de até 8 lugares.",
+  "pegadinha": "Achar que qualquer reboque exige a categoria E.",
+  "conhecimento": "Reboque único com menos de 6.000 kg de PBT: vale a categoria da unidade que puxa (art. 143, § 4º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-22",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação: categorias e requisitos",
+  "subassunto": "duas unidades tracionadas",
+  "dificuldade": 5,
+  "raciocinio": "Contar os reboques antes de olhar o peso.",
+  "enunciado": "O condutor da categoria C pode dirigir combinação formada por caminhão e dois reboques, desde que a soma do peso bruto total das unidades tracionadas seja inferior a 6.000 kg.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com mais de uma unidade tracionada, o art. 143, § 3º, exige a categoria E. A lei diz que isso independe do peso bruto total e da capacidade de tração. O limite de 6.000 kg só interessa quando há um único reboque.",
+  "pegadinha": "Usar o limite de 6.000 kg, que é da combinação com um só reboque.",
+  "conhecimento": "Mais de uma unidade tracionada: sempre categoria E (art. 143, § 3º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-23",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação: categorias e requisitos",
+  "subassunto": "trator agrícola na via",
+  "dificuldade": 5,
+  "raciocinio": "Separar o tipo de trator e o serviço que ele faz.",
+  "enunciado": "Na via pública, o condutor da categoria B pode dirigir trator de roda, mas não trator de esteira empregado em obra de terraplenagem, que exige habilitação nas categorias C, D ou E.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 144 exige C, D ou E para tratores e máquinas de obra. O parágrafo único abre exceção para o trator de roda e para as máquinas de trabalho agrícola, que também aceitam a categoria B. O trator de esteira em terraplenagem não entra na exceção.",
+  "pegadinha": "Aplicar a exceção do trator de roda a todos os tratores.",
+  "conhecimento": "Trator de roda e máquina agrícola: também na B; demais tratores e máquinas de obra: C, D ou E (art. 144).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-24",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação: categorias e requisitos",
+  "subassunto": "motor-casa na categoria B",
+  "dificuldade": 5,
+  "raciocinio": "Identificar a espécie do veículo antes de aplicar o limite.",
+  "enunciado": "O condutor da categoria B que dirige motor-casa de 5.000 kg, com lotação de cinco lugares, conduz veículo de categoria diferente da sua, porque o limite dessa categoria é de 3.500 kg de peso bruto total.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O limite de 3.500 kg é a regra geral da categoria B. Para o motor-casa, o art. 143, § 2º, traz uma regra especial, que vai até 6.000 kg. O veículo do item está dentro desse limite.",
+  "pegadinha": "O limite geral de 3.500 kg está certo, mas não é o que vale para o motor-casa.",
+  "conhecimento": "Categoria B: motor-casa de até 6.000 kg (art. 143, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-25",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação: categorias e requisitos",
+  "subassunto": "condução de ambulância",
+  "dificuldade": 5,
+  "raciocinio": "Notar que o art. 145-A acrescenta, e não substitui.",
+  "enunciado": "Além dos requisitos comuns à condução de veículos de emergência, quem conduz ambulância deve comprovar treinamento especializado e reciclagem em cursos específicos a cada cinco anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 145 traz os requisitos gerais, como idade e curso especializado. O art. 145-A soma outros dois para a ambulância: treinamento especializado e reciclagem a cada 5 anos. Os requisitos se acumulam.",
+  "pegadinha": "Achar que o curso feito uma vez vale para sempre.",
+  "conhecimento": "Ambulância: requisitos do art. 145, mais treinamento e reciclagem a cada 5 anos (art. 145-A).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-especial-09-2-26",
   "materia": "transito",
   "aula": "transito-07",
@@ -1360,6 +1480,166 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "Os modelos do Anexo I são ilustrativos, segundo o art. 17. Eles servem para mostrar as dimensões máximas. O que define a regularidade é cumprir os limites e as exigências da resolução.",
   "pegadinha": "Tratar o anexo como lista fechada de veículos permitidos.",
   "conhecimento": "Modelos do Anexo I: só ilustrativos, para demonstrar as dimensões máximas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-2-01",
+  "materia": "transito",
+  "aula": "transito-13",
+  "topico": "Equipamentos obrigatórios e proibidos",
+  "subassunto": "Reboques e semirreboques: freios e iluminação",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o limite de peso para exigir freios em reboque é superior a 750 kg e se os demais itens constam na lista obrigatória de reboques.",
+  "enunciado": "O reboque com peso bruto total de 750 kg prescinde de freios de serviço e de estacionamento, mas deve possuir protetores das rodas traseiras, lanternas traseiras de posição e de freio vermelhas e iluminação branca da placa traseira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pela Resolução Contran 993/2023, os freios de estacionamento e de serviço com comandos independentes só são exigidos em reboques com peso bruto total superior a 750 kg. Como o reboque do caso tem exatamente 750 kg, ele não precisa desses freios. Ainda assim, continuam obrigatórios os protetores das rodas traseiras, as lanternas vermelhas de posição e de freio e a luz branca da placa traseira.",
+  "pegadinha": "O candidato confunde o limite de superior a 750 kg com igual ou superior a 750 kg e marca errado achando que o reboque já exigiria freios.",
+  "conhecimento": "Reboques e semirreboques só exigem freios de estacionamento e de serviço com comandos independentes quando o peso bruto total ultrapassa 750 kg, mantendo-se obrigatórios os protetores das rodas traseiras e as luzes traseiras regulamentares.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-2-02",
+  "materia": "transito",
+  "aula": "transito-13",
+  "topico": "Equipamentos obrigatórios e proibidos",
+  "subassunto": "Automotores: cores das lanternas de posição e indicadoras de direção",
+  "dificuldade": 5,
+  "raciocinio": "Verificar as cores admitidas para lanternas de posição dianteiras e para indicadores de direção dianteiros e traseiros.",
+  "enunciado": "Nos veículos automotores, as lanternas de posição dianteiras podem emitir luz branca ou amarela, ao passo que as lanternas indicadoras de direção dianteiras e traseiras podem emitir luz na cor âmbar ou vermelha.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nos veículos automotores, a Resolução Contran 993/2023 permite luz branca ou amarela nas lanternas de posição dianteiras. Porém, as lanternas indicadoras de direção dianteiras só podem emitir luz na cor âmbar. A opção entre cor âmbar ou vermelha vale apenas para os indicadores de direção traseiros.",
+  "pegadinha": "A primeira parte sobre as luzes de posição está correta, mas a frase estende indevidamente a cor vermelha aos indicadores de direção dianteiros.",
+  "conhecimento": "Nos veículos automotores, os indicadores de direção dianteiros devem ter cor âmbar, enquanto os traseiros podem ter cor âmbar ou vermelha.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-2-03",
+  "materia": "transito",
+  "aula": "transito-13",
+  "topico": "Equipamentos obrigatórios e proibidos",
+  "subassunto": "Tratores de rodas: equipamentos obrigatórios e limite de velocidade",
+  "dificuldade": 5,
+  "raciocinio": "Conferir acima de qual velocidade o trator exige velocímetro e registrador, e quais itens são obrigatórios no trator de rodas.",
+  "enunciado": "O trator de rodas com velocidade máxima de 50 km/h prescinde de velocímetro e de registrador instantâneo e inalterável de velocidade e tempo, mas exige alarme sonoro de marcha à ré, pisca-alerta e cinto de segurança para todos os ocupantes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Segundo a Resolução Contran 993/2023, o velocímetro e o registrador de velocidade e tempo só são obrigatórios em tratores que superem 60 km/h. Como o trator citado atinge no máximo 50 km/h, ele fica dispensado desses dois itens. Já o alarme sonoro de ré, o pisca-alerta e o cinto de segurança para todos os ocupantes integram a lista obrigatória dos tratores de rodas.",
+  "pegadinha": "O candidato presume pelo senso comum que todo veículo automotor precisa de velocímetro ou duvida que um trator de rodas exija pisca-alerta e cinto para todos os ocupantes.",
+  "conhecimento": "Tratores de rodas exigem alarme sonoro de ré, pisca-alerta e cinto de segurança para todos os ocupantes, mas só precisam de velocímetro e registrador de velocidade e tempo quando ultrapassam 60 km/h.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-2-04",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "Balanço traseiro de veículo de carga não articulado",
+  "dificuldade": 5,
+  "raciocinio": "Calcular 60% da distância entre eixos e comparar o resultado com o limite absoluto de 3,50 m para o balanço traseiro.",
+  "enunciado": "Um caminhão não articulado com 14,00 m de comprimento total e 6,50 m de distância entre eixos respeita integralmente os limites regulamentares de dimensões ao apresentar balanço traseiro de 3,80 m.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pela Resolução Contran 882/2021, o caminhão não articulado pode medir até 14,00 m de comprimento, mas seu balanço traseiro tem duas travas: até 60% da distância entre os eixos, sem jamais ultrapassar 3,50 m. Embora 60% de 6,50 m resulte em 3,90 m, prevalece o teto absoluto de 3,50 m. Logo, um balanço traseiro de 3,80 m ultrapassa o limite permitido.",
+  "pegadinha": "O candidato confere os 14,00 m e calcula 60% de 6,50 m (3,90 m), concluindo que 3,80 m caberia, mas esquece o limite absoluto de 3,50 m.",
+  "conhecimento": "No veículo de carga não articulado, o balanço traseiro não pode exceder 60% da distância entre os eixos nem ultrapassar o teto absoluto de 3,50 m.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-2-05",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "CTVP: limites dimensionais da carga de peças e componentes",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a localização permitida e os três limites máximos (comprimento, largura e altura) das peças e componentes na CTVP.",
+  "enunciado": "Nas combinações de transporte de veículos e cargas paletizadas, o espaço ocupado por peças e componentes restringe-se à plataforma inferior e não pode exceder 10,00 m de comprimento, 2,40 m de largura e 2,25 m de altura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12 da Resolução Contran 735/2018 limita o espaço das peças e componentes na CTVP à chamada plataforma inferior, localizada entre o castelo inferior e os dois eixos do semirreboque. Além dessa restrição de local, a carga deve respeitar no máximo 10,00 m de comprimento, 2,40 m de largura e 2,25 m de altura. Todos os parâmetros informados estão de acordo com a norma.",
+  "pegadinha": "O candidato desconfia da largura de 2,40 m por lembrar que a largura geral do veículo é de 2,60 m, mas o limite específico para a carga da CTVP é realmente 2,40 m.",
+  "conhecimento": "Na CTVP, as peças e componentes ficam restritos à plataforma inferior e observam os limites máximos de 10,00 m de comprimento, 2,40 m de largura e 2,25 m de altura.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-2-06",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "Infrações relativas à autorização especial de trânsito em CTV",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar a gravidade da infração de circular com AET vencida da infração de deixar de portar AET regularmente expedida.",
+  "enunciado": "A circulação de combinação para transporte de veículos com dimensões excedentes e autorização especial de trânsito vencida configura infração grave, mesma gravidade aplicável ao condutor que deixa de portar a autorização regularmente expedida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "De acordo com o art. 16 da Resolução Contran 735/2018 e o CTB, circular com dimensões excedentes e AET vencida enquadra-se no art. 231, VI, que é infração grave. Já deixar de portar a AET regularmente expedida enquadra-se no art. 232 do CTB, por falta de documento de porte obrigatório, que é infração leve. Por isso, as duas condutas não possuem a mesma gravidade.",
+  "pegadinha": "Como transitar sem AET expedida e transitar com AET vencida são infrações graves, o candidato tende a igualar também o caso de apenas não portar a AET válida.",
+  "conhecimento": "Em CTV com dimensões excedentes, circular com AET vencida é infração grave (CTB, art. 231, VI), ao passo que não portar a AET regularmente expedida é infração leve (CTB, art. 232).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-2-07",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "CVC com mais de duas unidades: AET e trânsito noturno",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os critérios de comprimento e peso bruto total combinado que exigem AET na CVC e a regra do trânsito noturno em pista simples.",
+  "enunciado": "A combinação de veículos de carga com mais de duas unidades exige autorização especial de trânsito se superar 19,80 m de comprimento ou 57 t de peso bruto total combinado, admitindo-se o trânsito noturno em pista simples apenas em casos especiais justificados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pela Resolução Contran 882/2021, a combinação de veículos de carga com mais de duas unidades precisa de AET sempre que ultrapassar 19,80 m de comprimento ou 57 t de peso bruto total combinado. Como regra, circula do amanhecer ao pôr do sol, sendo o trânsito noturno liberado em pista dupla com separador físico e duas ou mais faixas por sentido. Em pista simples, a circulação noturna é admitida somente em casos especiais justificados.",
+  "pegadinha": "O uso da palavra “apenas” e a diferença em relação à cegonha, que pode rodar à noite em pista simples vazia ou com carga só na plataforma inferior, induzem o candidato a marcar errado.",
+  "conhecimento": "A CVC com mais de duas unidades exige AET quando passa de 19,80 m de comprimento ou de 57 t de PBTC, e só pode trafegar à noite em pista simples em casos especiais justificados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-2-08",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "Substituição do caminhão-trator em pane e renovação da AET",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a regra de substituição do caminhão-trator em pane e se a renovação da AET exige apresentação de laudo técnico.",
+  "enunciado": "Ocorrendo pane que impeça o uso do caminhão-trator em combinação articulada para transporte de veículos, admite-se sua substituição apenas para complementar a viagem, mas a renovação da autorização especial de trânsito prescinde de novo laudo técnico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º da Resolução Contran 735/2018 permite substituir o caminhão-trator em pane no conjunto articulado ou com reboque exclusivamente para concluir a viagem. Entretanto, conforme o art. 6º, § 3º, da mesma norma, a AET somente pode ser concedida ou renovada após a apresentação de laudo técnico da combinação. Assim, a renovação não dispensa o laudo técnico.",
+  "pegadinha": "A primeira metade é verdadeira e bastante específica, o que leva o candidato a aceitar a afirmação final de que o laudo técnico só seria exigido na concessão inicial.",
+  "conhecimento": "Na CTV articulada ou com reboque, o caminhão-trator em pane pode ser substituído apenas para completar a viagem, e a AET exige laudo técnico tanto na concessão quanto na renovação.",
   "origem": "inedita"
  },
  {
@@ -3703,6 +3983,226 @@ export const FX_10: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-info-01-1-01",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "Domínios .br e serviço Whois",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se o domínio .br exige hospedagem no País e se o Whois consulta tanto domínios quanto blocos de IP.",
+  "enunciado": "Um sítio registrado sob a extensão .br prescinde de hospedagem física em servidor localizado no País, e a consulta ao serviço Whois permite identificar dados de responsabilidade não apenas de nomes de domínio, mas também de blocos de endereços IP.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O registro de um domínio .br vincula o nome à entidade nacional de registro, mas o servidor que hospeda o site pode ficar em qualquer lugar do mundo. Além disso, o serviço Whois informa dados do titular, contatos, servidores DNS e prazos tanto de domínios quanto de blocos de endereços IP. As duas partes da afirmação correspondem às regras reais de domínios e do Whois.",
+  "pegadinha": "Associar a extensão nacional .br à obrigação de hospedar o servidor no território do País ou restringir o Whois apenas a nomes de domínio.",
+  "conhecimento": "Domínios .br não exigem hospedagem física no País, e o serviço Whois consulta responsáveis por domínios e por blocos de IP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-01-1-02",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "FTP: acesso anônimo e portas de controle e dados",
+  "dificuldade": 5,
+  "raciocinio": "Verificar as funções exatas das portas TCP 20 e 21 no FTP e a possibilidade de acesso anônimo.",
+  "enunciado": "Embora admita acesso anônimo além da autenticação por usuário e senha, o protocolo FTP opera sobre o TCP mediante duas conexões distintas, utilizando a porta 20 para o canal de controle de comandos e a porta 21 para a transferência efetiva dos dados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O FTP realmente aceita acesso anônimo e usa duas conexões TCP separadas para funcionar com mais eficiência. No entanto, as portas foram invertidas na afirmação: a porta 21 é usada para o canal de controle e comandos, enquanto a porta 20 serve para a transferência dos dados. Essa troca de funções torna a frase incorreta.",
+  "pegadinha": "Apresentar corretamente o acesso anônimo e o uso de duas conexões TCP para disfarçar a inversão entre as portas 20 (dados) e 21 (controle).",
+  "conhecimento": "No FTP sobre TCP, a porta 20 transporta os dados e a porta 21 conduz o canal de controle e comandos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-01-1-03",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "DHCP: portas UDP, parâmetros entregues e reserva por MAC",
+  "dificuldade": 5,
+  "raciocinio": "Conferir protocolo de transporte, portas, dados configurados e tipos de alocação do DHCP.",
+  "enunciado": "Ao operar sobre o protocolo UDP nas portas 67 e 68, um servidor DHCP pode entregar automaticamente não só o endereço IP e a máscara de sub-rede, mas também o gateway padrão e o servidor DNS, admitindo ainda a reserva de IP fixo vinculado ao endereço MAC do equipamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O DHCP funciona na camada de aplicação sobre o UDP, usando a porta 67 no servidor e a 68 no cliente. Ele entrega automaticamente o endereço IP, a máscara de sub-rede, o gateway padrão e o endereço do servidor DNS. Embora seja famoso por distribuir IPs dinâmicos, também suporta alocação por reserva, fixando um IP específico para o endereço MAC de um aparelho.",
+  "pegadinha": "Induzir o candidato a achar que o DHCP só atribui IP dinâmico ou que utiliza TCP em vez de UDP nas portas 67 e 68.",
+  "conhecimento": "O DHCP usa UDP nas portas 67 e 68, entrega IP, máscara, gateway padrão e DNS, e permite reservar IP fixo por endereço MAC.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-01-1-04",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "IPv4 por classes (classe D) e interoperabilidade com IPv6",
+  "dificuldade": 5,
+  "raciocinio": "Checar a faixa da classe D no IPv4 e se o IPv6 conversa diretamente com o IPv4.",
+  "enunciado": "No endereçamento IPv4 por classes, o endereço 228.10.4.1 pertence à classe D, destinada ao tráfego multicast, e o IPv6, por possuir espaço de 128 bits dividido em oito grupos hexadecimais, comunica-se diretamente com estações IPv4 sem mecanismos intermediários.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O primeiro octeto 228 está entre 224 e 239, o que coloca o endereço 228.10.4.1 na classe D, usada para multicast, e o IPv6 tem mesmo 128 bits em oito grupos hexadecimais. O erro está no final: o IPv6 não se comunica diretamente com o IPv4. Por terem estruturas incompatíveis, a conversa entre os dois protocolos exige meios indiretos de transição.",
+  "pegadinha": "Acertar a classificação de um IP da classe D e o formato do IPv6 para tornar verossímil a ideia falsa de comunicação direta entre IPv6 e IPv4.",
+  "conhecimento": "No IPv4, a classe D vai de 224 a 239 (multicast), e o IPv6, de 128 bits, só interage com o IPv4 por meios indiretos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-01-1-05",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "HTTP: famílias e significados dos códigos de status",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a classe e o significado exato dos códigos HTTP 304, 403 e 503.",
+  "enunciado": "Em respostas HTTP, o código 304 indica que a cópia em cache permanece válida e o código 403 aponta acesso proibido como erro do cliente, ao passo que o código 503 sinaliza recurso não encontrado por falha na requisição do navegador.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O código 304 informa que a cópia guardada em cache ainda vale, e o 403 pertence à família 4XX de erros do cliente, indicando acesso proibido. Porém, o código 503 faz parte da família 5XX, que representa erro do servidor, avisando que o serviço está indisponível no momento. O aviso de recurso não encontrado por erro na requisição é o código 404.",
+  "pegadinha": "Misturar o código 503 (erro de indisponibilidade do servidor) com o significado do código 404 (recurso não encontrado na família 4XX).",
+  "conhecimento": "No HTTP, 304 valida o cache, 403 indica acesso proibido, 404 indica não encontrado (4XX do cliente) e 503 aponta indisponibilidade do servidor (5XX).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-01-1-06",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "URL: prefixo www, parâmetros utm_ e esquema mailto",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a obrigatoriedade do www, o efeito de remover parâmetros utm_ e a ação do esquema mailto.",
+  "enunciado": "Em uma URL, o prefixo www é facultativo, a supressão de parâmetros como utm_source e utm_campaign afeta apenas o rastreamento, mantendo o acesso à mesma página, e um link com o esquema mailto abre mensagem no cliente de e-mail padrão já com o destinatário preenchido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na composição de uma URL, somente o protocolo e o domínio são obrigatórios, de modo que o prefixo www pode faltar sem impedir o acesso. Os parâmetros iniciados por utm_ servem apenas para rastrear a origem de campanhas, portanto retirá-los continua levando à mesma página. Já clicar em um link mailto aciona o programa de e-mail padrão com uma nova mensagem endereçada ao destinatário indicado.",
+  "pegadinha": "Fazer o candidato desconfiar da palavra apenas ou achar que apagar parâmetros da query utm_ quebra o endereço da página.",
+  "conhecimento": "O prefixo www é opcional, remover parâmetros utm_ preserva a página sem rastreio e o esquema mailto abre nova mensagem com destinatário preenchido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-01-1-07",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "VoIP: comutação por pacotes, UDP e adaptador ATA",
+  "dificuldade": 5,
+  "raciocinio": "Comparar comutação de circuitos e pacotes, protocolo de transporte em chamadas ao vivo e função do ATA.",
+  "enunciado": "Diferentemente da telefonia convencional, que opera por comutação de circuitos, o VoIP utiliza comutação por pacotes e recorre ao protocolo UDP nas chamadas ao vivo, podendo integrar telefones analógicos comuns por meio de um adaptador ATA.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A rede telefônica tradicional reserva um caminho fixo por comutação de circuitos, enquanto o VoIP transforma a voz em dados digitais enviados por comutação de pacotes. Em ligações ao vivo, o VoIP prefere o UDP porque ele é mais rápido e evita atrasos, já que um trecho perdido não adiantaria chegar depois. Para usar um telefone analógico comum nesse sistema, basta ligá-lo a um adaptador ATA, que converte o sinal analógico em digital e vice-versa.",
+  "pegadinha": "Trocar a relação de pacotes com circuitos ou levar o candidato a imaginar que o VoIP exige TCP para garantir a entrega da voz ao vivo.",
+  "conhecimento": "O VoIP usa comutação por pacotes e UDP em chamadas ao vivo, e o adaptador ATA permite conectar telefones analógicos comuns a redes IP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-01-1-08",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "Telnet, SSH e SNMP: portas e finalidades",
+  "dificuldade": 5,
+  "raciocinio": "Conferir se Telnet, SSH e SNMP exercem a mesma função de controle remoto em terminal.",
+  "enunciado": "Diferentemente do Telnet, que trafega comandos e senhas em texto aberto pela porta 23, o SSH opera na porta 22 com criptografia e autenticação por chave pública, recurso de controle remoto em terminal igualmente desempenhado pelo SNMP na porta 161.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Telnet realmente usa a porta 23 sem criptografia, e o SSH substitui esse acesso remoto na porta 22 com criptografia e autenticação por chave pública. O erro está em atribuir controle remoto em terminal ao SNMP. Embora o SNMP use mesmo a porta 161 pelo UDP, sua função é monitorar e gerenciar equipamentos de rede coletando métricas, e não oferecer acesso remoto por terminal.",
+  "pegadinha": "Citar a porta real do SNMP (161) depois de duas informações verdadeiras sobre Telnet e SSH para confundir monitoramento de rede com controle remoto.",
+  "conhecimento": "Telnet (23) e SSH (22) fazem acesso remoto em terminal, enquanto o SNMP (161/UDP) monitora e gerencia dispositivos coletando métricas, sem controle remoto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-01-1-09",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook e Thunderbird",
+  "subassunto": "Thunderbird: Catálogo de Endereços e recurso FileLink",
+  "dificuldade": 5,
+  "raciocinio": "Verificar o atalho e as regras do catálogo de endereços do Thunderbird e o funcionamento do FileLink.",
+  "enunciado": "No Thunderbird, o catálogo de endereços aberto por Ctrl+Shift+B admite dois contatos distintos com o mesmo endereço de e-mail, e o recurso FileLink trata anexos grandes enviando o arquivo a um serviço na web para inserir apenas o link na mensagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O catálogo de endereços do Thunderbird é acessado pelo atalho Ctrl+Shift+B e permite cadastrar mais de um contato usando o mesmo endereço de e-mail. Já o FileLink resolve a recusa de anexos grandes pelos servidores de correio: ele envia o arquivo para um serviço de armazenamento na web e coloca somente o link correspondente no corpo da mensagem.",
+  "pegadinha": "Explorar a intuição de que um catálogo de endereços bloquearia contatos repetidos com o mesmo e-mail e usar a palavra apenas em um item verdadeiro.",
+  "conhecimento": "No Thunderbird, Ctrl+Shift+B abre o catálogo de endereços (que aceita e-mail repetido entre contatos) e o FileLink hospeda anexos grandes na web enviando só o link.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-01-1-10",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook e Thunderbird",
+  "subassunto": "Outlook: Etapas Rápidas e comandos Ignorar e Limpar",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar a ação do comando Ignorar da ação do comando Limpar no grupo Excluir do Outlook.",
+  "enunciado": "No Outlook, a Etapa Rápida padrão “Responder e Excluir” abre uma resposta à mensagem selecionada e exclui a original, ao passo que o comando Ignorar remove apenas as mensagens repetidas de uma conversa sem afetar as respostas futuras recebidas nela.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Etapa Rápida padrão “Responder e Excluir” realmente abre a resposta à mensagem selecionada e apaga a mensagem original em uma ação rápida. O erro está no comando Ignorar: ele move a conversa atual e também todas as respostas futuras dela diretamente para Itens Excluídos. Quem remove apenas as mensagens repetidas dentro de uma conversa ou pasta é o comando Limpar.",
+  "pegadinha": "Trocar a função do comando Ignorar pela do comando Limpar, ambos vizinhos no grupo Excluir da guia Página Inicial do Outlook.",
+  "conhecimento": "No Outlook, Ignorar envia a conversa atual e as futuras respostas para Itens Excluídos, enquanto Limpar remove apenas as mensagens repetidas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-01-1-11",
+  "materia": "info",
+  "aula": "info-10",
+  "topico": "Outlook e Thunderbird",
+  "subassunto": "Atalhos de pesquisa e edição comparados entre Outlook e Thunderbird",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a função de Ctrl+E nos dois clientes e os atalhos de pesquisa Ctrl+K e Ctrl+Shift+K no Thunderbird.",
+  "enunciado": "Enquanto no Outlook o atalho Ctrl+E aciona a pesquisa de mensagens, no Thunderbird essa mesma combinação edita a mensagem selecionada como nova, cabendo ao atalho Ctrl+K a pesquisa em todas as mensagens e ao Ctrl+Shift+K a abertura do filtro rápido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os dois programas dão funções diferentes à combinação Ctrl+E: no Outlook ela abre a pesquisa de mensagens, assim como F3, mas no Thunderbird ela edita a mensagem selecionada como se fosse uma nova mensagem. Para buscar no Thunderbird, usa-se Ctrl+K para pesquisar em todas as mensagens e Ctrl+Shift+K para acionar o filtro rápido.",
+  "pegadinha": "Supor que o mesmo atalho Ctrl+E realiza pesquisa nos dois clientes de e-mail ou inverter Ctrl+K com Ctrl+Shift+K no Thunderbird.",
+  "conhecimento": "No Outlook, Ctrl+E pesquisa; no Thunderbird, Ctrl+E edita como nova, Ctrl+K pesquisa em todas as mensagens e Ctrl+Shift+K ativa o filtro rápido.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-info-03-1-01",
   "materia": "info",
   "aula": "info-10",
@@ -5500,506 +6000,6 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "O art. 327 é norma penal explicativa: esclarece o sentido de funcionário público sempre que a expressão aparece no Código Penal ou em leis penais especiais. Só não se aplica quando a lei especial define o termo de outro modo, como faz a lei de abuso de autoridade ao conceituar agente público.",
   "pegadinha": "Pensar que o conceito só vale dentro do Código Penal.",
   "conhecimento": "Art. 327: norma explicativa, vale para o CP e para leis especiais, salvo definição própria.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-13",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Conceito de funcionário público",
-  "subassunto": "Servidor aposentado",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se a pessoa exercia função pública na data do fato.",
-  "enunciado": "O servidor aposentado continua sendo funcionário público para fins penais, de modo que pode responder por crime funcional ao usar o antigo cargo para exigir vantagem de particular.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O conceito penal depende do exercício atual de cargo, emprego ou função pública. Com a aposentadoria, cessa esse exercício, e o inativo deixa de ser funcionário público para fins penais. Se usar o antigo cargo para obter vantagem, responderá por crime comum, conforme o caso, e não por crime funcional.",
-  "pegadinha": "O vínculo previdenciário com o ente público parece manter a condição.",
-  "conhecimento": "Aposentado não exerce função: não é funcionário público para fins penais.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-14",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Conceito de funcionário público",
-  "subassunto": "Emprego público",
-  "dificuldade": 5,
-  "raciocinio": "Lembre os três itens do caput: cargo, emprego ou função.",
-  "enunciado": "O empregado de sociedade de economia mista, por ser contratado pelo regime celetista e sem estabilidade, não é funcionário público para fins penais, salvo se ocupar função de direção.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem exerce emprego público é funcionário público para fins penais, segundo o próprio caput do art. 327. Os empregados de empresas públicas e sociedades de economia mista, ainda que regidos pela CLT, entram no conceito. A função de direção importa só para o aumento de pena do § 2º, e não para a condição de funcionário.",
-  "pegadinha": "O regime trabalhista privado faz parecer que o vínculo não é público.",
-  "conhecimento": "Emprego público (CLT) também conta: empregado de empresa estatal é funcionário público para fins penais.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-15",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Conceito de funcionário público",
-  "subassunto": "Contratado temporário",
-  "dificuldade": 5,
-  "raciocinio": "Lembre a palavra transitoriamente no caput do art. 327.",
-  "enunciado": "O agente contratado por tempo determinado para atender necessidade temporária de excepcional interesse público não é funcionário público para fins penais, por não ocupar cargo efetivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A contratação temporária prevista na Constituição gera exercício de função pública, e o art. 327 alcança quem exerce função pública, ainda que de forma transitória. Não se exige cargo efetivo nem concurso: o contratado temporário responde por crimes funcionais como qualquer servidor.",
-  "pegadinha": "A falta de concurso e de cargo efetivo parece excluir o agente.",
-  "conhecimento": "Contratado temporário exerce função pública: é funcionário público para fins penais.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-16",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Prevaricação, condescendência e advocacia administrativa",
-  "subassunto": "Prevaricação e pedido de terceiro",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte de onde partiu a iniciativa: do próprio agente ou do pedido alheio.",
-  "enunciado": "O servidor que, atendendo a pedido de um amigo influente e sem receber vantagem alguma, deixa de praticar ato de ofício pratica prevaricação, por agir para satisfazer sentimento pessoal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quando o funcionário deixa de praticar ou retarda ato de ofício cedendo a pedido ou influência de outrem, a lei prevê figura própria: a corrupção passiva privilegiada (art. 317, § 2º), com detenção de 3 meses a 1 ano ou multa. Na prevaricação, o agente age por iniciativa própria, movido por interesse ou sentimento pessoal.",
-  "pegadinha": "A amizade parece ser o sentimento pessoal da prevaricação.",
-  "conhecimento": "Cedeu a pedido ou influência de outrem: corrupção passiva privilegiada. Agiu por conta própria: prevaricação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-17",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Prevaricação, condescendência e advocacia administrativa",
-  "subassunto": "Advocacia administrativa formal",
-  "dificuldade": 5,
-  "raciocinio": "Veja se o agente já usou o cargo para defender o interesse; isso basta.",
-  "enunciado": "O servidor que, valendo-se da sua condição, intercede junto a colega de outro órgão para acelerar processo de interesse de um conhecido pratica advocacia administrativa, ainda que o pedido seja negado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 321 pune patrocinar, direta ou indiretamente, interesse privado perante a administração pública, valendo-se da qualidade de funcionário. Não é preciso que o agente tenha atribuição sobre o caso nem que atue no próprio órgão. O crime é formal: consuma com o ato de patrocínio, sem depender do sucesso do pedido.",
-  "pegadinha": "A recusa do colega faz parecer que houve só tentativa.",
-  "conhecimento": "Advocacia administrativa: consuma com o patrocínio; o resultado é dispensável.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-18",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Prevaricação, condescendência e advocacia administrativa",
-  "subassunto": "Interesse pessoal patrimonial",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se alguém pagou ou prometeu algo ao agente.",
-  "enunciado": "Na prevaricação, o interesse pessoal que move o agente pode ter natureza patrimonial, como favorecer negócio próprio, desde que não haja vantagem solicitada ou recebida de terceiro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 319 exige o fim de satisfazer interesse ou sentimento pessoal. O interesse pode ser moral ou material, inclusive econômico do próprio agente. O que distingue a prevaricação da corrupção passiva é a ausência de vantagem indevida solicitada, recebida ou aceita de outra pessoa: havendo essa vantagem, o crime passa a ser o do art. 317.",
-  "pegadinha": "A palavra patrimonial lembra logo a corrupção.",
-  "conhecimento": "Interesse pessoal na prevaricação pode ser material; vantagem vinda de terceiro leva à corrupção passiva.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-19",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Prevaricação, condescendência e advocacia administrativa",
-  "subassunto": "Disposição expressa de lei",
-  "dificuldade": 5,
-  "raciocinio": "Separe as três condutas do art. 319 e veja a quem se liga cada expressão.",
-  "enunciado": "Na prevaricação, todas as modalidades exigem ato contrário a disposição expressa de lei, de modo que deixar de praticar ato de ofício por amizade, sem violar lei expressa, é fato atípico.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 319 tem três condutas: retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei. A exigência de violar lei expressa é só da terceira modalidade. Nas omissivas, basta que o retardo ou a omissão sejam indevidos e motivados por interesse ou sentimento pessoal.",
-  "pegadinha": "A expressão final do tipo parece valer para todas as condutas.",
-  "conhecimento": "Contra disposição expressa de lei: só na forma de praticar o ato. Nas omissivas, basta ser indevido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-20",
-  "materia": "penal",
-  "aula": "penal-12",
-  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
-  "subassunto": "Transação comercial internacional",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte qual negócio internacional o ato atingiria.",
-  "enunciado": "Oferecer vantagem a funcionário público estrangeiro para obter visto de turismo pessoal, sem relação com transação comercial internacional, não configura a corrupção ativa em transação comercial internacional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 337-B pune prometer, oferecer ou dar vantagem indevida a funcionário público estrangeiro para que pratique, omita ou retarde ato de ofício relacionado à transação comercial internacional. Esse vínculo é elementar do tipo. Sem ele, o fato não se ajusta ao art. 337-B, ainda que possa ter outra consequência jurídica.",
-  "pegadinha": "A figura do funcionário estrangeiro parece bastar.",
-  "conhecimento": "Art. 337-B: ato de ofício ligado a transação comercial internacional.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-21",
-  "materia": "penal",
-  "aula": "penal-12",
-  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
-  "subassunto": "Natureza da responsabilidade",
-  "dificuldade": 5,
-  "raciocinio": "Lembre as duas esferas do art. 1º: administrativa e civil.",
-  "enunciado": "A Lei Anticorrupção instituiu a responsabilidade penal objetiva da pessoa jurídica pelos atos lesivos à administração pública estrangeira praticados em seu interesse ou benefício.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Lei 12.846/13 trata da responsabilização objetiva da pessoa jurídica apenas nas esferas administrativa e civil. Não cria crimes nem responsabilidade penal da empresa. As pessoas naturais envolvidas podem responder pelos crimes do CP, como a corrupção ativa em transação comercial internacional, mas mediante dolo.",
-  "pegadinha": "A palavra objetiva e o tema corrupção sugerem esfera penal.",
-  "conhecimento": "Lei 12.846: responsabilidade objetiva administrativa e civil da pessoa jurídica, nunca penal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-22",
-  "materia": "penal",
-  "aula": "penal-12",
-  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
-  "subassunto": "Leniência e reparação",
-  "dificuldade": 5,
-  "raciocinio": "Separe sanção de reparação: só a primeira pode ser aliviada.",
-  "enunciado": "Celebrado o acordo de leniência, a pessoa jurídica que colabora efetivamente com a apuração fica isenta da obrigação de reparar integralmente o dano causado à administração pública.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O acordo de leniência pode isentar a pessoa jurídica da publicação extraordinária da decisão e da proibição de receber incentivos e empréstimos públicos, além de reduzir em até 2/3 o valor da multa. Mas a lei é expressa: o acordo não exime a pessoa jurídica da obrigação de reparar integralmente o dano.",
-  "pegadinha": "Os benefícios do acordo parecem incluir o perdão do prejuízo.",
-  "conhecimento": "Leniência: reduz a multa em até 2/3 e isenta algumas sanções, mas nunca a reparação integral.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-23",
-  "materia": "penal",
-  "aula": "penal-12",
-  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
-  "subassunto": "Incorporação e sucessão",
-  "dificuldade": 5,
-  "raciocinio": "Leia o limite da sucessão: multa e reparação.",
-  "enunciado": "Na incorporação de pessoa jurídica que praticou ato lesivo, a sucessora responde por todas as sanções previstas na Lei Anticorrupção, inclusive a proibição de receber incentivos públicos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A responsabilidade subsiste na alteração contratual, transformação, incorporação, fusão ou cisão. Na fusão e na incorporação, porém, a sucessora responde só pela multa e pela reparação integral do dano, até o limite do patrimônio transferido. As demais sanções não se aplicam, salvo simulação ou evidente intuito de fraude.",
-  "pegadinha": "A regra de que a responsabilidade subsiste parece transferir todas as sanções.",
-  "conhecimento": "Fusão e incorporação: sucessora paga multa e reparação, até o patrimônio transferido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-24",
-  "materia": "penal",
-  "aula": "penal-12",
-  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
-  "subassunto": "Atos praticados no exterior",
-  "dificuldade": 5,
-  "raciocinio": "Lembre a regra expressa de extraterritorialidade da lei.",
-  "enunciado": "A Lei Anticorrupção aplica-se aos atos lesivos praticados por pessoa jurídica nacional contra a administração pública estrangeira, ainda que cometidos fora do território nacional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 28 da Lei 12.846/13 prevê expressamente a aplicação da lei aos atos lesivos praticados por pessoa jurídica nacional contra a administração pública estrangeira, ainda que cometidos no exterior. A regra cumpre compromisso internacional de combate à corrupção em negócios internacionais.",
-  "pegadinha": "A territorialidade parece impedir a aplicação da lei a fatos ocorridos fora.",
-  "conhecimento": "Pessoa jurídica nacional, ato contra administração estrangeira no exterior: aplica-se a Lei 12.846.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-25",
-  "materia": "penal",
-  "aula": "penal-12",
-  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
-  "subassunto": "Sociedade de fato",
-  "dificuldade": 5,
-  "raciocinio": "Leia a lista ampla do art. 1º, parágrafo único.",
-  "enunciado": "A sociedade de fato, não personificada, escapa da Lei Anticorrupção, pois a responsabilização objetiva só alcança pessoas jurídicas regularmente constituídas e registradas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O parágrafo único do art. 1º aplica a lei às sociedades empresárias e simples, personificadas ou não, a fundações, associações e sociedades estrangeiras com sede, filial ou representação no território nacional, constituídas de fato ou de direito, ainda que temporariamente. A falta de registro não afasta a responsabilidade.",
-  "pegadinha": "A expressão pessoa jurídica faz pensar só em empresa registrada.",
-  "conhecimento": "Lei 12.846 alcança sociedades personificadas ou não, de fato ou de direito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-26",
-  "materia": "penal",
-  "aula": "penal-12",
-  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
-  "subassunto": "Grupo econômico",
-  "dificuldade": 5,
-  "raciocinio": "Veja o limite da solidariedade no art. 4º, § 2º.",
-  "enunciado": "As sociedades controladoras, controladas e coligadas respondem solidariamente pelos atos lesivos da Lei Anticorrupção, mas essa solidariedade limita-se à multa e à reparação integral do dano.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 4º, § 2º, prevê responsabilidade solidária das sociedades controladoras, controladas, coligadas e, no âmbito do contrato, das consorciadas. A solidariedade é restrita à obrigação de pagar multa e reparar integralmente o dano; as demais sanções recaem sobre a pessoa jurídica autora do ato.",
-  "pegadinha": "A solidariedade parece abranger todas as sanções.",
-  "conhecimento": "Grupo econômico: solidariedade só na multa e na reparação integral.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-01",
-  "materia": "penal",
-  "aula": "penal-03",
-  "topico": "Classificação e sujeitos do crime",
-  "subassunto": "Crime vago",
-  "dificuldade": 5,
-  "raciocinio": "Separe sobre quem recai a conduta, o objeto material, de quem é o titular do bem atingido, o sujeito passivo.",
-  "enunciado": "No vilipêndio a cadáver, o morto não figura como sujeito passivo, mas como objeto material, e o crime classifica-se como vago, por ter como vítima a coletividade, que não possui personalidade jurídica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Morto não é titular de direitos e, por isso, não pode ser sujeito passivo: é o objeto sobre o qual recai a conduta. O bem protegido é o sentimento de respeito aos mortos, que pertence à coletividade. Quando a vítima é um ente sem personalidade jurídica, como a coletividade ou a família, o crime é chamado vago.",
-  "pegadinha": "A palavra vítima faz pensar no próprio morto como sujeito passivo.",
-  "conhecimento": "Crime vago: sujeito passivo sem personalidade jurídica. Morto e animal são objeto material.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-02",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Invasão de dispositivo e violação de segredo",
-  "subassunto": "Dispositivo de uso alheio",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte de quem são os dados e quem usa o aparelho; se é outra pessoa, o dono também pode invadir.",
-  "enunciado": "Pode cometer invasão de dispositivo informático o próprio dono do aparelho, se este estiver em uso por outra pessoa, já que o tipo penal protege o dispositivo de uso alheio, e não apenas o de propriedade alheia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Desde 2021, o tipo fala em dispositivo informático de uso alheio. O que se protege é a privacidade de quem usa o aparelho, e não a propriedade. Assim, o dono que invade, sem autorização, o computador que cedeu a outra pessoa, para obter os dados dela, pode responder pelo crime.",
-  "pegadinha": "Parece impossível invadir o que é seu, mas o tipo olha para o uso, e não para a propriedade.",
-  "conhecimento": "Invasão de dispositivo: protege quem usa o aparelho, não quem é o dono.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-03",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Invasão de dispositivo e violação de segredo",
-  "subassunto": "Autorização tácita",
-  "dificuldade": 5,
-  "raciocinio": "Lembre a expressão da lei: sem autorização expressa ou tácita; qualquer das duas exclui o crime.",
-  "enunciado": "Somente a autorização expressa do usuário afasta o crime de invasão de dispositivo informático, de modo que o consentimento tácito, deduzido do comportamento do titular, não exclui a tipicidade da conduta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O tipo exige que a invasão ocorra sem autorização expressa ou tácita do usuário do dispositivo. Logo, também o consentimento tácito, que se extrai do comportamento do titular, afasta o crime. Por exemplo, quem recebe o aparelho do dono para resolver um problema e acessa os arquivos necessários age com autorização tácita.",
-  "pegadinha": "A exigência de autorização por escrito ou falada soa mais protetiva, mas a lei aceita a tácita.",
-  "conhecimento": "Autorização expressa ou tácita do usuário afasta a invasão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-04",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Invasão de dispositivo e violação de segredo",
-  "subassunto": "Forma qualificada",
-  "dificuldade": 5,
-  "raciocinio": "Veja o que o invasor obteve; se foi o controle remoto do aparelho, aplica-se a forma qualificada.",
-  "enunciado": "Quem invade o computador de outra pessoa e instala programa que lhe permite controlar o aparelho a distância, sem autorização, responde pela forma qualificada da invasão de dispositivo, punida com reclusão de dois a cinco anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A invasão é qualificada quando dela resulta a obtenção de comunicações eletrônicas privadas, de segredos comerciais ou industriais, de informações sigilosas definidas em lei ou o controle remoto não autorizado do dispositivo. Nesses casos, a pena passa a ser de reclusão de dois a cinco anos, e multa.",
-  "pegadinha": "O controle a distância parece só um detalhe técnico, mas está expresso entre as qualificadoras.",
-  "conhecimento": "Controle remoto, comunicações privadas, segredos e dados sigilosos: invasão qualificada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-05",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Invasão de dispositivo e violação de segredo",
-  "subassunto": "Aumento por divulgação",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se houve obtenção de comunicação privada, segredo, dado sigiloso ou controle; sem isso, não há esse aumento.",
-  "enunciado": "O aumento de um a dois terços pela divulgação, comercialização ou transmissão a terceiro dos dados obtidos alcança a invasão de dispositivo em sua forma simples, ainda que não se obtenham comunicações privadas ou segredos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Esse aumento vale apenas para a forma qualificada, isto é, quando a invasão resulta na obtenção de comunicações privadas, segredos comerciais ou industriais, informações sigilosas ou controle remoto. A lei diz expressamente que ele incide na hipótese da qualificadora, e não no tipo básico.",
-  "pegadinha": "A divulgação agrava o dano em qualquer caso, o que faz parecer que o aumento vale para todas as formas.",
-  "conhecimento": "Aumento de um a dois terços pela divulgação: só sobre a invasão qualificada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-06",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Invasão de dispositivo e violação de segredo",
-  "subassunto": "Aumento pela vítima",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se a vítima preside a Casa; se não preside, o aumento não incide.",
-  "enunciado": "A pena da invasão de dispositivo informático aumenta de um terço à metade quando a vítima é membro do Congresso Nacional, independentemente de exercer a presidência de alguma das Casas legislativas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O aumento de um terço à metade alcança chefes do Executivo, o presidente da Corte constitucional, os presidentes das Casas legislativas e os dirigentes máximos da administração direta e indireta. Entre parlamentares, só os que presidem a Casa estão na lista; o deputado ou o senador comum não gera o aumento.",
-  "pegadinha": "A lista traz autoridades legislativas, o que leva a crer que todo parlamentar está nela.",
-  "conhecimento": "Aumento pela vítima: chefes de Poder e presidentes de Casa, e não qualquer parlamentar.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-07",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Invasão de dispositivo e violação de segredo",
-  "subassunto": "Instalação de vulnerabilidade",
-  "dificuldade": 5,
-  "raciocinio": "Veja a finalidade da invasão; se era instalar a brecha para obter vantagem, o crime existe.",
-  "enunciado": "Configura invasão de dispositivo informático instalar, sem autorização, uma falha de segurança no computador da vítima com o fim de obter vantagem ilícita, ainda que nenhum dado tenha sido copiado, alterado ou apagado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O tipo tem duas finalidades possíveis: obter, adulterar ou destruir dados, ou instalar vulnerabilidades para obter vantagem ilícita. Na segunda, basta invadir com esse fim e instalar a brecha. Como o crime é formal, não depende de que algum dado seja efetivamente copiado ou alterado.",
-  "pegadinha": "A ausência de dados copiados ou apagados faz pensar que o crime não se completou.",
-  "conhecimento": "Invadir para instalar brecha e obter vantagem ilícita já é crime, sem mexer em dados.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-08",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Invasão de dispositivo e violação de segredo",
-  "subassunto": "Dispositivo desconectado",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se é dispositivo informático de uso alheio; estar fora da rede não importa.",
-  "enunciado": "Configura invasão de dispositivo informático o acesso não autorizado a um pendrive de uso alheio, ainda que desconectado de qualquer rede, com o fim de destruir arquivos nele armazenados pelo usuário.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O tipo protege o dispositivo informático de uso alheio conectado ou não à rede de computadores. Um pendrive, um disco externo ou um computador sem internet também são protegidos. O fim de destruir dados sem autorização está entre as finalidades previstas no tipo.",
-  "pegadinha": "A palavra invasão sugere ataque pela internet, mas a lei dispensa a conexão.",
-  "conhecimento": "Conectado ou não à rede: o dispositivo está protegido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-09",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Invasão de dispositivo e violação de segredo",
-  "subassunto": "Divulgação de segredo",
-  "dificuldade": 5,
-  "raciocinio": "Veja se houve divulgação sem justa causa de conteúdo confidencial capaz de causar dano; o modo de obter a carta não importa.",
-  "enunciado": "Comete divulgação de segredo o destinatário de carta confidencial que, sem justa causa, torna público seu conteúdo, capaz de causar dano a outrem, ainda que a tenha recebido de forma totalmente lícita.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O crime de divulgação de segredo pune quem divulga, sem justa causa, conteúdo de documento particular ou de correspondência confidencial de que é destinatário ou detentor, quando a divulgação possa causar dano. Ou seja, o autor é justamente quem recebeu ou guarda o documento de forma legítima.",
-  "pegadinha": "Receber a carta de forma lícita parece afastar o crime, mas o tipo foi feito exatamente para esse caso.",
-  "conhecimento": "Divulgação de segredo: o destinatário ou detentor legítimo que divulga sem justa causa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-10",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Invasão de dispositivo e violação de segredo",
-  "subassunto": "Ação penal na divulgação de segredo",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se houve prejuízo para a Administração; se não houve, a ação depende de representação.",
-  "enunciado": "A divulgação, sem justa causa, de documento particular confidencial capaz de causar dano a outrem procede-se mediante ação penal pública incondicionada, ainda que não haja prejuízo para a Administração Pública.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Em regra, a divulgação de segredo procede-se mediante representação da vítima. A ação só passa a ser incondicionada quando resulta prejuízo para a Administração Pública. Como no caso não houve esse prejuízo, depende de representação.",
-  "pegadinha": "A proteção da intimidade parece interesse público, mas a lei deixa a iniciativa com a vítima.",
-  "conhecimento": "Divulgação de segredo: representação; incondicionada só com prejuízo à Administração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-geral-x03-1-11",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Invasão de dispositivo e violação de segredo",
-  "subassunto": "Segredo profissional",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte como o agente soube do segredo; se não foi pela atividade, não há esse crime.",
-  "enunciado": "O amigo íntimo que revela segredo confiado em conversa particular não comete violação de segredo profissional, pois o tipo exige que a ciência do segredo decorra de função, ministério, ofício ou profissão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A violação de segredo profissional é crime próprio: só pratica quem soube do segredo em razão de função, ministério, ofício ou profissão. A confidência feita por amizade não tem esse vínculo. A revelação pode até gerar outras consequências, mas não esse crime.",
-  "pegadinha": "A quebra de confiança parece grave o bastante para ser crime, mas falta o vínculo exigido pelo tipo.",
-  "conhecimento": "Segredo profissional: a ciência tem de vir da função, do ministério, do ofício ou da profissão.",
   "origem": "inedita"
  }
 ];

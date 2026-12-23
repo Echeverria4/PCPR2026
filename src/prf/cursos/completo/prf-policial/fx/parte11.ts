@@ -3,6 +3,506 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_11: QuestaoCurso[] = [
  {
+  "id": "mn-penal-especial-10-1-13",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Servidor aposentado",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a pessoa exercia função pública na data do fato.",
+  "enunciado": "O servidor aposentado continua sendo funcionário público para fins penais, de modo que pode responder por crime funcional ao usar o antigo cargo para exigir vantagem de particular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O conceito penal depende do exercício atual de cargo, emprego ou função pública. Com a aposentadoria, cessa esse exercício, e o inativo deixa de ser funcionário público para fins penais. Se usar o antigo cargo para obter vantagem, responderá por crime comum, conforme o caso, e não por crime funcional.",
+  "pegadinha": "O vínculo previdenciário com o ente público parece manter a condição.",
+  "conhecimento": "Aposentado não exerce função: não é funcionário público para fins penais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-14",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Emprego público",
+  "dificuldade": 5,
+  "raciocinio": "Lembre os três itens do caput: cargo, emprego ou função.",
+  "enunciado": "O empregado de sociedade de economia mista, por ser contratado pelo regime celetista e sem estabilidade, não é funcionário público para fins penais, salvo se ocupar função de direção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quem exerce emprego público é funcionário público para fins penais, segundo o próprio caput do art. 327. Os empregados de empresas públicas e sociedades de economia mista, ainda que regidos pela CLT, entram no conceito. A função de direção importa só para o aumento de pena do § 2º, e não para a condição de funcionário.",
+  "pegadinha": "O regime trabalhista privado faz parecer que o vínculo não é público.",
+  "conhecimento": "Emprego público (CLT) também conta: empregado de empresa estatal é funcionário público para fins penais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-15",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Contratado temporário",
+  "dificuldade": 5,
+  "raciocinio": "Lembre a palavra transitoriamente no caput do art. 327.",
+  "enunciado": "O agente contratado por tempo determinado para atender necessidade temporária de excepcional interesse público não é funcionário público para fins penais, por não ocupar cargo efetivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A contratação temporária prevista na Constituição gera exercício de função pública, e o art. 327 alcança quem exerce função pública, ainda que de forma transitória. Não se exige cargo efetivo nem concurso: o contratado temporário responde por crimes funcionais como qualquer servidor.",
+  "pegadinha": "A falta de concurso e de cargo efetivo parece excluir o agente.",
+  "conhecimento": "Contratado temporário exerce função pública: é funcionário público para fins penais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-16",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Prevaricação, condescendência e advocacia administrativa",
+  "subassunto": "Prevaricação e pedido de terceiro",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte de onde partiu a iniciativa: do próprio agente ou do pedido alheio.",
+  "enunciado": "O servidor que, atendendo a pedido de um amigo influente e sem receber vantagem alguma, deixa de praticar ato de ofício pratica prevaricação, por agir para satisfazer sentimento pessoal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando o funcionário deixa de praticar ou retarda ato de ofício cedendo a pedido ou influência de outrem, a lei prevê figura própria: a corrupção passiva privilegiada (art. 317, § 2º), com detenção de 3 meses a 1 ano ou multa. Na prevaricação, o agente age por iniciativa própria, movido por interesse ou sentimento pessoal.",
+  "pegadinha": "A amizade parece ser o sentimento pessoal da prevaricação.",
+  "conhecimento": "Cedeu a pedido ou influência de outrem: corrupção passiva privilegiada. Agiu por conta própria: prevaricação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-17",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Prevaricação, condescendência e advocacia administrativa",
+  "subassunto": "Advocacia administrativa formal",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o agente já usou o cargo para defender o interesse; isso basta.",
+  "enunciado": "O servidor que, valendo-se da sua condição, intercede junto a colega de outro órgão para acelerar processo de interesse de um conhecido pratica advocacia administrativa, ainda que o pedido seja negado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 321 pune patrocinar, direta ou indiretamente, interesse privado perante a administração pública, valendo-se da qualidade de funcionário. Não é preciso que o agente tenha atribuição sobre o caso nem que atue no próprio órgão. O crime é formal: consuma com o ato de patrocínio, sem depender do sucesso do pedido.",
+  "pegadinha": "A recusa do colega faz parecer que houve só tentativa.",
+  "conhecimento": "Advocacia administrativa: consuma com o patrocínio; o resultado é dispensável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-18",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Prevaricação, condescendência e advocacia administrativa",
+  "subassunto": "Interesse pessoal patrimonial",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se alguém pagou ou prometeu algo ao agente.",
+  "enunciado": "Na prevaricação, o interesse pessoal que move o agente pode ter natureza patrimonial, como favorecer negócio próprio, desde que não haja vantagem solicitada ou recebida de terceiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 319 exige o fim de satisfazer interesse ou sentimento pessoal. O interesse pode ser moral ou material, inclusive econômico do próprio agente. O que distingue a prevaricação da corrupção passiva é a ausência de vantagem indevida solicitada, recebida ou aceita de outra pessoa: havendo essa vantagem, o crime passa a ser o do art. 317.",
+  "pegadinha": "A palavra patrimonial lembra logo a corrupção.",
+  "conhecimento": "Interesse pessoal na prevaricação pode ser material; vantagem vinda de terceiro leva à corrupção passiva.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-19",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Prevaricação, condescendência e advocacia administrativa",
+  "subassunto": "Disposição expressa de lei",
+  "dificuldade": 5,
+  "raciocinio": "Separe as três condutas do art. 319 e veja a quem se liga cada expressão.",
+  "enunciado": "Na prevaricação, todas as modalidades exigem ato contrário a disposição expressa de lei, de modo que deixar de praticar ato de ofício por amizade, sem violar lei expressa, é fato atípico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 319 tem três condutas: retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei. A exigência de violar lei expressa é só da terceira modalidade. Nas omissivas, basta que o retardo ou a omissão sejam indevidos e motivados por interesse ou sentimento pessoal.",
+  "pegadinha": "A expressão final do tipo parece valer para todas as condutas.",
+  "conhecimento": "Contra disposição expressa de lei: só na forma de praticar o ato. Nas omissivas, basta ser indevido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-20",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
+  "subassunto": "Transação comercial internacional",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte qual negócio internacional o ato atingiria.",
+  "enunciado": "Oferecer vantagem a funcionário público estrangeiro para obter visto de turismo pessoal, sem relação com transação comercial internacional, não configura a corrupção ativa em transação comercial internacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 337-B pune prometer, oferecer ou dar vantagem indevida a funcionário público estrangeiro para que pratique, omita ou retarde ato de ofício relacionado à transação comercial internacional. Esse vínculo é elementar do tipo. Sem ele, o fato não se ajusta ao art. 337-B, ainda que possa ter outra consequência jurídica.",
+  "pegadinha": "A figura do funcionário estrangeiro parece bastar.",
+  "conhecimento": "Art. 337-B: ato de ofício ligado a transação comercial internacional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-21",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
+  "subassunto": "Natureza da responsabilidade",
+  "dificuldade": 5,
+  "raciocinio": "Lembre as duas esferas do art. 1º: administrativa e civil.",
+  "enunciado": "A Lei Anticorrupção instituiu a responsabilidade penal objetiva da pessoa jurídica pelos atos lesivos à administração pública estrangeira praticados em seu interesse ou benefício.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 12.846/13 trata da responsabilização objetiva da pessoa jurídica apenas nas esferas administrativa e civil. Não cria crimes nem responsabilidade penal da empresa. As pessoas naturais envolvidas podem responder pelos crimes do CP, como a corrupção ativa em transação comercial internacional, mas mediante dolo.",
+  "pegadinha": "A palavra objetiva e o tema corrupção sugerem esfera penal.",
+  "conhecimento": "Lei 12.846: responsabilidade objetiva administrativa e civil da pessoa jurídica, nunca penal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-22",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
+  "subassunto": "Leniência e reparação",
+  "dificuldade": 5,
+  "raciocinio": "Separe sanção de reparação: só a primeira pode ser aliviada.",
+  "enunciado": "Celebrado o acordo de leniência, a pessoa jurídica que colabora efetivamente com a apuração fica isenta da obrigação de reparar integralmente o dano causado à administração pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O acordo de leniência pode isentar a pessoa jurídica da publicação extraordinária da decisão e da proibição de receber incentivos e empréstimos públicos, além de reduzir em até 2/3 o valor da multa. Mas a lei é expressa: o acordo não exime a pessoa jurídica da obrigação de reparar integralmente o dano.",
+  "pegadinha": "Os benefícios do acordo parecem incluir o perdão do prejuízo.",
+  "conhecimento": "Leniência: reduz a multa em até 2/3 e isenta algumas sanções, mas nunca a reparação integral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-23",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
+  "subassunto": "Incorporação e sucessão",
+  "dificuldade": 5,
+  "raciocinio": "Leia o limite da sucessão: multa e reparação.",
+  "enunciado": "Na incorporação de pessoa jurídica que praticou ato lesivo, a sucessora responde por todas as sanções previstas na Lei Anticorrupção, inclusive a proibição de receber incentivos públicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A responsabilidade subsiste na alteração contratual, transformação, incorporação, fusão ou cisão. Na fusão e na incorporação, porém, a sucessora responde só pela multa e pela reparação integral do dano, até o limite do patrimônio transferido. As demais sanções não se aplicam, salvo simulação ou evidente intuito de fraude.",
+  "pegadinha": "A regra de que a responsabilidade subsiste parece transferir todas as sanções.",
+  "conhecimento": "Fusão e incorporação: sucessora paga multa e reparação, até o patrimônio transferido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-24",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
+  "subassunto": "Atos praticados no exterior",
+  "dificuldade": 5,
+  "raciocinio": "Lembre a regra expressa de extraterritorialidade da lei.",
+  "enunciado": "A Lei Anticorrupção aplica-se aos atos lesivos praticados por pessoa jurídica nacional contra a administração pública estrangeira, ainda que cometidos fora do território nacional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 28 da Lei 12.846/13 prevê expressamente a aplicação da lei aos atos lesivos praticados por pessoa jurídica nacional contra a administração pública estrangeira, ainda que cometidos no exterior. A regra cumpre compromisso internacional de combate à corrupção em negócios internacionais.",
+  "pegadinha": "A territorialidade parece impedir a aplicação da lei a fatos ocorridos fora.",
+  "conhecimento": "Pessoa jurídica nacional, ato contra administração estrangeira no exterior: aplica-se a Lei 12.846.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-25",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
+  "subassunto": "Sociedade de fato",
+  "dificuldade": 5,
+  "raciocinio": "Leia a lista ampla do art. 1º, parágrafo único.",
+  "enunciado": "A sociedade de fato, não personificada, escapa da Lei Anticorrupção, pois a responsabilização objetiva só alcança pessoas jurídicas regularmente constituídas e registradas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O parágrafo único do art. 1º aplica a lei às sociedades empresárias e simples, personificadas ou não, a fundações, associações e sociedades estrangeiras com sede, filial ou representação no território nacional, constituídas de fato ou de direito, ainda que temporariamente. A falta de registro não afasta a responsabilidade.",
+  "pegadinha": "A expressão pessoa jurídica faz pensar só em empresa registrada.",
+  "conhecimento": "Lei 12.846 alcança sociedades personificadas ou não, de fato ou de direito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-26",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Lei Anticorrupção e crimes contra a administração estrangeira",
+  "subassunto": "Grupo econômico",
+  "dificuldade": 5,
+  "raciocinio": "Veja o limite da solidariedade no art. 4º, § 2º.",
+  "enunciado": "As sociedades controladoras, controladas e coligadas respondem solidariamente pelos atos lesivos da Lei Anticorrupção, mas essa solidariedade limita-se à multa e à reparação integral do dano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 4º, § 2º, prevê responsabilidade solidária das sociedades controladoras, controladas, coligadas e, no âmbito do contrato, das consorciadas. A solidariedade é restrita à obrigação de pagar multa e reparar integralmente o dano; as demais sanções recaem sobre a pessoa jurídica autora do ato.",
+  "pegadinha": "A solidariedade parece abranger todas as sanções.",
+  "conhecimento": "Grupo econômico: solidariedade só na multa e na reparação integral.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-01",
+  "materia": "penal",
+  "aula": "penal-03",
+  "topico": "Classificação e sujeitos do crime",
+  "subassunto": "Crime vago",
+  "dificuldade": 5,
+  "raciocinio": "Separe sobre quem recai a conduta, o objeto material, de quem é o titular do bem atingido, o sujeito passivo.",
+  "enunciado": "No vilipêndio a cadáver, o morto não figura como sujeito passivo, mas como objeto material, e o crime classifica-se como vago, por ter como vítima a coletividade, que não possui personalidade jurídica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Morto não é titular de direitos e, por isso, não pode ser sujeito passivo: é o objeto sobre o qual recai a conduta. O bem protegido é o sentimento de respeito aos mortos, que pertence à coletividade. Quando a vítima é um ente sem personalidade jurídica, como a coletividade ou a família, o crime é chamado vago.",
+  "pegadinha": "A palavra vítima faz pensar no próprio morto como sujeito passivo.",
+  "conhecimento": "Crime vago: sujeito passivo sem personalidade jurídica. Morto e animal são objeto material.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-02",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Invasão de dispositivo e violação de segredo",
+  "subassunto": "Dispositivo de uso alheio",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte de quem são os dados e quem usa o aparelho; se é outra pessoa, o dono também pode invadir.",
+  "enunciado": "Pode cometer invasão de dispositivo informático o próprio dono do aparelho, se este estiver em uso por outra pessoa, já que o tipo penal protege o dispositivo de uso alheio, e não apenas o de propriedade alheia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Desde 2021, o tipo fala em dispositivo informático de uso alheio. O que se protege é a privacidade de quem usa o aparelho, e não a propriedade. Assim, o dono que invade, sem autorização, o computador que cedeu a outra pessoa, para obter os dados dela, pode responder pelo crime.",
+  "pegadinha": "Parece impossível invadir o que é seu, mas o tipo olha para o uso, e não para a propriedade.",
+  "conhecimento": "Invasão de dispositivo: protege quem usa o aparelho, não quem é o dono.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-03",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Invasão de dispositivo e violação de segredo",
+  "subassunto": "Autorização tácita",
+  "dificuldade": 5,
+  "raciocinio": "Lembre a expressão da lei: sem autorização expressa ou tácita; qualquer das duas exclui o crime.",
+  "enunciado": "Somente a autorização expressa do usuário afasta o crime de invasão de dispositivo informático, de modo que o consentimento tácito, deduzido do comportamento do titular, não exclui a tipicidade da conduta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O tipo exige que a invasão ocorra sem autorização expressa ou tácita do usuário do dispositivo. Logo, também o consentimento tácito, que se extrai do comportamento do titular, afasta o crime. Por exemplo, quem recebe o aparelho do dono para resolver um problema e acessa os arquivos necessários age com autorização tácita.",
+  "pegadinha": "A exigência de autorização por escrito ou falada soa mais protetiva, mas a lei aceita a tácita.",
+  "conhecimento": "Autorização expressa ou tácita do usuário afasta a invasão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-04",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Invasão de dispositivo e violação de segredo",
+  "subassunto": "Forma qualificada",
+  "dificuldade": 5,
+  "raciocinio": "Veja o que o invasor obteve; se foi o controle remoto do aparelho, aplica-se a forma qualificada.",
+  "enunciado": "Quem invade o computador de outra pessoa e instala programa que lhe permite controlar o aparelho a distância, sem autorização, responde pela forma qualificada da invasão de dispositivo, punida com reclusão de dois a cinco anos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A invasão é qualificada quando dela resulta a obtenção de comunicações eletrônicas privadas, de segredos comerciais ou industriais, de informações sigilosas definidas em lei ou o controle remoto não autorizado do dispositivo. Nesses casos, a pena passa a ser de reclusão de dois a cinco anos, e multa.",
+  "pegadinha": "O controle a distância parece só um detalhe técnico, mas está expresso entre as qualificadoras.",
+  "conhecimento": "Controle remoto, comunicações privadas, segredos e dados sigilosos: invasão qualificada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-05",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Invasão de dispositivo e violação de segredo",
+  "subassunto": "Aumento por divulgação",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se houve obtenção de comunicação privada, segredo, dado sigiloso ou controle; sem isso, não há esse aumento.",
+  "enunciado": "O aumento de um a dois terços pela divulgação, comercialização ou transmissão a terceiro dos dados obtidos alcança a invasão de dispositivo em sua forma simples, ainda que não se obtenham comunicações privadas ou segredos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Esse aumento vale apenas para a forma qualificada, isto é, quando a invasão resulta na obtenção de comunicações privadas, segredos comerciais ou industriais, informações sigilosas ou controle remoto. A lei diz expressamente que ele incide na hipótese da qualificadora, e não no tipo básico.",
+  "pegadinha": "A divulgação agrava o dano em qualquer caso, o que faz parecer que o aumento vale para todas as formas.",
+  "conhecimento": "Aumento de um a dois terços pela divulgação: só sobre a invasão qualificada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-06",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Invasão de dispositivo e violação de segredo",
+  "subassunto": "Aumento pela vítima",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a vítima preside a Casa; se não preside, o aumento não incide.",
+  "enunciado": "A pena da invasão de dispositivo informático aumenta de um terço à metade quando a vítima é membro do Congresso Nacional, independentemente de exercer a presidência de alguma das Casas legislativas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O aumento de um terço à metade alcança chefes do Executivo, o presidente da Corte constitucional, os presidentes das Casas legislativas e os dirigentes máximos da administração direta e indireta. Entre parlamentares, só os que presidem a Casa estão na lista; o deputado ou o senador comum não gera o aumento.",
+  "pegadinha": "A lista traz autoridades legislativas, o que leva a crer que todo parlamentar está nela.",
+  "conhecimento": "Aumento pela vítima: chefes de Poder e presidentes de Casa, e não qualquer parlamentar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-07",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Invasão de dispositivo e violação de segredo",
+  "subassunto": "Instalação de vulnerabilidade",
+  "dificuldade": 5,
+  "raciocinio": "Veja a finalidade da invasão; se era instalar a brecha para obter vantagem, o crime existe.",
+  "enunciado": "Configura invasão de dispositivo informático instalar, sem autorização, uma falha de segurança no computador da vítima com o fim de obter vantagem ilícita, ainda que nenhum dado tenha sido copiado, alterado ou apagado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O tipo tem duas finalidades possíveis: obter, adulterar ou destruir dados, ou instalar vulnerabilidades para obter vantagem ilícita. Na segunda, basta invadir com esse fim e instalar a brecha. Como o crime é formal, não depende de que algum dado seja efetivamente copiado ou alterado.",
+  "pegadinha": "A ausência de dados copiados ou apagados faz pensar que o crime não se completou.",
+  "conhecimento": "Invadir para instalar brecha e obter vantagem ilícita já é crime, sem mexer em dados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-08",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Invasão de dispositivo e violação de segredo",
+  "subassunto": "Dispositivo desconectado",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se é dispositivo informático de uso alheio; estar fora da rede não importa.",
+  "enunciado": "Configura invasão de dispositivo informático o acesso não autorizado a um pendrive de uso alheio, ainda que desconectado de qualquer rede, com o fim de destruir arquivos nele armazenados pelo usuário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O tipo protege o dispositivo informático de uso alheio conectado ou não à rede de computadores. Um pendrive, um disco externo ou um computador sem internet também são protegidos. O fim de destruir dados sem autorização está entre as finalidades previstas no tipo.",
+  "pegadinha": "A palavra invasão sugere ataque pela internet, mas a lei dispensa a conexão.",
+  "conhecimento": "Conectado ou não à rede: o dispositivo está protegido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-09",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Invasão de dispositivo e violação de segredo",
+  "subassunto": "Divulgação de segredo",
+  "dificuldade": 5,
+  "raciocinio": "Veja se houve divulgação sem justa causa de conteúdo confidencial capaz de causar dano; o modo de obter a carta não importa.",
+  "enunciado": "Comete divulgação de segredo o destinatário de carta confidencial que, sem justa causa, torna público seu conteúdo, capaz de causar dano a outrem, ainda que a tenha recebido de forma totalmente lícita.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O crime de divulgação de segredo pune quem divulga, sem justa causa, conteúdo de documento particular ou de correspondência confidencial de que é destinatário ou detentor, quando a divulgação possa causar dano. Ou seja, o autor é justamente quem recebeu ou guarda o documento de forma legítima.",
+  "pegadinha": "Receber a carta de forma lícita parece afastar o crime, mas o tipo foi feito exatamente para esse caso.",
+  "conhecimento": "Divulgação de segredo: o destinatário ou detentor legítimo que divulga sem justa causa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-10",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Invasão de dispositivo e violação de segredo",
+  "subassunto": "Ação penal na divulgação de segredo",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se houve prejuízo para a Administração; se não houve, a ação depende de representação.",
+  "enunciado": "A divulgação, sem justa causa, de documento particular confidencial capaz de causar dano a outrem procede-se mediante ação penal pública incondicionada, ainda que não haja prejuízo para a Administração Pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em regra, a divulgação de segredo procede-se mediante representação da vítima. A ação só passa a ser incondicionada quando resulta prejuízo para a Administração Pública. Como no caso não houve esse prejuízo, depende de representação.",
+  "pegadinha": "A proteção da intimidade parece interesse público, mas a lei deixa a iniciativa com a vítima.",
+  "conhecimento": "Divulgação de segredo: representação; incondicionada só com prejuízo à Administração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-geral-x03-1-11",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Invasão de dispositivo e violação de segredo",
+  "subassunto": "Segredo profissional",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte como o agente soube do segredo; se não foi pela atividade, não há esse crime.",
+  "enunciado": "O amigo íntimo que revela segredo confiado em conversa particular não comete violação de segredo profissional, pois o tipo exige que a ciência do segredo decorra de função, ministério, ofício ou profissão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A violação de segredo profissional é crime próprio: só pratica quem soube do segredo em razão de função, ministério, ofício ou profissão. A confidência feita por amizade não tem esse vínculo. A revelação pode até gerar outras consequências, mas não esse crime.",
+  "pegadinha": "A quebra de confiança parece grave o bastante para ser crime, mas falta o vínculo exigido pelo tipo.",
+  "conhecimento": "Segredo profissional: a ciência tem de vir da função, do ministério, do ofício ou da profissão.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-penal-geral-x03-1-12",
   "materia": "penal",
   "aula": "penal-06",
@@ -2723,6 +3223,66 @@ export const FX_11: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-pt-02-2-01",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes de palavras: visão geral",
+  "subassunto": "Flexão de número em substantivos e adjetivos compostos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar a classe de cada elemento dos compostos e lembrar que “azul-celeste” é exceção invariável.",
+  "enunciado": "Em “Os fiscais conferiram os para-choques das viaturas e distribuíram uniformes azul-escuros, coletes amarelo-limão e capas azul-celestes”, apenas o último vocábulo composto descumpre a norma-padrão quanto à flexão de número.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Nos substantivos compostos formados por verbo mais substantivo, apenas o segundo termo vai ao plural, por isso “para-choques” está adequado. Nos adjetivos compostos formados por dois adjetivos, só o último varia, validando “azul-escuros”; já quando o segundo termo é um substantivo que nomeia cor, o composto fica invariável, como em “amarelo-limão”. Por exceção da norma-padrão, “azul-celeste” e “azul-marinho” nunca variam, de modo que o correto é “capas azul-celeste”, sendo esse o único erro da frase.",
+  "pegadinha": "Achar que “azul-celeste” varia como “azul-escuro” ou acreditar que “amarelo-limão” deveria ir para o plural.",
+  "conhecimento": "Em adjetivos compostos, só o último elemento varia, salvo quando há substantivo designando cor ou nas exceções invariáveis “azul-marinho” e “azul-celeste”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-2-02",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes de palavras: visão geral",
+  "subassunto": "Ordem entre substantivo e adjetivo: mudança de sentido e de classe",
+  "dificuldade": 5,
+  "raciocinio": "Observar qual termo é o núcleo (substantivo) e qual o caracteriza (adjetivo) antes e depois da inversão.",
+  "enunciado": "Tanto a inversão de “o diretor antigo” para “o antigo diretor” quanto a de “o militar estrangeiro” para “o estrangeiro militar” alteram o sentido das expressões, mas preservam inalterada a classe gramatical de cada vocábulo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Trocar a ordem entre substantivo e adjetivo pode mudar apenas o sentido ou alterar também a classe das palavras. Em “o diretor antigo” (no cargo há muito tempo) e “o antigo diretor” (ex-diretor), o sentido muda, mas “diretor” segue como substantivo e “antigo” segue como adjetivo. Já em “o militar estrangeiro”, o núcleo substantivo é “militar” e “estrangeiro” é adjetivo; ao inverter para “o estrangeiro militar”, os papéis se trocam, pois “estrangeiro” vira substantivo e “militar” passa a adjetivo.",
+  "pegadinha": "Tratar toda inversão entre dois termos nominais como simples mudança de sentido sem perceber a troca de núcleo substantivo.",
+  "conhecimento": "A inversão de posição entre termos nominais pode alterar apenas o sentido ou trocar também a classe gramatical de substantivo e adjetivo conforme quem ocupa o papel de núcleo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-2-03",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes de palavras: visão geral",
+  "subassunto": "Classes conforme o contexto: “até” e “só”",
+  "dificuldade": 5,
+  "raciocinio": "Trocar “até” por limite ou “inclusive” e testar se “só” equivale a “sozinho” (adjetivo variável) ou a “apenas” (invariável).",
+  "enunciado": "Em “A equipe seguiu até o viaduto, e até o inspetor retornou só”, o primeiro “até” é preposição, o segundo é palavra denotativa de inclusão e “só” é adjetivo, devendo assumir a forma “sós” caso se empregue “os inspetores retornaram”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A classe de uma palavra depende do papel que ela desempenha na frase. Antes de lugar ou tempo, “até” funciona como preposição (“seguiu até o viaduto”); já com sentido de “inclusive”, atua como palavra denotativa de inclusão (“até o inspetor”). Por fim, quando “só” equivale a “sozinho”, ele pertence à classe dos adjetivos e precisa concordar em número com o nome a que se refere, passando para “sós” em “os inspetores retornaram sós”.",
+  "pegadinha": "Classificar todo “até” como preposição ou supor que “só” é sempre invariável mesmo quando significa “sozinho”.",
+  "conhecimento": "“Até” é preposição quando indica limite espacial ou temporal e palavra denotativa de inclusão quando equivale a “inclusive”; “só” no sentido de “sozinho” é adjetivo e varia em número (“sós”).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-04-1-01",
   "materia": "pt",
   "aula": "pt-01",
@@ -5440,566 +6000,6 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "Localize “aparecia”. O que mal aparecia no papel? A assinatura, palavra central do sujeito. Quem testemunhou o acidente foi Lia, e é esse nome que o aposto explica.",
   "pegadinha": "O nome explicado está dentro do sujeito, mas não é sua palavra central.",
   "conhecimento": "O aposto explicativo pode esclarecer um nome que acompanha o núcleo do sujeito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-02",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Vocativo antes do sujeito posposto",
-  "dificuldade": 5,
-  "raciocinio": "Reconstrua a ordem direta sem o chamamento.",
-  "enunciado": "“Faltam, senhores conselheiros, os pareceres das comissões.” A transposição de “senhores conselheiros” para o início do período, seguida de vírgula, manteria o termo fora do sujeito e do predicado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Parta de “faltam”. O que falta? Faltam os pareceres das comissões. “Senhores conselheiros” chama os ouvintes em ambas as posições. Esse chamamento é o vocativo e fica fora do que se declara sobre os pareceres.",
-  "pegadinha": "A posição logo após o verbo pode sugerir um sujeito posposto.",
-  "conhecimento": "O vocativo independe da posição e não integra o sujeito nem o predicado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-03",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Aposto enumerativo intercalado",
-  "dificuldade": 5,
-  "raciocinio": "Procure o termo geral que abrange os dois nomes.",
-  "enunciado": "“Das duas fontes de luz — a lua e a fogueira — restava apenas o clarão da segunda.” O segmento entre travessões constitui aposto enumerativo de “duas fontes de luz”, ainda que o clarão mencionado seja atribuído a uma só delas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “restava”. O que restava? Apenas o clarão da fogueira. Já os travessões indicam quais eram as duas fontes de luz. A lista que detalha esse conjunto é o aposto enumerativo.",
-  "pegadinha": "A referência final a uma fonte pode esconder o alcance da lista.",
-  "conhecimento": "O aposto enumerativo apresenta os elementos de um conjunto anunciado antes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-04",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Predicativo do objeto e aposto",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se o cargo resulta de uma escolha expressa pelo verbo.",
-  "enunciado": "“Por voto secreto, os músicos elegeram a flautista representante do grupo.” A expressão “representante do grupo”, por designar a mesma pessoa que “a flautista”, exerce a função de aposto especificativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “elegeram”. Quem os músicos elegeram e para qual função? Elegeram a flautista para representar o grupo. O cargo atribuído a ela pelo voto é predicativo do objeto, termo que indica o que ela passou a ser.",
-  "pegadinha": "Duas expressões podem designar a mesma pessoa sem formar um aposto.",
-  "conhecimento": "O predicativo do objeto atribui por meio do verbo uma condição ao alvo da ação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-05",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Aposto distributivo e enumeração",
-  "dificuldade": 5,
-  "raciocinio": "Veja se os trechos retomam nomes já dados ou apresentam os integrantes de um conjunto.",
-  "enunciado": "“O arquivo conserva uma carta e um diário, aquela em papel de seda, este em capa de couro.” Os segmentos iniciados por “aquela” e “este” formam um aposto enumerativo de “uma carta e um diário”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “conserva”. O arquivo conserva o quê? Uma carta e um diário. “Aquela” retoma a carta e “este” retoma o diário, cada qual com um detalhe próprio. Essa divisão caracteriza o aposto distributivo.",
-  "pegadinha": "Os dois objetos já estão identificados antes dos demonstrativos.",
-  "conhecimento": "O aposto distributivo retoma separadamente os elementos anteriores e atribui a cada um uma informação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-06",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Aposto oracional ligado a sujeito posposto",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o que surgiu do conteúdo apresentado depois dos dois-pontos.",
-  "enunciado": "“Do debate surgiu uma proposta: que os próprios moradores escolhessem o trajeto da linha.” A oração iniciada por “que” exerce a função de aposto de um termo que figura como sujeito de “surgiu”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Comece por “surgiu”. O que surgiu do debate? Uma proposta, sujeito que vem depois do verbo. O trecho com “escolhessem” diz qual foi a proposta. Como tem verbo e explica esse nome, é um aposto oracional.",
-  "pegadinha": "O termo explicado vem depois do verbo e pode parecer seu complemento.",
-  "conhecimento": "Uma oração pode funcionar como aposto de um sujeito posposto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-07",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Vocativo e aposto no mesmo período",
-  "dificuldade": 5,
-  "raciocinio": "Separe o destinatário da mensagem da pessoa mencionada nela.",
-  "enunciado": "“Seu pedido, senhora, já está com a supervisora, minha substituta no plantão.” A expressão “minha substituta no plantão” funciona como aposto explicativo do vocativo “senhora”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “está”. Com quem está o pedido? Com a supervisora, identificada como substituta de quem fala. “Senhora” chama a destinatária e é o vocativo. O aposto final explica quem é a supervisora.",
-  "pegadinha": "A frase menciona uma mulher e se dirige a outra.",
-  "conhecimento": "O vocativo chama o interlocutor e o aposto explicativo esclarece o termo a que se refere.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-08",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Aposto especificativo e adjunto adnominal",
-  "dificuldade": 5,
-  "raciocinio": "Compare o nome individual da embarcação com a indicação de seu material.",
-  "enunciado": "“Ao lado da canoa de alumínio atracou a lancha Aurora.” Na identificação das embarcações, apenas “Aurora” exerce função de aposto especificativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Procure “atracou”. Qual embarcação atracou? A lancha de nome Aurora. “Aurora” individualiza a lancha e é aposto especificativo. “De alumínio” indica o material da canoa e é adjunto adnominal, termo que caracteriza um nome.",
-  "pegadinha": "O material também distingue uma embarcação das demais.",
-  "conhecimento": "O aposto especificativo dá nome ao ser e a expressão de material atua como adjunto adnominal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-09",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Aposto comparativo",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o termo que ganha uma imagem figurada e o que fornece essa imagem.",
-  "enunciado": "“Sob a neblina, os faróis dos caminhões, dois pares de olhos insones, varriam a pista.” O aposto comparativo associa a imagem dos olhos aos faróis, embora “caminhões” seja o substantivo mais próximo da expressão intercalada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “varriam”. O que varria a pista? Os faróis dos caminhões. A imagem dos olhos compara os faróis a partes de um rosto. Essa comparação entre vírgulas forma o aposto comparativo.",
-  "pegadinha": "A proximidade de “caminhões” pode desviar a atenção da fonte de luz.",
-  "conhecimento": "O aposto comparativo aproxima o termo retomado de outra imagem por semelhança.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-10",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Aposto resumidor e alcance da retomada",
-  "dificuldade": 5,
-  "raciocinio": "Reconstitua a lista completa antes do pronome.",
-  "enunciado": "“O mapa, as notas e o diário do guia — nada esclareceu o mistério.” Na retomada feita pelo aposto resumidor “nada”, “guia” figura como quarto elemento da enumeração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “esclareceu”. O que poderia esclarecer o mistério? O mapa, as notas e o diário. “Do guia” indica a quem pertencia o diário. O aposto resumidor “nada” reúne os três recursos.",
-  "pegadinha": "O último substantivo faz parte do terceiro elemento da lista.",
-  "conhecimento": "O aposto resumidor reúne em um termo o conjunto dos elementos enumerados.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-11",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Vocativo intercalado entre termos do predicado",
-  "dificuldade": 5,
-  "raciocinio": "Retire a expressão entre vírgulas e identifique quem recebe a mensagem.",
-  "enunciado": "“Nós reservamos, ó jovens leitores, a primeira edição do jornal para vocês.” Por se referir aos destinatários indicados por “vocês”, o vocativo “ó jovens leitores” integra o predicado de “reservamos”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ache “reservamos”. Para quem reservamos a edição? “Para vocês” já dá a resposta. “Ó jovens leitores” chama os ouvintes e é vocativo. Mesmo no meio do predicado, o chamamento fica fora dele.",
-  "pegadinha": "O pronome e o chamamento podem apontar para as mesmas pessoas.",
-  "conhecimento": "O vocativo não integra o predicado mesmo quando aparece entre termos dele.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-12",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Aposto explicativo e predicativo do sujeito",
-  "dificuldade": 5,
-  "raciocinio": "Separe o nome dado ao fenômeno da classificação feita com o verbo.",
-  "enunciado": "“A ressaca, fenômeno de forte agitação do mar, foi o maior obstáculo ao resgate.” A função de aposto explicativo cabe a “fenômeno de forte agitação do mar”, embora também “o maior obstáculo ao resgate” se refira à ressaca.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Observe “foi”. O que a ressaca foi para o resgate? O maior obstáculo, classificação ligada ao sujeito pelo verbo e chamada de predicativo. O trecho entre vírgulas explica diretamente o que é a ressaca e funciona como aposto.",
-  "pegadinha": "As duas expressões dão informações sobre o mesmo fenômeno.",
-  "conhecimento": "O aposto explica diretamente um nome e o predicativo atribui uma característica por meio do verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-13",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adjetivas",
-  "subassunto": "Alcance de duas orações adjetivas",
-  "dificuldade": 5,
-  "raciocinio": "Delimite o grupo definido antes da primeira vírgula.",
-  "enunciado": "“As pontes que ainda recebem tráfego pesado, que datam do século passado, passarão por vistoria.” A informação sobre a idade das pontes tem caráter explicativo e abrange todo o grupo delimitado pela primeira oração adjetiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Observe “recebem” e “datam”. Quais pontes passarão por vistoria? As que ainda recebem tráfego pesado. A segunda oração, entre vírgulas, informa que todas as pontes desse grupo datam do século passado. Ela é explicativa porque acrescenta um dado ao grupo já definido.",
-  "pegadinha": "A explicação incide sobre um grupo já delimitado.",
-  "conhecimento": "Uma adjetiva explicativa pode acrescentar informação a um conjunto delimitado por uma restritiva.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-14",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adjetivas",
-  "subassunto": "Relativo com função de objeto indireto",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o que foi enviado de quem recebeu o envio.",
-  "enunciado": "“Na sala permaneceu a intérprete a quem o diretor enviara o roteiro.” Na oração restritiva, “a quem” representa a intérprete e exerce a função de objeto direto de “enviara”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “enviara”. O diretor enviara o quê e a quem? Enviara o roteiro para a intérprete. O roteiro é o objeto direto, aquilo que ele enviou. “A quem” indica a destinatária e é objeto indireto, complemento ligado ao verbo por preposição.",
-  "pegadinha": "Tanto o material enviado quanto a destinatária completam o mesmo verbo.",
-  "conhecimento": "O relativo precedido de preposição pode representar o destinatário da ação como objeto indireto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-15",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adjetivas",
-  "subassunto": "Onde e função da oração inteira",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o lugar de uma ação do nome delimitado pela oração.",
-  "enunciado": "“O relatório descreve os galpões onde dormiam os viajantes.” A oração introduzida por “onde” exerce a função de adjunto adverbial de lugar de “descreve”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Separe “descreve” de “dormiam”. Onde os viajantes dormiam? Nos galpões. A oração inteira indica quais galpões o relatório descreve. Ela é adjunto adnominal, termo que delimita um nome.",
-  "pegadinha": "A ideia de lugar dentro da oração pode ser atribuída ao verbo de fora.",
-  "conhecimento": "A oração adjetiva introduzida por “onde” modifica o nome de lugar que a antecede.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-16",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adjetivas",
-  "subassunto": "Preposição e limites da oração relativa",
-  "dificuldade": 5,
-  "raciocinio": "Reconstrua as duas ações com o mesmo nome e localize a preposição.",
-  "enunciado": "“Da verba de que dispunha o laboratório restou uma fração.” Das duas ocorrências da preposição “de”, uma em “Da” e outra em “de que”, apenas a segunda integra a oração adjetiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “restou” e “dispunha”. De que verba restou uma fração? Da verba disponível para o laboratório. Na oração adjetiva, leia “o laboratório dispunha da verba”. O “de” que aparece antes de “que” acompanha o verbo “dispunha” e o primeiro está em “Da”, fora dessa oração.",
-  "pegadinha": "A mesma preposição aparece em dois pontos ligados ao mesmo nome.",
-  "conhecimento": "A preposição ligada ao verbo da oração adjetiva pode vir antes do relativo que a introduz.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-17",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adjetivas",
-  "subassunto": "Cujo e nome modificado pela oração",
-  "dificuldade": 5,
-  "raciocinio": "Separe o nome retomado pelo relativo do nome que vem logo depois dele.",
-  "enunciado": "“Entre os desenhos da coleção, preferi aquele cujas cores o tempo suavizou.” A oração “cujas cores o tempo suavizou” restringe o sentido do substantivo “cores”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “suavizou”. O tempo suavizou as cores de quê? De um desenho. A oração identifica qual desenho foi escolhido e modifica “aquele”, palavra que representa o desenho. “Cores” fica dentro dessa oração.",
-  "pegadinha": "O substantivo vizinho de “cujas” pode ser confundido com o termo anterior que a oração delimita.",
-  "conhecimento": "Uma adjetiva restritiva pode delimitar um pronome que ocupa o lugar de um substantivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-18",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adjetivas",
-  "subassunto": "Adjetiva reduzida de infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Compare a forma do verbo nas duas maneiras de identificar o pioneiro.",
-  "enunciado": "“Naquela expedição, coube a um guia a honra de ser o primeiro a avistar o vale.” A substituição de “a avistar o vale” por “que avistou o vale” daria forma desenvolvida à oração adjetiva que modifica “primeiro”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Observe “avistar”. O primeiro a fazer o quê? A avistar o vale. A oração é reduzida porque traz o infinitivo “avistar”, forma que dá nome à ação. Com o relativo “que” e o verbo “avistou”, ela passa à forma desenvolvida.",
-  "pegadinha": "Há dois infinitivos próximos, mas é “avistar” que indica em que o guia foi o primeiro.",
-  "conhecimento": "A adjetiva reduzida de infinitivo pode corresponder a uma desenvolvida com relativo e verbo flexionado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-19",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adjetivas",
-  "subassunto": "Funções distintas de relativos com o mesmo antecedente",
-  "dificuldade": 5,
-  "raciocinio": "Reponha o nome antes de um verbo e depois do outro.",
-  "enunciado": "“Respeito o silêncio que precede o concerto e que o primeiro acorde rompe.” Dos dois pronomes relativos que retomam “silêncio”, apenas o segundo desempenha a função de objeto direto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Examine “precede” e “rompe”. O que precede o concerto? O silêncio, sujeito da primeira ação. O primeiro acorde rompe o quê? Rompe o silêncio, objeto direto ou alvo da segunda ação.",
-  "pegadinha": "O mesmo nome ocupa posições diferentes nas duas ações.",
-  "conhecimento": "Relativos com o mesmo antecedente podem exercer funções diferentes em suas orações.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-20",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adjetivas",
-  "subassunto": "Vírgulas e alcance da negação",
-  "dificuldade": 5,
-  "raciocinio": "Identifique a quais exemplares a negativa se aplica após a mudança.",
-  "enunciado": "“Não foram a leilão os livros do acervo que continham dedicatórias.” Com a inserção de vírgula após “acervo”, a oração adjetiva passaria a explicativa e a presença de dedicatória continuaria a restringir o alcance da negativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “foram” e “continham”. Quais livros ficaram fora do leilão? Na leitura original, os que tinham dedicatórias. Com a vírgula, a oração final explica que todos os livros do acervo tinham dedicatórias. A negativa passa a abranger o acervo inteiro.",
-  "pegadinha": "A negativa vem antes do grupo delimitado pela oração.",
-  "conhecimento": "Uma adjetiva explicativa no fim do período acrescenta informação sobre todo o grupo já identificado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-01",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Subjetiva dentro de predicativa",
-  "dificuldade": 5,
-  "raciocinio": "Separe o que se afirma sobre “o certo” daquilo que ficou claro.",
-  "enunciado": "“O certo é que ficou claro que o alerta chegou tarde.” A oração “que o alerta chegou tarde” exerce a função de sujeito dentro de uma oração substantiva predicativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “é” e “ficou”. O que ficou claro? Que o alerta chegou tarde. Essa oração é o sujeito de “ficou claro”. O trecho inteiro a partir do primeiro “que” diz o que é “o certo” e funciona como predicativo desse sujeito.",
-  "pegadinha": "A oração mais curta faz parte de outra com função diferente.",
-  "conhecimento": "A subjetiva exerce a função de sujeito e pode integrar uma predicativa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-02",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Conjunção integrante se e objeto direto",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o destinatário da pergunta e o conteúdo perguntado.",
-  "enunciado": "“Aos passageiros do último ônibus perguntou o fiscal se o letreiro estava aceso.” A conjunção integrante “se” introduz uma oração substantiva que funciona como objeto indireto de “perguntou”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “perguntou”. O fiscal perguntou o quê? Se o letreiro estava aceso. Essa oração é o objeto direto, o conteúdo da pergunta. O objeto indireto indica a quem ele perguntou, “aos passageiros do último ônibus”.",
-  "pegadinha": "O destinatário aparece antes do verbo e longe da oração que contém a pergunta.",
-  "conhecimento": "A conjunção integrante “se” pode introduzir uma oração que completa diretamente um verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-03",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Objetiva indireta e completiva nominal encaixada",
-  "dificuldade": 5,
-  "raciocinio": "Verifique a que palavra se liga cada trecho iniciado por “de”.",
-  "enunciado": "“Os moradores desistiram de exigir a garantia de que o poço seria reaberto.” A oração “de que o poço seria reaberto” integra uma oração objetiva indireta e exerce, ela própria, a função de objeto indireto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Comece por “desistiram”. De que os moradores desistiram? De exigir a garantia de que o poço seria reaberto. Dentro dessa resposta, pergunte de que se dá garantia. A última oração completa o nome “garantia” e é completiva nominal.",
-  "pegadinha": "A função do trecho maior foi atribuída também à oração que ele contém.",
-  "conhecimento": "A objetiva indireta completa um verbo com preposição e a completiva nominal completa um nome.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-04",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Apositiva reduzida de infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Procure o termo que já indica aquilo que restava.",
-  "enunciado": "“Aos restauradores restava uma saída — reconstituir o desenho a partir de fotografias.” A oração de infinitivo exerce função de aposto do sujeito de “restava”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “restava”. O que restava aos restauradores? Uma saída, que é o sujeito. “Reconstituir o desenho a partir de fotografias” especifica essa saída e funciona como aposto, uma explicação do sujeito.",
-  "pegadinha": "O infinitivo aparece depois de um verbo que também admite uma oração como sujeito.",
-  "conhecimento": "Uma oração apositiva pode explicar o sujeito e apresentar o verbo no infinitivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-05",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Agente da passiva e sujeito oracional",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o conteúdo anunciado de quem fez o anúncio.",
-  "enunciado": "“Foi anunciado por quem coordenava o resgate que a busca prosseguiria durante a noite.” O trecho “por quem coordenava o resgate” exerce a função de agente da passiva da oração principal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Parta de “foi anunciado”. O que foi anunciado? Que a busca prosseguiria durante a noite. Quem fez o anúncio? O trecho “por quem coordenava o resgate” identifica quem praticou a ação, o agente da passiva.",
-  "pegadinha": "Há duas orações depois de “foi anunciado”, mas só uma identifica o autor do anúncio.",
-  "conhecimento": "O agente da passiva pode ser expresso por uma oração iniciada por “por quem”.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-06",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações substantivas",
-  "subassunto": "Subjetiva com verbo de reação",
-  "dificuldade": 5,
-  "raciocinio": "Separe quem sente o espanto daquilo que o provoca.",
-  "enunciado": "“Espantou os pesquisadores, já na primeira coleta, que houvesse peixes naquela lagoa.” A oração introduzida por “que” classifica-se como substantiva objetiva direta de “espantou”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “espantou”. O que espantou os pesquisadores? Que houvesse peixes naquela lagoa. Essa oração é subjetiva, pois ocupa o lugar de sujeito. “Os pesquisadores” é o objeto direto e indica quem sentiu o espanto.",
-  "pegadinha": "O grupo de pessoas aparece antes da oração que indica a causa do espanto.",
-  "conhecimento": "A oração que funciona como sujeito pode vir depois do objeto direto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-07",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Comparativa com verbo subentendido",
-  "dificuldade": 5,
-  "raciocinio": "Recupere o verbo depois de “quanto” e identifique os termos confrontados.",
-  "enunciado": "“No ensaio, a cortina de tecido reteve tanta poeira quanto a tela metálica.” Com a repetição de “reteve” logo após “quanto”, ficaria explícito o verbo de uma oração subordinada adverbial proporcional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “reteve”. Quanta poeira a cortina reteve? Tanta quanto reteve a tela. Comparam-se as quantidades retidas pelos dois materiais, sem indicar que uma varia com a outra. A oração é comparativa.",
-  "pegadinha": "A sequência “tanta... quanto” sugere uma relação entre grandezas que variam juntas.",
-  "conhecimento": "A oração comparativa pode ter o verbo subentendido quando ele já aparece na principal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-08",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Condicional com se e caso",
-  "dificuldade": 5,
-  "raciocinio": "Confira a forma que o verbo assume com cada conector na hipótese futura.",
-  "enunciado": "“O arquivo, se vier a público o diário de bordo, abrirá uma nova sala de consulta.” A substituição de “se vier” por “caso venha” preservaria a correção gramatical e o valor condicional da oração intercalada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “abrirá” e “vier”. Em que hipótese o arquivo abrirá a sala? Na de o diário vir a público. Para expressar essa condição futura, usa-se “se vier” ou “caso venha”.",
-  "pegadinha": "A equivalência de sentido entre os conectores pode levar à manutenção indevida de “vier”.",
-  "conhecimento": "Na hipótese futura, a troca de “se” por “caso” pode exigir a passagem do futuro para o presente do subjuntivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-5-09",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações adverbiais",
-  "subassunto": "Final reduzida e sujeito da ação pretendida",
-  "dificuldade": 5,
-  "raciocinio": "Compare quem executa a ação principal com quem deve alcançar o objetivo.",
-  "enunciado": "“Para que os visitantes distingam os relevos, a guia inclina a lanterna.” A reescrita “Para os visitantes distinguirem os relevos, a guia inclina a lanterna” mantém o valor final da oração inicial e o sujeito de “distinguir”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “inclina”. Para que a guia inclina a lanterna? Para os visitantes distinguirem os relevos. Nas duas versões, os visitantes distinguem os relevos e a guia inclina a lanterna. A oração é final porque indica o objetivo da guia.",
-  "pegadinha": "O sujeito do infinitivo é diferente do sujeito da oração principal.",
-  "conhecimento": "Uma oração final reduzida de infinitivo pode ter sujeito próprio.",
   "origem": "inedita"
  }
 ];

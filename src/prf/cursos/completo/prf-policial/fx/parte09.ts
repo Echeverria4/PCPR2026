@@ -3,6 +3,126 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_09: QuestaoCurso[] = [
  {
+  "id": "mn-con-02-2-01",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Igualdade, vida e legalidade",
+  "subassunto": "na lei × perante a lei",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar a quem cada uma se dirige.",
+  "enunciado": "A igualdade na lei tem como destinatário o legislador, ao passo que a igualdade perante a lei se dirige aos juízes e às demais autoridades que aplicam a norma.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O legislador não pode criar leis que discriminem sem razoabilidade pessoas na mesma situação. Quem aplica a lei não pode tratar de forma desigual quem a lei tratou igual. São dois destinatários diferentes.",
+  "pegadinha": "As duas expressões parecem sinônimas.",
+  "conhecimento": "Na lei: legislador. Perante a lei: quem aplica a lei.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-02",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Igualdade, vida e legalidade",
+  "subassunto": "isonomia e vencimentos",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem tem a função de legislar.",
+  "enunciado": "Constatada a diferença de remuneração entre servidores que exercem funções equivalentes, o Judiciário pode estender a uma categoria o reajuste que a lei concedeu apenas à outra, com fundamento na isonomia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula Vinculante 37 proíbe o Judiciário de aumentar vencimentos de servidores com base na isonomia. Se fizesse isso, estaria legislando e ofenderia a separação dos Poderes.",
+  "pegadinha": "A igualdade parece justificar a correção pelo juiz.",
+  "conhecimento": "SV 37: o Judiciário não aumenta vencimentos com base na isonomia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-03",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Igualdade, vida e legalidade",
+  "subassunto": "anencefalia",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar a posição do STF na ADPF 54.",
+  "enunciado": "Na gravidez de feto anencéfalo, a gestante pode realizar a antecipação terapêutica do parto sem autorização judicial, conduta que não configura o crime de aborto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para o STF, o feto anencéfalo é inviável e não é titular do direito à vida. Há só um conflito aparente de direitos. O diagnóstico deve ser feito por profissional habilitado (ADPF 54).",
+  "pegadinha": "A falta de autorização do juiz parece tornar a conduta ilícita.",
+  "conhecimento": "Anencefalia: antecipação do parto sem autorização judicial e sem crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-04",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Igualdade, vida e legalidade",
+  "subassunto": "células-tronco",
+  "dificuldade": 5,
+  "raciocinio": "Ver a origem dos embriões.",
+  "enunciado": "A pesquisa com células-tronco obtidas de embriões produzidos por fertilização in vitro e não utilizados nesse procedimento é inconstitucional, por violar o direito à vida e a dignidade da pessoa humana.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O STF julgou legítima essa pesquisa. Os embriões não usados na fertilização podem servir à ciência sem ofender a vida nem a dignidade (ADI 3510).",
+  "pegadinha": "A proteção da vida intrauterina sugere a proibição.",
+  "conhecimento": "Pesquisa com células-tronco de embriões não usados é constitucional (ADI 3510).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-05",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Igualdade, vida e legalidade",
+  "subassunto": "reserva relativa",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a lei fixou as bases.",
+  "enunciado": "Há reserva legal relativa quando a lei formal fixa os parâmetros da matéria e admite que ato infralegal da Administração complete sua disciplina.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na reserva absoluta, a matéria inteira precisa de lei formal, como a remuneração de servidor. Na relativa, a lei traça as bases e um ato infralegal completa. Essa divisão olha para o vínculo imposto ao legislador.",
+  "pegadinha": "O ato infralegal parece incompatível com qualquer reserva legal.",
+  "conhecimento": "Absoluta: tudo por lei formal. Relativa: lei fixa parâmetros, ato infralegal completa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-2-06",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Igualdade, vida e legalidade",
+  "subassunto": "lei em sentido formal",
+  "dificuldade": 5,
+  "raciocinio": "Separar legalidade de reserva legal.",
+  "enunciado": "O princípio da legalidade do art. 5º, II, emprega o termo lei em sentido estritamente formal, de modo que só a lei aprovada pelo Poder Legislativo pode criar obrigações ao particular, excluídos os atos infralegais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A legalidade usa lei em sentido amplo, que inclui todo ato normativo, até os infralegais. Quem exige lei formal é a reserva legal, para as matérias que a Constituição entrega só à lei.",
+  "pegadinha": "O item troca a legalidade pela reserva legal.",
+  "conhecimento": "Legalidade: lei em sentido amplo. Reserva legal: lei formal.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-con-02-2-07",
   "materia": "con",
   "aula": "con-03",
@@ -5830,126 +5950,6 @@ export const FX_09: QuestaoCurso[] = [
   "explicacao": "O art. 139-A, § 2º, proíbe combustíveis, inflamáveis, tóxicos e galões no motofrete. A exceção é curta: gás de cozinha e galões de água mineral, com side-car. Gasolina não está nela, com ou sem side-car.",
   "pegadinha": "Achar que o side-car torna seguro qualquer produto.",
   "conhecimento": "Side-car libera só gás de cozinha e galões de água mineral (art. 139-A, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-20",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "exigências locais",
-  "dificuldade": 5,
-  "raciocinio": "Comparar os arts. 139 e 139-B.",
-  "enunciado": "Estados e Municípios podem aplicar ao motofrete as exigências de seus próprios regulamentos, possibilidade que o CTB não reconhece aos Municípios quanto ao transporte de escolares.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A primeira parte está no art. 139-B. Mas o art. 139 diz o mesmo para o transporte de escolares: as regras do CTB não tiram a competência municipal de aplicar as exigências dos seus regulamentos. O Município pode exigir mais nos dois casos.",
-  "pegadinha": "A regra do motofrete está certa e faz parecer que só vale para ele.",
-  "conhecimento": "O Município pode ter exigências próprias para escolares (art. 139) e para motofrete (art. 139-B).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-21",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Habilitação: categorias e requisitos",
-  "subassunto": "automóvel com reboque",
-  "dificuldade": 5,
-  "raciocinio": "Olhar o peso e a quantidade de reboques.",
-  "enunciado": "Respeitada a capacidade máxima de tração, o condutor da categoria B pode dirigir automóvel que puxa um único reboque de 2.000 kg de peso bruto total, sem necessidade de habilitar-se na categoria E.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 143, § 4º, permite isso aos condutores das categorias B, C e D. A unidade que puxa tem de caber na categoria do condutor. O reboque precisa ter menos de 6.000 kg de peso bruto total e lotação de até 8 lugares.",
-  "pegadinha": "Achar que qualquer reboque exige a categoria E.",
-  "conhecimento": "Reboque único com menos de 6.000 kg de PBT: vale a categoria da unidade que puxa (art. 143, § 4º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-22",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Habilitação: categorias e requisitos",
-  "subassunto": "duas unidades tracionadas",
-  "dificuldade": 5,
-  "raciocinio": "Contar os reboques antes de olhar o peso.",
-  "enunciado": "O condutor da categoria C pode dirigir combinação formada por caminhão e dois reboques, desde que a soma do peso bruto total das unidades tracionadas seja inferior a 6.000 kg.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Com mais de uma unidade tracionada, o art. 143, § 3º, exige a categoria E. A lei diz que isso independe do peso bruto total e da capacidade de tração. O limite de 6.000 kg só interessa quando há um único reboque.",
-  "pegadinha": "Usar o limite de 6.000 kg, que é da combinação com um só reboque.",
-  "conhecimento": "Mais de uma unidade tracionada: sempre categoria E (art. 143, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-23",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Habilitação: categorias e requisitos",
-  "subassunto": "trator agrícola na via",
-  "dificuldade": 5,
-  "raciocinio": "Separar o tipo de trator e o serviço que ele faz.",
-  "enunciado": "Na via pública, o condutor da categoria B pode dirigir trator de roda, mas não trator de esteira empregado em obra de terraplenagem, que exige habilitação nas categorias C, D ou E.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 144 exige C, D ou E para tratores e máquinas de obra. O parágrafo único abre exceção para o trator de roda e para as máquinas de trabalho agrícola, que também aceitam a categoria B. O trator de esteira em terraplenagem não entra na exceção.",
-  "pegadinha": "Aplicar a exceção do trator de roda a todos os tratores.",
-  "conhecimento": "Trator de roda e máquina agrícola: também na B; demais tratores e máquinas de obra: C, D ou E (art. 144).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-24",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Habilitação: categorias e requisitos",
-  "subassunto": "motor-casa na categoria B",
-  "dificuldade": 5,
-  "raciocinio": "Identificar a espécie do veículo antes de aplicar o limite.",
-  "enunciado": "O condutor da categoria B que dirige motor-casa de 5.000 kg, com lotação de cinco lugares, conduz veículo de categoria diferente da sua, porque o limite dessa categoria é de 3.500 kg de peso bruto total.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O limite de 3.500 kg é a regra geral da categoria B. Para o motor-casa, o art. 143, § 2º, traz uma regra especial, que vai até 6.000 kg. O veículo do item está dentro desse limite.",
-  "pegadinha": "O limite geral de 3.500 kg está certo, mas não é o que vale para o motor-casa.",
-  "conhecimento": "Categoria B: motor-casa de até 6.000 kg (art. 143, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-25",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Habilitação: categorias e requisitos",
-  "subassunto": "condução de ambulância",
-  "dificuldade": 5,
-  "raciocinio": "Notar que o art. 145-A acrescenta, e não substitui.",
-  "enunciado": "Além dos requisitos comuns à condução de veículos de emergência, quem conduz ambulância deve comprovar treinamento especializado e reciclagem em cursos específicos a cada cinco anos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 145 traz os requisitos gerais, como idade e curso especializado. O art. 145-A soma outros dois para a ambulância: treinamento especializado e reciclagem a cada 5 anos. Os requisitos se acumulam.",
-  "pegadinha": "Achar que o curso feito uma vez vale para sempre.",
-  "conhecimento": "Ambulância: requisitos do art. 145, mais treinamento e reciclagem a cada 5 anos (art. 145-A).",
   "origem": "inedita"
  }
 ];
