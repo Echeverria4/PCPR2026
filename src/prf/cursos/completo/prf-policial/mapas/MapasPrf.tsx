@@ -1,14 +1,13 @@
 import { useContext, useEffect, useMemo, useState, type CSSProperties } from "react";
 import { RotuloAula } from "../../rotuloAula";
-import { Arvore, Barra, Estrada, Nota, diaCurto, plural } from "./Poster";
+import { Barra, diaCurto, plural } from "./Poster";
+import PosterMapa from "./PosterMapa";
 import { nomeAula } from "../../../../aulas/rotulos";
 import type { AulaCurso, GrupoCurso } from "../../../../aulas/tipos";
 import type { PropsMapas } from "../../tipos";
-import FormulasAula from "../../../../aulas/resumos/FormulasAula";
 import { FORMULAS_FISICA } from "../fisica/formulas";
 import { FORMULAS_RLM } from "../rlm/formulas";
 import { MAPAS } from "./dados";
-import DiagramaSnt, { MAPAS_COM_DIAGRAMA_SNT } from "./DiagramaSnt";
 import { Emoji, TextoEmoji } from "../../../../../icones/Emoji";
 import { alternarRevisado, lerProgresso, salvarModoMemoria, type ProgressoMapas } from "./progresso";
 import type { Formula } from "../../../../aulas/resumos/tipos";
@@ -232,23 +231,6 @@ function TelaMapa({ materia, posicao, memoria, revisadoEm, onMemoria, onRevisado
   const { aula, mapa } = itens[posicao];
   const anterior = itens[posicao - 1];
   const proximo = itens[posicao + 1];
-  // No modo memória, o que a pessoa já abriu: "r0", "r1"… para os ramos, "f0", "f1"… para as fórmulas, "macete" e "cuidado" para as notas.
-  const [abertos, setAbertos] = useState<Set<string>>(() => new Set());
-
-  function alternar(chave: string) {
-    setAbertos((atual) => {
-      const novo = new Set(atual);
-      if (novo.has(chave)) novo.delete(chave);
-      else novo.add(chave);
-      return novo;
-    });
-  }
-
-  function trocarModo(ligado: boolean) {
-    setAbertos(new Set());
-    onMemoria(ligado);
-  }
-
   // Setas do teclado passam os mapas, como os botões do fim da tela.
   useEffect(() => {
     function tecla(e: KeyboardEvent) {
@@ -262,7 +244,6 @@ function TelaMapa({ materia, posicao, memoria, revisadoEm, onMemoria, onRevisado
     return () => window.removeEventListener("keydown", tecla);
   }, [anterior, proximo, onTela]);
 
-  const ramosAbertos = mapa.ramos.filter((_, i) => abertos.has(`r${i}`)).length;
   const formulas = FORMULAS_EXATAS[mapa.aula];
   const revisado = Boolean(revisadoEm);
 
@@ -276,74 +257,19 @@ function TelaMapa({ materia, posicao, memoria, revisadoEm, onMemoria, onRevisado
           Mapa {posicao + 1} de {itens.length}
         </span>
       </div>
-      <div className="prf-mapa-modos" role="group" aria-label="Como ver o mapa">
-        <button className="prf-mapa-modo" aria-pressed={!memoria} onClick={() => trocarModo(false)}>
-          <Emoji e="👀" /> Ver tudo
-        </button>
-        <button className="prf-mapa-modo" aria-pressed={memoria} onClick={() => trocarModo(true)}>
-          <Emoji e="🧠" /> Modo memória
-        </button>
-      </div>
-      {memoria && (
-        <div className="prf-mapa-dica">
-          <p>Tente lembrar o que tem em cada ramo. Depois toque nele para conferir.</p>
-          <span className="prf-mapa-abertos" aria-live="polite">
-            Ramos abertos: {ramosAbertos} de {mapa.ramos.length}
-          </span>
-          {abertos.size > 0 && (
-            <button className="botao prf-mapa-botao" onClick={() => setAbertos(new Set())}>
-              <Emoji e="🔁" /> Esconder de novo
-            </button>
-          )}
-        </div>
-      )}
-
-      <div className="prf-mapa-poster">
-        <header className="prf-mapa-faixa">
-          <div className="prf-mapa-faixa-texto">
-            <p className="prf-mapa-faixa-kicker" title={rotuloAula(aula, mapa)}>
-              <span aria-hidden="true">
-                <Emoji e={grupo.icone ?? "🧠"} />
-              </span>{" "}
-              {grupo.nome} · <TextoEmoji texto={numeroAula(aula, mapa)} />
-            </p>
-            <h2 className="prf-mapa-faixa-titulo">{mapa.centro.titulo}</h2>
-            {mapa.centro.sub && <p className="prf-mapa-faixa-sub">{mapa.centro.sub}</p>}
-          </div>
-          <span className="prf-mapa-faixa-icone" aria-hidden="true">
-            <Emoji e={mapa.centro.emoji} />
-          </span>
-        </header>
-
-        <Arvore mapa={mapa} memoria={memoria} abertos={abertos} onAlternar={alternar} />
-
-        {formulas && (
-          <FormulasAula formulas={formulas} nivel={3} memoria={memoria} abertos={abertos} onAlternar={alternar} />
-        )}
-
-        {MAPAS_COM_DIAGRAMA_SNT.has(mapa.aula) && (
-          <DiagramaSnt memoria={memoria} abertos={abertos} onAlternar={alternar} />
-        )}
-
-        <div className="prf-mapa-notas">
-          <Nota
-            tipo="macete"
-            titulo="💡 Macete"
-            texto={mapa.macete}
-            escondida={memoria && !abertos.has("macete")}
-            onAlternar={memoria ? () => alternar("macete") : undefined}
-          />
-          <Nota
-            tipo="cuidado"
-            titulo="⚠️ Pegadinha"
-            texto={mapa.cuidado}
-            escondida={memoria && !abertos.has("cuidado")}
-            onAlternar={memoria ? () => alternar("cuidado") : undefined}
-          />
-        </div>
-
-        <Estrada />
-      </div>
+      <PosterMapa
+        mapa={mapa}
+        kickerEmoji={grupo.icone ?? "🧠"}
+        kicker={
+          <>
+            {grupo.nome} · <TextoEmoji texto={numeroAula(aula, mapa)} />
+          </>
+        }
+        kickerTitulo={rotuloAula(aula, mapa)}
+        formulas={formulas}
+        memoria={memoria}
+        onModo={onMemoria}
+      />
 
       <div className="prf-mapa-acoes">
         <button
