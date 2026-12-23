@@ -96,6 +96,30 @@ const NO_SINGULAR: [RegExp, string][] = [
   [/julgue os itens consecutivos/gi, "julgue o item consecutivo"],
   [/(julgue o [^.,:]{0,30}, (?:acerca dos quais )?)(relativo|referente|relacionado|pertinente|concernente)s\b/gi, "$1$2"],
 ];
+/**
+ * Mesma questão cadastrada em dois cadernos da mesma prova (agente e escrivão; auditoria de 23/12/26, pedido do usuário):
+ * a cópia do segundo caderno sai do treino, da fixação e dos simulados. A prova inteira, na Central, continua completa.
+ */
+const REPETIDAS = new Set([
+  "pol-pcse21-esc-esp-i31", "pol-pcse21-esc-esp-i32", "pol-pcse21-esc-esp-i34", "pol-pcse21-esc-esp-i35",
+  "pol-pcse21-esc-esp-i36", "pol-pcse21-esc-esp-i37", "pol-pcse21-esc-esp-i38", "pol-pcse21-esc-esp-i39",
+  "pol-pcse21-esc-esp-i40", "pol-pcse21-esc-esp-i41", "pol-pcse21-esc-esp-i42", "pol-pcse21-esc-esp-i43",
+  "pol-pcse21-esc-esp-i44", "pol-pcse21-esc-esp-i45", "pol-pcse21-esc-esp-i46", "pol-pcse21-esc-esp-i51",
+  "pol-pcse21-esc-esp-i52", "pol-pcse21-esc-esp-i53", "pol-pcse21-esc-esp-i54", "pol-pcse21-esc-esp-i55",
+  "pol-pcse21-esc-esp-i56", "pol-pcse21-esc-esp-i57", "pol-pcse21-esc-esp-i58", "pol-pcse21-esc-esp-i62",
+  "pol-pcse21-esc-esp-i63", "pol-pcse21-esc-esp-i64", "pol-prova-pcal21esc-i021", "pol-prova-pcal21esc-i022",
+  "pol-prova-pcal21esc-i023", "pol-prova-pcal21esc-i024", "pol-prova-pcal21esc-i025", "pol-prova-pcal21esc-i031",
+  "pol-prova-pcal21esc-i032", "pol-prova-pcal21esc-i033", "pol-prova-pcal21esc-i034", "pol-prova-pcal21esc-i035",
+  "pol-prova-pcal21esc-i036", "pol-prova-pcal21esc-i037", "pol-prova-pcal21esc-i038", "pol-prova-pcal21esc-i040",
+  "pol-prova-pcal21esc-i042", "pol-prova-pcse21esc-i047", "pol-prova-pcse21esc-i048", "pol-prova-pcse21esc-i049",
+  "pol-prova-pcse21esc-i050", "pol-prova-pcse21esc-i089",
+]);
+
+/** Prova PCPR 2026 (23/12/26, pedido do usuário): tira do texto a linha da fonte com endereço de site do governo estadual. */
+function semSiteEstadual(q: BancoCurso["questoes"][number]): BancoCurso["questoes"][number] {
+  if (!q.enunciado.includes("pr.gov.br")) return q;
+  return { ...q, enunciado: q.enunciado.replace(/\n*[^\n]*https?:\/\/\S*\.pr\.gov\.br[^\n]*/g, "") };
+}
 function umItemSo(q: BancoCurso["questoes"][number]): BancoCurso["questoes"][number] {
   if (q.alternativas.length !== 2 || !/julgue os/i.test(q.enunciado)) return q;
   let enunciado = q.enunciado;
@@ -115,7 +139,7 @@ function soCertoErrado(banco: BancoCurso): BancoCurso {
     const m = /^ce-(.+)-\d+$/.exec(q.id);
     if (m) trocadas.add(m[1]);
   }
-  return { ...banco, questoes: banco.questoes.filter((q) => q.origem === "prova" || !trocadas.has(q.id)).map(umItemSo).map(comTopicoUnico).map(comLeiNova).map(comExplicacaoExata) };
+  return { ...banco, questoes: banco.questoes.filter((q) => (q.origem === "prova" || !trocadas.has(q.id)) && !REPETIDAS.has(q.id)).map(umItemSo).map(semSiteEstadual).map(comTopicoUnico).map(comLeiNova).map(comExplicacaoExata) };
 }
 
 /** Exatas (Física e RLM): explicação didática passo a passo (gerar_ex.py); o resto do item fica igual. */
