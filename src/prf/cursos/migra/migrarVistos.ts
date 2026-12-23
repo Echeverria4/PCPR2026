@@ -19,7 +19,12 @@ interface Vistos {
 }
 
 function lerEstudo(curso: string): (Vistos & Record<string, unknown>) | null {
-  const e = JSON.parse(localStorage.getItem(chaveEstudo(curso)) ?? "null") as Partial<Vistos> | null;
+  let e: Partial<Vistos> | null;
+  try {
+    e = JSON.parse(localStorage.getItem(chaveEstudo(curso)) ?? "null") as Partial<Vistos> | null;
+  } catch {
+    return null; // dado salvo estragado: não migra esse curso, mas o app abre normal
+  }
   if (!e || typeof e !== "object" || !Array.isArray(e.vistos)) return null;
   return {
     ...e,

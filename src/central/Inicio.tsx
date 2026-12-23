@@ -31,9 +31,6 @@ import {
 import { dicaDoDia } from "./dicas";
 import type { EntradaCurso } from "./entrada";
 
-/** Banco da PRF ADM (fechado desde 01/11/26): o número fica aqui para a Central não baixar as questões. */
-export const QUESTOES_PRF_ADM = 699;
-
 interface InicioProps {
   onAbrir: AbrirCurso;
   /** `extra` vai para a URL da seção (ex.: o mapa que abre na seção Mapas). */

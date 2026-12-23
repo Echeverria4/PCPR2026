@@ -1682,51 +1682,6 @@ button {
 }
 
 /* ---------- IA (aprofundar / explicar) ---------- */
-.botao-ia {
-  margin-top: 12px;
-  border-color: var(--azul);
-  color: var(--azul);
-}
-
-.botao-ia:hover {
-  background: rgba(79, 163, 227, 0.1);
-}
-
-.ia-painel {
-  margin-top: 14px;
-  padding: 16px;
-  border-radius: var(--raio);
-  background: var(--bg-elevado);
-  border-left: 3px solid var(--azul);
-}
-
-.ia-painel-header {
-  font-family: var(--fonte-cond);
-  font-weight: 600;
-  font-size: 0.75rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--azul);
-  margin-bottom: 10px;
-}
-
-.ia-carregando {
-  color: var(--texto-fraco);
-  font-size: 0.88rem;
-  margin: 0;
-}
-
-.ia-texto {
-  font-size: 0.9rem;
-  line-height: 1.6;
-  white-space: pre-wrap;
-  margin: 0 0 14px;
-}
-
-.ia-pergunta-form {
-  display: flex;
-  gap: 8px;
-}
 
 .ia-input {
   flex: 1;
@@ -3466,14 +3421,6 @@ button {
     padding: 24px 16px;
   }
 
-  .ia-pergunta-form {
-    flex-direction: column;
-  }
-
-  .ia-pergunta-form .botao {
-    width: 100%;
-  }
-
   .auth-card {
     margin: 24px auto;
     padding: 20px;
@@ -5002,52 +4949,8 @@ button {
 }
 
 /* ---------- Central de cursos ---------- */
-.cursos-topbar .topbar-titulo {
-  cursor: default;
-}
-
-.cursos-marca {
-  width: 40px;
-  height: 40px;
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  border: 2px solid var(--ouro);
-  border-radius: 6px;
-  background: rgba(202, 160, 58, 0.14);
-  color: var(--ouro-forte);
-  box-shadow: 0 0 0 1px rgba(202, 160, 58, 0.35), 0 2px 8px rgba(0, 0, 0, 0.45);
-}
-
-.cursos-marca svg {
-  width: 22px;
-  height: 22px;
-}
 
 /* Frase em destaque no topo da central, para lembrar de estudar */
-.cursos-lema {
-  margin: 4px 0 26px;
-  padding: 22px 24px;
-  border: 1px solid rgba(202, 160, 58, 0.45);
-  border-left: 6px solid var(--ouro);
-  border-right: 6px solid var(--ouro);
-  border-radius: var(--raio);
-  background: radial-gradient(130% 160% at 50% 0%, rgba(242, 193, 78, 0.18), transparent 60%), var(--bg-card);
-  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
-  font-family: var(--fonte-cond);
-  font-weight: 900;
-  font-size: clamp(1.55rem, 4.6vw, 3rem);
-  line-height: 1.08;
-  letter-spacing: 0.01em;
-  text-transform: uppercase;
-  color: var(--texto);
-  text-align: center;
-  text-wrap: balance;
-}
-
-.cursos-lema span {
-  color: var(--ouro-forte);
-}
 
 .cursos-titulo {
   margin-top: 4px;
@@ -5346,20 +5249,6 @@ button {
 }
 
 @media (max-width: 640px) {
-  .cursos-lema {
-    margin-bottom: 20px;
-    padding: 18px 16px;
-  }
-
-  .cursos-marca {
-    width: 32px;
-    height: 32px;
-  }
-
-  .cursos-marca svg {
-    width: 18px;
-    height: 18px;
-  }
 
   .curso-linha {
     grid-template-columns: 56px minmax(0, 1fr);
@@ -9523,8 +9412,7 @@ button.prf-bloco-link {
   min-width: 0;
 }
 
-.prf-acomp-nota,
-.prf-acomp-meta {
+.prf-acomp-nota {
   font-size: 0.85rem;
   color: var(--texto-fraco);
 }
@@ -9535,23 +9423,8 @@ button.prf-bloco-link {
   gap: 6px;
 }
 
-.prf-acomp-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px 12px;
-}
-
-.prf-acomp-meta-campo {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
 /* 1rem nos campos: o iPhone não dá zoom ao tocar */
-.prf-acomp-nota textarea,
-.prf-acomp-meta input {
+.prf-acomp-nota textarea {
   border: 1px solid var(--borda-forte);
   border-radius: 10px;
   background: var(--bg);
@@ -9573,14 +9446,7 @@ button.prf-bloco-link {
   opacity: 0.75;
 }
 
-.prf-acomp-meta input {
-  width: 90px;
-  min-height: 40px;
-  padding: 6px 10px;
-}
-
-.prf-acomp-nota textarea:focus-visible,
-.prf-acomp-meta input:focus-visible {
+.prf-acomp-nota textarea:focus-visible {
   border-color: var(--ouro-forte);
   outline: 2px solid var(--ouro-forte);
   outline-offset: 1px;
@@ -10889,11 +10755,6 @@ body.prf-cad-aberto .prf-cad-flutua.prf-cad-movido {
 .prf-red-numero input:focus { outline: none; border-color: var(--ouro); box-shadow: 0 0 0 1px var(--ouro); }
 
 /* ---------- PRF Policial: Mapas Mentais ---------- */
-.prf-mapa-d-acento { stroke: var(--ouro-forte); }
-.prf-mapa-d-cheio { fill: currentColor; stroke: none; }
-.prf-mapa-d-luz-para { fill: var(--vermelho); stroke: none; }
-.prf-mapa-d-luz-atencao { fill: var(--ouro-forte); stroke: none; }
-.prf-mapa-d-luz-siga { fill: var(--verde); stroke: none; }
 
 /* Paleta dos ramos: o anel do ícone de cada ramo, sobre o papel claro do pôster. */
 .prf-mapa-cor-azul { --cor-ramo: #1d6fd1; }

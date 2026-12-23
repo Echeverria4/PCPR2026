@@ -128,6 +128,7 @@ export default function InicioCurso({
                 <button
                   className="materia-reset"
                   title={`Zerar progresso de ${m.nome}`}
+                  aria-label={`Zerar progresso de ${m.nome}`}
                   onClick={() => {
                     if (
                       window.confirm(

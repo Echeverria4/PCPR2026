@@ -76,7 +76,18 @@ export default function LayoutCurso({
     <div className="app-shell">
       <div className="topo-fixo" ref={topo}>
         <header className="topbar">
-          <div className="topbar-titulo" onClick={irAoInicio}>
+          <div
+            className="topbar-titulo"
+            role="button"
+            tabIndex={0}
+            onClick={irAoInicio}
+            onKeyDown={(ev) => {
+              if (ev.key === "Enter" || ev.key === " ") {
+                ev.preventDefault();
+                irAoInicio();
+              }
+            }}
+          >
             <img src={brasao} alt={brasaoAlt} className="brasao" />
             <div>
               <h1>{nome}</h1>

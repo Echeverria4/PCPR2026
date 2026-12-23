@@ -106,6 +106,8 @@ export default function Tempo({ onAbrir }: { onAbrir: AbrirCurso }) {
   const variosCursos = semana.cursos.length > 1;
   const acerto = pct(semana.qa, semana.qn);
   const diferenca = semana.total - semana.anterior;
+  // sem meta na semana (curso sem dias marcados) a barra fica em 0%, sem NaN/Infinity
+  const pctMeta = semana.metaSemana > 0 ? (semana.total / semana.metaSemana) * 100 : 0;
 
   return (
     <div className="cx-tempo">
@@ -156,11 +158,11 @@ export default function Tempo({ onAbrir }: { onAbrir: AbrirCurso }) {
             aria-label="Meta da semana"
             aria-valuemin={0}
             aria-valuemax={100}
-            aria-valuenow={Math.round(Math.min(100, (semana.total / semana.metaSemana) * 100))}
+            aria-valuenow={Math.round(Math.min(100, pctMeta))}
           >
-            <span style={{ width: `${Math.min(100, (semana.total / semana.metaSemana) * 100)}%` }} />
+            <span style={{ width: `${Math.min(100, pctMeta)}%` }} />
           </div>
-          <div className="cx-kpi-sub">{Math.round((semana.total / semana.metaSemana) * 100)}% cumprido</div>
+          <div className="cx-kpi-sub">{Math.round(pctMeta)}% cumprido</div>
         </div>
         <div className="cx-kpi">
           <div className="cx-kpi-rotulo">Dias com estudo</div>
