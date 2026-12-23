@@ -3,6 +3,126 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_11: QuestaoCurso[] = [
  {
+  "id": "mn-penal-especial-03-1-26",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Organização criminosa e pena máxima",
+  "dificuldade": 5,
+  "raciocinio": "Confira a pena máxima do crime-fim: precisa superar 4 anos.",
+  "enunciado": "Quatro pessoas, em grupo estruturado e com divisão de tarefas, que se unem para praticar furtos simples no território nacional não formam organização criminosa, embora possam responder por associação criminosa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 12.850/13 exige que a organização vise infrações com pena máxima superior a 4 anos ou de caráter transnacional. O furto simples tem pena máxima de exatamente 4 anos e, sem transnacionalidade, não preenche o requisito. O grupo estável de 3 ou mais pessoas para cometer crimes, porém, configura o art. 288.",
+  "pegadinha": "Ver estrutura e divisão de tarefas e concluir logo pela organização criminosa.",
+  "conhecimento": "Organização criminosa: pena máxima acima de 4 anos ou transnacional. Furto simples (máximo de 4) não basta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-01",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Função transitória e gratuita",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a atividade exercida é pública; o pagamento não importa.",
+  "enunciado": "O cidadão convocado para atuar como mesário nas eleições, embora exerça a atividade de forma transitória e sem remuneração, é funcionário público para fins penais e pode ser autor de crime funcional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 327 considera funcionário público, para efeitos penais, quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública. Cargo e emprego pressupõem remuneração, mas a função pode ser exercida sem pagamento, como ocorre com o jurado e o mesário. Vale a natureza pública da atividade, e não o vínculo.",
+  "pegadinha": "A ausência de salário e de concurso faz parecer que não há vínculo público.",
+  "conhecimento": "Função pública, ainda que transitória e gratuita, basta para o conceito penal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-02",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Munus público",
+  "dificuldade": 5,
+  "raciocinio": "Separe função pública, exercida no interesse da administração, de encargo imposto a particular.",
+  "enunciado": "O inventariante judicial que se apropria de bens do espólio responde por peculato, pois o encargo que lhe foi atribuído pelo juízo equipara-se ao exercício de função pública para fins penais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Tutor, curador, inventariante e depositário judicial exercem munus público: encargo imposto por lei ou pelo juiz, sem cargo, emprego ou função na administração. Por isso não são funcionários públicos para fins penais. A apropriação feita nessa qualidade é apropriação indébita com a pena aumentada (art. 168, § 1º, II).",
+  "pegadinha": "A nomeação pelo juiz parece dar ao encargo natureza de função pública.",
+  "conhecimento": "Munus público (tutor, curador, inventariante, depositário judicial) não torna ninguém funcionário público.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-03",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Agentes políticos",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que o critério penal é a natureza da função, não o regime jurídico.",
+  "enunciado": "Parlamentares, magistrados e membros do Ministério Público, embora sejam agentes políticos com regime próprio, enquadram-se no conceito penal de funcionário público e respondem por crimes funcionais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O conceito do art. 327 é mais amplo que o do Direito Administrativo e adota critério objetivo: basta que a função exercida seja pública. Alcança servidores efetivos, comissionados, temporários, empregados públicos e também os agentes políticos dos três Poderes e do Ministério Público, em qualquer esfera da Federação.",
+  "pegadinha": "O regime constitucional próprio dos agentes políticos sugere que estão fora do conceito.",
+  "conhecimento": "Agente político também é funcionário público para fins penais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-04",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Mandato eletivo e aumento de pena",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o agente exercia, de fato, direção administrativa.",
+  "enunciado": "O vereador que comete crime funcional tem a pena aumentada da terça parte, pois o simples exercício de mandato eletivo equivale à função de direção prevista no § 2º do art. 327 do CP.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O § 2º aumenta a pena de um terço para ocupantes de cargo em comissão ou de função de direção ou assessoramento em órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público. O mandato eletivo, por si só, não basta; para o STF, o aumento alcança o chefe do Executivo, que acumula funções políticas e de direção administrativa.",
+  "pegadinha": "O prestígio do mandato faz supor a incidência automática do aumento.",
+  "conhecimento": "Aumento do § 2º: cargo em comissão ou função de direção ou assessoramento. Mandato sozinho não basta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-05",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Aumento de pena: alcance",
+  "dificuldade": 5,
+  "raciocinio": "Confira duas coisas: o tipo de função e a entidade do rol.",
+  "enunciado": "O ocupante de função de assessoramento em sociedade de economia mista que comete crime funcional tem a pena aumentada da terça parte, aumento que não alcança o empregado comum de entidade paraestatal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O § 2º do art. 327 lista os ocupantes de cargo em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público. A entidade paraestatal não está no rol, e o empregado sem função de direção também fica fora: não se amplia causa de aumento por analogia.",
+  "pegadinha": "Achar que toda pessoa equiparada a funcionário também recebe o aumento.",
+  "conhecimento": "Aumento de 1/3: comissão, direção ou assessoramento na administração direta, sociedade de economia mista, empresa pública ou fundação pública.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-penal-especial-10-1-06",
   "materia": "penal",
   "aula": "penal-10",
@@ -5880,126 +6000,6 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "Ache “restam” e pergunte o que restou. No primeiro grupo, qual é o objeto mencionado? É o caderno. “Os” e “meus” identificam os cadernos, “dois” indica a quantidade e “azuis” indica a cor. Os quatro são adjuntos adnominais, palavras que especificam o substantivo.",
   "pegadinha": "O artigo também entra na contagem.",
   "conhecimento": "Artigo, pronome, numeral e adjetivo podem exercer a mesma função junto ao substantivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-03",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Objeto indireto deslocado",
-  "dificuldade": 5,
-  "raciocinio": "Relacione cada ocorrência de “dos repasses” à palavra que ela completa.",
-  "enunciado": "“Dos repasses dependiam as obras, mas a suspensão dos repasses já era certa.” Nas duas ocorrências, o segmento “dos repasses” desempenha a função de complemento nominal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Comece por “dependiam”. De que dependiam as obras? “Dos repasses” completa o verbo com preposição e é objeto indireto. Na segunda parte, o que seria suspenso? Só o segundo “dos repasses” é complemento nominal, pois indica o alvo da suspensão.",
-  "pegadinha": "A posição inicial afasta o primeiro termo do verbo que ele completa.",
-  "conhecimento": "O objeto indireto completa um verbo por meio de preposição.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-04",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Complemento de adjetivo dentro de um grupo nominal",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o que caracteriza o tecido do que completa a característica.",
-  "enunciado": "“Para as tendas, escolhemos um tecido resistente ao fogo.” No trecho “um tecido resistente ao fogo”, a expressão “ao fogo” exerce a função de adjunto adnominal de “tecido”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “escolhemos” e pergunte o que foi escolhido. Foi um tecido. Resistente a quê? “Ao fogo” completa a qualidade expressa por “resistente” e é complemento nominal.",
-  "pegadinha": "A característica inteira se refere ao tecido, mas há uma ligação interna.",
-  "conhecimento": "O termo preposicionado que completa o sentido de um adjetivo é complemento nominal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-05",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Autor e alvo de uma crítica",
-  "dificuldade": 5,
-  "raciocinio": "Identifique quem criticou e o que recebeu a crítica.",
-  "enunciado": "“Repercutiu entre os leitores a crítica dos tradutores ao novo dicionário.” Dos segmentos “dos tradutores” e “ao novo dicionário”, apenas o primeiro exerce a função de adjunto adnominal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ache “repercutiu” e pergunte o que repercutiu. Foi a crítica. Quem criticou o quê? “Dos tradutores” identifica os autores e é adjunto adnominal. “Ao novo dicionário” indica o alvo e é complemento nominal.",
-  "pegadinha": "Um só substantivo reúne o autor e o alvo da ação.",
-  "conhecimento": "O termo que identifica quem pratica a ação expressa pelo substantivo é adjunto adnominal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-06",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Complemento de advérbio",
-  "dificuldade": 5,
-  "raciocinio": "Procure a palavra que estabelece a relação de independência.",
-  "enunciado": "“A bolsa será mantida, independentemente do resultado da seleção.” O segmento “do resultado da seleção” exerce a função de complemento nominal do vocábulo “independentemente”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “será mantida”. Independentemente de quê? “Do resultado da seleção” completa o sentido de “independentemente”. Esse termo é complemento nominal de um advérbio, palavra que aqui modifica a ideia de manter a bolsa.",
-  "pegadinha": "O complemento inclui a expressão “da seleção”.",
-  "conhecimento": "Um advérbio pode ter seu sentido completado por um termo preposicionado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-07",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Material e objeto da ação",
-  "dificuldade": 5,
-  "raciocinio": "Compare o papel do vidro na descrição do objeto e na ação de reciclar.",
-  "enunciado": "“Quem recolhe os frascos de vidro também custeia a reciclagem de vidro.” A expressão “de vidro”, adjunto adnominal de “frascos”, conserva essa função junto a “reciclagem”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “recolhe” e “custeia”. De que são feitos os frascos? “De vidro” indica o material e é adjunto adnominal, pois caracteriza os frascos. O que se recicla? O vidro recebe a ação e, nesse uso, “de vidro” é complemento nominal.",
-  "pegadinha": "A repetição da expressão esconde a mudança de função.",
-  "conhecimento": "O material de um objeto caracteriza o substantivo concreto que o nomeia.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-08",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Complemento nominal dentro do objeto indireto",
-  "dificuldade": 5,
-  "raciocinio": "Separe o grupo que completa o verbo do trecho que completa “revisão”.",
-  "enunciado": "“Os técnicos, segundo consta, resistiram à revisão dos cálculos.” O complemento nominal “dos cálculos” integra o objeto indireto de “resistiram”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “resistiram”. A que os técnicos resistiram? “À revisão dos cálculos” é o objeto indireto, grupo que completa o verbo com preposição. Dentro dele, o que seria revisto? “Dos cálculos” aponta o alvo da revisão e é complemento nominal.",
-  "pegadinha": "O grupo inteiro e uma parte dele têm funções diferentes.",
-  "conhecimento": "Um complemento nominal pode fazer parte de um termo que completa o verbo.",
   "origem": "inedita"
  }
 ];

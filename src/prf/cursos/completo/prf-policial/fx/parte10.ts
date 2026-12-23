@@ -2923,6 +2923,46 @@ export const FX_10: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-etica-x02-3-01",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Doutrinas éticas",
+  "subassunto": "único bem para os estoicos",
+  "dificuldade": 5,
+  "raciocinio": "Estoico não soma bens: só a virtude conta.",
+  "enunciado": "Para o estoicismo, a virtude é um dos bens que levam à vida feliz, ao lado do prazer moderado e da boa reputação, de modo que a felicidade depende da soma desses bens.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No estoicismo, a virtude é o único bem verdadeiro. Viver bem é viver de acordo com a natureza e a razão, sem se deixar dominar pelas paixões. Prazer e reputação não entram como bens ao lado da virtude.",
+  "pegadinha": "Misturar o estoicismo com a busca do prazer moderado, que é marca do epicurismo.",
+  "conhecimento": "Estoicismo: a virtude é o único bem verdadeiro; viver segundo a natureza e a razão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-etica-x02-3-02",
+  "materia": "etica",
+  "aula": "etica-01",
+  "topico": "Doutrinas éticas",
+  "subassunto": "ética pós-moderna e verdade única",
+  "dificuldade": 5,
+  "raciocinio": "Sem verdade única, o julgamento fica preso à cultura e à época.",
+  "enunciado": "A ética pós-moderna nega que exista uma verdade única sobre o certo e o errado, válida para todos, e liga esse julgamento à cultura e à época.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A ética pós-moderna recusa uma verdade única sobre a conduta. Para ela, o certo e o errado dependem da cultura e da época em que se vive. É o oposto da busca por princípios universais.",
+  "pegadinha": "Confundir com as correntes que buscam princípios universais, válidos em qualquer lugar.",
+  "conhecimento": "Pós-moderna: sem verdade única; o certo depende da cultura e da época.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-fisica-01-1-01",
   "materia": "fisica",
   "aula": "fisica-01",
@@ -4340,6 +4380,86 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "Os dois programas dão funções diferentes à combinação Ctrl+E: no Outlook ela abre a pesquisa de mensagens, assim como F3, mas no Thunderbird ela edita a mensagem selecionada como se fosse uma nova mensagem. Para buscar no Thunderbird, usa-se Ctrl+K para pesquisar em todas as mensagens e Ctrl+Shift+K para acionar o filtro rápido.",
   "pegadinha": "Supor que o mesmo atalho Ctrl+E realiza pesquisa nos dois clientes de e-mail ou inverter Ctrl+K com Ctrl+Shift+K no Thunderbird.",
   "conhecimento": "No Outlook, Ctrl+E pesquisa; no Thunderbird, Ctrl+E edita como nova, Ctrl+K pesquisa em todas as mensagens e Ctrl+Shift+K ativa o filtro rápido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-01-2-01",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "faixa privada da classe B",
+  "dificuldade": 5,
+  "raciocinio": "Olhe o segundo número: 16 entra; 40 passa de 31 e fica fora.",
+  "enunciado": "Os endereços 172.16.40.2 e 172.40.16.2 pertencem à faixa privada do IPv4 e, por isso, não circulam diretamente na internet.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A faixa privada que começa por 172 vai só de 172.16.0.0 a 172.31.255.255. O endereço 172.16.40.2 está dentro dela, mas 172.40.16.2 tem o segundo número 40, fora do intervalo de 16 a 31. Esse segundo endereço é público.",
+  "pegadinha": "Achar que todo endereço iniciado por 172 é privado.",
+  "conhecimento": "Faixas privadas: 10.x.x.x; 172.16 a 172.31; 192.168.x.x.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-01-2-02",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "IMEI do aparelho celular",
+  "dificuldade": 5,
+  "raciocinio": "O número é do aparelho; trocar o chip não o apaga.",
+  "enunciado": "O IMEI identifica o próprio aparelho celular, e não a conexão em uso, razão pela qual a operadora consegue bloquear um aparelho roubado mesmo depois da troca do chip.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O IMEI não é endereço IP: é o número que identifica o aparelho celular. Como ele fica no aparelho, a troca do chip não o altera, e a operadora pode usá-lo para bloquear um aparelho roubado ou localizar o equipamento.",
+  "pegadinha": "Confundir o IMEI com um endereço da conexão, que mudaria com o chip.",
+  "conhecimento": "IMEI identifica o aparelho; o IP identifica a máquina na rede.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-01-2-03",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "nome do servidor na URL",
+  "dificuldade": 5,
+  "raciocinio": "Compare o trecho entre :// e a primeira barra: é o mesmo nos dois.",
+  "enunciado": "Ao trocar o endereço https://consulta.exemplo.org/autos/lista.html por https://consulta.exemplo.org/multas/painel.html, o usuário passa a acessar outro domínio, já que o caminho e o recurso integram o nome do servidor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O domínio é só o nome do servidor: consulta.exemplo.org, igual nos dois endereços. O caminho (as pastas) e o recurso (o arquivo) vêm depois da barra e mudam a URL, mas não o domínio.",
+  "pegadinha": "Tratar a URL inteira como se fosse o domínio.",
+  "conhecimento": "Mudar caminho ou recurso muda a URL, não o domínio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-01-2-04",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "classe pelo primeiro octeto",
+  "dificuldade": 5,
+  "raciocinio": "191 é o último da classe B; 192 é o primeiro da classe C.",
+  "enunciado": "No endereçamento IPv4 por classes, o endereço 191.20.5.9 pertence à classe B, enquanto o endereço 192.20.5.9 pertence à classe C.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A classe sai do primeiro octeto: a classe B vai de 128 a 191, e a classe C, de 192 a 223. Assim, 191 fecha a classe B e 192 abre a classe C. Uma unidade no primeiro número troca a classe.",
+  "pegadinha": "Errar a fronteira entre B e C, colocando o 191 na classe C.",
+  "conhecimento": "Primeiro octeto: A 1–126; B 128–191; C 192–223; D 224–239; E 240–255.",
   "origem": "inedita"
  },
  {
@@ -5880,126 +6000,6 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "A Lei 15.245/2025 incluiu no art. 288 regra para quem solicita ou contrata a prática de crime a integrante de associação criminosa: incorre na pena do caput, de 1 a 3 anos, independentemente da pena do crime encomendado. A regra alcança quem alimenta o grupo de fora, sem integrá-lo.",
   "pegadinha": "Pensar que quem é de fora do grupo só responde pelo crime encomendado.",
   "conhecimento": "Contratar crime de integrante de associação: pena do caput do art. 288 (Lei 15.245/2025).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-26",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Organização criminosa e pena máxima",
-  "dificuldade": 5,
-  "raciocinio": "Confira a pena máxima do crime-fim: precisa superar 4 anos.",
-  "enunciado": "Quatro pessoas, em grupo estruturado e com divisão de tarefas, que se unem para praticar furtos simples no território nacional não formam organização criminosa, embora possam responder por associação criminosa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Lei 12.850/13 exige que a organização vise infrações com pena máxima superior a 4 anos ou de caráter transnacional. O furto simples tem pena máxima de exatamente 4 anos e, sem transnacionalidade, não preenche o requisito. O grupo estável de 3 ou mais pessoas para cometer crimes, porém, configura o art. 288.",
-  "pegadinha": "Ver estrutura e divisão de tarefas e concluir logo pela organização criminosa.",
-  "conhecimento": "Organização criminosa: pena máxima acima de 4 anos ou transnacional. Furto simples (máximo de 4) não basta.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-01",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Conceito de funcionário público",
-  "subassunto": "Função transitória e gratuita",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se a atividade exercida é pública; o pagamento não importa.",
-  "enunciado": "O cidadão convocado para atuar como mesário nas eleições, embora exerça a atividade de forma transitória e sem remuneração, é funcionário público para fins penais e pode ser autor de crime funcional.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 327 considera funcionário público, para efeitos penais, quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública. Cargo e emprego pressupõem remuneração, mas a função pode ser exercida sem pagamento, como ocorre com o jurado e o mesário. Vale a natureza pública da atividade, e não o vínculo.",
-  "pegadinha": "A ausência de salário e de concurso faz parecer que não há vínculo público.",
-  "conhecimento": "Função pública, ainda que transitória e gratuita, basta para o conceito penal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-02",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Conceito de funcionário público",
-  "subassunto": "Munus público",
-  "dificuldade": 5,
-  "raciocinio": "Separe função pública, exercida no interesse da administração, de encargo imposto a particular.",
-  "enunciado": "O inventariante judicial que se apropria de bens do espólio responde por peculato, pois o encargo que lhe foi atribuído pelo juízo equipara-se ao exercício de função pública para fins penais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Tutor, curador, inventariante e depositário judicial exercem munus público: encargo imposto por lei ou pelo juiz, sem cargo, emprego ou função na administração. Por isso não são funcionários públicos para fins penais. A apropriação feita nessa qualidade é apropriação indébita com a pena aumentada (art. 168, § 1º, II).",
-  "pegadinha": "A nomeação pelo juiz parece dar ao encargo natureza de função pública.",
-  "conhecimento": "Munus público (tutor, curador, inventariante, depositário judicial) não torna ninguém funcionário público.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-03",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Conceito de funcionário público",
-  "subassunto": "Agentes políticos",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que o critério penal é a natureza da função, não o regime jurídico.",
-  "enunciado": "Parlamentares, magistrados e membros do Ministério Público, embora sejam agentes políticos com regime próprio, enquadram-se no conceito penal de funcionário público e respondem por crimes funcionais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O conceito do art. 327 é mais amplo que o do Direito Administrativo e adota critério objetivo: basta que a função exercida seja pública. Alcança servidores efetivos, comissionados, temporários, empregados públicos e também os agentes políticos dos três Poderes e do Ministério Público, em qualquer esfera da Federação.",
-  "pegadinha": "O regime constitucional próprio dos agentes políticos sugere que estão fora do conceito.",
-  "conhecimento": "Agente político também é funcionário público para fins penais.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-04",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Conceito de funcionário público",
-  "subassunto": "Mandato eletivo e aumento de pena",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se o agente exercia, de fato, direção administrativa.",
-  "enunciado": "O vereador que comete crime funcional tem a pena aumentada da terça parte, pois o simples exercício de mandato eletivo equivale à função de direção prevista no § 2º do art. 327 do CP.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O § 2º aumenta a pena de um terço para ocupantes de cargo em comissão ou de função de direção ou assessoramento em órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público. O mandato eletivo, por si só, não basta; para o STF, o aumento alcança o chefe do Executivo, que acumula funções políticas e de direção administrativa.",
-  "pegadinha": "O prestígio do mandato faz supor a incidência automática do aumento.",
-  "conhecimento": "Aumento do § 2º: cargo em comissão ou função de direção ou assessoramento. Mandato sozinho não basta.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-05",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Conceito de funcionário público",
-  "subassunto": "Aumento de pena: alcance",
-  "dificuldade": 5,
-  "raciocinio": "Confira duas coisas: o tipo de função e a entidade do rol.",
-  "enunciado": "O ocupante de função de assessoramento em sociedade de economia mista que comete crime funcional tem a pena aumentada da terça parte, aumento que não alcança o empregado comum de entidade paraestatal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O § 2º do art. 327 lista os ocupantes de cargo em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público. A entidade paraestatal não está no rol, e o empregado sem função de direção também fica fora: não se amplia causa de aumento por analogia.",
-  "pegadinha": "Achar que toda pessoa equiparada a funcionário também recebe o aumento.",
-  "conhecimento": "Aumento de 1/3: comissão, direção ou assessoramento na administração direta, sociedade de economia mista, empresa pública ou fundação pública.",
   "origem": "inedita"
  }
 ];

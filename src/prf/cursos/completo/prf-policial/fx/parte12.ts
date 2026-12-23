@@ -3,6 +3,126 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_12: QuestaoCurso[] = [
  {
+  "id": "mn-pt-08-3-03",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Complemento nominal e adjunto adnominal",
+  "subassunto": "Objeto indireto deslocado",
+  "dificuldade": 5,
+  "raciocinio": "Relacione cada ocorrência de “dos repasses” à palavra que ela completa.",
+  "enunciado": "“Dos repasses dependiam as obras, mas a suspensão dos repasses já era certa.” Nas duas ocorrências, o segmento “dos repasses” desempenha a função de complemento nominal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Comece por “dependiam”. De que dependiam as obras? “Dos repasses” completa o verbo com preposição e é objeto indireto. Na segunda parte, o que seria suspenso? Só o segundo “dos repasses” é complemento nominal, pois indica o alvo da suspensão.",
+  "pegadinha": "A posição inicial afasta o primeiro termo do verbo que ele completa.",
+  "conhecimento": "O objeto indireto completa um verbo por meio de preposição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-04",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Complemento nominal e adjunto adnominal",
+  "subassunto": "Complemento de adjetivo dentro de um grupo nominal",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o que caracteriza o tecido do que completa a característica.",
+  "enunciado": "“Para as tendas, escolhemos um tecido resistente ao fogo.” No trecho “um tecido resistente ao fogo”, a expressão “ao fogo” exerce a função de adjunto adnominal de “tecido”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Encontre “escolhemos” e pergunte o que foi escolhido. Foi um tecido. Resistente a quê? “Ao fogo” completa a qualidade expressa por “resistente” e é complemento nominal.",
+  "pegadinha": "A característica inteira se refere ao tecido, mas há uma ligação interna.",
+  "conhecimento": "O termo preposicionado que completa o sentido de um adjetivo é complemento nominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-05",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Complemento nominal e adjunto adnominal",
+  "subassunto": "Autor e alvo de uma crítica",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem criticou e o que recebeu a crítica.",
+  "enunciado": "“Repercutiu entre os leitores a crítica dos tradutores ao novo dicionário.” Dos segmentos “dos tradutores” e “ao novo dicionário”, apenas o primeiro exerce a função de adjunto adnominal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ache “repercutiu” e pergunte o que repercutiu. Foi a crítica. Quem criticou o quê? “Dos tradutores” identifica os autores e é adjunto adnominal. “Ao novo dicionário” indica o alvo e é complemento nominal.",
+  "pegadinha": "Um só substantivo reúne o autor e o alvo da ação.",
+  "conhecimento": "O termo que identifica quem pratica a ação expressa pelo substantivo é adjunto adnominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-06",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Complemento nominal e adjunto adnominal",
+  "subassunto": "Complemento de advérbio",
+  "dificuldade": 5,
+  "raciocinio": "Procure a palavra que estabelece a relação de independência.",
+  "enunciado": "“A bolsa será mantida, independentemente do resultado da seleção.” O segmento “do resultado da seleção” exerce a função de complemento nominal do vocábulo “independentemente”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “será mantida”. Independentemente de quê? “Do resultado da seleção” completa o sentido de “independentemente”. Esse termo é complemento nominal de um advérbio, palavra que aqui modifica a ideia de manter a bolsa.",
+  "pegadinha": "O complemento inclui a expressão “da seleção”.",
+  "conhecimento": "Um advérbio pode ter seu sentido completado por um termo preposicionado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-07",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Complemento nominal e adjunto adnominal",
+  "subassunto": "Material e objeto da ação",
+  "dificuldade": 5,
+  "raciocinio": "Compare o papel do vidro na descrição do objeto e na ação de reciclar.",
+  "enunciado": "“Quem recolhe os frascos de vidro também custeia a reciclagem de vidro.” A expressão “de vidro”, adjunto adnominal de “frascos”, conserva essa função junto a “reciclagem”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Observe “recolhe” e “custeia”. De que são feitos os frascos? “De vidro” indica o material e é adjunto adnominal, pois caracteriza os frascos. O que se recicla? O vidro recebe a ação e, nesse uso, “de vidro” é complemento nominal.",
+  "pegadinha": "A repetição da expressão esconde a mudança de função.",
+  "conhecimento": "O material de um objeto caracteriza o substantivo concreto que o nomeia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-08",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Complemento nominal e adjunto adnominal",
+  "subassunto": "Complemento nominal dentro do objeto indireto",
+  "dificuldade": 5,
+  "raciocinio": "Separe o grupo que completa o verbo do trecho que completa “revisão”.",
+  "enunciado": "“Os técnicos, segundo consta, resistiram à revisão dos cálculos.” O complemento nominal “dos cálculos” integra o objeto indireto de “resistiram”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “resistiram”. A que os técnicos resistiram? “À revisão dos cálculos” é o objeto indireto, grupo que completa o verbo com preposição. Dentro dele, o que seria revisto? “Dos cálculos” aponta o alvo da revisão e é complemento nominal.",
+  "pegadinha": "O grupo inteiro e uma parte dele têm funções diferentes.",
+  "conhecimento": "Um complemento nominal pode fazer parte de um termo que completa o verbo.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-08-3-09",
   "materia": "pt",
   "aula": "pt-07",
@@ -5833,120 +5953,6 @@ export const FX_12: QuestaoCurso[] = [
   "explicacao": "O recurso é apresentado à autoridade que aplicou a penalidade. É ela que remete o recurso tempestivo à Jari, em dez dias contados da interposição (art. 285, caput e § 2º).",
   "pegadinha": "O prazo está certo; o caminho foi invertido.",
   "conhecimento": "Recurso: entregue à autoridade que puniu, que o envia à Jari em 10 dias (art. 285).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-05",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "efeito suspensivo",
-  "dificuldade": 5,
-  "enunciado": "O recurso apresentado à Jari fora do prazo legal é arquivado e não possui efeito suspensivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O recurso no prazo suspende os efeitos da penalidade. O intempestivo, isto é, fora do prazo, não tem esse efeito e deve ser arquivado (art. 285, §§ 1º e 5º).",
-  "pegadinha": "Achar que todo recurso suspende a multa.",
-  "conhecimento": "Recurso intempestivo: sem efeito suspensivo e arquivado (art. 285, §§ 1º e 5º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-06",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "prazo para julgar o recurso",
-  "dificuldade": 5,
-  "enunciado": "A Jari dispõe de doze meses, contados do recebimento do recurso, para julgá-lo, sob pena de prescrição da pretensão punitiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo é de 24 meses, contado do recebimento do recurso pelo órgão julgador (art. 285, § 6º). A consequência está certa: passar do prazo leva à prescrição da pretensão punitiva (art. 289-A).",
-  "pegadinha": "A consequência verdadeira faz aceitar o prazo errado.",
-  "conhecimento": "Jari: 24 meses para julgar; depois, prescrição (arts. 285, § 6º, e 289-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-07",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "recurso pela autoridade",
-  "dificuldade": 5,
-  "enunciado": "Provido pela Jari o recurso do condutor, a autoridade que impôs a penalidade pode recorrer dessa decisão no prazo de trinta dias.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 288, § 1º, permite recurso dos dois lados. Se a Jari nega, recorre o responsável pela infração. Se a Jari aceita o recurso, quem pode recorrer é a autoridade que aplicou a penalidade.",
-  "pegadinha": "Pensar que só o condutor recorre.",
-  "conhecimento": "Decisão da Jari a favor do condutor: a autoridade pode recorrer em 30 dias (art. 288, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-08",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "segunda instância de multa da União",
-  "dificuldade": 5,
-  "enunciado": "O recurso contra decisão da Jari em multa aplicada por órgão da União é julgado pelo Cetran do estado em que a infração foi cometida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quando a penalidade é de órgão da União, quem julga é um colegiado especial, formado pelo Coordenador-Geral da Jari, pelo Presidente da Junta que apreciou o recurso e por mais um Presidente de Junta (art. 289, I). O Cetran julga as penalidades de órgãos estaduais e municipais.",
-  "pegadinha": "Aplicar a regra dos órgãos estaduais à multa federal.",
-  "conhecimento": "Multa de órgão da União: colegiado especial; de estado ou município: Cetran (art. 289).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-09",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "quem nomeia os membros do Cetran",
-  "dificuldade": 5,
-  "enunciado": "Os membros do Cetran são nomeados pelo Governador do estado, devem ter reconhecida experiência em trânsito e cumprem mandato de dois anos, admitida a recondução.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 15 traz essas três regras. Presidente e membros são nomeados pelo Governador, e a lei admite que sejam reconduzidos.",
-  "pegadinha": "Trocar a recondução admitida por recondução vedada.",
-  "conhecimento": "Cetran: nomeação pelo Governador, mandato de 2 anos, com recondução (art. 15).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-10",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "recurso sem pagamento da multa",
-  "dificuldade": 5,
-  "enunciado": "O recurso do infrator à Jari prescinde do pagamento prévio da multa, exigência que o CTB mantém para o recurso em segunda instância.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Nenhum dos dois recursos depende do pagamento da multa. A exigência para a segunda instância já existiu no art. 288, mas foi revogada.",
-  "pegadinha": "A exigência aparece em materiais antigos, anteriores à revogação.",
-  "conhecimento": "Recorrer, nas duas instâncias, independe do pagamento da multa.",
   "origem": "inedita"
  }
 ];

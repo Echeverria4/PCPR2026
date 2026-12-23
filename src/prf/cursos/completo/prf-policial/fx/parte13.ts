@@ -3,6 +3,120 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_13: QuestaoCurso[] = [
  {
+  "id": "mn-transito-04-1-05",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "efeito suspensivo",
+  "dificuldade": 5,
+  "enunciado": "O recurso apresentado à Jari fora do prazo legal é arquivado e não possui efeito suspensivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O recurso no prazo suspende os efeitos da penalidade. O intempestivo, isto é, fora do prazo, não tem esse efeito e deve ser arquivado (art. 285, §§ 1º e 5º).",
+  "pegadinha": "Achar que todo recurso suspende a multa.",
+  "conhecimento": "Recurso intempestivo: sem efeito suspensivo e arquivado (art. 285, §§ 1º e 5º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-06",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "prazo para julgar o recurso",
+  "dificuldade": 5,
+  "enunciado": "A Jari dispõe de doze meses, contados do recebimento do recurso, para julgá-lo, sob pena de prescrição da pretensão punitiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo é de 24 meses, contado do recebimento do recurso pelo órgão julgador (art. 285, § 6º). A consequência está certa: passar do prazo leva à prescrição da pretensão punitiva (art. 289-A).",
+  "pegadinha": "A consequência verdadeira faz aceitar o prazo errado.",
+  "conhecimento": "Jari: 24 meses para julgar; depois, prescrição (arts. 285, § 6º, e 289-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-07",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "recurso pela autoridade",
+  "dificuldade": 5,
+  "enunciado": "Provido pela Jari o recurso do condutor, a autoridade que impôs a penalidade pode recorrer dessa decisão no prazo de trinta dias.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 288, § 1º, permite recurso dos dois lados. Se a Jari nega, recorre o responsável pela infração. Se a Jari aceita o recurso, quem pode recorrer é a autoridade que aplicou a penalidade.",
+  "pegadinha": "Pensar que só o condutor recorre.",
+  "conhecimento": "Decisão da Jari a favor do condutor: a autoridade pode recorrer em 30 dias (art. 288, § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-08",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "segunda instância de multa da União",
+  "dificuldade": 5,
+  "enunciado": "O recurso contra decisão da Jari em multa aplicada por órgão da União é julgado pelo Cetran do estado em que a infração foi cometida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Quando a penalidade é de órgão da União, quem julga é um colegiado especial, formado pelo Coordenador-Geral da Jari, pelo Presidente da Junta que apreciou o recurso e por mais um Presidente de Junta (art. 289, I). O Cetran julga as penalidades de órgãos estaduais e municipais.",
+  "pegadinha": "Aplicar a regra dos órgãos estaduais à multa federal.",
+  "conhecimento": "Multa de órgão da União: colegiado especial; de estado ou município: Cetran (art. 289).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-09",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "quem nomeia os membros do Cetran",
+  "dificuldade": 5,
+  "enunciado": "Os membros do Cetran são nomeados pelo Governador do estado, devem ter reconhecida experiência em trânsito e cumprem mandato de dois anos, admitida a recondução.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 15 traz essas três regras. Presidente e membros são nomeados pelo Governador, e a lei admite que sejam reconduzidos.",
+  "pegadinha": "Trocar a recondução admitida por recondução vedada.",
+  "conhecimento": "Cetran: nomeação pelo Governador, mandato de 2 anos, com recondução (art. 15).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-10",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "recurso sem pagamento da multa",
+  "dificuldade": 5,
+  "enunciado": "O recurso do infrator à Jari prescinde do pagamento prévio da multa, exigência que o CTB mantém para o recurso em segunda instância.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Nenhum dos dois recursos depende do pagamento da multa. A exigência para a segunda instância já existiu no art. 288, mas foi revogada.",
+  "pegadinha": "A exigência aparece em materiais antigos, anteriores à revogação.",
+  "conhecimento": "Recorrer, nas duas instâncias, independe do pagamento da multa.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-transito-04-1-11",
   "materia": "transito",
   "aula": "transito-04",
