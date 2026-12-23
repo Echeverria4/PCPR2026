@@ -3,6 +3,46 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_09: QuestaoCurso[] = [
  {
+  "id": "mn-con-02-1-23",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Propriedade, herança e propriedade intelectual",
+  "subassunto": "usucapião rural",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a condição sobre outros imóveis.",
+  "enunciado": "Quem possui como sua, por cinco anos ininterruptos e sem oposição, área rural de até cinquenta hectares, tornando-a produtiva e nela morando, adquire-lhe a propriedade, ainda que seja proprietário de imóvel urbano.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Constituição exige que a pessoa não seja proprietária de imóvel rural ou urbano. Os demais requisitos estão certos: cinco anos, até cinquenta hectares, área produtiva e moradia.",
+  "pegadinha": "Os números corretos dão aparência de verdade.",
+  "conhecimento": "Usucapião rural: quem não é dono de outro imóvel rural ou urbano (CF, art. 191).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-1-24",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Propriedade, herança e propriedade intelectual",
+  "subassunto": "herança",
+  "dificuldade": 5,
+  "raciocinio": "Separar a garantia da disciplina do exercício.",
+  "enunciado": "Embora o direito de herança esteja garantido no rol de direitos fundamentais da Constituição, o modo de exercê-lo é disciplinado pela legislação civil.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Constituição garante o direito de herança no art. 5º, XXX. Mas quem regula como a herança é dividida e transmitida é o direito privado, como o Código Civil.",
+  "pegadinha": "Direito fundamental parece dispensar regulação por lei.",
+  "conhecimento": "Herança: garantida na Constituição, regulada pela lei civil (CF, art. 5º, XXX).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-con-02-2-01",
   "materia": "con",
   "aula": "con-03",
@@ -520,6 +560,46 @@ export const FX_09: QuestaoCurso[] = [
   "explicacao": "Pelo art. 5º, LXI, ninguém será preso senão em flagrante ou por ordem escrita e fundamentada da autoridade judiciária competente. O mesmo inciso ressalva a transgressão militar e o crime propriamente militar, definidos em lei. As duas exceções estão no texto.",
   "pegadinha": "Lembrar só da transgressão e esquecer o crime propriamente militar.",
   "conhecimento": "Art. 5º, LXI: flagrante ou ordem judicial, salvo transgressão militar e crime propriamente militar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-4-01",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Propriedade, herança e propriedade intelectual",
+  "subassunto": "Obras coletivas e atividades esportivas",
+  "dificuldade": 5,
+  "raciocinio": "Procure no item a ideia de grupo contra indivíduo: a Constituição protege o indivíduo dentro do grupo.",
+  "enunciado": "Numa partida transmitida, a atuação de cada atleta integra uma obra coletiva; ainda assim, a Constituição protege, nos termos da lei, a participação individual desse atleta e a reprodução de sua imagem e de sua voz.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, XXVIII, a, protege as participações individuais em obras coletivas e a reprodução da imagem e da voz humanas, inclusive nas atividades desportivas. Fazer parte de um trabalho de grupo não apaga a proteção de cada participante.",
+  "pegadinha": "Achar que o jogo em equipe absorve a imagem e a voz de cada atleta.",
+  "conhecimento": "Obra coletiva não apaga a proteção individual; o texto cita de forma expressa as atividades desportivas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-4-02",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Garantias processuais constitucionais",
+  "subassunto": "Contraditório perante a corte de contas",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte: é a primeira análise da concessão? Se for, o contraditório prévio não é obrigatório.",
+  "enunciado": "Ao apreciar pela primeira vez a legalidade do ato que concedeu aposentadoria a um servidor, o Tribunal de Contas da União negou o registro sem ouvi-lo. Essa conduta não ofende o contraditório nem a ampla defesa, pois o exame inicial da concessão é exceção à regra que exige essas garantias quando a decisão pode anular ato favorável ao interessado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pela Súmula Vinculante 3, nos processos perante esse tribunal há contraditório e ampla defesa quando a decisão puder anular ou revogar ato que beneficie o interessado, salvo na apreciação da legalidade da concessão inicial de aposentadoria, reforma e pensão. O caso narrado é justamente a exceção.",
+  "pegadinha": "Estender o contraditório ao primeiro exame da aposentadoria, que a súmula excluiu de modo expresso.",
+  "conhecimento": "Decisão que pode anular ato favorável exige contraditório; o exame inicial de aposentadoria, reforma e pensão é a exceção.",
   "origem": "inedita"
  },
  {
@@ -5870,86 +5950,6 @@ export const FX_09: QuestaoCurso[] = [
   "explicacao": "O art. 138, IV, proíbe mais de uma gravíssima nos últimos 12 meses. A infração de 14 meses atrás ficou fora dessa conta. Sobra apenas uma dentro do período, e uma só não impede.",
   "pegadinha": "Somar as duas gravíssimas sem olhar as datas.",
   "conhecimento": "Escolar: impedimento só com mais de uma gravíssima nos últimos 12 meses (art. 138, IV).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-16",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "idade para o mototáxi",
-  "dificuldade": 5,
-  "raciocinio": "Conferir os quatro requisitos, um por um.",
-  "enunciado": "Aos vinte anos de idade, habilitado há dois anos na categoria A, aprovado em curso especializado e vestido com colete retrorrefletivo, o condutor preenche os requisitos legais para atuar como mototaxista.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Lei 12.009/2009 exige 21 anos completos, além de dois anos de habilitação na categoria, curso especializado e colete com dispositivos retrorrefletivos. O condutor cumpre os outros requisitos. Falta a idade.",
-  "pegadinha": "Dois anos de categoria A parecem bastar, mas a idade é requisito à parte.",
-  "conhecimento": "Mototaxista e motofretista: 21 anos completos e 2 anos na categoria (Lei 12.009/2009, art. 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-17",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "tempo na categoria",
-  "dificuldade": 5,
-  "raciocinio": "Ver em qual categoria o tempo é contado.",
-  "enunciado": "Habilitada há dez anos na categoria B e há dezoito meses na categoria A, uma condutora de trinta anos ainda não cumpre o tempo de habilitação exigido para o exercício do motofrete.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os dois anos exigidos pela Lei 12.009/2009 são contados na categoria da motocicleta. Ela tem só 18 meses na categoria A. Os dez anos dirigindo carro não entram nessa conta.",
-  "pegadinha": "Usar o tempo total de CNH em vez do tempo na categoria A.",
-  "conhecimento": "Motofrete: 2 anos de habilitação na própria categoria (Lei 12.009/2009, art. 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-18",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "equipamentos trocados",
-  "dificuldade": 5,
-  "raciocinio": "Ligar cada equipamento à sua função.",
-  "enunciado": "No motofrete, o aparador de linha é fixado no chassi e protege o motor e a perna do condutor em caso de tombamento, enquanto o protetor de motor evita lesões provocadas por linha esticada sobre a via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As funções foram trocadas. O protetor de motor, o mata-cachorro, vai no chassi e protege o motor e a perna no tombamento. O aparador de linha, a antena corta-pipas, protege contra a linha de pipa.",
-  "pegadinha": "Os dois equipamentos existem na lei, e só as funções estão invertidas.",
-  "conhecimento": "Protetor de motor: tombamento. Aparador de linha: linha de pipa (art. 139-A, II e III).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-19",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "gasolina com side-car",
-  "dificuldade": 5,
-  "raciocinio": "Ver o que a exceção alcança.",
-  "enunciado": "O uso de side-car não autoriza o motofretista a transportar galão de gasolina, pois a ressalva do CTB à proibição de produtos inflamáveis e de galões alcança apenas o gás de cozinha e a água mineral.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 139-A, § 2º, proíbe combustíveis, inflamáveis, tóxicos e galões no motofrete. A exceção é curta: gás de cozinha e galões de água mineral, com side-car. Gasolina não está nela, com ou sem side-car.",
-  "pegadinha": "Achar que o side-car torna seguro qualquer produto.",
-  "conhecimento": "Side-car libera só gás de cozinha e galões de água mineral (art. 139-A, § 2º).",
   "origem": "inedita"
  }
 ];

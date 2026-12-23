@@ -3,6 +3,86 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_10: QuestaoCurso[] = [
  {
+  "id": "mn-especial-09-2-16",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "idade para o mototáxi",
+  "dificuldade": 5,
+  "raciocinio": "Conferir os quatro requisitos, um por um.",
+  "enunciado": "Aos vinte anos de idade, habilitado há dois anos na categoria A, aprovado em curso especializado e vestido com colete retrorrefletivo, o condutor preenche os requisitos legais para atuar como mototaxista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 12.009/2009 exige 21 anos completos, além de dois anos de habilitação na categoria, curso especializado e colete com dispositivos retrorrefletivos. O condutor cumpre os outros requisitos. Falta a idade.",
+  "pegadinha": "Dois anos de categoria A parecem bastar, mas a idade é requisito à parte.",
+  "conhecimento": "Mototaxista e motofretista: 21 anos completos e 2 anos na categoria (Lei 12.009/2009, art. 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-17",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "tempo na categoria",
+  "dificuldade": 5,
+  "raciocinio": "Ver em qual categoria o tempo é contado.",
+  "enunciado": "Habilitada há dez anos na categoria B e há dezoito meses na categoria A, uma condutora de trinta anos ainda não cumpre o tempo de habilitação exigido para o exercício do motofrete.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os dois anos exigidos pela Lei 12.009/2009 são contados na categoria da motocicleta. Ela tem só 18 meses na categoria A. Os dez anos dirigindo carro não entram nessa conta.",
+  "pegadinha": "Usar o tempo total de CNH em vez do tempo na categoria A.",
+  "conhecimento": "Motofrete: 2 anos de habilitação na própria categoria (Lei 12.009/2009, art. 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-18",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "equipamentos trocados",
+  "dificuldade": 5,
+  "raciocinio": "Ligar cada equipamento à sua função.",
+  "enunciado": "No motofrete, o aparador de linha é fixado no chassi e protege o motor e a perna do condutor em caso de tombamento, enquanto o protetor de motor evita lesões provocadas por linha esticada sobre a via.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As funções foram trocadas. O protetor de motor, o mata-cachorro, vai no chassi e protege o motor e a perna no tombamento. O aparador de linha, a antena corta-pipas, protege contra a linha de pipa.",
+  "pegadinha": "Os dois equipamentos existem na lei, e só as funções estão invertidas.",
+  "conhecimento": "Protetor de motor: tombamento. Aparador de linha: linha de pipa (art. 139-A, II e III).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-19",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "gasolina com side-car",
+  "dificuldade": 5,
+  "raciocinio": "Ver o que a exceção alcança.",
+  "enunciado": "O uso de side-car não autoriza o motofretista a transportar galão de gasolina, pois a ressalva do CTB à proibição de produtos inflamáveis e de galões alcança apenas o gás de cozinha e a água mineral.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 139-A, § 2º, proíbe combustíveis, inflamáveis, tóxicos e galões no motofrete. A exceção é curta: gás de cozinha e galões de água mineral, com side-car. Gasolina não está nela, com ou sem side-car.",
+  "pegadinha": "Achar que o side-car torna seguro qualquer produto.",
+  "conhecimento": "Side-car libera só gás de cozinha e galões de água mineral (art. 139-A, § 2º).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-especial-09-2-20",
   "materia": "transito",
   "aula": "transito-07",
@@ -5920,86 +6000,6 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "O art. 288 fala em fim específico de cometer crimes. O jogo do bicho é contravenção penal, e a associação para contravenções não se ajusta ao tipo; usar o art. 288 seria analogia contra o réu. A organização criminosa da Lei 12.850, por sua vez, fala em infrações penais, mas exige pena máxima superior a 4 anos ou caráter transnacional.",
   "pegadinha": "A expressão infração penal, usada na Lei 12.850, contamina a leitura do art. 288.",
   "conhecimento": "Art. 288: só crimes. Grupo para contravenção não é associação criminosa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-22",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Associação para o tráfico",
-  "dificuldade": 5,
-  "raciocinio": "Procure a lei específica do crime-fim antes de ir ao art. 288.",
-  "enunciado": "Três pessoas associadas de forma estável para praticar tráfico de drogas respondem pelo art. 288 do CP com a pena maior prevista no art. 8º da Lei 8.072/90 para associação voltada a crimes hediondos e equiparados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A associação para o tráfico tem tipo próprio no art. 35 da Lei 11.343/06, que exige 2 ou mais pessoas e pune a associação para praticar, reiteradamente ou não, o tráfico e outros crimes da lei. Pela especialidade, afasta o art. 288 e o art. 8º da Lei 8.072, que fica para hediondos, tortura e terrorismo.",
-  "pegadinha": "O art. 8º da Lei 8.072 menciona o tráfico e parece aplicável.",
-  "conhecimento": "Associação para tráfico: art. 35 da Lei de Drogas, com 2 ou mais pessoas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-23",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Milícia privada",
-  "dificuldade": 5,
-  "raciocinio": "Leia os cinco verbos do art. 288-A: financiar está entre eles.",
-  "enunciado": "A milícia privada pode ser praticada por quem apenas custeia o grupo, sem participar de suas ações, e a lei não fixa número mínimo de integrantes, ao contrário do que ocorre na associação criminosa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 288-A pune constituir, organizar, integrar, manter ou custear organização paramilitar, milícia particular, grupo ou esquadrão com a finalidade de praticar crimes do CP, com reclusão de 4 a 8 anos. Custear é núcleo do tipo. O artigo não diz quantos integrantes são necessários; a doutrina diverge, enquanto o art. 288 fixa 3 ou mais.",
-  "pegadinha": "Pensar que só quem age armado no grupo responde.",
-  "conhecimento": "Milícia: custear já é crime; a lei não fixa número mínimo de integrantes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-24",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Associação armada",
-  "dificuldade": 5,
-  "raciocinio": "Confira a fração atual: até a metade.",
-  "enunciado": "Na associação criminosa armada, a pena é aplicada em dobro, e o mesmo aumento incide quando o grupo conta com a participação de criança ou adolescente, ainda que o menor não porte arma.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Desde a Lei 12.850/13, o parágrafo único do art. 288 aumenta a pena até a metade se a associação é armada ou se houver participação de criança ou adolescente. A pena em dobro era a regra da antiga quadrilha ou bando armado, substituída pela reforma.",
-  "pegadinha": "A memória da antiga quadrilha armada, com pena em dobro.",
-  "conhecimento": "Art. 288, parágrafo único: aumento até a metade (armada ou com criança ou adolescente).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-25",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Contratação de crime",
-  "dificuldade": 5,
-  "raciocinio": "Lembre a regra nova: contratar o grupo também é punido pelo art. 288.",
-  "enunciado": "Quem contrata integrante de associação criminosa para praticar um crime incorre na pena do caput do art. 288, seja qual for a pena do crime encomendado, conforme alteração feita em 2025.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Lei 15.245/2025 incluiu no art. 288 regra para quem solicita ou contrata a prática de crime a integrante de associação criminosa: incorre na pena do caput, de 1 a 3 anos, independentemente da pena do crime encomendado. A regra alcança quem alimenta o grupo de fora, sem integrá-lo.",
-  "pegadinha": "Pensar que quem é de fora do grupo só responde pelo crime encomendado.",
-  "conhecimento": "Contratar crime de integrante de associação: pena do caput do art. 288 (Lei 15.245/2025).",
   "origem": "inedita"
  }
 ];

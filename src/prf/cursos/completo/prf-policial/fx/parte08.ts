@@ -4123,6 +4123,26 @@ export const FX_08: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-adm-06-3-01",
+  "materia": "adm-a",
+  "aula": "adm-a-09",
+  "topico": "Controle administrativo",
+  "subassunto": "Direito de petição como instrumento interno",
+  "dificuldade": 5,
+  "raciocinio": "Separe as garantias: petição e certidão são gratuitas para todos; assistência jurídica gratuita é para quem prova necessidade.",
+  "enunciado": "O direito de petição, um dos instrumentos do controle administrativo, permite ao particular levar à Administração denúncia de ilegalidade ou de abuso de poder, mas a isenção de taxa só alcança quem comprovar insuficiência de recursos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Constituição (art. 5º, XXXIV, a) assegura o direito de petição a todos, independentemente do pagamento de taxas, sem exigir prova de pobreza. A comprovação de insuficiência de recursos é requisito de outra garantia, a assistência jurídica integral e gratuita (art. 5º, LXXIV).",
+  "pegadinha": "Misturar a gratuidade da petição com a assistência jurídica, que exige insuficiência de recursos.",
+  "conhecimento": "Petição aos Poderes Públicos: para todos e sem taxa, ganhe a pessoa pouco ou muito.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-adm-a-15-1-01",
   "materia": "adm-a",
   "aula": "adm-a-15",
@@ -5020,6 +5040,26 @@ export const FX_08: QuestaoCurso[] = [
   "explicacao": "O art. 2º-A, § 1º, III, dá à Segunda Classe execução e controle administrativo e operacional, somados às atribuições da Terceira Classe (inciso IV), que incluem atendimento e socorro às vítimas.",
   "pegadinha": "A Segunda Classe não fica só no escritório: tem controle operacional e mantém o trabalho de rua da Terceira.",
   "conhecimento": "As atribuições se acumulam de baixo para cima: quem sobe de classe não perde as funções da classe anterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-carreira-01-3-01",
+  "materia": "carreira",
+  "aula": "carreira-01",
+  "topico": "Lei da carreira (Lei 9.654/1998)",
+  "subassunto": "Escolaridade exigida ao longo do tempo",
+  "dificuldade": 5,
+  "raciocinio": "Ao ver desde a redação original, confira a data de cada mudança antes de concordar.",
+  "enunciado": "Desde a redação original de 1998, a Lei 9.654 exige diploma de curso superior para o ingresso na carreira de policial rodoviário federal; as leis posteriores apenas reorganizaram as classes e os padrões.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em 1998 a lei exigia nível médio. O nível superior passou a ser exigido pela Lei 11.784/2008, que também mudou as classes; a estrutura atual, com quatro classes e dezoito padrões, veio da Lei 12.775/2012.",
+  "pegadinha": "Atribuir à redação original uma exigência que só chegou dez anos depois.",
+  "conhecimento": "Linha do tempo: 1998 nível médio; 2008 nível superior; 2012 estrutura atual de classes.",
   "origem": "inedita"
  },
  {
@@ -5960,46 +6000,6 @@ export const FX_08: QuestaoCurso[] = [
   "explicacao": "O inciso XXVIII protege quem participa de obras coletivas. Protege também a imagem e a voz, até nas atividades esportivas. A forma dessa proteção fica para a lei.",
   "pegadinha": "A menção ao esporte parece detalhe inventado.",
   "conhecimento": "Imagem e voz protegidas, inclusive nas atividades desportivas (CF, art. 5º, XXVIII, a).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-1-23",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Propriedade, herança e propriedade intelectual",
-  "subassunto": "usucapião rural",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a condição sobre outros imóveis.",
-  "enunciado": "Quem possui como sua, por cinco anos ininterruptos e sem oposição, área rural de até cinquenta hectares, tornando-a produtiva e nela morando, adquire-lhe a propriedade, ainda que seja proprietário de imóvel urbano.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Constituição exige que a pessoa não seja proprietária de imóvel rural ou urbano. Os demais requisitos estão certos: cinco anos, até cinquenta hectares, área produtiva e moradia.",
-  "pegadinha": "Os números corretos dão aparência de verdade.",
-  "conhecimento": "Usucapião rural: quem não é dono de outro imóvel rural ou urbano (CF, art. 191).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-1-24",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Propriedade, herança e propriedade intelectual",
-  "subassunto": "herança",
-  "dificuldade": 5,
-  "raciocinio": "Separar a garantia da disciplina do exercício.",
-  "enunciado": "Embora o direito de herança esteja garantido no rol de direitos fundamentais da Constituição, o modo de exercê-lo é disciplinado pela legislação civil.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Constituição garante o direito de herança no art. 5º, XXX. Mas quem regula como a herança é dividida e transmitida é o direito privado, como o Código Civil.",
-  "pegadinha": "Direito fundamental parece dispensar regulação por lei.",
-  "conhecimento": "Herança: garantida na Constituição, regulada pela lei civil (CF, art. 5º, XXX).",
   "origem": "inedita"
  }
 ];

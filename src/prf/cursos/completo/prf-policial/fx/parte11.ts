@@ -3,6 +3,86 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_11: QuestaoCurso[] = [
  {
+  "id": "mn-penal-especial-03-1-22",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Associação para o tráfico",
+  "dificuldade": 5,
+  "raciocinio": "Procure a lei específica do crime-fim antes de ir ao art. 288.",
+  "enunciado": "Três pessoas associadas de forma estável para praticar tráfico de drogas respondem pelo art. 288 do CP com a pena maior prevista no art. 8º da Lei 8.072/90 para associação voltada a crimes hediondos e equiparados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A associação para o tráfico tem tipo próprio no art. 35 da Lei 11.343/06, que exige 2 ou mais pessoas e pune a associação para praticar, reiteradamente ou não, o tráfico e outros crimes da lei. Pela especialidade, afasta o art. 288 e o art. 8º da Lei 8.072, que fica para hediondos, tortura e terrorismo.",
+  "pegadinha": "O art. 8º da Lei 8.072 menciona o tráfico e parece aplicável.",
+  "conhecimento": "Associação para tráfico: art. 35 da Lei de Drogas, com 2 ou mais pessoas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-23",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Milícia privada",
+  "dificuldade": 5,
+  "raciocinio": "Leia os cinco verbos do art. 288-A: financiar está entre eles.",
+  "enunciado": "A milícia privada pode ser praticada por quem apenas custeia o grupo, sem participar de suas ações, e a lei não fixa número mínimo de integrantes, ao contrário do que ocorre na associação criminosa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 288-A pune constituir, organizar, integrar, manter ou custear organização paramilitar, milícia particular, grupo ou esquadrão com a finalidade de praticar crimes do CP, com reclusão de 4 a 8 anos. Custear é núcleo do tipo. O artigo não diz quantos integrantes são necessários; a doutrina diverge, enquanto o art. 288 fixa 3 ou mais.",
+  "pegadinha": "Pensar que só quem age armado no grupo responde.",
+  "conhecimento": "Milícia: custear já é crime; a lei não fixa número mínimo de integrantes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-24",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Associação armada",
+  "dificuldade": 5,
+  "raciocinio": "Confira a fração atual: até a metade.",
+  "enunciado": "Na associação criminosa armada, a pena é aplicada em dobro, e o mesmo aumento incide quando o grupo conta com a participação de criança ou adolescente, ainda que o menor não porte arma.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Desde a Lei 12.850/13, o parágrafo único do art. 288 aumenta a pena até a metade se a associação é armada ou se houver participação de criança ou adolescente. A pena em dobro era a regra da antiga quadrilha ou bando armado, substituída pela reforma.",
+  "pegadinha": "A memória da antiga quadrilha armada, com pena em dobro.",
+  "conhecimento": "Art. 288, parágrafo único: aumento até a metade (armada ou com criança ou adolescente).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-25",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Contratação de crime",
+  "dificuldade": 5,
+  "raciocinio": "Lembre a regra nova: contratar o grupo também é punido pelo art. 288.",
+  "enunciado": "Quem contrata integrante de associação criminosa para praticar um crime incorre na pena do caput do art. 288, seja qual for a pena do crime encomendado, conforme alteração feita em 2025.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 15.245/2025 incluiu no art. 288 regra para quem solicita ou contrata a prática de crime a integrante de associação criminosa: incorre na pena do caput, de 1 a 3 anos, independentemente da pena do crime encomendado. A regra alcança quem alimenta o grupo de fora, sem integrá-lo.",
+  "pegadinha": "Pensar que quem é de fora do grupo só responde pelo crime encomendado.",
+  "conhecimento": "Contratar crime de integrante de associação: pena do caput do art. 288 (Lei 15.245/2025).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-penal-especial-03-1-26",
   "materia": "penal",
   "aula": "penal-09",
@@ -2060,6 +2140,26 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "Desde a Lei nº 15.295/2025, o art. 5º, § 2º, da Lei nº 12.037/2009 manda identificar criminalmente, com coleta de material biológico para o perfil genético, quem é preso em flagrante por um dos crimes do inciso VII do art. 3º, entre eles os crimes contra a liberdade sexual.",
   "pegadinha": "Achar que, no flagrante, o documento civil íntegro afasta a identificação criminal e que o perfil genético só vem depois da denúncia.",
   "conhecimento": "No flagrante pelos crimes do inciso VII, há identificação criminal com perfil genético mesmo com documento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-proc-07-1-01",
+  "materia": "proc",
+  "aula": "proc-04",
+  "topico": "Identificação criminal e bancos de dados",
+  "subassunto": "Perfil genético na identificação criminal",
+  "dificuldade": 5,
+  "raciocinio": "Separe o conteúdo da identificação: digitais e foto vêm da lei; material biológico precisa de ordem judicial.",
+  "enunciado": "Indiciado solto por furto simples apresenta carteira de identidade com rasura evidente. Nesse caso, a autoridade policial pode submetê-lo à identificação criminal e incluir nela a coleta de material biológico para obter seu perfil genético, independentemente de decisão judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A rasura autoriza a identificação criminal (Lei 12.037/2009, art. 3º, I), feita pelos processos datiloscópico e fotográfico. A coleta de material biológico depende de decisão judicial na identificação essencial às investigações (art. 5º, parágrafo único), e o furto simples não está entre os crimes graves que a lei passou a prever em 2025.",
+  "pegadinha": "Achar que toda identificação criminal já inclui o perfil genético.",
+  "conhecimento": "Rasura dá digitais e foto; material biológico na identificação exige ordem do juiz ou as hipóteses graves da lei.",
   "origem": "inedita"
  },
  {
@@ -5900,106 +6000,6 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "Separe “descartou” de “precisa”. Descartou o quê? “Os frascos de vidro” é o objeto direto inteiro, e “de vidro” indica o material dos frascos. Precisa de quê? Só “de recipientes de metal” completa um verbo com preposição e é objeto indireto.",
   "pegadinha": "A repetição de “de” oculta a diferença entre parte de um objeto e um objeto inteiro.",
   "conhecimento": "Para ser objeto indireto, a expressão com preposição precisa completar o verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-20",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Objeto indireto antes do verbo e sujeito entre os objetos",
-  "dificuldade": 5,
-  "raciocinio": "Localize a proposta e o grupo a quem ela se dirige.",
-  "enunciado": "“Aos demais conselheiros propôs a representante dos moradores um rodízio de horários.” A forma “propôs” é bitransitiva e tem por objeto direto “um rodízio de horários”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Comece por “propôs”. Quem fez a proposta? A representante dos moradores. Ela propôs um rodízio de horários a quem? O verbo é bitransitivo porque tem um objeto direto, “um rodízio de horários”, e um indireto, “aos demais conselheiros”.",
-  "pegadinha": "O primeiro grupo sem preposição depois do verbo indica quem fez a proposta.",
-  "conhecimento": "O objeto indireto pode anteceder o verbo bitransitivo mesmo quando o sujeito vem depois dele.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-21",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Verbo transitivo direto com dois alvos",
-  "dificuldade": 5,
-  "raciocinio": "Veja se os dois grupos respondem à mesma pergunta feita ao verbo.",
-  "enunciado": "“A vistoria abrangeu tanto o interior dos veículos quanto a área de embarque.” A presença dos segmentos “o interior dos veículos” e “a área de embarque” caracteriza o emprego bitransitivo de “abrangeu”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “abrangeu”. A vistoria abrangeu o quê? O interior dos veículos e a área de embarque. Os dois grupos formam juntos o objeto direto, sem preposição exigida pelo verbo. O verbo é transitivo direto.",
-  "pegadinha": "Contar os alvos da vistoria pode levar à classificação errada do verbo.",
-  "conhecimento": "A bitransitividade exige um objeto direto e outro indireto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-22",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Objetos indiretos em posições distintas",
-  "dificuldade": 5,
-  "raciocinio": "Relacione cada expressão ao verbo que ela completa.",
-  "enunciado": "“Dos dados preliminares desconfiava até o coordenador, que raramente duvidava dos cálculos da equipe.” Os termos “Dos dados preliminares” e “dos cálculos da equipe” exercem a função de objeto indireto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Procure “desconfiava” e “duvidava”. O coordenador desconfiava de quê? Dos dados preliminares. Duvidava de quê? Dos cálculos da equipe, de modo que cada verbo tem um complemento com preposição, chamado objeto indireto.",
-  "pegadinha": "A distância entre o primeiro complemento e o sujeito dificulta a comparação.",
-  "conhecimento": "O objeto indireto pode vir antes ou depois do verbo que completa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-01",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Alvo e posse",
-  "dificuldade": 5,
-  "raciocinio": "Separe os dois termos que começam por “do”.",
-  "enunciado": "“A restauração do relógio do mercado consumiu toda a verba disponível.” No segmento “do relógio do mercado”, tanto “do relógio” quanto “do mercado” exercem a função de complemento nominal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “consumiu” e pergunte o que consumiu a verba. Foi a restauração. O que foi restaurado? O relógio é o alvo da ação, por isso “do relógio” é complemento nominal. Já “do mercado” identifica de qual relógio se trata e é adjunto adnominal.",
-  "pegadinha": "As duas expressões vizinhas dependem de palavras diferentes.",
-  "conhecimento": "O alvo da ação expressa pelo substantivo recebe a função de complemento nominal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-02",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Artigo, pronome, numeral e adjetivo",
-  "dificuldade": 5,
-  "raciocinio": "Conte separadamente as palavras que acompanham “cadernos”.",
-  "enunciado": "“Do acervo original restam os meus dois cadernos azuis e uma pasta sem capa.” Na expressão “os meus dois cadernos azuis”, há quatro adjuntos adnominais de um mesmo substantivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ache “restam” e pergunte o que restou. No primeiro grupo, qual é o objeto mencionado? É o caderno. “Os” e “meus” identificam os cadernos, “dois” indica a quantidade e “azuis” indica a cor. Os quatro são adjuntos adnominais, palavras que especificam o substantivo.",
-  "pegadinha": "O artigo também entra na contagem.",
-  "conhecimento": "Artigo, pronome, numeral e adjetivo podem exercer a mesma função junto ao substantivo.",
   "origem": "inedita"
  }
 ];

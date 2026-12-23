@@ -3,6 +3,102 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_13: QuestaoCurso[] = [
  {
+  "id": "mn-transito-02-1-06",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações: natureza, pontuação e multas",
+  "subassunto": "documento de porte sem pontos",
+  "dificuldade": 5,
+  "raciocinio": "Pontuação segue a natureza, salvo as exceções do § 4º; o art. 232 está na lista de exceções.",
+  "enunciado": "Conduzir o veículo sem o documento de porte obrigatório gera multa e retenção do veículo e, por ser infração de natureza leve, acrescenta três pontos ao prontuário do condutor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 259, § 4º, II, exclui da pontuação a infração do art. 232 (sem documento de porte obrigatório), mantidas a multa e a retenção; natureza e penalidade continuam, só os pontos não entram.",
+  "pegadinha": "A natureza leve e a retenção estão certas; o erro é ligar automaticamente a natureza aos pontos.",
+  "conhecimento": "Infrações de papel (arts. 221, 230 VII e XXI, 232, 233, 233-A, 240 e 241) não somam pontos ao condutor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-01",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "recurso contra inaptidão permanente",
+  "dificuldade": 5,
+  "enunciado": "Compete ao Cetran julgar o recurso contra decisão do órgão executivo estadual que reconhece a inaptidão permanente do candidato, constatada em exame de aptidão física, mental ou psicológica.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 14, V, dá ao Cetran dois grupos de recursos: os contra decisões das Jari e os contra decisões do órgão executivo estadual nos casos de inaptidão permanente. Este segundo não passa pela Jari.",
+  "pegadinha": "Pensar que todo recurso começa na Jari.",
+  "conhecimento": "Inaptidão permanente: o recurso vai ao Cetran (CTB, art. 14, V, b).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-02",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "conflito de circunscrição entre municípios",
+  "dificuldade": 5,
+  "enunciado": "Cabe ao Contran, e não ao Cetran, dirimir conflitos sobre circunscrição e competência de trânsito surgidos entre dois municípios do mesmo estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No âmbito dos municípios, quem resolve esse conflito é o Cetran (art. 14, IX). O Contran cuida dos conflitos no âmbito da União, dos estados e do ente distrital.",
+  "pegadinha": "O nome do Contran parece mais importante e atrai o erro.",
+  "conhecimento": "Conflito entre municípios: Cetran (art. 14, IX).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-03",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "apoio da Jari",
+  "dificuldade": 5,
+  "enunciado": "A Jari possui regimento próprio, mas recebe apoio administrativo e financeiro do órgão ou entidade de trânsito junto ao qual funciona.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o que prevê o art. 16, parágrafo único. Ela julga com regras próprias, embora use a estrutura e o dinheiro do órgão em que está instalada.",
+  "pegadinha": "Supor que ter apoio do órgão tira da Jari o regimento próprio.",
+  "conhecimento": "Jari: regimento próprio e apoio do órgão junto ao qual funciona (art. 16, parágrafo único).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-04",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "onde se apresenta o recurso",
+  "dificuldade": 5,
+  "enunciado": "O recurso contra a penalidade é interposto diretamente perante a Jari, que deve comunicar a autoridade de trânsito no prazo de dez dias para que se manifeste.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O recurso é apresentado à autoridade que aplicou a penalidade. É ela que remete o recurso tempestivo à Jari, em dez dias contados da interposição (art. 285, caput e § 2º).",
+  "pegadinha": "O prazo está certo; o caminho foi invertido.",
+  "conhecimento": "Recurso: entregue à autoridade que puniu, que o envia à Jari em 10 dias (art. 285).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-transito-04-1-05",
   "materia": "transito",
   "aula": "transito-04",

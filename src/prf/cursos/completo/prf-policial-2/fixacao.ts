@@ -409,7 +409,8 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-adm-06-1-18",
   "mn-adm-06-2-01",
   "mn-adm-06-2-02",
-  "mn-adm-06-2-03"
+  "mn-adm-06-2-03",
+  "mn-adm-06-3-01"
  ],
  "adm-07": [
   "pol-detranal26-cb8-i34",
@@ -784,7 +785,9 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-con-02-2-23",
   "mn-con-02-3-01",
   "mn-con-02-3-02",
-  "mn-con-02-3-03"
+  "mn-con-02-3-03",
+  "mn-con-02-4-01",
+  "mn-con-02-4-02"
  ],
  "con-03": [
   "cmp-adm-prf-con-007",
@@ -5194,7 +5197,8 @@ export const FIXACAO: Record<string, string[]> = {
   "fx-proc-07-09",
   "fx-proc-07-10",
   "fx-proc-07-11",
-  "fx-proc-07-12"
+  "fx-proc-07-12",
+  "mn-proc-07-1-01"
  ],
  "proc-08": [
   "pol-proc-04-03",

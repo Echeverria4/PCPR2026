@@ -3,6 +3,106 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_12: QuestaoCurso[] = [
  {
+  "id": "mn-pt-08-2-20",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Objeto direto e indireto",
+  "subassunto": "Objeto indireto antes do verbo e sujeito entre os objetos",
+  "dificuldade": 5,
+  "raciocinio": "Localize a proposta e o grupo a quem ela se dirige.",
+  "enunciado": "“Aos demais conselheiros propôs a representante dos moradores um rodízio de horários.” A forma “propôs” é bitransitiva e tem por objeto direto “um rodízio de horários”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Comece por “propôs”. Quem fez a proposta? A representante dos moradores. Ela propôs um rodízio de horários a quem? O verbo é bitransitivo porque tem um objeto direto, “um rodízio de horários”, e um indireto, “aos demais conselheiros”.",
+  "pegadinha": "O primeiro grupo sem preposição depois do verbo indica quem fez a proposta.",
+  "conhecimento": "O objeto indireto pode anteceder o verbo bitransitivo mesmo quando o sujeito vem depois dele.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-21",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Objeto direto e indireto",
+  "subassunto": "Verbo transitivo direto com dois alvos",
+  "dificuldade": 5,
+  "raciocinio": "Veja se os dois grupos respondem à mesma pergunta feita ao verbo.",
+  "enunciado": "“A vistoria abrangeu tanto o interior dos veículos quanto a área de embarque.” A presença dos segmentos “o interior dos veículos” e “a área de embarque” caracteriza o emprego bitransitivo de “abrangeu”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Observe “abrangeu”. A vistoria abrangeu o quê? O interior dos veículos e a área de embarque. Os dois grupos formam juntos o objeto direto, sem preposição exigida pelo verbo. O verbo é transitivo direto.",
+  "pegadinha": "Contar os alvos da vistoria pode levar à classificação errada do verbo.",
+  "conhecimento": "A bitransitividade exige um objeto direto e outro indireto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-22",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Objeto direto e indireto",
+  "subassunto": "Objetos indiretos em posições distintas",
+  "dificuldade": 5,
+  "raciocinio": "Relacione cada expressão ao verbo que ela completa.",
+  "enunciado": "“Dos dados preliminares desconfiava até o coordenador, que raramente duvidava dos cálculos da equipe.” Os termos “Dos dados preliminares” e “dos cálculos da equipe” exercem a função de objeto indireto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Procure “desconfiava” e “duvidava”. O coordenador desconfiava de quê? Dos dados preliminares. Duvidava de quê? Dos cálculos da equipe, de modo que cada verbo tem um complemento com preposição, chamado objeto indireto.",
+  "pegadinha": "A distância entre o primeiro complemento e o sujeito dificulta a comparação.",
+  "conhecimento": "O objeto indireto pode vir antes ou depois do verbo que completa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-01",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Complemento nominal e adjunto adnominal",
+  "subassunto": "Alvo e posse",
+  "dificuldade": 5,
+  "raciocinio": "Separe os dois termos que começam por “do”.",
+  "enunciado": "“A restauração do relógio do mercado consumiu toda a verba disponível.” No segmento “do relógio do mercado”, tanto “do relógio” quanto “do mercado” exercem a função de complemento nominal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “consumiu” e pergunte o que consumiu a verba. Foi a restauração. O que foi restaurado? O relógio é o alvo da ação, por isso “do relógio” é complemento nominal. Já “do mercado” identifica de qual relógio se trata e é adjunto adnominal.",
+  "pegadinha": "As duas expressões vizinhas dependem de palavras diferentes.",
+  "conhecimento": "O alvo da ação expressa pelo substantivo recebe a função de complemento nominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-02",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Complemento nominal e adjunto adnominal",
+  "subassunto": "Artigo, pronome, numeral e adjetivo",
+  "dificuldade": 5,
+  "raciocinio": "Conte separadamente as palavras que acompanham “cadernos”.",
+  "enunciado": "“Do acervo original restam os meus dois cadernos azuis e uma pasta sem capa.” Na expressão “os meus dois cadernos azuis”, há quatro adjuntos adnominais de um mesmo substantivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ache “restam” e pergunte o que restou. No primeiro grupo, qual é o objeto mencionado? É o caderno. “Os” e “meus” identificam os cadernos, “dois” indica a quantidade e “azuis” indica a cor. Os quatro são adjuntos adnominais, palavras que especificam o substantivo.",
+  "pegadinha": "O artigo também entra na contagem.",
+  "conhecimento": "Artigo, pronome, numeral e adjetivo podem exercer a mesma função junto ao substantivo.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-08-3-03",
   "materia": "pt",
   "aula": "pt-07",
@@ -5857,102 +5957,6 @@ export const FX_12: QuestaoCurso[] = [
   "explicacao": "O art. 266 do CTB determina que, cometidas duas ou mais infrações simultaneamente, as respectivas penalidades sejam aplicadas de forma cumulativa; uma não absorve a outra.",
   "pegadinha": "Não vale a ideia de aplicar só a mais grave; o CTB não adota absorção entre infrações simultâneas.",
   "conhecimento": "Infrações cometidas ao mesmo tempo: as penalidades se somam (art. 266).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-02-1-06",
-  "materia": "transito",
-  "aula": "transito-09",
-  "topico": "Infrações: natureza, pontuação e multas",
-  "subassunto": "documento de porte sem pontos",
-  "dificuldade": 5,
-  "raciocinio": "Pontuação segue a natureza, salvo as exceções do § 4º; o art. 232 está na lista de exceções.",
-  "enunciado": "Conduzir o veículo sem o documento de porte obrigatório gera multa e retenção do veículo e, por ser infração de natureza leve, acrescenta três pontos ao prontuário do condutor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 259, § 4º, II, exclui da pontuação a infração do art. 232 (sem documento de porte obrigatório), mantidas a multa e a retenção; natureza e penalidade continuam, só os pontos não entram.",
-  "pegadinha": "A natureza leve e a retenção estão certas; o erro é ligar automaticamente a natureza aos pontos.",
-  "conhecimento": "Infrações de papel (arts. 221, 230 VII e XXI, 232, 233, 233-A, 240 e 241) não somam pontos ao condutor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-01",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "recurso contra inaptidão permanente",
-  "dificuldade": 5,
-  "enunciado": "Compete ao Cetran julgar o recurso contra decisão do órgão executivo estadual que reconhece a inaptidão permanente do candidato, constatada em exame de aptidão física, mental ou psicológica.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 14, V, dá ao Cetran dois grupos de recursos: os contra decisões das Jari e os contra decisões do órgão executivo estadual nos casos de inaptidão permanente. Este segundo não passa pela Jari.",
-  "pegadinha": "Pensar que todo recurso começa na Jari.",
-  "conhecimento": "Inaptidão permanente: o recurso vai ao Cetran (CTB, art. 14, V, b).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-02",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "conflito de circunscrição entre municípios",
-  "dificuldade": 5,
-  "enunciado": "Cabe ao Contran, e não ao Cetran, dirimir conflitos sobre circunscrição e competência de trânsito surgidos entre dois municípios do mesmo estado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No âmbito dos municípios, quem resolve esse conflito é o Cetran (art. 14, IX). O Contran cuida dos conflitos no âmbito da União, dos estados e do ente distrital.",
-  "pegadinha": "O nome do Contran parece mais importante e atrai o erro.",
-  "conhecimento": "Conflito entre municípios: Cetran (art. 14, IX).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-03",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "apoio da Jari",
-  "dificuldade": 5,
-  "enunciado": "A Jari possui regimento próprio, mas recebe apoio administrativo e financeiro do órgão ou entidade de trânsito junto ao qual funciona.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o que prevê o art. 16, parágrafo único. Ela julga com regras próprias, embora use a estrutura e o dinheiro do órgão em que está instalada.",
-  "pegadinha": "Supor que ter apoio do órgão tira da Jari o regimento próprio.",
-  "conhecimento": "Jari: regimento próprio e apoio do órgão junto ao qual funciona (art. 16, parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-04",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "onde se apresenta o recurso",
-  "dificuldade": 5,
-  "enunciado": "O recurso contra a penalidade é interposto diretamente perante a Jari, que deve comunicar a autoridade de trânsito no prazo de dez dias para que se manifeste.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O recurso é apresentado à autoridade que aplicou a penalidade. É ela que remete o recurso tempestivo à Jari, em dez dias contados da interposição (art. 285, caput e § 2º).",
-  "pegadinha": "O prazo está certo; o caminho foi invertido.",
-  "conhecimento": "Recurso: entregue à autoridade que puniu, que o envia à Jari em 10 dias (art. 285).",
   "origem": "inedita"
  }
 ];
