@@ -337,6 +337,7 @@ Trabalho voluntário em folga (Lei 13.712/2018) @02 = *`;
 
 const ESPANHOL = `
 Compreensão de textos em espanhol @12,16,17,04 = leitura|text|interpret|ideia|genero|coes|coeren|traduc|vocab|poema|cronic|conto|romance|letra|public|referenc|conect|estilo|frase
+Compreensão de textos em espanhol @12,16,17 = *
 Ortografia, acentuação e pontuação @01,13 = *
 Artigos, contrações e preposições @02,03,04 = *
 Conectores: conjunções e advérbios @05,06 = *
