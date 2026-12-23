@@ -1,5 +1,4 @@
 import { lazy, Suspense, useEffect, useState } from "react";
-import Cursos from "../components/Cursos";
 import type { CursoId } from "../data/cursos";
 import { Emoji } from "../icones/Emoji";
 import { Icone } from "./comum";
@@ -8,6 +7,8 @@ import Inicio from "./Inicio";
 import "./central.css";
 
 // As seções além do Início só baixam quando abertas.
+// Meus Cursos conta o banco antigo da PCPR: só baixa quando a seção é aberta (23/12/26).
+const Cursos = lazy(() => import("../components/Cursos"));
 const Questoes = lazy(() => import("./Hubs").then((m) => ({ default: m.Questoes })));
 const Mapas = lazy(() => import("./Hubs").then((m) => ({ default: m.Mapas })));
 const Redacoes = lazy(() => import("./Hubs").then((m) => ({ default: m.Redacoes })));
@@ -143,12 +144,12 @@ export default function Central({ onAbrir }: { onAbrir: AbrirCurso }) {
         <main className="cx-conteudo">
           {secao !== "inicio" && <h1 className="cx-titulo-secao">{atual.titulo}</h1>}
           {secao === "inicio" && <Inicio onAbrir={onAbrir} onIr={ir} />}
-          {secao === "cursos" && (
-            <div className="cx-cursos">
-              <Cursos onAbrir={(id) => onAbrir(id)} />
-            </div>
-          )}
           <Suspense fallback={<p className="cx-vazio">Carregando…</p>}>
+            {secao === "cursos" && (
+              <div className="cx-cursos">
+                <Cursos onAbrir={(id) => onAbrir(id)} />
+              </div>
+            )}
             {secao === "questoes" && <Questoes onAbrir={onAbrir} />}
             {secao === "provas" && <Provas />}
             {secao === "mapas" && <Mapas onAbrir={onAbrir} />}

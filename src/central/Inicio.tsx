@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState, type ReactNode } from "react";
-import { BRASOES } from "../components/Cursos";
+import { BRASOES } from "./brasoes";
 import { TOTAIS_BANCO } from "../prf/cursos/completo/totaisBanco";
 import type { AbrirCurso, Secao } from "./Central";
 import {

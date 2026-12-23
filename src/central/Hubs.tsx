@@ -1,5 +1,5 @@
 import { lazy, Suspense, useMemo, type ReactNode } from "react";
-import { BRASOES } from "../components/Cursos";
+import { BRASOES } from "./brasoes";
 import type { CursoId } from "../data/cursos";
 import { lerProgresso as lerRedacaoPol } from "../prf/cursos/completo/prf-policial/redacao/progresso";
 import type { AbrirCurso } from "./Central";

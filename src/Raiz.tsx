@@ -1,5 +1,4 @@
 import { lazy, Suspense, useEffect, useState } from "react";
-import App from "./App";
 import Central from "./central/Central";
 import type { EntradaCurso } from "./central/entrada";
 import { CURSOS, cursoAbrivel, type CursoId } from "./data/cursos";
@@ -8,6 +7,8 @@ import JanelaPdf, { pdfDaUrl } from "./prf/aulas/JanelaPdf";
 
 // O curso da PRF só baixa quando é aberto: quem estuda para a PCPR não carrega o banco dele.
 const AppPrf = lazy(() => import("./prf/AppPrf"));
+// A PCPR (oculta na Central desde 13/12/26) também só baixa quando aberta: a Central abre mais leve.
+const App = lazy(() => import("./App"));
 // Os outros cursos têm só as aulas: não baixam o banco da PRF.
 const AppCurso = lazy(() => import("./prf/cursos/AppCurso"));
 
@@ -65,7 +66,12 @@ function RaizCursos() {
     setAberto({ curso: null });
   }
 
-  if (curso === "pcpr2026") return <App onTrocarCurso={voltarParaCursos} />;
+  if (curso === "pcpr2026")
+    return (
+      <Suspense fallback={<div className="vazio">Carregando o curso…</div>}>
+        <App onTrocarCurso={voltarParaCursos} />
+      </Suspense>
+    );
   if (curso === "prf-adm")
     return (
       <Suspense fallback={<div className="vazio">Carregando o curso…</div>}>

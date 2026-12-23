@@ -23,17 +23,7 @@ interface CursosProps {
   onAbrir: (id: CursoId) => void;
 }
 
-/** Brasão de cada curso, para a Central usar nos cartões e no "continuar". */
-export const BRASOES: Partial<Record<CursoId, string>> = {
-  pcpr2026: pcprBrasao,
-  "prf-adm": prfBrasao,
-  "prf-policial": prfBrasao,
-  "prf-policial-2": prfBrasao,
-  "pf-agente": pfBrasao,
-  "detran-pr": paranaBrasao,
-  pmpr: pmprBrasao,
-  "banco-brasil": bbLogo,
-};
+export { BRASOES } from "../central/brasoes";
 
 type Tom = "ouro" | "alerta" | "neutro";
 
