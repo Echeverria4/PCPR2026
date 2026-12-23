@@ -3,6 +3,286 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_12: QuestaoCurso[] = [
  {
+  "id": "mn-pt-08-3-09",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Complemento nominal e adjunto adnominal",
+  "subassunto": "Adjunto dentro de complemento nominal",
+  "dificuldade": 5,
+  "raciocinio": "Observe o alcance de “essas” dentro do grupo iniciado por “a”.",
+  "enunciado": "“Ainda é pequena a adesão a essas campanhas educativas.” Em “a essas campanhas educativas”, “essas” e “educativas” são adjuntos adnominais no interior de um complemento nominal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ache “é” e pergunte o que é pequeno. É a adesão. Adesão a quê? “A essas campanhas educativas” indica o alvo da adesão e é complemento nominal. “Essas” identifica as campanhas e “educativas” indica o tipo, por isso ambas são adjuntos adnominais.",
+  "pegadinha": "A função do conjunto não se estende a cada palavra.",
+  "conhecimento": "Palavras que determinam ou caracterizam um substantivo são adjuntos adnominais mesmo dentro de outro termo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-10",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Complemento nominal e adjunto adnominal",
+  "subassunto": "Ligação direta de complementos nominais",
+  "dificuldade": 5,
+  "raciocinio": "Verifique de que palavra depende cada grupo iniciado por “de”.",
+  "enunciado": "“Embora ciente do atraso, a coordenadora permaneceu confiante na entrega de todos os lotes.” O segmento “do atraso” é complemento nominal de “ciente”, e “de todos os lotes”, de “confiante”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “permaneceu” e pergunte de que a coordenadora estava ciente. “Do atraso” completa “ciente”. Confiante em quê? “Na entrega de todos os lotes” completa “confiante”. “De todos os lotes” é complemento nominal de “entrega”, pois indica o que seria entregue.",
+  "pegadinha": "Os dois termos são complementos nominais, mas o segundo se liga a um substantivo.",
+  "conhecimento": "Para identificar um complemento nominal, determine qual palavra tem o sentido completado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-11",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Adjunto adverbial e agente da passiva",
+  "subassunto": "Meio e agente da passiva",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o canal de comunicação de quem enviou o aviso.",
+  "enunciado": "“Por rádio, foi transmitido aos barcos um alerta pelo operador de plantão.” O termo “por rádio” exerce a função de adjunto adverbial de meio, e “pelo operador de plantão”, a de agente da passiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “foi transmitido”. Quem transmitiu o alerta? O operador fez a transmissão e é o agente da passiva. Por que meio o aviso chegou aos barcos? “Por rádio” indica o canal usado e é adjunto adverbial de meio.",
+  "pegadinha": "As duas expressões começam com a mesma preposição, uma delas unida ao artigo.",
+  "conhecimento": "O agente pratica a ação e o adjunto de meio indica o recurso usado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-12",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Adjunto adverbial e agente da passiva",
+  "subassunto": "Intensidade de um advérbio",
+  "dificuldade": 5,
+  "raciocinio": "Veja qual palavra tem seu grau alterado por “muito”.",
+  "enunciado": "“O alarme soou muito antes do início do teste.” Em “muito antes do início do teste”, o adjunto adverbial de intensidade “muito” modifica diretamente a forma verbal “soou”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ache “soou” e pergunte quando o alarme soou. Foi antes do teste. Quanto antes? “Muito” intensifica “antes”, palavra que indica tempo. Esse adjunto adverbial de intensidade mede a antecedência do sinal.",
+  "pegadinha": "É possível confundir a antecedência do toque com sua intensidade.",
+  "conhecimento": "Um adjunto adverbial de intensidade pode modificar outro advérbio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-13",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Adjunto adverbial e agente da passiva",
+  "subassunto": "Tempo e especificação de substantivo",
+  "dificuldade": 5,
+  "raciocinio": "Compare a que se liga “de ontem” e a que se liga “ontem”.",
+  "enunciado": "“O boletim de ontem reproduz dados que a equipe coletou ontem.” Apenas a segunda ocorrência de “ontem” exerce, por si só, a função de adjunto adverbial de tempo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Observe “reproduz” e “coletou”. Qual boletim reproduz os dados? “De ontem” identifica o boletim e é adjunto adnominal, termo que especifica um nome. Quando a equipe coletou os dados? O último “ontem” situa a coleta no tempo e é adjunto adverbial.",
+  "pegadinha": "Uma referência a tempo pode servir para identificar um objeto.",
+  "conhecimento": "A expressão temporal que especifica um substantivo funciona como adjunto adnominal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-14",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Adjunto adverbial e agente da passiva",
+  "subassunto": "Companhia e objeto indireto",
+  "dificuldade": 5,
+  "raciocinio": "Compare o sentido de contar com alguém com o de viajar em companhia de alguém.",
+  "enunciado": "“Contávamos com os guias para obter as licenças, mas viajamos com dois voluntários.” Os segmentos “com os guias” e “com dois voluntários” são adjuntos adverbiais de companhia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “contávamos” e “viajamos”. Com quem contávamos para obter as licenças? “Com os guias” completa o verbo no sentido de depender da ajuda de alguém e é objeto indireto. Em companhia de quem viajamos? Só “com dois voluntários” indica companhia e é adjunto adverbial.",
+  "pegadinha": "A menção aos guias pode sugerir companhia.",
+  "conhecimento": "O adjunto de companhia indica quem acompanha alguém na realização de uma ação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-15",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Adjunto adverbial e agente da passiva",
+  "subassunto": "Agente introduzido por de e causa",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem admirava e por que admirava.",
+  "enunciado": "“Pela precisão dos traços, o desenhista era admirado de seus pares.” A expressão “pela precisão dos traços” indica causa, ao passo que “de seus pares” exerce a função de adjunto adnominal de “desenhista”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Reúna as palavras “era” e “admirado”. Quem admirava o desenhista? Seus pares, ou colegas, eram os agentes da passiva, os autores da ação. Por que o admiravam? “Pela precisão dos traços” indica o motivo e é adjunto adverbial de causa.",
+  "pegadinha": "A referência aos colegas pode sugerir uma relação de posse.",
+  "conhecimento": "O agente da passiva pode vir introduzido por “de” mesmo quando há outro termo iniciado por “por”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-16",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Adjunto adverbial e agente da passiva",
+  "subassunto": "Negação e tempo em orações distintas",
+  "dificuldade": 5,
+  "raciocinio": "Relacione cada advérbio ao fato que ele modifica.",
+  "enunciado": "“A cancela, informou o supervisor, não abriu quando o ônibus passou.” O adjunto adverbial de negação incide sobre “abriu”, e o de tempo “quando o ônibus passou” situa o fato negado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Separe “informou” de “abriu”. O que se nega, o aviso ou a abertura? “Não” nega a abertura e funciona como adjunto adverbial de negação. Quando a cancela deixou de abrir? “Quando o ônibus passou” indica o momento e funciona como adjunto adverbial de tempo.",
+  "pegadinha": "A fala do supervisor interrompe a descrição do fato negado.",
+  "conhecimento": "O adjunto adverbial deve ser relacionado ao fato cujo sentido modifica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-17",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Adjunto adverbial e agente da passiva",
+  "subassunto": "Percurso e agente da passiva",
+  "dificuldade": 5,
+  "raciocinio": "Separe o trajeto da equipe de quem a acompanhou.",
+  "enunciado": "“A equipe foi escoltada pelo túnel, de uma ponta a outra, por dois batedores.” Dos dois segmentos introduzidos pela preposição “por”, apenas “pelo túnel” funciona como adjunto adverbial de lugar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ache “foi escoltada”. Por onde passou a equipe? “Pelo túnel” indica o percurso e é adjunto adverbial de lugar. Quem fez a escolta? “Por dois batedores” indica os responsáveis e é agente da passiva.",
+  "pegadinha": "O termo mais próximo do verbo indica o caminho percorrido.",
+  "conhecimento": "A circunstância de lugar pode indicar o caminho por onde se passa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-18",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Adjunto adverbial e agente da passiva",
+  "subassunto": "Modo e intensidade",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se “bastante” se liga ao verbo ou à maneira de falar.",
+  "enunciado": "“Ao ler o comunicado, a porta-voz falou bastante pausadamente.” Os vocábulos “bastante” e “pausadamente” exercem a função de adjunto adverbial e exprimem a mesma circunstância.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “falou” e pergunte como a porta-voz falou. “Pausadamente” descreve o modo de falar. Até que ponto ela falou assim? “Bastante” indica intensidade. Ambos são adjuntos adverbiais, mas um indica modo e o outro indica grau.",
+  "pegadinha": "Os dois advérbios aparecem juntos depois do verbo.",
+  "conhecimento": "A função de adjunto adverbial admite diferentes valores de sentido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-19",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Adjunto adverbial e agente da passiva",
+  "subassunto": "Causa e agente não expresso",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o trecho informa quem tomou a decisão.",
+  "enunciado": "“Por falta de inscritos, foram canceladas as oficinas que começariam amanhã.” A oração em que ocorre “foram canceladas” contém adjunto adverbial de causa e não apresenta agente da passiva expresso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ache “foram canceladas”. Por que houve o cancelamento? “Por falta de inscritos” dá o motivo e é adjunto adverbial de causa. Quem cancelou as oficinas? O texto não identifica o agente da passiva, isto é, quem praticou a ação.",
+  "pegadinha": "Os inscritos são mencionados sem que se atribua a eles o cancelamento.",
+  "conhecimento": "A indicação da causa de uma ação pode ocorrer sem a identificação de quem a praticou.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-20",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Adjunto adverbial e agente da passiva",
+  "subassunto": "Lugar e objeto indireto com a mesma preposição",
+  "dificuldade": 5,
+  "raciocinio": "Observe a diferença entre o local da decisão e aquilo em que se confia.",
+  "enunciado": "“Mesmo na sala de controle, onde havia monitores, o supervisor confiava nos relatos da equipe.” O termo “na sala de controle” é adjunto adverbial de lugar, assim como “nos relatos da equipe”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “confiava”. Onde estava o supervisor? “Na sala de controle” situa o fato e é adjunto adverbial de lugar. Em que ele confiava? “Nos relatos da equipe” completa o verbo com preposição e é objeto indireto.",
+  "pegadinha": "“Na” e “nos” contêm a mesma preposição.",
+  "conhecimento": "O objeto indireto completa o sentido do verbo, enquanto o adjunto de lugar situa o fato no espaço.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-3-21",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Adjunto adverbial e agente da passiva",
+  "subassunto": "Intensidade de adjetivo e quantidade de substantivo",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a palavra modificada em cada uso de “pouco”.",
+  "enunciado": "“Havia pouca luz na galeria, e os degraus eram pouco visíveis.” Em contraste com “pouca”, que exerce função de adjunto adnominal, “pouco” funciona como adjunto adverbial de intensidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Observe “havia” e “eram”. Que quantidade de luz havia? “Pouca” determina a quantidade de luz e é adjunto adnominal, pois acompanha o substantivo. Em que grau os degraus eram visíveis? “Pouco” reduz o grau da qualidade “visíveis” e é adjunto adverbial de intensidade.",
+  "pegadinha": "A ideia de quantidade aproxima palavras que modificam termos diferentes.",
+  "conhecimento": "A intensidade de uma qualidade pode ser indicada por um adjunto adverbial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-4-01",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Aposto e vocativo",
+  "subassunto": "Referente do aposto explicativo",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem exerce a função indicada entre vírgulas.",
+  "enunciado": "“A assinatura de Lia, única testemunha do acidente, mal aparecia no papel.” O aposto explicativo intercalado refere-se ao núcleo do sujeito de “aparecia”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “aparecia”. O que mal aparecia no papel? A assinatura, palavra central do sujeito. Quem testemunhou o acidente foi Lia, e é esse nome que o aposto explica.",
+  "pegadinha": "O nome explicado está dentro do sujeito, mas não é sua palavra central.",
+  "conhecimento": "O aposto explicativo pode esclarecer um nome que acompanha o núcleo do sujeito.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-08-4-02",
   "materia": "pt",
   "aula": "pt-07",
@@ -5667,272 +5947,6 @@ export const FX_12: QuestaoCurso[] = [
   "explicacao": "Nenhum dos dois recursos depende do pagamento da multa. A exigência para a segunda instância já existiu no art. 288, mas foi revogada.",
   "pegadinha": "A exigência aparece em materiais antigos, anteriores à revogação.",
   "conhecimento": "Recorrer, nas duas instâncias, independe do pagamento da multa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-11",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "recurso apresentado no domicílio",
-  "dificuldade": 5,
-  "enunciado": "Se a infração for cometida em localidade diversa daquela do licenciamento do veículo, o recurso poderá ser apresentado ao órgão de trânsito da residência do infrator, que o remeterá à autoridade que impôs a penalidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 287 facilita a defesa de quem mora longe do lugar da infração. O órgão da residência só recebe e encaminha. Quem puniu continua sendo o responsável pelo processo.",
-  "pegadinha": "Achar que o órgão do domicílio passa a julgar o recurso.",
-  "conhecimento": "Infração em outra localidade: o recurso pode ser entregue no órgão do domicílio (art. 287).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-12",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "informações pedidas pela Jari",
-  "dificuldade": 5,
-  "enunciado": "Entre as competências da Jari está a de anular de ofício as autuações em que observar problemas que se repitam sistematicamente, ainda que não tenha havido recurso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Jari julga recursos. Quando percebe problemas que se repetem nas autuações, ela encaminha a informação aos órgãos de trânsito (art. 17, III). Não há previsão de anular autuação sem recurso.",
-  "pegadinha": "O começo lembra o texto da lei, mas a providência é outra.",
-  "conhecimento": "Jari: julga recursos, pede informações e comunica problemas repetidos (art. 17).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-13",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Jari e Cetran: recursos e competências",
-  "subassunto": "encerramento da instância administrativa",
-  "dificuldade": 5,
-  "enunciado": "A falta de interposição de recurso no prazo legal encerra a instância administrativa de julgamento da penalidade, assim como a encerra o julgamento do recurso contra a decisão da Jari.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 290 lista os casos de encerramento. Entre eles estão o julgamento do recurso contra a decisão da Jari e a falta de recurso no prazo. Também encerra o pagamento com reconhecimento da infração, sem defesa nem recurso.",
-  "pegadinha": "Supor que só o julgamento final encerra o processo.",
-  "conhecimento": "Encerram a via administrativa: julgamento em 2ª instância, falta de recurso no prazo ou pagamento com reconhecimento (art. 290).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-14",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "credenciamento de escolta",
-  "dificuldade": 5,
-  "enunciado": "No âmbito das rodovias e estradas federais, compete à PRF credenciar os serviços de escolta, bem como fiscalizar e adotar medidas de segurança relativas à remoção de veículos, à escolta e ao transporte de carga indivisível.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É a competência do art. 20, V. Além de fiscalizar, a PRF credencia quem presta o serviço de escolta de cargas.",
-  "pegadinha": "Atribuir o credenciamento ao órgão rodoviário.",
-  "conhecimento": "A PRF credencia os serviços de escolta (CTB, art. 20, V).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-15",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "suspensão e comunicação",
-  "dificuldade": 5,
-  "enunciado": "Aplicada pela PRF a suspensão do direito de dirigir prevista de forma específica para a infração, a penalidade deve ser comunicada ao Contran.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A PRF pode aplicar essa suspensão, mas a comunicação é feita ao órgão máximo executivo de trânsito da União (art. 20, XII), e não ao Contran, que é o órgão normativo.",
-  "pegadinha": "Só o destinatário da comunicação foi trocado.",
-  "conhecimento": "Suspensão aplicada pela PRF: comunicar ao órgão máximo executivo de trânsito da União (art. 20, XII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-16",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "patrimônio protegido pelo patrulhamento",
-  "dificuldade": 5,
-  "enunciado": "O patrulhamento ostensivo realizado pela PRF tem por objetivo preservar a ordem, a incolumidade das pessoas, o patrimônio da União e o de terceiros.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 20, II, inclui os dois patrimônios, o da União e o de terceiros. Terceiros são as outras pessoas, físicas ou jurídicas.",
-  "pegadinha": "Achar que a PRF protege só o patrimônio da União.",
-  "conhecimento": "Patrulhamento: ordem, incolumidade das pessoas, patrimônio da União e de terceiros (art. 20, II).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-17",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "estudos sobre sinistros",
-  "dificuldade": 5,
-  "enunciado": "Compete à PRF coletar dados estatísticos e elaborar estudos sobre sinistros de trânsito e suas causas, cabendo ao órgão rodoviário federal, com exclusividade, adotar medidas operacionais preventivas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A própria PRF adota ou indica as medidas operacionais preventivas e depois as encaminha ao órgão rodoviário federal (art. 20, VII). Não existe a exclusividade citada.",
-  "pegadinha": "A primeira parte é cópia da lei; o erro vem na divisão de tarefas.",
-  "conhecimento": "A PRF coleta dados, faz estudos e adota ou indica medidas preventivas (art. 20, VII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-18",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "poluentes e ruído",
-  "dificuldade": 5,
-  "enunciado": "Compete à PRF fiscalizar o nível de emissão de poluentes e ruído produzidos pelos veículos automotores ou pela sua carga e prestar apoio, quando solicitado, às ações específicas dos órgãos ambientais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o art. 20, XI. A fiscalização de poluentes e ruído nas rodovias federais é da PRF. Já o apoio às ações próprias dos órgãos ambientais depende de pedido.",
-  "pegadinha": "Pensar que o tema é só dos órgãos ambientais.",
-  "conhecimento": "Poluentes e ruído: fiscalização da PRF, com apoio aos órgãos ambientais quando solicitado (art. 20, XI).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-19",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "arrecadação de estadia e remoção",
-  "dificuldade": 5,
-  "enunciado": "Nas rodovias federais, a PRF arrecada as multas que aplica, mas os valores de estadia e remoção de veículos são arrecadados pelo órgão executivo rodoviário da União.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 20, III, dá à PRF a arrecadação das multas e também dos valores de estadia e remoção de veículos, objetos e animais, além dos de escolta de cargas superdimensionadas ou perigosas.",
-  "pegadinha": "Reconhecer a multa e duvidar do resto.",
-  "conhecimento": "A PRF arrecada multas e valores de estadia, remoção e escolta (art. 20, III).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-20",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "educação para o trânsito",
-  "dificuldade": 5,
-  "enunciado": "A participação da PRF em projetos e programas de educação e segurança deve seguir as diretrizes estabelecidas pelo Contran.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 20, IX, manda a PRF promover e participar desses projetos e programas de acordo com as diretrizes do Contran, que é o órgão normativo do sistema.",
-  "pegadinha": "Trocar o Contran pelo órgão máximo executivo.",
-  "conhecimento": "Programas de educação da PRF seguem as diretrizes do Contran (art. 20, IX).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-21",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "direito de vizinhança",
-  "dificuldade": 5,
-  "enunciado": "Constatada construção não autorizada na faixa da rodovia federal, cabe à PRF comunicar o fato ao órgão rodoviário, único competente para promover a interdição da obra.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A PRF deve zelar pelas normas do direito de vizinhança e promover ela mesma a interdição de construções e instalações não autorizadas (art. 20, VI). O que ela pede ao órgão rodoviário são medidas emergenciais.",
-  "pegadinha": "Confundir a interdição com o pedido de medidas emergenciais.",
-  "conhecimento": "A PRF promove a interdição de construções não autorizadas (art. 20, VI).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-22",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "integração para compensação de multas",
-  "dificuldade": 5,
-  "enunciado": "A integração da PRF a outros órgãos do Sistema Nacional de Trânsito, para arrecadação e compensação das multas que impõe, visa, entre outros fins, à unificação do licenciamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 20, X, aponta como finalidades a unificação do licenciamento e a simplificação e a rapidez das transferências de veículos e de prontuários entre as unidades da Federação.",
-  "pegadinha": "Achar que licenciamento não tem relação com a PRF.",
-  "conhecimento": "Integração da PRF: arrecadar e compensar multas, com vistas à unificação do licenciamento (art. 20, X).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-23",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "âmbito de atuação",
-  "dificuldade": 5,
-  "enunciado": "As competências atribuídas à PRF pelo CTB são exercidas nas rodovias federais, ao passo que nas estradas federais, por não serem pavimentadas, a fiscalização cabe à polícia militar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 20 fala em rodovias e estradas federais. O pavimento diferencia uma da outra, mas não muda a competência da PRF.",
-  "pegadinha": "A diferença entre estrada e rodovia é verdadeira, mas não serve para isso.",
-  "conhecimento": "A PRF atua nas rodovias e nas estradas federais (art. 20, caput).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-04-1-24",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Competências da PRF no CTB",
-  "subassunto": "suspensão por pontos",
-  "dificuldade": 5,
-  "enunciado": "Não se inclui entre as competências da PRF a aplicação da suspensão do direito de dirigir decorrente da soma de pontos do condutor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A PRF só aplica a suspensão prevista de forma específica para a infração, como nas infrações autossuspensivas (art. 20, XII). A suspensão por pontos é do órgão executivo de trânsito que mantém o registro da habilitação.",
-  "pegadinha": "Saber que a PRF suspende e esquecer em que casos.",
-  "conhecimento": "PRF: suspensão específica da infração, não a decorrente de pontos (art. 20, XII).",
   "origem": "inedita"
  }
 ];

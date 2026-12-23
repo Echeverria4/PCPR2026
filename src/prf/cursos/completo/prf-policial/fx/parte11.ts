@@ -3,6 +3,146 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_11: QuestaoCurso[] = [
  {
+  "id": "mn-penal-especial-10-1-06",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Concessionária de serviço público",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a atividade é típica da administração e se há contrato ou convênio.",
+  "enunciado": "O empregado de empresa concessionária de serviço público de transporte coletivo, que executa atividade típica da administração por meio de contrato, equipara-se a funcionário público para fins penais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O § 1º do art. 327 equipara a funcionário público quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade típica da administração pública. As concessionárias e permissionárias de serviços como transporte coletivo, coleta de lixo e energia executam serviço público por delegação e entram nessa regra.",
+  "pegadinha": "A natureza privada da empresa faz parecer que seus empregados são particulares comuns.",
+  "conhecimento": "Empresa contratada ou conveniada para atividade típica da administração: seus empregados são equiparados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-07",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Insignificância",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que o bem protegido inclui a moralidade administrativa.",
+  "enunciado": "Pela Súmula 599 do STJ, o princípio da insignificância aplica-se aos crimes contra a administração pública quando o prejuízo é ínfimo, já que o bem protegido nesses delitos é apenas o patrimônio público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Súmula 599 do STJ diz o contrário: o princípio da insignificância é inaplicável aos crimes contra a administração pública. O fundamento é que esses tipos protegem também a moralidade administrativa, que não se mede pelo valor do bem. O próprio STJ admite, em casos excepcionais, afastar a súmula diante de lesão ínfima.",
+  "pegadinha": "O valor pequeno do bem faz pensar em fato irrelevante.",
+  "conhecimento": "Súmula 599 do STJ: em regra, sem insignificância nos crimes contra a administração pública.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-08",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Perda do cargo e decisão motivada",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que esse efeito depende de fundamentação expressa.",
+  "enunciado": "A perda do cargo é efeito automático da condenação do funcionário a pena privativa de liberdade igual ou superior a 1 ano por crime praticado com violação de dever para com a administração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 92, I, prevê a perda do cargo, função ou mandato quando a pena é igual ou superior a 1 ano em crime com abuso de poder ou violação de dever para com a administração, ou superior a 4 anos nos demais casos. Nessa hipótese, o efeito não é automático: deve ser declarado de forma motivada na sentença.",
+  "pegadinha": "Os requisitos objetivos presentes parecem dispensar a decisão do juiz.",
+  "conhecimento": "Perda do cargo (art. 92, I): exige declaração motivada na sentença.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-09",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Perda do cargo em crime comum",
+  "dificuldade": 5,
+  "raciocinio": "Veja o tamanho da pena: acima de 4 anos dispensa o vínculo com o cargo.",
+  "enunciado": "O funcionário condenado a 5 anos de reclusão por crime sem qualquer relação com o cargo pode perder a função pública, desde que o juiz declare esse efeito de forma motivada na sentença.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 92, I, b, a perda do cargo, função ou mandato também cabe quando a pena privativa de liberdade aplicada é superior a 4 anos, em qualquer crime, ainda que sem abuso de poder ou violação de dever funcional. Como nos demais casos do inciso, exige declaração motivada na sentença.",
+  "pegadinha": "A falta de ligação com o cargo sugere que a função não pode ser atingida.",
+  "conhecimento": "Pena acima de 4 anos, em qualquer crime: perda do cargo possível, com decisão motivada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-10",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Defensor dativo",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte em nome de quem ele atua: aqui, no lugar do serviço público de defensoria.",
+  "enunciado": "O advogado nomeado como defensor dativo, em razão de convênio firmado com a defensoria pública para atuar onde ela não está presente, é considerado funcionário público para fins penais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STJ tem considerado funcionário público, nos termos do art. 327, o defensor dativo que atua por força de convênio com a defensoria pública, em local não atendido por ela. Ele exerce função pública de assistência jurídica, ainda que de forma transitória e sem vínculo de cargo. Por isso, pode responder por crime funcional.",
+  "pegadinha": "A atividade de advogado, em regra privada, faz parecer que ele atua como particular.",
+  "conhecimento": "Defensor dativo por convênio: funcionário público para fins penais (STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-11",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Estagiário de órgão público",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que o art. 327 aceita função transitória e sem cargo.",
+  "enunciado": "O estagiário de órgão público que se apropria de valores a que teve acesso em razão do estágio pode responder por crime funcional, pois exerce função pública, ainda que de forma transitória.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para o STJ, o estagiário que atua em órgão ou entidade pública exerce função pública e se enquadra no art. 327, que dispensa cargo efetivo, remuneração e permanência. Se, valendo-se das facilidades do estágio, apropria-se de valores sob guarda da administração, pode responder por peculato.",
+  "pegadinha": "O vínculo precário de aprendizado parece afastar a condição de funcionário.",
+  "conhecimento": "Estagiário de órgão público: funcionário público para fins penais (STJ).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-10-1-12",
+  "materia": "penal",
+  "aula": "penal-10",
+  "topico": "Conceito de funcionário público",
+  "subassunto": "Alcance do conceito",
+  "dificuldade": 5,
+  "raciocinio": "Veja se a lei especial traz conceito próprio; se não traz, use o art. 327.",
+  "enunciado": "O conceito de funcionário público do art. 327 do CP aplica-se também às leis penais especiais que usam essa expressão, salvo quando a própria lei especial traz definição diversa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 327 é norma penal explicativa: esclarece o sentido de funcionário público sempre que a expressão aparece no Código Penal ou em leis penais especiais. Só não se aplica quando a lei especial define o termo de outro modo, como faz a lei de abuso de autoridade ao conceituar agente público.",
+  "pegadinha": "Pensar que o conceito só vale dentro do Código Penal.",
+  "conhecimento": "Art. 327: norma explicativa, vale para o CP e para leis especiais, salvo definição própria.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-penal-especial-10-1-13",
   "materia": "penal",
   "aula": "penal-10",
@@ -3283,6 +3423,146 @@ export const FX_11: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-pt-02-3-01",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes de palavras: visão geral",
+  "subassunto": "numeral multiplicativo e fracionário",
+  "dificuldade": 5,
+  "raciocinio": "Dobro multiplica; um terço reparte.",
+  "enunciado": "Em “O peso da carga chegou ao dobro do permitido, e a equipe reteve um terço dos volumes”, “dobro” é numeral multiplicativo e “um terço” é numeral fracionário.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Numeral multiplicativo indica quantas vezes algo se multiplica: dobro, triplo, duplo. Numeral fracionário indica uma parte de um todo: meio, um terço, vinte avos. Por isso “dobro” é multiplicativo e “um terço” é fracionário.",
+  "pegadinha": "Chamar “dobro” de cardinal ou “um terço” de ordinal só porque lembram números da contagem.",
+  "conhecimento": "Multiplicativo: dobro, triplo. Fracionário: meio, um terço, avos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-3-02",
+  "materia": "pt",
+  "aula": "pt-02",
+  "topico": "Classes de palavras: visão geral",
+  "subassunto": "valor de um: quantidade ou ideia vaga",
+  "dificuldade": 5,
+  "raciocinio": "“Somente um” conta; “num plantão qualquer” é vago: classes diferentes.",
+  "enunciado": "Em “Somente um agente ficou no posto” e em “Num plantão qualquer, a viatura quebrou”, a palavra “um” indica quantidade nas duas frases, sendo numeral em ambas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na primeira frase, “um” indica quantidade (um só agente), então é numeral. Na segunda, “num” (em + um) indica algo vago, um plantão qualquer, então é artigo indefinido. A mesma forma muda de classe conforme o uso.",
+  "pegadinha": "Classificar a palavra pela forma, sem olhar o sentido na frase.",
+  "conhecimento": "“Um” que conta é numeral; “um” que indica algo vago é artigo indefinido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-3-03",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "verbo subentendido na comparação",
+  "dificuldade": 5,
+  "raciocinio": "Fiscaliza + (fiscaliza) subentendido = duas orações.",
+  "enunciado": "No período “O novo agente fiscaliza tanto quanto o veterano”, há duas orações, ainda que o segundo verbo não esteja escrito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Cada oração tem um verbo, e na comparação o segundo verbo costuma ficar subentendido: “tanto quanto o veterano (fiscaliza)”. Mesmo oculto, ele conta. Por isso o período tem duas orações.",
+  "pegadinha": "Contar só os verbos escritos e chamar o período de simples.",
+  "conhecimento": "Na comparação, o verbo subentendido também conta como oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-3-04",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "mandar seguido de infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Sujeitos diferentes (inspetor, motorista): dois verbos, duas orações.",
+  "enunciado": "Em “O inspetor mandou o motorista descer da cabine”, “mandou descer” forma locução verbal, de modo que o período é simples.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Mandar, deixar e fazer, e também ver, ouvir e sentir, seguidos de infinitivo, não formam locução verbal. Cada verbo tem seu sujeito: o inspetor mandou; o motorista desce. Então são duas orações, e o período é composto.",
+  "pegadinha": "Tratar “mandou descer” como locução só porque os verbos estão lado a lado.",
+  "conhecimento": "Mandar, deixar, fazer, ver, ouvir e sentir + infinitivo: duas orações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-3-05",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "realce com ser e que",
+  "dificuldade": 5,
+  "raciocinio": "Tirando o realce, sobra “A perícia encontrou o vestígio”: um verbo só.",
+  "enunciado": "O período “Foi a perícia que encontrou o vestígio” é composto, porque apresenta duas formas verbais: “foi” e “encontrou”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O “foi… que” aqui só realça um termo e pode sair sem prejuízo: “A perícia encontrou o vestígio”. Esse “ser + que” de realce não conta como oração. Sobra um verbo, então o período é simples.",
+  "pegadinha": "Contar o verbo “ser” do realce como se fosse uma oração.",
+  "conhecimento": "“Ser + que” de realce sai da frase e não conta na contagem de orações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-3-06",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Período composto e orações",
+  "subassunto": "subordinadas enfileiradas por e",
+  "dificuldade": 5,
+  "raciocinio": "Pediu o quê? Que revisasse e que enviasse: as duas completam o verbo.",
+  "enunciado": "Em “O chefe pediu que a equipe revisasse o laudo e que enviasse a cópia ao juízo”, as duas orações iniciadas por “que” continuam subordinadas, embora estejam unidas pela conjunção “e”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As duas orações com “que” completam o verbo “pediu”: pediu isto e aquilo. Elas são objetos de “pediu”, logo são subordinadas. O “e” só organiza as duas, sem torná-las independentes.",
+  "pegadinha": "Ver o “e” e concluir que as orações são coordenadas à principal.",
+  "conhecimento": "Duas subordinadas ligadas por “e” continuam subordinadas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-02-3-07",
+  "materia": "pt",
+  "aula": "pt-11",
+  "topico": "Regência verbal",
+  "subassunto": "esquecer com e sem pronome",
+  "dificuldade": 5,
+  "raciocinio": "Faltou o “se”: ou “esqueceu o número”, ou “esqueceu-se do número”.",
+  "enunciado": "Na frase “O agente esqueceu do número do lacre ao preencher o auto”, a regência segue a norma-padrão, pois o verbo “esquecer” pede a preposição “de”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com “esquecer”, é tudo ou nada: sem pronome e sem preposição (“esqueceu o número”) ou com pronome e com “de” (“esqueceu-se do número”). “Esqueceu do número”, sem o pronome, foge da norma-padrão.",
+  "pegadinha": "Aceitar o “de” sem perceber que falta o pronome “se”.",
+  "conhecimento": "Esquecer algo; esquecer-se de algo. Nunca “esqueceu de” sem o pronome.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-04-1-01",
   "materia": "pt",
   "aula": "pt-01",
@@ -5720,286 +6000,6 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "Localize “resistiram”. A que os técnicos resistiram? “À revisão dos cálculos” é o objeto indireto, grupo que completa o verbo com preposição. Dentro dele, o que seria revisto? “Dos cálculos” aponta o alvo da revisão e é complemento nominal.",
   "pegadinha": "O grupo inteiro e uma parte dele têm funções diferentes.",
   "conhecimento": "Um complemento nominal pode fazer parte de um termo que completa o verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-09",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Adjunto dentro de complemento nominal",
-  "dificuldade": 5,
-  "raciocinio": "Observe o alcance de “essas” dentro do grupo iniciado por “a”.",
-  "enunciado": "“Ainda é pequena a adesão a essas campanhas educativas.” Em “a essas campanhas educativas”, “essas” e “educativas” são adjuntos adnominais no interior de um complemento nominal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ache “é” e pergunte o que é pequeno. É a adesão. Adesão a quê? “A essas campanhas educativas” indica o alvo da adesão e é complemento nominal. “Essas” identifica as campanhas e “educativas” indica o tipo, por isso ambas são adjuntos adnominais.",
-  "pegadinha": "A função do conjunto não se estende a cada palavra.",
-  "conhecimento": "Palavras que determinam ou caracterizam um substantivo são adjuntos adnominais mesmo dentro de outro termo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-10",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Complemento nominal e adjunto adnominal",
-  "subassunto": "Ligação direta de complementos nominais",
-  "dificuldade": 5,
-  "raciocinio": "Verifique de que palavra depende cada grupo iniciado por “de”.",
-  "enunciado": "“Embora ciente do atraso, a coordenadora permaneceu confiante na entrega de todos os lotes.” O segmento “do atraso” é complemento nominal de “ciente”, e “de todos os lotes”, de “confiante”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “permaneceu” e pergunte de que a coordenadora estava ciente. “Do atraso” completa “ciente”. Confiante em quê? “Na entrega de todos os lotes” completa “confiante”. “De todos os lotes” é complemento nominal de “entrega”, pois indica o que seria entregue.",
-  "pegadinha": "Os dois termos são complementos nominais, mas o segundo se liga a um substantivo.",
-  "conhecimento": "Para identificar um complemento nominal, determine qual palavra tem o sentido completado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-11",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Meio e agente da passiva",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o canal de comunicação de quem enviou o aviso.",
-  "enunciado": "“Por rádio, foi transmitido aos barcos um alerta pelo operador de plantão.” O termo “por rádio” exerce a função de adjunto adverbial de meio, e “pelo operador de plantão”, a de agente da passiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “foi transmitido”. Quem transmitiu o alerta? O operador fez a transmissão e é o agente da passiva. Por que meio o aviso chegou aos barcos? “Por rádio” indica o canal usado e é adjunto adverbial de meio.",
-  "pegadinha": "As duas expressões começam com a mesma preposição, uma delas unida ao artigo.",
-  "conhecimento": "O agente pratica a ação e o adjunto de meio indica o recurso usado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-12",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Intensidade de um advérbio",
-  "dificuldade": 5,
-  "raciocinio": "Veja qual palavra tem seu grau alterado por “muito”.",
-  "enunciado": "“O alarme soou muito antes do início do teste.” Em “muito antes do início do teste”, o adjunto adverbial de intensidade “muito” modifica diretamente a forma verbal “soou”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ache “soou” e pergunte quando o alarme soou. Foi antes do teste. Quanto antes? “Muito” intensifica “antes”, palavra que indica tempo. Esse adjunto adverbial de intensidade mede a antecedência do sinal.",
-  "pegadinha": "É possível confundir a antecedência do toque com sua intensidade.",
-  "conhecimento": "Um adjunto adverbial de intensidade pode modificar outro advérbio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-13",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Tempo e especificação de substantivo",
-  "dificuldade": 5,
-  "raciocinio": "Compare a que se liga “de ontem” e a que se liga “ontem”.",
-  "enunciado": "“O boletim de ontem reproduz dados que a equipe coletou ontem.” Apenas a segunda ocorrência de “ontem” exerce, por si só, a função de adjunto adverbial de tempo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Observe “reproduz” e “coletou”. Qual boletim reproduz os dados? “De ontem” identifica o boletim e é adjunto adnominal, termo que especifica um nome. Quando a equipe coletou os dados? O último “ontem” situa a coleta no tempo e é adjunto adverbial.",
-  "pegadinha": "Uma referência a tempo pode servir para identificar um objeto.",
-  "conhecimento": "A expressão temporal que especifica um substantivo funciona como adjunto adnominal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-14",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Companhia e objeto indireto",
-  "dificuldade": 5,
-  "raciocinio": "Compare o sentido de contar com alguém com o de viajar em companhia de alguém.",
-  "enunciado": "“Contávamos com os guias para obter as licenças, mas viajamos com dois voluntários.” Os segmentos “com os guias” e “com dois voluntários” são adjuntos adverbiais de companhia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “contávamos” e “viajamos”. Com quem contávamos para obter as licenças? “Com os guias” completa o verbo no sentido de depender da ajuda de alguém e é objeto indireto. Em companhia de quem viajamos? Só “com dois voluntários” indica companhia e é adjunto adverbial.",
-  "pegadinha": "A menção aos guias pode sugerir companhia.",
-  "conhecimento": "O adjunto de companhia indica quem acompanha alguém na realização de uma ação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-15",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Agente introduzido por de e causa",
-  "dificuldade": 5,
-  "raciocinio": "Identifique quem admirava e por que admirava.",
-  "enunciado": "“Pela precisão dos traços, o desenhista era admirado de seus pares.” A expressão “pela precisão dos traços” indica causa, ao passo que “de seus pares” exerce a função de adjunto adnominal de “desenhista”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Reúna as palavras “era” e “admirado”. Quem admirava o desenhista? Seus pares, ou colegas, eram os agentes da passiva, os autores da ação. Por que o admiravam? “Pela precisão dos traços” indica o motivo e é adjunto adverbial de causa.",
-  "pegadinha": "A referência aos colegas pode sugerir uma relação de posse.",
-  "conhecimento": "O agente da passiva pode vir introduzido por “de” mesmo quando há outro termo iniciado por “por”.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-16",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Negação e tempo em orações distintas",
-  "dificuldade": 5,
-  "raciocinio": "Relacione cada advérbio ao fato que ele modifica.",
-  "enunciado": "“A cancela, informou o supervisor, não abriu quando o ônibus passou.” O adjunto adverbial de negação incide sobre “abriu”, e o de tempo “quando o ônibus passou” situa o fato negado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Separe “informou” de “abriu”. O que se nega, o aviso ou a abertura? “Não” nega a abertura e funciona como adjunto adverbial de negação. Quando a cancela deixou de abrir? “Quando o ônibus passou” indica o momento e funciona como adjunto adverbial de tempo.",
-  "pegadinha": "A fala do supervisor interrompe a descrição do fato negado.",
-  "conhecimento": "O adjunto adverbial deve ser relacionado ao fato cujo sentido modifica.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-17",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Percurso e agente da passiva",
-  "dificuldade": 5,
-  "raciocinio": "Separe o trajeto da equipe de quem a acompanhou.",
-  "enunciado": "“A equipe foi escoltada pelo túnel, de uma ponta a outra, por dois batedores.” Dos dois segmentos introduzidos pela preposição “por”, apenas “pelo túnel” funciona como adjunto adverbial de lugar.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ache “foi escoltada”. Por onde passou a equipe? “Pelo túnel” indica o percurso e é adjunto adverbial de lugar. Quem fez a escolta? “Por dois batedores” indica os responsáveis e é agente da passiva.",
-  "pegadinha": "O termo mais próximo do verbo indica o caminho percorrido.",
-  "conhecimento": "A circunstância de lugar pode indicar o caminho por onde se passa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-18",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Modo e intensidade",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se “bastante” se liga ao verbo ou à maneira de falar.",
-  "enunciado": "“Ao ler o comunicado, a porta-voz falou bastante pausadamente.” Os vocábulos “bastante” e “pausadamente” exercem a função de adjunto adverbial e exprimem a mesma circunstância.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “falou” e pergunte como a porta-voz falou. “Pausadamente” descreve o modo de falar. Até que ponto ela falou assim? “Bastante” indica intensidade. Ambos são adjuntos adverbiais, mas um indica modo e o outro indica grau.",
-  "pegadinha": "Os dois advérbios aparecem juntos depois do verbo.",
-  "conhecimento": "A função de adjunto adverbial admite diferentes valores de sentido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-19",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Causa e agente não expresso",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se o trecho informa quem tomou a decisão.",
-  "enunciado": "“Por falta de inscritos, foram canceladas as oficinas que começariam amanhã.” A oração em que ocorre “foram canceladas” contém adjunto adverbial de causa e não apresenta agente da passiva expresso.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ache “foram canceladas”. Por que houve o cancelamento? “Por falta de inscritos” dá o motivo e é adjunto adverbial de causa. Quem cancelou as oficinas? O texto não identifica o agente da passiva, isto é, quem praticou a ação.",
-  "pegadinha": "Os inscritos são mencionados sem que se atribua a eles o cancelamento.",
-  "conhecimento": "A indicação da causa de uma ação pode ocorrer sem a identificação de quem a praticou.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-20",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Lugar e objeto indireto com a mesma preposição",
-  "dificuldade": 5,
-  "raciocinio": "Observe a diferença entre o local da decisão e aquilo em que se confia.",
-  "enunciado": "“Mesmo na sala de controle, onde havia monitores, o supervisor confiava nos relatos da equipe.” O termo “na sala de controle” é adjunto adverbial de lugar, assim como “nos relatos da equipe”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “confiava”. Onde estava o supervisor? “Na sala de controle” situa o fato e é adjunto adverbial de lugar. Em que ele confiava? “Nos relatos da equipe” completa o verbo com preposição e é objeto indireto.",
-  "pegadinha": "“Na” e “nos” contêm a mesma preposição.",
-  "conhecimento": "O objeto indireto completa o sentido do verbo, enquanto o adjunto de lugar situa o fato no espaço.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-3-21",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Adjunto adverbial e agente da passiva",
-  "subassunto": "Intensidade de adjetivo e quantidade de substantivo",
-  "dificuldade": 5,
-  "raciocinio": "Identifique a palavra modificada em cada uso de “pouco”.",
-  "enunciado": "“Havia pouca luz na galeria, e os degraus eram pouco visíveis.” Em contraste com “pouca”, que exerce função de adjunto adnominal, “pouco” funciona como adjunto adverbial de intensidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Observe “havia” e “eram”. Que quantidade de luz havia? “Pouca” determina a quantidade de luz e é adjunto adnominal, pois acompanha o substantivo. Em que grau os degraus eram visíveis? “Pouco” reduz o grau da qualidade “visíveis” e é adjunto adverbial de intensidade.",
-  "pegadinha": "A ideia de quantidade aproxima palavras que modificam termos diferentes.",
-  "conhecimento": "A intensidade de uma qualidade pode ser indicada por um adjunto adverbial.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-4-01",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Aposto e vocativo",
-  "subassunto": "Referente do aposto explicativo",
-  "dificuldade": 5,
-  "raciocinio": "Identifique quem exerce a função indicada entre vírgulas.",
-  "enunciado": "“A assinatura de Lia, única testemunha do acidente, mal aparecia no papel.” O aposto explicativo intercalado refere-se ao núcleo do sujeito de “aparecia”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “aparecia”. O que mal aparecia no papel? A assinatura, palavra central do sujeito. Quem testemunhou o acidente foi Lia, e é esse nome que o aposto explica.",
-  "pegadinha": "O nome explicado está dentro do sujeito, mas não é sua palavra central.",
-  "conhecimento": "O aposto explicativo pode esclarecer um nome que acompanha o núcleo do sujeito.",
   "origem": "inedita"
  }
 ];

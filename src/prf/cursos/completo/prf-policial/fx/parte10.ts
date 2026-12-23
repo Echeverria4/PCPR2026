@@ -1643,6 +1643,146 @@ export const FX_10: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-especial-x12-3-01",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "balanço de ônibus com motor dianteiro",
+  "dificuldade": 5,
+  "raciocinio": "0,71 × 5,00 = 3,55; como 3,50 não passa de 3,55, o balanço é admitido.",
+  "enunciado": "Um ônibus de motor dianteiro tem 5,00 m de distância entre eixos e balanço traseiro de 3,50 m. Pela norma geral do Contran sobre pesos e dimensões, esse balanço está dentro do limite admitido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Para ônibus de motor dianteiro, o balanço traseiro pode chegar a 71% da distância entre os eixos (Res. Contran 882/2021). 71% de 5,00 m dá 3,55 m. Como 3,50 m é menor que 3,55 m, o ônibus está dentro do limite.",
+  "pegadinha": "Aplicar ao ônibus o limite de 60% e o teto de 3,50 m, que são do veículo de carga.",
+  "conhecimento": "Balanço de ônibus: motor traseiro 62%, central 66%, dianteiro 71% da distância entre eixos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-3-02",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "teto do balanço traseiro de carga",
+  "dificuldade": 5,
+  "raciocinio": "0,60 × 7,00 = 4,20, que passa de 3,50; vale o teto de 3,50 m.",
+  "enunciado": "Num caminhão não articulado com 7,00 m de distância entre eixos, o balanço traseiro pode chegar a 4,20 m, pois o limite para o veículo de carga é de 60% dessa distância.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os 60% da distância entre eixos valem, mas com um teto: o balanço traseiro do veículo de carga não articulado não pode passar de 3,50 m (Res. Contran 882/2021). 60% de 7,00 m dá 4,20 m, acima do teto. O máximo para esse caminhão é 3,50 m.",
+  "pegadinha": "Fazer só a conta dos 60% e esquecer o teto de 3,50 m.",
+  "conhecimento": "Veículo de carga não articulado: 60% da distância entre eixos, nunca acima de 3,50 m.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-3-03",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "ordem dos percentuais por posição do motor",
+  "dificuldade": 5,
+  "raciocinio": "66% fica entre 62% e 71%, como diz o item.",
+  "enunciado": "Com a mesma distância entre eixos, o ônibus de motor central pode ter balanço traseiro maior que o do ônibus de motor traseiro e menor que o do ônibus de motor dianteiro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os limites do balanço traseiro dos ônibus crescem conforme o motor fica mais à frente: 62% com motor traseiro, 66% com motor central e 71% com motor dianteiro, sempre sobre a distância entre eixos (Res. Contran 882/2021). Com a mesma distância, o motor central fica no meio.",
+  "pegadinha": "Inverter a ordem, achando que o motor traseiro permite o maior balanço.",
+  "conhecimento": "62% (traseiro) < 66% (central) < 71% (dianteiro).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-3-04",
+  "materia": "transito",
+  "aula": "transito-15",
+  "topico": "Dimensões dos veículos",
+  "subassunto": "base de cálculo do balanço traseiro",
+  "dificuldade": 5,
+  "raciocinio": "A base da conta é a distância entre eixos; o item inverte.",
+  "enunciado": "Os percentuais que limitam o balanço traseiro dos ônibus são calculados sobre o comprimento total do veículo, e não sobre a distância entre os eixos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A norma do Contran calcula o limite do balanço traseiro sobre a distância entre os eixos, tanto no ônibus (62%, 66% ou 71%) quanto no veículo de carga (60%). O comprimento total não é a base dessa conta (Res. Contran 882/2021).",
+  "pegadinha": "Trocar a distância entre eixos pelo comprimento total do veículo.",
+  "conhecimento": "Balanço traseiro: percentual da distância entre eixos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-3-05",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Preferência de passagem e cruzamentos",
+  "subassunto": "regra da direita diante de bicicleta",
+  "dificuldade": 5,
+  "raciocinio": "A bicicleta é veículo e vem pela direita; a preferência é dela.",
+  "enunciado": "Em cruzamento não sinalizado de duas vias locais, o motorista de um automóvel deve deixar passar a bicicleta que se aproxima pela direita dele, pois a regra da direita vale para qualquer veículo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Sem sinalização, e sem rodovia ou rotatória no cruzamento, tem preferência quem vem pela direita do condutor (CTB, art. 29, III, c). A bicicleta é veículo para o CTB, então a regra também vale para ela.",
+  "pegadinha": "Achar que o veículo motorizado ou maior sempre passa primeiro.",
+  "conhecimento": "Local não sinalizado, fora de rodovia e de rotatória: passa quem vem pela direita, seja qual for o veículo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-3-06",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Infrações de habilitação e de condutor",
+  "subassunto": "celular na mão do condutor",
+  "dificuldade": 5,
+  "raciocinio": "Segurar o celular é gravíssima, não média; o item iguala o que a lei separa.",
+  "enunciado": "O condutor flagrado segurando o telefone celular enquanto dirige comete infração média, a mesma natureza da infração de quem dirige usando fones de ouvido ligados a aparelho de som.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Segurar ou manusear o celular ao dirigir é infração gravíssima (CTB, art. 252, V, com o parágrafo único). Média é a infração de dirigir com fones ligados a aparelho sonoro (art. 252, VI). As duas condutas têm naturezas diferentes.",
+  "pegadinha": "Juntar as duas condutas do art. 252 numa só natureza.",
+  "conhecimento": "Celular na mão: gravíssima. Fone ligado a aparelho de som: média.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-x12-3-07",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Crimes de trânsito: disposições gerais e penas",
+  "subassunto": "suspensão x proibição de obter o documento",
+  "dificuldade": 5,
+  "raciocinio": "Sem documento não há o que suspender; cabe a proibição.",
+  "enunciado": "Ao réu que ainda não tem permissão para dirigir nem habilitação, o juiz não aplica a suspensão prevista nos crimes de trânsito, mas pode aplicar a proibição de obter o documento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O CTB prevê duas formas dessa pena (art. 292): a suspensão serve para quem já tem PPD ou CNH; a proibição de se obter o documento serve para quem ainda não tem. Por isso, ao réu sem documento, cabe a proibição.",
+  "pegadinha": "Achar que a suspensão alcança quem nunca teve habilitação.",
+  "conhecimento": "Tem documento: suspensão. Não tem: proibição de obter.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-especial-x15-1-01",
   "materia": "transito",
   "aula": "transito-16",
@@ -5860,146 +6000,6 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "O § 2º do art. 327 lista os ocupantes de cargo em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público. A entidade paraestatal não está no rol, e o empregado sem função de direção também fica fora: não se amplia causa de aumento por analogia.",
   "pegadinha": "Achar que toda pessoa equiparada a funcionário também recebe o aumento.",
   "conhecimento": "Aumento de 1/3: comissão, direção ou assessoramento na administração direta, sociedade de economia mista, empresa pública ou fundação pública.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-06",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Conceito de funcionário público",
-  "subassunto": "Concessionária de serviço público",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se a atividade é típica da administração e se há contrato ou convênio.",
-  "enunciado": "O empregado de empresa concessionária de serviço público de transporte coletivo, que executa atividade típica da administração por meio de contrato, equipara-se a funcionário público para fins penais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O § 1º do art. 327 equipara a funcionário público quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade típica da administração pública. As concessionárias e permissionárias de serviços como transporte coletivo, coleta de lixo e energia executam serviço público por delegação e entram nessa regra.",
-  "pegadinha": "A natureza privada da empresa faz parecer que seus empregados são particulares comuns.",
-  "conhecimento": "Empresa contratada ou conveniada para atividade típica da administração: seus empregados são equiparados.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-07",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Conceito de funcionário público",
-  "subassunto": "Insignificância",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que o bem protegido inclui a moralidade administrativa.",
-  "enunciado": "Pela Súmula 599 do STJ, o princípio da insignificância aplica-se aos crimes contra a administração pública quando o prejuízo é ínfimo, já que o bem protegido nesses delitos é apenas o patrimônio público.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A Súmula 599 do STJ diz o contrário: o princípio da insignificância é inaplicável aos crimes contra a administração pública. O fundamento é que esses tipos protegem também a moralidade administrativa, que não se mede pelo valor do bem. O próprio STJ admite, em casos excepcionais, afastar a súmula diante de lesão ínfima.",
-  "pegadinha": "O valor pequeno do bem faz pensar em fato irrelevante.",
-  "conhecimento": "Súmula 599 do STJ: em regra, sem insignificância nos crimes contra a administração pública.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-08",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Conceito de funcionário público",
-  "subassunto": "Perda do cargo e decisão motivada",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que esse efeito depende de fundamentação expressa.",
-  "enunciado": "A perda do cargo é efeito automático da condenação do funcionário a pena privativa de liberdade igual ou superior a 1 ano por crime praticado com violação de dever para com a administração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 92, I, prevê a perda do cargo, função ou mandato quando a pena é igual ou superior a 1 ano em crime com abuso de poder ou violação de dever para com a administração, ou superior a 4 anos nos demais casos. Nessa hipótese, o efeito não é automático: deve ser declarado de forma motivada na sentença.",
-  "pegadinha": "Os requisitos objetivos presentes parecem dispensar a decisão do juiz.",
-  "conhecimento": "Perda do cargo (art. 92, I): exige declaração motivada na sentença.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-09",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Conceito de funcionário público",
-  "subassunto": "Perda do cargo em crime comum",
-  "dificuldade": 5,
-  "raciocinio": "Veja o tamanho da pena: acima de 4 anos dispensa o vínculo com o cargo.",
-  "enunciado": "O funcionário condenado a 5 anos de reclusão por crime sem qualquer relação com o cargo pode perder a função pública, desde que o juiz declare esse efeito de forma motivada na sentença.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Pelo art. 92, I, b, a perda do cargo, função ou mandato também cabe quando a pena privativa de liberdade aplicada é superior a 4 anos, em qualquer crime, ainda que sem abuso de poder ou violação de dever funcional. Como nos demais casos do inciso, exige declaração motivada na sentença.",
-  "pegadinha": "A falta de ligação com o cargo sugere que a função não pode ser atingida.",
-  "conhecimento": "Pena acima de 4 anos, em qualquer crime: perda do cargo possível, com decisão motivada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-10",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Conceito de funcionário público",
-  "subassunto": "Defensor dativo",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte em nome de quem ele atua: aqui, no lugar do serviço público de defensoria.",
-  "enunciado": "O advogado nomeado como defensor dativo, em razão de convênio firmado com a defensoria pública para atuar onde ela não está presente, é considerado funcionário público para fins penais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O STJ tem considerado funcionário público, nos termos do art. 327, o defensor dativo que atua por força de convênio com a defensoria pública, em local não atendido por ela. Ele exerce função pública de assistência jurídica, ainda que de forma transitória e sem vínculo de cargo. Por isso, pode responder por crime funcional.",
-  "pegadinha": "A atividade de advogado, em regra privada, faz parecer que ele atua como particular.",
-  "conhecimento": "Defensor dativo por convênio: funcionário público para fins penais (STJ).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-11",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Conceito de funcionário público",
-  "subassunto": "Estagiário de órgão público",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que o art. 327 aceita função transitória e sem cargo.",
-  "enunciado": "O estagiário de órgão público que se apropria de valores a que teve acesso em razão do estágio pode responder por crime funcional, pois exerce função pública, ainda que de forma transitória.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Para o STJ, o estagiário que atua em órgão ou entidade pública exerce função pública e se enquadra no art. 327, que dispensa cargo efetivo, remuneração e permanência. Se, valendo-se das facilidades do estágio, apropria-se de valores sob guarda da administração, pode responder por peculato.",
-  "pegadinha": "O vínculo precário de aprendizado parece afastar a condição de funcionário.",
-  "conhecimento": "Estagiário de órgão público: funcionário público para fins penais (STJ).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-10-1-12",
-  "materia": "penal",
-  "aula": "penal-10",
-  "topico": "Conceito de funcionário público",
-  "subassunto": "Alcance do conceito",
-  "dificuldade": 5,
-  "raciocinio": "Veja se a lei especial traz conceito próprio; se não traz, use o art. 327.",
-  "enunciado": "O conceito de funcionário público do art. 327 do CP aplica-se também às leis penais especiais que usam essa expressão, salvo quando a própria lei especial traz definição diversa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 327 é norma penal explicativa: esclarece o sentido de funcionário público sempre que a expressão aparece no Código Penal ou em leis penais especiais. Só não se aplica quando a lei especial define o termo de outro modo, como faz a lei de abuso de autoridade ao conceituar agente público.",
-  "pegadinha": "Pensar que o conceito só vale dentro do Código Penal.",
-  "conhecimento": "Art. 327: norma explicativa, vale para o CP e para leis especiais, salvo definição própria.",
   "origem": "inedita"
  }
 ];

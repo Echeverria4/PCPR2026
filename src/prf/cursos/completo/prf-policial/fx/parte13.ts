@@ -3,6 +3,272 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_13: QuestaoCurso[] = [
  {
+  "id": "mn-transito-04-1-11",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "recurso apresentado no domicílio",
+  "dificuldade": 5,
+  "enunciado": "Se a infração for cometida em localidade diversa daquela do licenciamento do veículo, o recurso poderá ser apresentado ao órgão de trânsito da residência do infrator, que o remeterá à autoridade que impôs a penalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 287 facilita a defesa de quem mora longe do lugar da infração. O órgão da residência só recebe e encaminha. Quem puniu continua sendo o responsável pelo processo.",
+  "pegadinha": "Achar que o órgão do domicílio passa a julgar o recurso.",
+  "conhecimento": "Infração em outra localidade: o recurso pode ser entregue no órgão do domicílio (art. 287).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-12",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "informações pedidas pela Jari",
+  "dificuldade": 5,
+  "enunciado": "Entre as competências da Jari está a de anular de ofício as autuações em que observar problemas que se repitam sistematicamente, ainda que não tenha havido recurso.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Jari julga recursos. Quando percebe problemas que se repetem nas autuações, ela encaminha a informação aos órgãos de trânsito (art. 17, III). Não há previsão de anular autuação sem recurso.",
+  "pegadinha": "O começo lembra o texto da lei, mas a providência é outra.",
+  "conhecimento": "Jari: julga recursos, pede informações e comunica problemas repetidos (art. 17).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-13",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "encerramento da instância administrativa",
+  "dificuldade": 5,
+  "enunciado": "A falta de interposição de recurso no prazo legal encerra a instância administrativa de julgamento da penalidade, assim como a encerra o julgamento do recurso contra a decisão da Jari.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 290 lista os casos de encerramento. Entre eles estão o julgamento do recurso contra a decisão da Jari e a falta de recurso no prazo. Também encerra o pagamento com reconhecimento da infração, sem defesa nem recurso.",
+  "pegadinha": "Supor que só o julgamento final encerra o processo.",
+  "conhecimento": "Encerram a via administrativa: julgamento em 2ª instância, falta de recurso no prazo ou pagamento com reconhecimento (art. 290).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-14",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "credenciamento de escolta",
+  "dificuldade": 5,
+  "enunciado": "No âmbito das rodovias e estradas federais, compete à PRF credenciar os serviços de escolta, bem como fiscalizar e adotar medidas de segurança relativas à remoção de veículos, à escolta e ao transporte de carga indivisível.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É a competência do art. 20, V. Além de fiscalizar, a PRF credencia quem presta o serviço de escolta de cargas.",
+  "pegadinha": "Atribuir o credenciamento ao órgão rodoviário.",
+  "conhecimento": "A PRF credencia os serviços de escolta (CTB, art. 20, V).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-15",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "suspensão e comunicação",
+  "dificuldade": 5,
+  "enunciado": "Aplicada pela PRF a suspensão do direito de dirigir prevista de forma específica para a infração, a penalidade deve ser comunicada ao Contran.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A PRF pode aplicar essa suspensão, mas a comunicação é feita ao órgão máximo executivo de trânsito da União (art. 20, XII), e não ao Contran, que é o órgão normativo.",
+  "pegadinha": "Só o destinatário da comunicação foi trocado.",
+  "conhecimento": "Suspensão aplicada pela PRF: comunicar ao órgão máximo executivo de trânsito da União (art. 20, XII).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-16",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "patrimônio protegido pelo patrulhamento",
+  "dificuldade": 5,
+  "enunciado": "O patrulhamento ostensivo realizado pela PRF tem por objetivo preservar a ordem, a incolumidade das pessoas, o patrimônio da União e o de terceiros.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 20, II, inclui os dois patrimônios, o da União e o de terceiros. Terceiros são as outras pessoas, físicas ou jurídicas.",
+  "pegadinha": "Achar que a PRF protege só o patrimônio da União.",
+  "conhecimento": "Patrulhamento: ordem, incolumidade das pessoas, patrimônio da União e de terceiros (art. 20, II).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-17",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "estudos sobre sinistros",
+  "dificuldade": 5,
+  "enunciado": "Compete à PRF coletar dados estatísticos e elaborar estudos sobre sinistros de trânsito e suas causas, cabendo ao órgão rodoviário federal, com exclusividade, adotar medidas operacionais preventivas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A própria PRF adota ou indica as medidas operacionais preventivas e depois as encaminha ao órgão rodoviário federal (art. 20, VII). Não existe a exclusividade citada.",
+  "pegadinha": "A primeira parte é cópia da lei; o erro vem na divisão de tarefas.",
+  "conhecimento": "A PRF coleta dados, faz estudos e adota ou indica medidas preventivas (art. 20, VII).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-18",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "poluentes e ruído",
+  "dificuldade": 5,
+  "enunciado": "Compete à PRF fiscalizar o nível de emissão de poluentes e ruído produzidos pelos veículos automotores ou pela sua carga e prestar apoio, quando solicitado, às ações específicas dos órgãos ambientais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "É o art. 20, XI. A fiscalização de poluentes e ruído nas rodovias federais é da PRF. Já o apoio às ações próprias dos órgãos ambientais depende de pedido.",
+  "pegadinha": "Pensar que o tema é só dos órgãos ambientais.",
+  "conhecimento": "Poluentes e ruído: fiscalização da PRF, com apoio aos órgãos ambientais quando solicitado (art. 20, XI).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-19",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "arrecadação de estadia e remoção",
+  "dificuldade": 5,
+  "enunciado": "Nas rodovias federais, a PRF arrecada as multas que aplica, mas os valores de estadia e remoção de veículos são arrecadados pelo órgão executivo rodoviário da União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 20, III, dá à PRF a arrecadação das multas e também dos valores de estadia e remoção de veículos, objetos e animais, além dos de escolta de cargas superdimensionadas ou perigosas.",
+  "pegadinha": "Reconhecer a multa e duvidar do resto.",
+  "conhecimento": "A PRF arrecada multas e valores de estadia, remoção e escolta (art. 20, III).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-20",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "educação para o trânsito",
+  "dificuldade": 5,
+  "enunciado": "A participação da PRF em projetos e programas de educação e segurança deve seguir as diretrizes estabelecidas pelo Contran.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 20, IX, manda a PRF promover e participar desses projetos e programas de acordo com as diretrizes do Contran, que é o órgão normativo do sistema.",
+  "pegadinha": "Trocar o Contran pelo órgão máximo executivo.",
+  "conhecimento": "Programas de educação da PRF seguem as diretrizes do Contran (art. 20, IX).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-21",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "direito de vizinhança",
+  "dificuldade": 5,
+  "enunciado": "Constatada construção não autorizada na faixa da rodovia federal, cabe à PRF comunicar o fato ao órgão rodoviário, único competente para promover a interdição da obra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A PRF deve zelar pelas normas do direito de vizinhança e promover ela mesma a interdição de construções e instalações não autorizadas (art. 20, VI). O que ela pede ao órgão rodoviário são medidas emergenciais.",
+  "pegadinha": "Confundir a interdição com o pedido de medidas emergenciais.",
+  "conhecimento": "A PRF promove a interdição de construções não autorizadas (art. 20, VI).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-22",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "integração para compensação de multas",
+  "dificuldade": 5,
+  "enunciado": "A integração da PRF a outros órgãos do Sistema Nacional de Trânsito, para arrecadação e compensação das multas que impõe, visa, entre outros fins, à unificação do licenciamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 20, X, aponta como finalidades a unificação do licenciamento e a simplificação e a rapidez das transferências de veículos e de prontuários entre as unidades da Federação.",
+  "pegadinha": "Achar que licenciamento não tem relação com a PRF.",
+  "conhecimento": "Integração da PRF: arrecadar e compensar multas, com vistas à unificação do licenciamento (art. 20, X).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-23",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "âmbito de atuação",
+  "dificuldade": 5,
+  "enunciado": "As competências atribuídas à PRF pelo CTB são exercidas nas rodovias federais, ao passo que nas estradas federais, por não serem pavimentadas, a fiscalização cabe à polícia militar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 20 fala em rodovias e estradas federais. O pavimento diferencia uma da outra, mas não muda a competência da PRF.",
+  "pegadinha": "A diferença entre estrada e rodovia é verdadeira, mas não serve para isso.",
+  "conhecimento": "A PRF atua nas rodovias e nas estradas federais (art. 20, caput).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-04-1-24",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Competências da PRF no CTB",
+  "subassunto": "suspensão por pontos",
+  "dificuldade": 5,
+  "enunciado": "Não se inclui entre as competências da PRF a aplicação da suspensão do direito de dirigir decorrente da soma de pontos do condutor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A PRF só aplica a suspensão prevista de forma específica para a infração, como nas infrações autossuspensivas (art. 20, XII). A suspensão por pontos é do órgão executivo de trânsito que mantém o registro da habilitação.",
+  "pegadinha": "Saber que a PRF suspende e esquecer em que casos.",
+  "conhecimento": "PRF: suspensão específica da infração, não a decorrente de pontos (art. 20, XII).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-transito-05-1-01",
   "materia": "transito",
   "aula": "transito-05",
