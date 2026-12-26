@@ -11,10 +11,12 @@ import {
 } from "./concursos2027";
 import QuadroMaterias, { BarraAvanco, SIMBOLO, TEXTO_COBRE, useAvancoPrf, type Avanco } from "./QuadroMaterias";
 import { Emoji } from "../icones/Emoji";
+import RadarConcursos from "./RadarConcursos";
 
 /*
- * Aba Concursos 2027 da Central (pedido de 22/11/26): o que se estuda pela PRF Policial e serve para a PMPR, a
- * Polícia Penal Federal e a Polícia Penal do Paraná, matéria por matéria. ?materia=<id> abre a matéria pedida.
+ * Aba Concursos 2027 da Central. No topo, o radar de concursos com as notícias (pedido de 26/12/26; prioridade PPPR e
+ * PRF). Depois, o que se estuda pela PRF Policial e serve para a PMPR, a Polícia Penal Federal e a Polícia Penal do
+ * Paraná, matéria por matéria (pedido de 22/11/26). ?materia=<id> abre a matéria pedida.
  */
 
 const NOME = Object.fromEntries(CONCURSOS.map((c) => [c.id, c.nome])) as Record<string, string>;
@@ -58,9 +60,19 @@ export default function Concursos({ onAbrir }: { onAbrir: AbrirCurso }) {
   return (
     <div className="cq-pagina">
       <p className="cx-intro">
-        Você estuda pela PRF Policial. Aqui está o que dessas matérias cai também na PM do Paraná, na Polícia Penal
-        Federal e na Polícia Penal do Paraná, e as matérias que só os outros cobram, como História e Geografia na PMPR.
-        Tudo saiu do último edital de cada concurso: quando sair o edital novo, pode mudar.
+        Prioridade agora: Polícia Penal do Paraná e PRF. Você estuda pela PRF Policial 2, e o mesmo material serve para
+        os outros concursos. Primeiro vêm as notícias de cada concurso; depois, matéria por matéria, o que cai em cada
+        um.
+      </p>
+
+      <RadarConcursos onQuadro={() => document.getElementById("cq-quadro")?.scrollIntoView({ block: "start", behavior: "smooth" })} />
+
+      <h2 className="cq-subtitulo rd-divisa">
+        <Emoji e="📚" /> Matérias em comum
+      </h2>
+      <p className="cq-texto-fraco">
+        O que da PRF cai também na PM do Paraná, na Polícia Penal Federal e na Polícia Penal do Paraná. Tudo saiu do
+        último edital de cada concurso: quando sair o edital novo, pode mudar.
       </p>
 
       <section className="cx-card cq-destaque">
@@ -74,7 +86,7 @@ export default function Concursos({ onAbrir }: { onAbrir: AbrirCurso }) {
         <TotalEmTodos avanco={avanco} />
       </section>
 
-      <h2 className="cq-subtitulo">Os concursos</h2>
+      <h2 className="cq-subtitulo">As provas do quadro</h2>
       <div className="cq-concursos cq-quatro">
         {CONCURSOS.map((c) => {
           const n = contagem(c.id);
@@ -98,7 +110,7 @@ export default function Concursos({ onAbrir }: { onAbrir: AbrirCurso }) {
         })}
       </div>
 
-      <section className="cx-card">
+      <section id="cq-quadro" className="cx-card">
         <div className="cx-card-topo">
           <h2 className="cx-card-titulo">
             <Emoji e="✅" /> Quadro das matérias

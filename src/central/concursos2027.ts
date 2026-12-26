@@ -30,7 +30,7 @@ export const CONCURSOS: Concurso[] = [
     nome: "PRF Policial",
     edital: "Último edital: 2021 · Cebraspe",
     prova: "120 itens de certo ou errado + discursiva",
-    previsao: "Pode sair no 1º semestre de 2027",
+    previsao: "Autorização esperada para o início de 2027; edital sem data",
     dica: "É o curso que você estuda: tudo do quadro vem daqui.",
   },
   {
@@ -48,7 +48,7 @@ export const CONCURSOS: Concurso[] = [
     nome: "Polícia Penal Federal",
     edital: "Último edital: 2020 · Cebraspe (cargo de Agente Federal de Execução Penal)",
     prova: "120 itens de certo ou errado (30 básicos, 50 específicos e 40 complementares) + discursiva",
-    previsao: "Previsto para o início de 2027",
+    previsao: "Plano do órgão: edital até maio de 2027 (falta autorização)",
     dica: "Mesma banca e mesmo tipo de prova da PRF: o treino da PRF serve direto.",
   },
   {
@@ -57,7 +57,7 @@ export const CONCURSOS: Concurso[] = [
     nome: "Polícia Penal do Paraná",
     edital: "Último edital: 2024 · Instituto AOCP",
     prova: "75 questões de A a E (10 de Português, 10 de RLM, 5 de Informática e 50 específicas)",
-    previsao: "Previsto para o início de 2027",
+    previsao: "Orçamento de 2027 prevê 997 vagas; edital sem data",
     dica: "Questões de A a E: as provas de outras bancas no treino ajudam a pegar o jeito.",
   },
 ];

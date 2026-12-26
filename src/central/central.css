@@ -2573,6 +2573,118 @@
   margin-top: 20px;
 }
 
+/* ---------- radar de concursos (aba Concursos 2027) ---------- */
+
+.rd-topo {
+  box-shadow: inset 3px 0 0 var(--ouro-forte);
+}
+
+.rd-topo p {
+  margin: 8px 0 0;
+}
+
+.rd-bloco > .cq-texto-fraco {
+  margin: -4px 0 10px;
+}
+
+.cq-concursos.rd-dois {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+}
+
+.rd-cartao {
+  display: flex;
+  flex-direction: column;
+}
+
+.rd-destaque {
+  border-color: var(--ouro-forte);
+}
+
+.cq-concurso .rd-fase {
+  font-family: var(--fonte-cond);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--texto);
+}
+
+.cq-concurso .rd-situacao {
+  color: var(--texto);
+}
+
+.rd-noticias,
+.rd-detalhes {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 6px;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--texto-fraco);
+}
+
+.rd-detalhes {
+  padding-left: 1.1em;
+  list-style: disc;
+}
+
+.rd-quando {
+  font-weight: 700;
+  color: var(--texto);
+}
+
+.rd-fonte {
+  color: var(--ouro-forte);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.cq-concurso .rd-prf {
+  color: var(--texto);
+}
+
+.rd-prf strong {
+  color: var(--verde);
+}
+
+.rd-mais {
+  margin-top: 8px;
+  font-size: 0.85rem;
+}
+
+.rd-mais > summary {
+  cursor: pointer;
+  color: var(--ouro-forte);
+  font-weight: 700;
+}
+
+.rd-mais > summary:focus-visible,
+.rd-fonte:focus-visible,
+.rd-acoes a:focus-visible {
+  outline: 2px solid var(--ouro-forte);
+  outline-offset: 2px;
+}
+
+.cq-concurso .rd-acoes {
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.rd-acoes a {
+  text-decoration: none;
+}
+
+.rd-acoes a:hover {
+  text-decoration: underline;
+}
+
+.rd-divisa {
+  margin-top: 34px;
+  padding-top: 18px;
+  border-top: 1px solid var(--borda);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .cq-materia > summary::after {
     transition: none;
