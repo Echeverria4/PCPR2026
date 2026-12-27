@@ -2517,3 +2517,101 @@
 .rd-acoes a:hover {
   text-decoration: underline;
 }
+
+/* cabeçalho do cartão com o brasão da instituição + manchetes ao vivo (26/12/26) */
+.rd-cabeca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rd-cabeca-texto {
+  flex: 1;
+  min-width: 0;
+}
+
+.rd-cabeca h3 {
+  margin: 0;
+}
+
+.cq-concurso .rd-cabeca .rd-fase {
+  margin-top: 4px;
+}
+
+.rd-brasao {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  padding: 4px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #f6f3ea;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.rd-destaque .rd-brasao {
+  width: 58px;
+  height: 58px;
+}
+
+.rd-novo {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--verde);
+  color: #062414;
+  font-family: var(--fonte-cond);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  vertical-align: 2px;
+}
+
+.rd-novo-p {
+  margin: 0 6px 0 0;
+  padding: 0 5px;
+  font-size: 0.62rem;
+  vertical-align: 1px;
+}
+
+.rd-imprensa {
+  margin-top: 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--bg-elevado);
+}
+
+.cq-concurso .rd-imprensa-titulo {
+  margin: 0;
+  font-family: var(--fonte-cond);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--texto);
+}
+
+.rd-imprensa .rd-noticias {
+  margin-top: 6px;
+}
+
+.rd-manchete {
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.rd-manchete:hover {
+  text-decoration: underline;
+}
+
+.rd-manchete:focus-visible {
+  outline: 2px solid var(--ouro-forte);
+  outline-offset: 2px;
+}
+
+.rd-site {
+  font-size: 0.78rem;
+  color: var(--texto-fraco);
+  white-space: nowrap;
+}

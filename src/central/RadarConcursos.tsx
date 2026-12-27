@@ -1,13 +1,100 @@
+import { useEffect, useState } from "react";
+import armasNacionais from "../assets/armas-nacionais.png";
+import bbLogo from "../assets/bb-logo.png";
+import inssLogo from "../assets/inss-logo.png";
+import msBrasao from "../assets/ms-brasao.png";
+import paranaBrasao from "../assets/parana-brasao.png";
+import pcamBrasao from "../assets/pcam-brasao.png";
+import pfBrasao from "../assets/pf-brasao.png";
+import ppfBrasao from "../assets/ppf-brasao.png";
+import prfBrasao from "../assets/prf-brasao.png";
+import receitaLogo from "../assets/receita-logo.png";
 import { Emoji } from "../icones/Emoji";
 import { BLOCOS, FASES, RADAR, RADAR_ATUALIZADO, linkNoticias, type ConcursoRadar, type Noticia } from "./radar";
 
 /*
  * Radar de concursos (pedido de 26/12/26), única coisa na aba Concursos 2027: os concursos acompanhados, em blocos de
- * prioridade, com a situação e as notícias de cada um. Os dados ficam em radar.ts; o botão de cada cartão abre a
- * busca de notícias novas fora do app.
+ * prioridade, com a situação e as notícias de cada um. Os dados ficam em radar.json, que a revisão diária atualiza
+ * sozinha; as manchetes "Na imprensa agora" vêm ao vivo de /api/noticias.
  */
 
+/**
+ * Brasão de cada instituição (Wikimedia Commons, domínio público ou CC0). Sem emblema próprio achado: a PPPR usa o
+ * brasão do Paraná, a PPMS o de Mato Grosso do Sul e o TRT as Armas Nacionais (como a Justiça do Trabalho).
+ */
+const BRASAO: Record<string, string> = {
+  pppr: paranaBrasao,
+  prf: prfBrasao,
+  ppms: msBrasao,
+  ppf: ppfBrasao,
+  pf: pfBrasao,
+  trtpr: armasNacionais,
+  inss: inssLogo,
+  bb: bbLogo,
+  prfadm: prfBrasao,
+  pfadm: pfBrasao,
+  pcam: pcamBrasao,
+  receita: receitaLogo,
+};
+
+/** Manchete vinda de /api/noticias: título, site, data (ISO) e link. */
+interface Manchete {
+  t: string;
+  s: string;
+  d: string;
+  u: string;
+}
+
+const DIA = 86_400_000;
+
+function normaliza(s: string): string {
+  return ` ${s
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim()} `;
+}
+
+/** A manchete fala deste concurso? Marca = palavra inteira; "exige" = pedaço de palavra. */
+function eDoConcurso(c: ConcursoRadar, titulo: string): boolean {
+  const n = normaliza(titulo);
+  if (!c.marcas.some((m) => n.includes(normaliza(m)))) return false;
+  return !c.exige || c.exige.some((e) => n.includes(e));
+}
+
+/** Busca as manchetes de todos os concursos numa chamada só; se falhar (sem internet, prévia local), fica sem. */
+function useManchetes(): Record<string, Manchete[]> | null {
+  const [dados, setDados] = useState<Record<string, Manchete[]> | null>(null);
+  useEffect(() => {
+    const ctl = new AbortController();
+    const buscas = [...new Set(RADAR.map((c) => c.busca))];
+    const qs = buscas.map((b) => `q=${encodeURIComponent(b)}`).join("&");
+    fetch(`/api/noticias?${qs}`, { signal: ctl.signal })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j: { itens?: Record<string, Manchete[]> } | null) => {
+        if (j && j.itens && typeof j.itens === "object") setDados(j.itens);
+      })
+      .catch(() => undefined);
+    return () => ctl.abort();
+  }, []);
+  return dados;
+}
+
+function manchetesDe(c: ConcursoRadar, todas: Record<string, Manchete[]> | null, max: number): Manchete[] {
+  if (!todas) return [];
+  const jaTem = new Set(c.noticias.map((n) => normaliza(n.texto)));
+  return (todas[c.busca] ?? []).filter((m) => eDoConcurso(c, m.t) && !jaTem.has(normaliza(m.t))).slice(0, max);
+}
+
+function mudouHaPouco(c: ConcursoRadar): boolean {
+  if (!c.mudou) return false;
+  const t = Date.parse(`${c.mudou}T12:00:00`);
+  return Number.isFinite(t) && Date.now() - t < 7 * DIA;
+}
+
 export default function RadarConcursos() {
+  const manchetes = useManchetes();
   return (
     <>
       <section className="cx-card rd-topo">
@@ -15,8 +102,8 @@ export default function RadarConcursos() {
           <Emoji e="📡" /> Radar de concursos
         </h2>
         <p>
-          {RADAR.length} concursos acompanhados, com notícias atualizadas em {RADAR_ATUALIZADO}. Para incluir, tirar ou
-          atualizar um concurso, é só pedir no chat.
+          {RADAR.length} concursos acompanhados. O sistema confere as notícias todo dia e atualiza sozinho quando algo
+          muda (última mudança em {RADAR_ATUALIZADO}). Para incluir ou tirar um concurso, é só pedir no chat.
         </p>
       </section>
 
@@ -32,7 +119,7 @@ export default function RadarConcursos() {
             <p className="cq-texto-fraco">{b.texto}</p>
             <div className={destaque ? "cq-concursos rd-dois" : "cq-concursos"}>
               {lista.map((c) => (
-                <Cartao key={c.id} c={c} destaque={destaque} />
+                <Cartao key={c.id} c={c} destaque={destaque} manchetes={manchetesDe(c, manchetes, destaque ? 3 : 2)} />
               ))}
             </div>
           </section>
@@ -42,8 +129,9 @@ export default function RadarConcursos() {
   );
 }
 
-function Cartao({ c, destaque }: { c: ConcursoRadar; destaque: boolean }) {
+function Cartao({ c, destaque, manchetes }: { c: ConcursoRadar; destaque: boolean; manchetes: Manchete[] }) {
   const fase = FASES[c.fase];
+  const brasao = BRASAO[c.id];
   const [primeira, ...resto] = c.noticias;
   const extra = (
     <>
@@ -59,24 +147,33 @@ function Cartao({ c, destaque }: { c: ConcursoRadar; destaque: boolean }) {
       </p>
     </>
   );
+  const imprensa = manchetes.length > 0 && <NaImprensa lista={manchetes} />;
   return (
     <section className={destaque ? "cq-concurso rd-cartao rd-destaque" : "cq-concurso rd-cartao"}>
-      <h3>
-        <span className="cq-sigla">{c.curto}</span> {c.nome}
-      </h3>
-      <p className="rd-fase">
-        <Emoji e={fase.icone} /> {fase.rotulo}
-      </p>
+      <div className="rd-cabeca">
+        {brasao && <img className="rd-brasao" src={brasao} alt="" aria-hidden="true" loading="lazy" />}
+        <div className="rd-cabeca-texto">
+          <h3>
+            <span className="cq-sigla">{c.curto}</span> {c.nome}
+            {mudouHaPouco(c) && <span className="rd-novo">Novo</span>}
+          </h3>
+          <p className="rd-fase">
+            <Emoji e={fase.icone} /> {fase.rotulo}
+          </p>
+        </div>
+      </div>
       <p className="cq-previsao">{c.previsao}</p>
       <p className="rd-situacao">{c.situacao}</p>
       {destaque ? (
         <>
           <Noticias lista={c.noticias} />
+          {imprensa}
           {extra}
         </>
       ) : (
         <>
           {primeira && <Noticias lista={[primeira]} />}
+          {imprensa}
           <details className="rd-mais">
             <summary>
               Mais sobre o concurso
@@ -110,5 +207,35 @@ function Noticias({ lista }: { lista: Noticia[] }) {
         </li>
       ))}
     </ul>
+  );
+}
+
+/** Manchetes ao vivo da imprensa (só o título e o site; o texto é de quem publicou). */
+function NaImprensa({ lista }: { lista: Manchete[] }) {
+  return (
+    <div className="rd-imprensa">
+      <p className="rd-imprensa-titulo">
+        <Emoji e="📢" /> Na imprensa agora
+      </p>
+      <ul className="rd-noticias">
+        {lista.map((m) => {
+          const t = Date.parse(m.d);
+          const data = Number.isFinite(t)
+            ? new Date(t).toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" })
+            : "";
+          const recente = Number.isFinite(t) && Date.now() - t < 3 * DIA;
+          return (
+            <li key={m.u}>
+              {recente && <span className="rd-novo rd-novo-p">novo</span>}
+              {data && <span className="rd-quando">{data} · </span>}
+              <a href={m.u} target="_blank" rel="noopener noreferrer" className="rd-manchete">
+                {m.t}
+              </a>{" "}
+              <span className="rd-site">{m.s}</span>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
   );
 }
