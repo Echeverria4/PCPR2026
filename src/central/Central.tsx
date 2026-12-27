@@ -156,7 +156,7 @@ export default function Central({ onAbrir }: { onAbrir: AbrirCurso }) {
             {secao === "livro" && <Livro onAbrir={onAbrir} onIr={ir} />}
             {secao === "redacoes" && <Redacoes onAbrir={onAbrir} />}
             {secao === "tempo" && <Tempo onAbrir={onAbrir} />}
-            {secao === "concursos" && <Concursos onAbrir={onAbrir} />}
+            {secao === "concursos" && <Concursos />}
           </Suspense>
         </main>
       </div>

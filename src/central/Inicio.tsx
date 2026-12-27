@@ -13,6 +13,7 @@ import {
 } from "./comum";
 import HojeCronograma from "./HojeCronograma";
 import QuadroMaterias, { useAvancoPrf } from "./QuadroMaterias";
+import { MATERIAS_COMUNS } from "./concursos2027";
 import { Emoji, TextoEmoji } from "../icones/Emoji";
 import {
   INFO_CURSO,
@@ -325,7 +326,7 @@ export default function Inicio({ onAbrir, onIr }: InicioProps) {
       </div>
 
       {/* O que a PRF Policial cobre nos outros concursos de 2027. */}
-      <CartaoConcursos onIr={onIr} />
+      <CartaoConcursos onIr={onIr} onAbrir={onAbrir} />
 
       {/* Memorizar e acompanhar. */}
       <div className="cx-colunas">
@@ -430,8 +431,13 @@ export default function Inicio({ onAbrir, onIr }: InicioProps) {
   );
 }
 
-function CartaoConcursos({ onIr }: { onIr: (s: Secao, extra?: Record<string, string>) => void }) {
+function CartaoConcursos({ onIr, onAbrir }: { onIr: (s: Secao) => void; onAbrir: AbrirCurso }) {
   const avanco = useAvancoPrf();
+  // A aba Concursos 2027 só tem o radar (26/12/26): tocar na matéria abre os resumos dela na PRF Policial 2.
+  function abrirMateria(id: string) {
+    const grupo = MATERIAS_COMUNS.find((m) => m.id === id)?.grupos[0];
+    if (grupo) onAbrir("prf-policial-2", { aba: "resumos", grupo });
+  }
   return (
     <section className="cx-card cq-cartao">
       <div className="cx-card-topo">
@@ -439,14 +445,14 @@ function CartaoConcursos({ onIr }: { onIr: (s: Secao, extra?: Record<string, str
           <Emoji e="🗂️" /> Matérias em comum · 2027
         </h2>
         <button type="button" className="cx-link" onClick={() => onIr("concursos")}>
-          Ver detalhes →
+          Radar de concursos →
         </button>
       </div>
       <p className="cq-texto-fraco">
         O que você estuda pela PRF cai também na PMPR, na Polícia Penal Federal (PPF) e na Polícia Penal do Paraná
         (PPPR).
       </p>
-      <QuadroMaterias resumido avanco={avanco} onMateria={(id) => onIr("concursos", { materia: id })} />
+      <QuadroMaterias resumido avanco={avanco} onMateria={abrirMateria} />
     </section>
   );
 }

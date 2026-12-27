@@ -7,7 +7,6 @@
  * lista e RADAR_ATUALIZADO. Notícias em ordem da mais nova para a mais antiga, com texto próprio (nunca copiado) e o
  * link da fonte.
  */
-import type { ConcursoId } from "./concursos2027";
 
 export const RADAR_ATUALIZADO = "26/12/2026";
 
@@ -77,8 +76,6 @@ export interface ConcursoRadar {
   prf: string;
   /** Termo da busca de notícias novas (Google Notícias). */
   busca: string;
-  /** Coluna no quadro de matérias, quando houver. */
-  quadro?: ConcursoId;
   noticias: Noticia[];
 }
 
@@ -99,7 +96,6 @@ export const RADAR: ConcursoRadar[] = [
     ],
     prf: "Português, RLM, Informática, Constitucional, Administrativo, Penal, Processo Penal, Direitos Humanos, leis penais e ECA vêm da PRF 2. Fora dela: Lei de Execução Penal, Direito Penitenciário e Criminologia.",
     busca: "concurso Polícia Penal Paraná",
-    quadro: "pppr",
     noticias: [
       {
         quando: "14/12/2026",
@@ -134,7 +130,6 @@ export const RADAR: ConcursoRadar[] = [
     detalhes: ["Último edital: 2021, 1.500 vagas, nível superior", "Prova: 120 itens de certo ou errado + discursiva"],
     prf: "É o curso que você estuda: serve por inteiro.",
     busca: "concurso PRF policial rodoviário federal",
-    quadro: "prf",
     noticias: [
       {
         quando: "23/12/2026",
@@ -203,7 +198,6 @@ export const RADAR: ConcursoRadar[] = [
     ],
     prf: "Mesma banca e mesmo tipo de prova da PRF: o treino da PRF 2 serve direto. Fora dela: Execução Penal.",
     busca: "concurso Polícia Penal Federal Senappen",
-    quadro: "ppf",
     noticias: [
       {
         quando: "12/11/2026",

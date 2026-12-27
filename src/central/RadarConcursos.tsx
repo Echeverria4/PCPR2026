@@ -2,12 +2,12 @@ import { Emoji } from "../icones/Emoji";
 import { BLOCOS, FASES, RADAR, RADAR_ATUALIZADO, linkNoticias, type ConcursoRadar, type Noticia } from "./radar";
 
 /*
- * Radar de concursos (pedido de 26/12/26), no topo da aba Concursos 2027: os concursos acompanhados, em blocos de
+ * Radar de concursos (pedido de 26/12/26), única coisa na aba Concursos 2027: os concursos acompanhados, em blocos de
  * prioridade, com a situação e as notícias de cada um. Os dados ficam em radar.ts; o botão de cada cartão abre a
  * busca de notícias novas fora do app.
  */
 
-export default function RadarConcursos({ onQuadro }: { onQuadro: () => void }) {
+export default function RadarConcursos() {
   return (
     <>
       <section className="cx-card rd-topo">
@@ -32,7 +32,7 @@ export default function RadarConcursos({ onQuadro }: { onQuadro: () => void }) {
             <p className="cq-texto-fraco">{b.texto}</p>
             <div className={destaque ? "cq-concursos rd-dois" : "cq-concursos"}>
               {lista.map((c) => (
-                <Cartao key={c.id} c={c} destaque={destaque} onQuadro={onQuadro} />
+                <Cartao key={c.id} c={c} destaque={destaque} />
               ))}
             </div>
           </section>
@@ -42,7 +42,7 @@ export default function RadarConcursos({ onQuadro }: { onQuadro: () => void }) {
   );
 }
 
-function Cartao({ c, destaque, onQuadro }: { c: ConcursoRadar; destaque: boolean; onQuadro: () => void }) {
+function Cartao({ c, destaque }: { c: ConcursoRadar; destaque: boolean }) {
   const fase = FASES[c.fase];
   const [primeira, ...resto] = c.noticias;
   const extra = (
@@ -91,11 +91,6 @@ function Cartao({ c, destaque, onQuadro }: { c: ConcursoRadar; destaque: boolean
         <a className="cx-link" href={linkNoticias(c)} target="_blank" rel="noopener noreferrer">
           Buscar notícias novas ↗
         </a>
-        {c.quadro && (
-          <button type="button" className="cx-link" onClick={onQuadro}>
-            Matérias em comum ↓
-          </button>
-        )}
       </p>
     </section>
   );

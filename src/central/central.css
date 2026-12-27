@@ -2262,13 +2262,11 @@
   position: relative;
 }
 
-.cq-tabela .cq-sim,
-.cq-chip.cq-sim {
+.cq-tabela .cq-sim {
   color: var(--verde);
 }
 
-.cq-tabela .cq-parte,
-.cq-chip.cq-parte {
+.cq-tabela .cq-parte {
   color: var(--ouro-forte);
 }
 
@@ -2307,8 +2305,7 @@
   text-decoration: underline;
 }
 
-.cq-nome:focus-visible,
-.cq-materia > summary:focus-visible {
+.cq-nome:focus-visible {
   outline: 2px solid var(--ouro-forte);
   outline-offset: 2px;
 }
@@ -2355,28 +2352,6 @@
   max-width: 920px;
 }
 
-.cq-destaque {
-  box-shadow: inset 3px 0 0 var(--verde);
-}
-
-.cq-destaque p {
-  margin: 10px 0 0;
-}
-
-.cq-total {
-  margin-top: 12px;
-  font-size: 0.85rem;
-  color: var(--texto-fraco);
-}
-
-.cq-total .cq-barra {
-  max-width: 220px;
-}
-
-.cq-total .cq-avanco {
-  font-size: 0.8rem;
-}
-
 .cq-subtitulo {
   margin: 22px 0 10px;
   font-family: var(--fonte-cond);
@@ -2391,10 +2366,6 @@
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
   gap: 12px;
   margin-bottom: 16px;
-}
-
-.cq-concursos.cq-quatro {
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
 }
 
 .cq-concurso {
@@ -2435,142 +2406,10 @@
   font-weight: 700;
 }
 
-.cq-concurso .cq-conta {
-  color: var(--verde);
-  font-weight: 700;
-}
-
-.cq-concurso .cq-dica {
-  color: var(--texto);
-}
-
-.cq-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px;
-}
-
-.cq-chip {
-  display: inline-block;
-  padding: 1px 7px;
-  border: 1px solid var(--borda-forte);
-  border-radius: 999px;
-  font-family: var(--fonte-cond);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-  color: var(--texto-fraco);
-  white-space: nowrap;
-}
-
-.cq-chip.cq-sim {
-  border-color: var(--verde);
-}
-
-.cq-chip.cq-parte {
-  border-color: var(--ouro-forte);
-}
-
-.cq-chip.cq-nao {
-  opacity: 0.7;
-}
-
-.cq-materias {
-  display: grid;
-  gap: 10px;
-  margin-bottom: 8px;
-}
-
-.cq-materia {
-  background: var(--bg-card);
-  border: 1px solid var(--borda);
-  border-radius: var(--cx-raio);
-  scroll-margin-top: 72px;
-}
-
-.cq-materia > summary {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 12px;
-  padding: 12px 16px;
-  list-style: none;
-  cursor: pointer;
-}
-
-.cq-materia > summary::-webkit-details-marker {
-  display: none;
-}
-
-.cq-materia > summary::after {
-  content: "▾";
-  margin-left: auto;
-  color: var(--texto-fraco);
-  transition: transform 0.15s;
-}
-
-.cq-materia[open] > summary {
-  border-bottom: 1px solid var(--borda);
-}
-
-.cq-materia[open] > summary::after {
-  transform: rotate(180deg);
-}
-
-.cq-materia-nome {
-  flex: 1 1 100%;
-  font-weight: 700;
-}
-
-.cq-materia > summary .cq-avanco {
-  margin-top: 0;
-}
-
-.cq-corpo {
-  display: grid;
-  gap: 12px;
-  padding: 14px 16px 16px;
-}
-
-.cq-corpo p {
-  margin: 0;
-  font-size: 0.9rem;
-  line-height: 1.5;
-}
-
-.cq-nucleo {
-  padding: 8px 12px;
-  border-radius: 8px;
-  background: var(--bg-elevado);
-  box-shadow: inset 3px 0 0 var(--verde);
-}
-
-.cq-bloco h4 {
-  margin: 0 0 4px;
-  font-size: 0.92rem;
-}
-
-.cq-bloco .cq-falta {
-  margin-top: 6px;
-}
-
-.cq-falta strong {
-  color: var(--ouro-forte);
-}
-
-.cq-corpo .cq-nao-cai {
-  font-size: 0.85rem;
-  color: var(--texto-fraco);
-}
-
 .cq-acoes {
   display: flex;
   flex-wrap: wrap;
   gap: 4px 16px;
-}
-
-.cq-fontes {
-  margin-top: 20px;
 }
 
 /* ---------- radar de concursos (aba Concursos 2027) ---------- */
@@ -2677,16 +2516,4 @@
 
 .rd-acoes a:hover {
   text-decoration: underline;
-}
-
-.rd-divisa {
-  margin-top: 34px;
-  padding-top: 18px;
-  border-top: 1px solid var(--borda);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .cq-materia > summary::after {
-    transition: none;
-  }
 }
