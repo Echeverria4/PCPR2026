@@ -67,6 +67,12 @@
       ],
       "noticias": [
         {
+          "quando": "04/12/2026",
+          "texto": "A MP 1.405 criou 1.000 cargos de policial rodoviário federal. O novo concurso ainda depende de autorização.",
+          "fonte": "Planalto",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm"
+        },
+        {
           "quando": "23/12/2026",
           "texto": "A PRF publicou um vídeo da nova Academia Nacional, ligando a estrutura ao ano de 2027.",
           "fonte": "Direção Concursos",
@@ -89,7 +95,8 @@
           "fonte": "Folha Qconcursos",
           "url": "https://folha.qconcursos.com/n/concurso-prf-2026-pedidos-de-autorizacao"
         }
-      ]
+      ],
+      "mudou": "2026-12-26"
     },
     {
       "id": "ppms",
@@ -151,6 +158,12 @@
       ],
       "noticias": [
         {
+          "quando": "04/12/2026",
+          "texto": "A MP 1.405 criou 400 cargos de policial penal federal e 100 de especialista em assistência à execução penal. O concurso ainda depende de autorização.",
+          "fonte": "Planalto",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm"
+        },
+        {
           "quando": "12/11/2026",
           "texto": "A ministra da Gestão projeta autorização e edital da Polícia Penal Federal em 2027.",
           "fonte": "Folha Qconcursos",
@@ -161,7 +174,8 @@
           "fonte": "Folha Qconcursos",
           "url": "https://folha.qconcursos.com/n/concurso-penal-federal-2026-pedido-novo-edital"
         }
-      ]
+      ],
+      "mudou": "2026-12-26"
     },
     {
       "id": "pf",
@@ -183,6 +197,18 @@
       ],
       "noticias": [
         {
+          "quando": "18/12/2026",
+          "texto": "A PF concluiu o curso de formação de agentes e confirmou que todos os formandos já foram nomeados.",
+          "fonte": "Polícia Federal",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-realiza-cerimonia-de-formatura-de-novos-agentes-em-brasilia"
+        },
+        {
+          "quando": "04/12/2026",
+          "texto": "A MP 1.405 criou 600 cargos policiais na PF, sendo 290 de agente. A medida ainda não autoriza um novo concurso.",
+          "fonte": "Planalto",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm"
+        },
+        {
           "quando": "ago/2026",
           "texto": "508 excedentes do concurso de 2025 devem ser chamados em 2027. São convocações, não um edital novo.",
           "fonte": "Estado de Minas",
@@ -193,7 +219,8 @@
           "fonte": "Folha Qconcursos",
           "url": "https://folha.qconcursos.com/n/concurso-pf-2027-diretor-espera-novo-edital"
         }
-      ]
+      ],
+      "mudou": "2026-12-26"
     },
     {
       "id": "trtpr",
@@ -243,6 +270,18 @@
       ],
       "noticias": [
         {
+          "quando": "24/12/2026",
+          "texto": "O INSS nomeou 106 analistas aprovados no CNU 2. Eles fazem parte das 140 vagas extras autorizadas em dezembro.",
+          "fonte": "INSS",
+          "url": "https://www.gov.br/inss/pt-br/noticias/inss-nomeia-106-novos-servidores-aprovados-em-concurso-publico/"
+        },
+        {
+          "quando": "16/12/2026",
+          "texto": "O governo autorizou a nomeação de mais 140 analistas aprovados no CNU 2. O pedido do novo concurso continua separado.",
+          "fonte": "Portal do Servidor",
+          "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/provisao-da-forca-de-trabalho/noticias/decreto-autoriza-nomeacao-adicional-de-950-pessoas-aprovadas-em-concursos-publicos-de-10-orgaos-e-entidades-federais"
+        },
+        {
           "quando": "16/12/2026",
           "texto": "O INSS reforçou o pedido de 10 mil vagas no orçamento de 2027.",
           "fonte": "Folha Qconcursos",
@@ -253,7 +292,8 @@
           "fonte": "Diário do Pará",
           "url": "https://diariodopara.com.br/concursos-e-empregos/concurso-inss-pedido-de-2-mil-vagas-para-2027-entra-na-pauta-do-governo-federal-veja-detalhes/"
         }
-      ]
+      ],
+      "mudou": "2026-12-26"
     },
     {
       "id": "bb",
@@ -330,6 +370,12 @@
       ],
       "noticias": [
         {
+          "quando": "04/12/2026",
+          "texto": "A MP 1.405 retirou 400 cargos vagos de agente administrativo do quadro da PF para transformá-los em outros cargos.",
+          "fonte": "Planalto",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm"
+        },
+        {
           "texto": "A PF enviou o pedido para nomear mais 341 excedentes do concurso administrativo.",
           "fonte": "Folha Qconcursos",
           "url": "https://folha.qconcursos.com/n/concurso-pf-administrativo-2026-pedido-excedentes"
@@ -339,7 +385,8 @@
           "fonte": "Nova Concursos",
           "url": "https://www.novaconcursos.com.br/portal/noticias/concurso-pf-administrativo-novo-edital-entra-no-radar/"
         }
-      ]
+      ],
+      "mudou": "2026-12-26"
     },
     {
       "id": "pcam",
