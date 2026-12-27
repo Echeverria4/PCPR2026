@@ -39,7 +39,7 @@ export interface DadosCursoCompleto {
   redacao?: () => Promise<{ default: ComponentType<PropsRedacao> }>;
   /** Aba de mapas mentais, carregada só quando aberta; sem ela, o curso não mostra a aba. */
   mapas?: () => Promise<{ default: ComponentType<PropsMapas> }>;
-  /** Aba do Livro do CTB (lei inteira com mapa por capítulo), carregada só quando aberta. */
+  /** Aba Livros da lei (CTB, CF, CP e CPP inteiros; no CTB, mapa por capítulo), carregada só quando aberta. */
   livro?: () => Promise<{ default: ComponentType<PropsLivro> }>;
   /** Aba das novas atribuições (Emenda 142/2026), carregada só quando aberta. */
   novas?: () => Promise<{ default: ComponentType<PropsNovas> }>;
@@ -68,7 +68,7 @@ export interface DadosCursoCompleto {
 export interface PropsModulo {
   /** Volta para a lista de aulas da matéria. */
   onVoltar: () => void;
-  /** Abre o Livro do CTB; a aba mostra um botão para voltar ao módulo. */
+  /** Abre os Livros da lei (no CTB); a aba mostra um botão para voltar ao módulo. */
   onLivro: (t: TelaLivro) => void;
   onAula: (aula: string) => void;
 }
@@ -101,9 +101,10 @@ export interface PropsMapas {
 export interface PropsLivro {
   tela: TelaLivro;
   onTela: (t: TelaLivro) => void;
-  /** Abre o mapa mental da aula de Legislação de Trânsito que trata do capítulo. */
+  /** Abre o mapa mental da aula que trata do capítulo. */
   onAbrirMapa: (aula: string) => void;
-  onAbrirAula: (aula: string) => void;
+  /** Abre a aula (ou o resumo dela) na matéria indicada. */
+  onAbrirAula: (aula: string, grupo: string) => void;
   /** Abre as questões de fixação da aula. */
   onQuestoes: (aula: string) => void;
   /** Quantas questões a aula tem; com 0 o botão some. Sem a função, o botão aparece sempre. */

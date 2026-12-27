@@ -1,10 +1,10 @@
-import { Fragment, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { Fragment, useContext, useEffect, useMemo, useState, type CSSProperties, type ReactNode } from "react";
 import { RotuloAula } from "../../rotuloAula";
-import texto from "./ctb.json?raw";
 import { MAPA_DO_CAPITULO } from "./mapas";
+import { LIVROS, capitulosProntos, carregarCapitulos, chaveLido, livroPorId, type InfoLivro } from "./livros";
 import { alternarLido, lerProgresso, salvarModoMemoria, salvarNotas, type ProgressoLivro } from "./progresso";
 import { RESOLUCOES, type ResolucaoContran } from "./resolucoes";
-import type { CapituloCtb, ItemCapitulo, ParteArtigo, TelaLivro } from "./tipos";
+import type { CapituloCtb, IdLivro, ItemCapitulo, ParteArtigo, TelaLivro } from "./tipos";
 import { Barra, diaCurto, plural } from "../mapas/Poster";
 import PosterMapa from "../mapas/PosterMapa";
 import { GRUPOS } from "../grupos";
@@ -12,24 +12,37 @@ import { nomeAula } from "../../../../aulas/rotulos";
 import { Emoji, TextoEmoji } from "../../../../../icones/Emoji";
 import type { PropsLivro } from "../../tipos";
 
-/** A lei inteira, como saiu da página compilada do Planalto (texto conferido em 19/11/2026). */
-const CAPITULOS: CapituloCtb[] = (JSON.parse(texto) as { capitulos: CapituloCtb[] }).capitulos;
-const URL_PLANALTO = "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm";
-const AULAS_TRANSITO = new Map((GRUPOS.find((g) => g.id === "transito")?.aulas ?? []).map((a) => [a.id, a]));
+/** Toda aula do curso, com a matéria dela: um capítulo de qualquer livro pode apontar para qualquer matéria. */
+const AULAS = new Map(GRUPOS.flatMap((g) => g.aulas.map((a) => [a.id, { info: a, grupo: g.id }] as const)));
+/** Aulas que ainda não têm mapa mental: nelas o botão do mapa some. */
+const SEM_MAPA = new Set(["penal-14"]);
+const IDS_RESOLUCOES = new Set(RESOLUCOES.map((r) => r.id));
+/** Cada livro na cor da matéria dele. */
+const MATERIA_DO_LIVRO: Record<IdLivro, string> = { ctb: "transito", cf: "con", cp: "penal", cpp: "proc" };
 
 /** Mudança feita a partir deste ano ganha o selo 🆕: as provas anteriores ainda não podiam cobrar. */
 const NOVO_DESDE = 2023;
 const MAX_RESULTADOS = 40;
 
-const nomeCapitulo = (c: CapituloCtb) => (c.numero.startsWith("Anexo") ? c.numero : `Capítulo ${c.numero}`);
-const tituloCapitulo = (c: CapituloCtb) => `${nomeCapitulo(c)} · ${c.titulo}`;
+const nomeCapitulo = (c: CapituloCtb, livro: IdLivro) =>
+  livro !== "ctb" || c.numero.startsWith("Anexo") ? c.numero : `Capítulo ${c.numero}`;
 
-/** Ano da mudança mais recente nas notas, se for de NOVO_DESDE para cá. A MP que perdeu a vigência não conta. */
+/** O nome com a parte maior da lei na frente quando ele sozinho fica ambíguo: "Parte Geral · Título V · Capítulo I". */
+function ondeCapitulo(c: CapituloCtb, livro: IdLivro): string {
+  const nome = nomeCapitulo(c, livro);
+  const topo = c.grupo?.split(" — ")[0].split(" · ")[0];
+  return topo && !nome.startsWith(topo) ? `${topo} · ${nome}` : nome;
+}
+
+const tituloCapitulo = (c: CapituloCtb, livro: IdLivro) =>
+  c.numero === c.titulo ? c.titulo : `${ondeCapitulo(c, livro)} · ${c.titulo}`;
+
+/** Ano da mudança mais recente nas notas, se for de NOVO_DESDE para cá. "Vide" e MP que perdeu a vigência não contam. */
 function anoNovo(notas?: string[]): number | null {
   let ano: number | null = null;
   for (const nota of notas ?? []) {
-    if (/vig[eê]ncia encerrada/i.test(nota)) continue;
-    const m = /(?:Lei|Medida Provis[óo]ria)\b[^()]*?,\s*de\s*(\d{4})/.exec(nota);
+    if (/vig[eê]ncia encerrada/i.test(nota) || /^\s*vide\b/i.test(nota)) continue;
+    const m = /(?:Lei|Medida Provis[óo]ria|Emenda Constitucional)\b[^()]*?,\s*de\s*(\d{4})/.exec(nota);
     const a = m ? Number(m[1]) : 0;
     if (a >= NOVO_DESDE && (ano === null || a > ano)) ano = a;
   }
@@ -57,15 +70,17 @@ interface Entrada {
   cap: CapituloCtb;
   ancora: string;
   rotulo: string;
+  /** Nome do crime (ou rubrica) do artigo, quando a lei dá um. */
+  nome?: string;
   partes: string[];
   normais: string[];
   /** Ano da mudança mais recente (de NOVO_DESDE para cá), com o índice da parte. */
   novo: { ano: number; parte: number } | null;
 }
 
-function montarIndice(): Entrada[] {
+function montarIndice(caps: CapituloCtb[]): Entrada[] {
   const lista: Entrada[] = [];
-  for (const cap of CAPITULOS) {
+  for (const cap of caps) {
     for (const item of cap.itens) {
       if (item.k === "art") {
         const partes = item.p.map((p, i) => (i === 0 ? `${item.r} ${p.t}` : `${p.r ?? ""} ${p.t}`.trim()));
@@ -74,7 +89,17 @@ function montarIndice(): Entrada[] {
           const ano = anoNovo(p.n);
           if (ano && (!novo || ano > novo.ano)) novo = { ano, parte: i };
         });
-        lista.push({ cap, ancora: item.id, rotulo: rotuloDoArtigo(item.r), partes, normais: partes.map(normalizar), novo });
+        // O nome do crime também se busca ("homicídio simples"); vai no fim para não mexer no índice das partes.
+        if (item.epi) partes.push(item.epi);
+        lista.push({
+          cap,
+          ancora: item.id,
+          rotulo: rotuloDoArtigo(item.r),
+          nome: item.epi,
+          partes,
+          normais: partes.map(normalizar),
+          novo,
+        });
       } else if (item.k === "termo") {
         const partes = [`${item.r}: ${item.t || "(Revogado)"}`];
         const ano = anoNovo(item.n);
@@ -92,9 +117,9 @@ function montarIndice(): Entrada[] {
   return lista;
 }
 
-/** "art. 165", "art 67-A", "139-a" ou só "165": o artigo pedido, se existir. */
+/** "art. 165", "art 67-A", "139-a" ou só "165": o artigo pedido, se existir (na CF, o do texto principal, não o do ADCT). */
 function artigoPedido(busca: string, indice: Entrada[]): Entrada | null {
-  const m = /^(?:art(?:igo)?s?\.?\s*)?(\d{1,3})\s*[ºo°]?\s*(?:-?\s*([a-z]))?\.?$/.exec(normalizar(busca.trim()));
+  const m = /^(?:art(?:igo)?s?\.?\s*)?(\d{1,3})\s*[ºo°]?\s*(?:-?\s*([a-z]{1,2}))?\.?$/.exec(normalizar(busca.trim()));
   if (!m) return null;
   const id = `art-${Number(m[1])}${m[2] ? `-${m[2]}` : ""}`;
   return indice.find((e) => e.ancora === id) ?? null;
@@ -161,67 +186,227 @@ function buscar(busca: string, indice: Entrada[]): { total: number; itens: Resul
   return { total: achados.length, itens };
 }
 
-/** A aba (e a seção da Central) Livro do CTB: lista de capítulos com busca → capítulo com mapa e texto da lei. */
-export default function LivroCtb({ tela, onTela, onAbrirMapa, onAbrirAula, onQuestoes, questoesDaAula }: PropsLivro) {
+/** Quantas partes do livro já foram marcadas como lidas (o CTB guarda o id puro; os outros, com a sigla na frente). */
+function contarLidos(info: InfoLivro, lidos: Record<string, string>): number {
+  const chaves = Object.keys(lidos);
+  const n =
+    info.id === "ctb"
+      ? chaves.filter((k) => !k.includes(":") && !IDS_RESOLUCOES.has(k)).length
+      : chaves.filter((k) => k.startsWith(`${info.id}:`)).length;
+  return Math.min(n, info.total);
+}
+
+const unidadeLida = (livro: IdLivro): [string, string] =>
+  livro === "ctb" ? ["capítulo lido", "capítulos lidos"] : ["parte lida", "partes lidas"];
+
+const corDoLivro = (livro: IdLivro) =>
+  ({ "--cor-materia": GRUPOS.find((g) => g.id === MATERIA_DO_LIVRO[livro])?.cor ?? "var(--ouro)" }) as CSSProperties;
+
+/**
+ * A aba (e a seção da Central) Livros da lei: estante com o CTB, a CF, o CP e o CPP → lista do livro com busca →
+ * capítulo com o texto da lei (no CTB, também com mapa por capítulo e as resoluções do CONTRAN).
+ */
+export default function LivroCtb(props: PropsLivro) {
+  const { tela, onTela } = props;
   const [progresso, setProgresso] = useState<ProgressoLivro>(() => lerProgresso());
-  // A busca fica aqui em cima para continuar na tela quando a pessoa volta de um capítulo.
+  // A busca fica aqui em cima para continuar na tela quando a pessoa volta de um capítulo; troca de livro zera.
   const [busca, setBusca] = useState("");
   const [soNovos, setSoNovos] = useState(false);
+  const livroId: IdLivro | null =
+    tela.tipo === "estante" ? null : tela.tipo === "resolucao" ? "ctb" : (tela.livro ?? "ctb");
+  const [livroDaBusca, setLivroDaBusca] = useState<IdLivro | null>(livroId);
+  if (livroId && livroId !== livroDaBusca) {
+    setLivroDaBusca(livroId);
+    setBusca("");
+    setSoNovos(false);
+  }
 
-  const capitulo = tela.tipo === "capitulo" ? CAPITULOS.find((c) => c.id === tela.id) : undefined;
-  const posRes = tela.tipo === "resolucao" ? RESOLUCOES.findIndex((r) => r.id === tela.id) : -1;
+  if (tela.tipo === "resolucao") {
+    const posRes = RESOLUCOES.findIndex((r) => r.id === tela.id);
+    if (posRes >= 0) {
+      const res = RESOLUCOES[posRes];
+      return (
+        <TelaResolucao
+          key={res.id}
+          res={res}
+          posicao={posRes}
+          progresso={progresso}
+          onProgresso={setProgresso}
+          onTela={onTela}
+          onAbrirMapa={props.onAbrirMapa}
+          onAbrirAula={props.onAbrirAula}
+          onQuestoes={props.onQuestoes}
+          questoesDaAula={props.questoesDaAula}
+        />
+      );
+    }
+  }
 
-  if (posRes >= 0) {
-    const res = RESOLUCOES[posRes];
+  if (!livroId) return <Estante progresso={progresso} onTela={onTela} />;
+
+  const info = livroPorId(livroId);
+  return (
+    <LivroAberto
+      key={info.id}
+      {...props}
+      info={info}
+      progresso={progresso}
+      onProgresso={setProgresso}
+      busca={busca}
+      onBusca={setBusca}
+      soNovos={soNovos}
+      onSoNovos={setSoNovos}
+    />
+  );
+}
+
+/** A estante: um cartão por livro, com o quanto já foi lido (sem baixar o texto das leis). */
+function Estante({ progresso, onTela }: { progresso: ProgressoLivro; onTela: (t: TelaLivro) => void }) {
+  useEffect(() => {
+    window.scrollTo({ top: 0 });
+  }, []);
+
+  return (
+    <div className="prf-livro prf-livro-estante-tela" data-livro-estante>
+      <h2 className="secao-titulo">
+        <Emoji e="📖" /> Livros da lei
+      </h2>
+      <p className="conteudo-intro">
+        As leis que mais caem na prova, inteiras e com o texto oficial. Escolha um livro: dentro dele dá para buscar
+        qualquer palavra ou artigo e marcar o que você já leu.
+      </p>
+      <div className="materias-grid prf-livro-estante">
+        {LIVROS.map((l) => {
+          const feitos = contarLidos(l, progresso.lidos);
+          const [um, varios] = unidadeLida(l.id);
+          return (
+            <button
+              key={l.id}
+              className="materia-card prf-mapa-materia prf-livro-capa"
+              data-livro-abrir={l.id}
+              style={corDoLivro(l.id)}
+              onClick={() => onTela({ tipo: "inicio", livro: l.id })}
+            >
+              <span className="prf-mapa-materia-topo">
+                <span className="prf-mapa-materia-emoji" aria-hidden="true">
+                  <Emoji e={l.emoji} />
+                </span>
+                <span className="prf-livro-capa-nomes">
+                  <span className="prf-livro-capa-sigla">{l.sigla}</span>
+                  <span className="prf-mapa-materia-nome">{l.nome}</span>
+                </span>
+              </span>
+              <span className="prf-livro-capa-resumo">{l.resumo}</span>
+              <span className="prf-mapa-materia-meta">
+                <span>
+                  {feitos} de {plural(l.total, um, varios)}
+                </span>
+              </span>
+              <span className="prf-mapa-materia-barra" aria-hidden="true">
+                <span style={{ width: `${(feitos / l.total) * 100}%` }} />
+              </span>
+            </button>
+          );
+        })}
+      </div>
+      <p className="prf-mapa-aviso">
+        O texto de cada lei é o oficial, sem cortes, conferido no Planalto; o que foi revogado ou vetado aparece marcado.
+        O que você marca como lido fica guardado só neste navegador.
+      </p>
+    </div>
+  );
+}
+
+interface LivroAbertoProps extends PropsLivro {
+  info: InfoLivro;
+  progresso: ProgressoLivro;
+  onProgresso: (p: ProgressoLivro) => void;
+  busca: string;
+  onBusca: (b: string) => void;
+  soNovos: boolean;
+  onSoNovos: (ligado: boolean) => void;
+}
+
+/** Um livro aberto: baixa o texto da lei (uma vez só) e mostra a lista ou o capítulo pedido. */
+function LivroAberto(props: LivroAbertoProps) {
+  const { info, tela, progresso, onProgresso, onTela } = props;
+  const [caps, setCaps] = useState<CapituloCtb[] | undefined>(() => capitulosProntos(info.id));
+  const [erro, setErro] = useState(false);
+  const [tentativa, setTentativa] = useState(0);
+
+  useEffect(() => {
+    if (caps) return;
+    let vivo = true;
+    carregarCapitulos(info).then(
+      (c) => {
+        if (vivo) setCaps(c);
+      },
+      () => {
+        if (vivo) setErro(true);
+      },
+    );
+    return () => {
+      vivo = false;
+    };
+  }, [caps, info, tentativa]);
+
+  if (!caps) {
+    if (!erro) return <div className="vazio">Carregando a lei…</div>;
     return (
-      <TelaResolucao
-        key={res.id}
-        res={res}
-        posicao={posRes}
-        progresso={progresso}
-        onProgresso={setProgresso}
-        onTela={onTela}
-        onAbrirMapa={onAbrirMapa}
-        onAbrirAula={onAbrirAula}
-        onQuestoes={onQuestoes}
-        questoesDaAula={questoesDaAula}
-      />
+      <div className="vazio">
+        <p>Não deu para abrir o livro agora. Confira a internet e tente de novo.</p>
+        <button
+          className="botao prf-mapa-botao"
+          onClick={() => {
+            setErro(false);
+            setTentativa((t) => t + 1);
+          }}
+        >
+          Tentar de novo
+        </button>
+      </div>
     );
   }
 
+  const capitulo = tela.tipo === "capitulo" ? caps.find((c) => c.id === tela.id) : undefined;
   if (capitulo && tela.tipo === "capitulo") {
-    const posicao = CAPITULOS.indexOf(capitulo);
     return (
       <TelaCapitulo
         key={capitulo.id}
+        info={info}
+        caps={caps}
         capitulo={capitulo}
-        posicao={posicao}
+        posicao={caps.indexOf(capitulo)}
         ancora={tela.art}
         progresso={progresso}
-        onProgresso={setProgresso}
+        onProgresso={onProgresso}
         onTela={onTela}
-        onAbrirMapa={onAbrirMapa}
-        onAbrirAula={onAbrirAula}
-        onQuestoes={onQuestoes}
-        questoesDaAula={questoesDaAula}
+        onAbrirMapa={props.onAbrirMapa}
+        onAbrirAula={props.onAbrirAula}
+        onQuestoes={props.onQuestoes}
+        questoesDaAula={props.questoesDaAula}
       />
     );
   }
 
   return (
     <TelaInicio
+      info={info}
+      caps={caps}
       secao={tela.tipo === "inicio" ? tela.secao : undefined}
       progresso={progresso}
-      busca={busca}
-      onBusca={setBusca}
-      soNovos={soNovos}
-      onSoNovos={setSoNovos}
+      busca={props.busca}
+      onBusca={props.onBusca}
+      soNovos={props.soNovos}
+      onSoNovos={props.onSoNovos}
       onTela={onTela}
     />
   );
 }
 
 interface TelaInicioProps {
+  info: InfoLivro;
+  caps: CapituloCtb[];
   secao?: "resolucoes";
   progresso: ProgressoLivro;
   busca: string;
@@ -231,11 +416,23 @@ interface TelaInicioProps {
   onTela: (t: TelaLivro) => void;
 }
 
-function TelaInicio({ secao, progresso, busca, onBusca, soNovos, onSoNovos, onTela }: TelaInicioProps) {
-  const indice = useMemo(montarIndice, []);
+function TelaInicio({ info, caps, secao, progresso, busca, onBusca, soNovos, onSoNovos, onTela }: TelaInicioProps) {
+  const livro = info.id;
+  const ctb = livro === "ctb";
+  const indice = useMemo(() => montarIndice(caps), [caps]);
   const novos = useMemo(() => indice.filter((e) => e.novo), [indice]);
   const pedido = useMemo(() => (busca.trim() ? artigoPedido(busca, indice) : null), [busca, indice]);
   const resultado = useMemo(() => buscar(busca, indice), [busca, indice]);
+  // Os capítulos seguidos da mesma parte da lei (Título, Livro, Parte) ficam juntos, debaixo do nome dela.
+  const blocos = useMemo(() => {
+    const lista: { grupo?: string; caps: CapituloCtb[] }[] = [];
+    for (const c of caps) {
+      const ultimo = lista[lista.length - 1];
+      if (ultimo && ultimo.grupo === c.grupo) ultimo.caps.push(c);
+      else lista.push({ grupo: c.grupo, caps: [c] });
+    }
+    return lista;
+  }, [caps]);
 
   // Voltando de uma resolução, a lista abre nas resoluções; senão, do alto.
   useEffect(() => {
@@ -244,58 +441,59 @@ function TelaInicio({ secao, progresso, busca, onBusca, soNovos, onSoNovos, onTe
     else window.scrollTo({ top: 0 });
   }, [secao]);
 
-  const resLidas = RESOLUCOES.filter((r) => progresso.lidos[r.id]).length;
-  const lidos = CAPITULOS.filter((c) => progresso.lidos[c.id]).length;
-  const tudoLido = lidos === CAPITULOS.length;
+  const lidoEm = (c: CapituloCtb) => progresso.lidos[chaveLido(livro, c.id)];
+  const resLidas = ctb ? RESOLUCOES.filter((r) => progresso.lidos[r.id]).length : 0;
+  const lidos = caps.filter((c) => lidoEm(c)).length;
+  const tudoLido = lidos === caps.length;
+  const [um, varios] = unidadeLida(livro);
   // O próximo capítulo não lido; com tudo lido, o que foi lido há mais tempo.
   const seguinte =
-    CAPITULOS.find((c) => !progresso.lidos[c.id]) ??
-    [...CAPITULOS].sort((a, b) => progresso.lidos[a.id].localeCompare(progresso.lidos[b.id]))[0];
+    caps.find((c) => !lidoEm(c)) ?? [...caps].sort((a, b) => lidoEm(a).localeCompare(lidoEm(b)))[0];
   const buscando = busca.trim().length > 0;
 
-  const abrir = (e: Entrada) => onTela({ tipo: "capitulo", id: e.cap.id, art: e.ancora });
+  const abrir = (e: Entrada) => onTela({ tipo: "capitulo", livro, id: e.cap.id, art: e.ancora });
 
   return (
-    <div className="prf-livro">
-      <h2 className="secao-titulo">
-        <Emoji e="📖" /> Livro do CTB
+    <div className="prf-livro" data-livro-aberto={livro}>
+      <button className="botao prf-mapa-botao" data-livro-estante-voltar onClick={() => onTela({ tipo: "estante" })}>
+        ← Livros
+      </button>
+      <h2 className="secao-titulo conteudo-materia-titulo prf-livro-titulo" style={corDoLivro(livro)}>
+        <Emoji e={info.emoji} /> {ctb ? "Livro do CTB" : info.nome}
       </h2>
-      <p className="conteudo-intro">
-        O Código de Trânsito Brasileiro inteiro, capítulo por capítulo. Cada capítulo abre com um mapa mental; logo
-        depois vem o texto da lei, artigo por artigo.
-      </p>
+      <p className="conteudo-intro">{info.intro}</p>
       <p className="prf-livro-fonte">
-        Lei nº 9.503/1997, texto compilado do Planalto conferido em 19/11/2026, com as mudanças até a Lei nº 15.503/2026.{" "}
-        <a href={URL_PLANALTO} target="_blank" rel="noopener noreferrer">
+        {info.fonte}{" "}
+        <a href={info.url} target="_blank" rel="noopener noreferrer">
           Abrir no Planalto ↗
         </a>
       </p>
 
       <section className="prf-mapa-painel" aria-label="Seu progresso no livro">
         <p className="prf-mapa-conta">
-          <strong>{lidos}</strong> de {plural(CAPITULOS.length, "capítulo lido", "capítulos lidos")}
+          <strong>{lidos}</strong> de {plural(caps.length, um, varios)}
         </p>
-        <Barra feitos={lidos} total={CAPITULOS.length} rotulo="Capítulos lidos no Livro do CTB" />
+        <Barra feitos={lidos} total={caps.length} rotulo={`${varios[0].toUpperCase()}${varios.slice(1)} no ${info.sigla}`} />
         <button
           className="botao botao-ouro prf-mapa-botao"
           data-livro-continuar
-          onClick={() => onTela({ tipo: "capitulo", id: seguinte.id })}
+          onClick={() => onTela({ tipo: "capitulo", livro, id: seguinte.id })}
         >
           <TextoEmoji texto={tudoLido ? "🔁 Reler o mais antigo" : lidos > 0 ? "▶ Continuar" : "▶ Começar"} />:{" "}
-          {tituloCapitulo(seguinte)}
+          {tituloCapitulo(seguinte, livro)}
         </button>
       </section>
 
       <div className="prf-livro-buscar" role="search">
         <label className="prf-livro-buscar-rotulo" htmlFor="prf-livro-busca">
-          <Emoji e="🔍" /> Buscar na lei
+          <Emoji e="🔍" /> Buscar {ctb ? "na lei" : `no ${info.sigla}`}
         </label>
         <input
           id="prf-livro-busca"
           className="prf-livro-busca"
           type="search"
           value={busca}
-          placeholder="art. 165, capacete, farol baixo…"
+          placeholder={info.exemplo}
           autoComplete="off"
           onChange={(e) => {
             onBusca(e.target.value);
@@ -322,7 +520,7 @@ function TelaInicio({ secao, progresso, busca, onBusca, soNovos, onSoNovos, onTe
               <span aria-hidden="true">
                 <Emoji e="➡️" />
               </span>{" "}
-              Ir para o <strong>{pedido.rotulo}</strong> · {tituloCapitulo(pedido.cap)}
+              Ir para o <strong>{pedido.rotulo}</strong> · {tituloCapitulo(pedido.cap, livro)}
             </button>
           )}
           <p className="prf-livro-conta">
@@ -334,7 +532,7 @@ function TelaInicio({ secao, progresso, busca, onBusca, soNovos, onSoNovos, onTe
                 ? `${resultado.total} trechos; mostrando os ${MAX_RESULTADOS} primeiros, na ordem da lei.`
                 : plural(resultado.total, "trecho encontrado", "trechos encontrados")}
           </p>
-          <ListaEntradas itens={resultado.itens} onAbrir={abrir} />
+          <ListaEntradas itens={resultado.itens} livro={livro} onAbrir={abrir} />
           <button className="botao prf-mapa-botao" onClick={() => onBusca("")}>
             Limpar a busca
           </button>
@@ -349,43 +547,60 @@ function TelaInicio({ secao, progresso, busca, onBusca, soNovos, onSoNovos, onTe
           </p>
           <ListaEntradas
             itens={novos.map((e) => ({ entrada: e, trecho: e.partes[e.novo?.parte ?? 0] }))}
+            livro={livro}
             onAbrir={abrir}
           />
         </section>
       )}
 
-      {!buscando && !soNovos && (
-        <ol className="prf-mapa-lista prf-livro-capitulos">
-          {CAPITULOS.map((c) => {
-            const mapa = MAPA_DO_CAPITULO[c.id];
-            const quando = progresso.lidos[c.id];
-            const artigos = c.itens.filter((i) => i.k === "art").length;
-            const termos = c.itens.filter((i) => i.k === "termo").length;
-            return (
-              <li key={c.id}>
-                <button className="prf-mapa-item" data-livro-capitulo={c.id} onClick={() => onTela({ tipo: "capitulo", id: c.id })}>
-                  <span className="prf-mapa-item-icone" aria-hidden="true">
-                    <Emoji e={mapa?.centro.emoji ?? "📖"} />
-                  </span>
-                  <span className="prf-mapa-item-corpo">
-                    <span className="prf-mapa-item-aula">{nomeCapitulo(c)}</span>
-                    <span className="prf-mapa-item-titulo">{c.titulo}</span>
-                    <span className="prf-mapa-item-meta">
-                      <span className={`prf-mapa-selo ${quando ? "prf-mapa-selo-ok" : ""}`}>
-                        {quando ? `✓ Lido em ${diaCurto(quando)}` : "Novo"}
+      {!buscando &&
+        !soNovos &&
+        blocos.map((b, k) => (
+          <Fragment key={k}>
+            {b.grupo && <h3 className="prf-livro-grupo">{b.grupo}</h3>}
+            <ol className="prf-mapa-lista prf-livro-capitulos">
+              {b.caps.map((c) => {
+                const mapa = ctb ? MAPA_DO_CAPITULO[c.id] : undefined;
+                const quando = lidoEm(c);
+                const artigos = c.itens.filter((i) => i.k === "art").length;
+                const termos = c.itens.filter((i) => i.k === "termo").length;
+                return (
+                  <li key={c.id}>
+                    <button
+                      className="prf-mapa-item"
+                      data-livro-capitulo={c.id}
+                      onClick={() => onTela({ tipo: "capitulo", livro, id: c.id })}
+                    >
+                      <span className="prf-mapa-item-icone" aria-hidden="true">
+                        <Emoji e={mapa?.centro.emoji ?? info.emoji} />
                       </span>
-                      {mapa?.centro.sub && <span>{mapa.centro.sub}</span>}
-                      <span>{termos ? plural(termos, "termo", "termos") : plural(artigos, "artigo", "artigos")}</span>
-                    </span>
-                  </span>
-                </button>
-              </li>
-            );
-          })}
-        </ol>
-      )}
+                      <span className="prf-mapa-item-corpo">
+                        {c.numero !== c.titulo && <span className="prf-mapa-item-aula">{nomeCapitulo(c, livro)}</span>}
+                        <span className="prf-mapa-item-titulo">{c.titulo}</span>
+                        <span className="prf-mapa-item-meta">
+                          <span className={`prf-mapa-selo ${quando ? "prf-mapa-selo-ok" : ""}`}>
+                            {quando ? `✓ Lido em ${diaCurto(quando)}` : "Novo"}
+                          </span>
+                          {mapa?.centro.sub && <span>{mapa.centro.sub}</span>}
+                          <span>
+                            {termos
+                              ? plural(termos, "termo", "termos")
+                              : artigos
+                                ? plural(artigos, "artigo", "artigos")
+                                : "Texto de abertura"}
+                          </span>
+                          {!ctb && c.aula && <span className="prf-livro-tem-aula">Tem aula no curso</span>}
+                        </span>
+                      </span>
+                    </button>
+                  </li>
+                );
+              })}
+            </ol>
+          </Fragment>
+        ))}
 
-      {!buscando && !soNovos && (
+      {ctb && !buscando && !soNovos && (
         <section id="prf-livro-resolucoes" className="prf-livro-resolucoes" aria-labelledby="prf-livro-res-titulo">
           <h2 id="prf-livro-res-titulo" className="prf-livro-res-titulo">
             <Emoji e="⚖️" /> Resoluções do CONTRAN
@@ -423,15 +638,15 @@ function TelaInicio({ secao, progresso, busca, onBusca, soNovos, onSoNovos, onTe
       )}
 
       <p className="prf-mapa-aviso">
-        O texto da lei é o oficial, sem cortes; o que foi revogado ou vetado aparece marcado. Nas resoluções, os trechos
-        são cópia do texto oficial e o texto inteiro fica no gov.br. Os mapas foram escritos para este app. O que você
-        marca como lido fica guardado só neste navegador.
+        {ctb
+          ? "O texto da lei é o oficial, sem cortes; o que foi revogado ou vetado aparece marcado. Nas resoluções, os trechos são cópia do texto oficial e o texto inteiro fica no gov.br. Os mapas foram escritos para este app. O que você marca como lido fica guardado só neste navegador."
+          : "O texto da lei é o oficial, sem cortes; o que foi revogado ou vetado aparece marcado, e as notas de alteração mostram de onde veio cada mudança. O que você marca como lido fica guardado só neste navegador."}
       </p>
     </div>
   );
 }
 
-function ListaEntradas({ itens, onAbrir }: { itens: Resultado[]; onAbrir: (e: Entrada) => void }) {
+function ListaEntradas({ itens, livro, onAbrir }: { itens: Resultado[]; livro: IdLivro; onAbrir: (e: Entrada) => void }) {
   return (
     <ol className="prf-livro-lista">
       {itens.map(({ entrada, trecho }) => (
@@ -439,7 +654,8 @@ function ListaEntradas({ itens, onAbrir }: { itens: Resultado[]; onAbrir: (e: En
           <button className="prf-livro-resultado" data-livro-ir={entrada.ancora} onClick={() => onAbrir(entrada)}>
             <span className="prf-livro-resultado-topo">
               <strong>{entrada.rotulo}</strong>
-              <span>{nomeCapitulo(entrada.cap)}</span>
+              {entrada.nome && <span className="prf-livro-resultado-nome">{entrada.nome}</span>}
+              <span>{ondeCapitulo(entrada.cap, livro)}</span>
               {entrada.novo && <ChipNovo ano={entrada.novo.ano} />}
             </span>
             <span className="prf-livro-resultado-texto">{trecho}</span>
@@ -459,6 +675,8 @@ function ChipNovo({ ano }: { ano: number }) {
 }
 
 interface TelaCapituloProps {
+  info: InfoLivro;
+  caps: CapituloCtb[];
   capitulo: CapituloCtb;
   posicao: number;
   ancora?: string;
@@ -466,17 +684,20 @@ interface TelaCapituloProps {
   onProgresso: (p: ProgressoLivro) => void;
   onTela: (t: TelaLivro) => void;
   onAbrirMapa: (aula: string) => void;
-  onAbrirAula: (aula: string) => void;
+  onAbrirAula: (aula: string, grupo: string) => void;
   onQuestoes: (aula: string) => void;
   questoesDaAula?: (aula: string) => number;
 }
 
 function TelaCapitulo(props: TelaCapituloProps) {
-  const { capitulo, posicao, ancora, progresso, onProgresso, onTela } = props;
-  const mapa = MAPA_DO_CAPITULO[capitulo.id];
-  const anterior = CAPITULOS[posicao - 1];
-  const proximo = CAPITULOS[posicao + 1];
-  const lidoEm = progresso.lidos[capitulo.id];
+  const { info, caps, capitulo, posicao, ancora, progresso, onProgresso, onTela } = props;
+  const livro = info.id;
+  const ctb = livro === "ctb";
+  const mapa = ctb ? MAPA_DO_CAPITULO[capitulo.id] : undefined;
+  const anterior = caps[posicao - 1];
+  const proximo = caps[posicao + 1];
+  const chave = chaveLido(livro, capitulo.id);
+  const lidoEm = progresso.lidos[chave];
   const [destaque, setDestaque] = useState<string | null>(null);
 
   function rolarPara(alvo: string, suave: boolean) {
@@ -498,24 +719,25 @@ function TelaCapitulo(props: TelaCapituloProps) {
     return () => window.clearTimeout(t);
   }, [destaque]);
 
-  useSetas(anterior?.id, proximo?.id, "capitulo", onTela);
+  useSetas(anterior?.id, proximo?.id, "capitulo", livro, onTela);
 
   const pontos = capitulo.itens.flatMap((i): { valor: string; rotulo: string }[] =>
     i.k === "art"
-      ? [{ valor: i.id, rotulo: rotuloDoArtigo(i.r) }]
+      ? [{ valor: i.id, rotulo: i.epi ? `${rotuloDoArtigo(i.r)} · ${i.epi}` : rotuloDoArtigo(i.r) }]
       : i.k === "termo"
         ? [{ valor: ancoraDoTermo(i.r), rotulo: i.r }]
         : [],
   );
+  const onde = ondeCapitulo(capitulo, livro);
 
   return (
-    <article className="prf-mapa-tela prf-livro-tela" data-livro-tela={capitulo.id}>
+    <article className="prf-mapa-tela prf-livro-tela" data-livro-tela={capitulo.id} data-livro={livro}>
       <div className="prf-mapa-topo">
-        <button className="botao prf-mapa-botao" onClick={() => onTela({ tipo: "inicio" })}>
-          ← Capítulos
+        <button className="botao prf-mapa-botao" onClick={() => onTela({ tipo: "inicio", livro })}>
+          ← {ctb ? "Capítulos" : `Índice do ${info.sigla}`}
         </button>
         <span className="prf-mapa-posicao">
-          {posicao + 1} de {CAPITULOS.length}
+          {posicao + 1} de {caps.length}
         </span>
       </div>
 
@@ -523,7 +745,7 @@ function TelaCapitulo(props: TelaCapituloProps) {
         <PosterMapa
           mapa={mapa}
           kickerEmoji="📖"
-          kicker={`Livro do CTB · ${nomeCapitulo(capitulo)}`}
+          kicker={`Livro do CTB · ${nomeCapitulo(capitulo, livro)}`}
           memoria={progresso.memoria}
           onModo={(ligado) => onProgresso(salvarModoMemoria(ligado))}
         />
@@ -541,27 +763,35 @@ function TelaCapitulo(props: TelaCapituloProps) {
 
       <section className="prf-livro-lei" aria-labelledby="prf-livro-lei-titulo">
         <header className="prf-livro-lei-topo">
+          {!ctb && (
+            <p className="prf-livro-kicker">
+              <Emoji e={info.emoji} /> {info.nome}
+              {capitulo.grupo && ` · ${capitulo.grupo}`}
+            </p>
+          )}
           <h2 id="prf-livro-lei-titulo" className="prf-livro-lei-titulo">
-            <span className="prf-livro-lei-numero">{nomeCapitulo(capitulo)}</span>
+            {capitulo.numero !== capitulo.titulo && <span className="prf-livro-lei-numero">{onde}</span>}
             {capitulo.titulo}
           </h2>
           <div className="prf-livro-lei-ferramentas">
-            <label className="prf-livro-pular">
-              <span>Ir para</span>
-              <select
-                value=""
-                onChange={(e) => {
-                  if (e.target.value) rolarPara(e.target.value, true);
-                }}
-              >
-                <option value="">{capitulo.itens.some((i) => i.k === "termo") ? "um termo…" : "um artigo…"}</option>
-                {pontos.map((p) => (
-                  <option key={p.valor} value={p.valor}>
-                    {p.rotulo}
-                  </option>
-                ))}
-              </select>
-            </label>
+            {pontos.length > 0 && (
+              <label className="prf-livro-pular">
+                <span>Ir para</span>
+                <select
+                  value=""
+                  onChange={(e) => {
+                    if (e.target.value) rolarPara(e.target.value, true);
+                  }}
+                >
+                  <option value="">{capitulo.itens.some((i) => i.k === "termo") ? "um termo…" : "um artigo…"}</option>
+                  {pontos.map((p) => (
+                    <option key={p.valor} value={p.valor}>
+                      {p.rotulo}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            )}
             <button
               className="prf-mapa-modo prf-livro-notas-botao"
               aria-pressed={progresso.notas}
@@ -588,24 +818,24 @@ function TelaCapitulo(props: TelaCapituloProps) {
           className={`botao prf-mapa-botao ${lidoEm ? "prf-mapa-feito" : "botao-ouro"}`}
           aria-pressed={Boolean(lidoEm)}
           data-livro-lido
-          onClick={() => onProgresso(alternarLido(capitulo.id))}
+          onClick={() => onProgresso(alternarLido(chave))}
         >
-          {lidoEm ? "✓ Lido · desmarcar" : "✓ Li este capítulo"}
+          {lidoEm ? "✓ Lido · desmarcar" : ctb ? "✓ Li este capítulo" : "✓ Li esta parte"}
         </button>
       </div>
 
-      <nav className="prf-mapa-nav" aria-label="Outros capítulos">
+      <nav className="prf-mapa-nav" aria-label="Outras partes do livro">
         <button
           className="botao prf-mapa-botao"
           disabled={!anterior}
-          onClick={() => anterior && onTela({ tipo: "capitulo", id: anterior.id })}
+          onClick={() => anterior && onTela({ tipo: "capitulo", livro, id: anterior.id })}
         >
           ← Anterior
         </button>
         <button
           className={`botao prf-mapa-botao ${lidoEm && proximo ? "botao-ouro" : ""}`}
           disabled={!proximo}
-          onClick={() => proximo && onTela({ tipo: "capitulo", id: proximo.id })}
+          onClick={() => proximo && onTela({ tipo: "capitulo", livro, id: proximo.id })}
         >
           Próximo →
         </button>
@@ -619,25 +849,27 @@ function useSetas(
   anterior: string | undefined,
   proximo: string | undefined,
   tipo: "capitulo" | "resolucao",
+  livro: IdLivro | undefined,
   onTela: (t: TelaLivro) => void,
 ) {
   useEffect(() => {
+    const ir = (id: string): TelaLivro => (tipo === "resolucao" ? { tipo, id } : { tipo, livro, id });
     function tecla(e: KeyboardEvent) {
       if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
       const alvo = e.target as HTMLElement | null;
       if (alvo && /^(INPUT|TEXTAREA|SELECT)$/.test(alvo.tagName)) return;
-      if (e.key === "ArrowLeft" && anterior) onTela({ tipo, id: anterior });
-      if (e.key === "ArrowRight" && proximo) onTela({ tipo, id: proximo });
+      if (e.key === "ArrowLeft" && anterior) onTela(ir(anterior));
+      if (e.key === "ArrowRight" && proximo) onTela(ir(proximo));
     }
     window.addEventListener("keydown", tecla);
     return () => window.removeEventListener("keydown", tecla);
-  }, [anterior, proximo, tipo, onTela]);
+  }, [anterior, proximo, tipo, livro, onTela]);
 }
 
 interface LigacoesProps {
   aula: string;
   onAbrirMapa: (aula: string) => void;
-  onAbrirAula: (aula: string) => void;
+  onAbrirAula: (aula: string, grupo: string) => void;
   onQuestoes: (aula: string) => void;
   questoesDaAula?: (aula: string) => number;
 }
@@ -645,24 +877,27 @@ interface LigacoesProps {
 /** Botões para o mapa, as questões e a aula do curso que tratam do mesmo assunto. */
 function Ligacoes({ aula, onAbrirMapa, onAbrirAula, onQuestoes, questoesDaAula }: LigacoesProps) {
   const botaoAula = useContext(RotuloAula);
-  const info = AULAS_TRANSITO.get(aula);
+  const achada = AULAS.get(aula);
+  const grupo = achada?.grupo ?? aula.replace(/-\d+$/, "");
   const questoes = questoesDaAula ? questoesDaAula(aula) : 1;
   return (
     <div className="prf-mapa-acoes prf-livro-ligacoes">
-      <button className="botao prf-mapa-botao" data-livro-mapa onClick={() => onAbrirMapa(aula)}>
-        <Emoji e="🧠" /> Mapa da aula
-      </button>
+      {!SEM_MAPA.has(aula) && (
+        <button className="botao prf-mapa-botao" data-livro-mapa onClick={() => onAbrirMapa(aula)}>
+          <Emoji e="🧠" /> Mapa da aula
+        </button>
+      )}
       {questoes > 0 && (
         <button className="botao prf-mapa-botao" data-livro-questoes onClick={() => onQuestoes(aula)}>
           <Emoji e="🎯" /> {questoesDaAula ? `Questões da aula · ${questoes}` : "Questões da aula"}
         </button>
       )}
-      <button className="botao prf-mapa-botao" data-livro-aula onClick={() => onAbrirAula(aula)}>
+      <button className="botao prf-mapa-botao" data-livro-aula onClick={() => onAbrirAula(aula, grupo)}>
         <Emoji e={botaoAula.emoji} /> {botaoAula.texto}
       </button>
-      {info && (
+      {achada && (
         <p className="prf-livro-aula">
-          Aula do curso: <TextoEmoji texto={nomeAula(info)} />
+          Aula do curso: <TextoEmoji texto={nomeAula(achada.info)} />
         </p>
       )}
     </div>
@@ -676,7 +911,7 @@ interface TelaResolucaoProps {
   onProgresso: (p: ProgressoLivro) => void;
   onTela: (t: TelaLivro) => void;
   onAbrirMapa: (aula: string) => void;
-  onAbrirAula: (aula: string) => void;
+  onAbrirAula: (aula: string, grupo: string) => void;
   onQuestoes: (aula: string) => void;
   questoesDaAula?: (aula: string) => number;
 }
@@ -692,12 +927,12 @@ function TelaResolucao(props: TelaResolucaoProps) {
     window.scrollTo({ top: 0 });
   }, []);
 
-  useSetas(anterior?.id, proximo?.id, "resolucao", onTela);
+  useSetas(anterior?.id, proximo?.id, "resolucao", undefined, onTela);
 
   return (
     <article className="prf-mapa-tela prf-livro-tela" data-livro-tela={res.id}>
       <div className="prf-mapa-topo">
-        <button className="botao prf-mapa-botao" onClick={() => onTela({ tipo: "inicio", secao: "resolucoes" })}>
+        <button className="botao prf-mapa-botao" onClick={() => onTela({ tipo: "inicio", livro: "ctb", secao: "resolucoes" })}>
           ← Resoluções
         </button>
         <span className="prf-mapa-posicao">
@@ -887,6 +1122,8 @@ function ItemLei({ item, notas, destaque }: { item: ItemCapitulo; notas: boolean
       id={`ctb-${item.id}`}
       className={`prf-livro-art ${todoFora ? "prf-livro-art-fora" : ""} ${destaque === item.id ? "prf-livro-destaque" : ""}`}
     >
+      {/* O nome do crime (no Código Penal) vem acima do artigo, como na lei. */}
+      {item.epi && !todoFora && <p className="prf-livro-parte prf-livro-epi">{item.epi}</p>}
       {blocos.map((b, k) => {
         const linhas = b.partes.map(({ parte, i }) => (
           <Parte key={i} parte={parte} rotuloArt={i === 0 ? item.r : undefined} notas={notas} />

@@ -25,7 +25,7 @@ const SECOES: { id: Secao; rotulo: string; titulo: string; icone: string }[] = [
   { id: "questoes", rotulo: "Questões", titulo: "Questões", icone: "✅" },
   { id: "provas", rotulo: "Provas anteriores", titulo: "Provas anteriores", icone: "📄" },
   { id: "mapas", rotulo: "Mapas Mentais", titulo: "Mapas Mentais", icone: "🧠" },
-  { id: "livro", rotulo: "Livro do CTB", titulo: "Livro do CTB", icone: "📖" },
+  { id: "livro", rotulo: "Livros da lei", titulo: "Livros da lei", icone: "📖" },
   { id: "redacoes", rotulo: "Redações", titulo: "Redações", icone: "✍️" },
   { id: "tempo", rotulo: "Tempo semanal", titulo: "Tempo semanal", icone: "⏱️" },
   { id: "concursos", rotulo: "Concursos 2027", titulo: "Concursos 2027", icone: "🗂️" },

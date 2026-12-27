@@ -140,8 +140,8 @@ export default function CursoCompleto({
   const [telaMapas, setTelaMapas] = useState<PropsMapas["tela"]>(() => mapasDaEntrada(entrada));
   // Os mapas mentais seguem a mesma regra: só no curso que traz, e só carregam ao abrir a aba.
   const Mapas = useMemo(() => (dados.mapas ? lazy(dados.mapas) : null), [dados.mapas]);
-  const [telaLivro, setTelaLivro] = useState<PropsLivro["tela"]>({ tipo: "inicio" });
-  // O Livro do CTB também: só no curso que traz, e o texto da lei (uns 400 KB) só baixa ao abrir a aba.
+  const [telaLivro, setTelaLivro] = useState<PropsLivro["tela"]>({ tipo: "estante" });
+  // Os Livros da lei também: só no curso que traz, e o texto de cada lei só baixa quando o livro abre.
   const Livro = useMemo(() => (dados.livro ? lazy(dados.livro) : null), [dados.livro]);
   // Novas atribuições da PRF (Emenda 142/2026): a parte aberta fica aqui para o treino voltar a ela.
   const Novas = useMemo(() => (dados.novas ? lazy(dados.novas) : null), [dados.novas]);
@@ -175,7 +175,7 @@ export default function CursoCompleto({
       ),
       ...(Mapas ? [{ id: "mapas" as const, rotulo: "🧠 Mapas Mentais" }] : []),
       ...(Novas ? [{ id: "atribuicoes" as const, rotulo: "🚆 Novas atribuições" }] : []),
-      ...(Livro ? [{ id: "livro" as const, rotulo: "📖 Livro do CTB" }] : []),
+      ...(Livro ? [{ id: "livro" as const, rotulo: "📖 Livros da lei" }] : []),
       ...(Redacao ? [{ id: "redacao" as const, rotulo: "✍️ Redação" }] : []),
     ],
     [Mapas, Novas, Livro, Redacao, temMaisTarde],
@@ -414,7 +414,7 @@ export default function CursoCompleto({
     if (aba === "semana" && view === "semana") setSemanaAberta(null);
     if (aba === "redacao" && view === "redacao") setTelaRedacao({ tipo: "inicio" });
     if (aba === "mapas" && view === "mapas") setTelaMapas({ tipo: "inicio" });
-    if (aba === "livro" && view === "livro") setTelaLivro({ tipo: "inicio" });
+    if (aba === "livro" && view === "livro") setTelaLivro({ tipo: "estante" });
     if (aba === "atribuicoes" && view === "atribuicoes") setParteNovas(null);
     setFocoResumo(undefined);
     if (aba === "resumos" && view === "resumos") setVezResumos((v) => v + 1);
@@ -636,7 +636,7 @@ export default function CursoCompleto({
         </button>
       )}
       {view === "livro" && Livro && (
-        <Suspense fallback={<div className="vazio">Carregando o Livro do CTB…</div>}>
+        <Suspense fallback={<div className="vazio">Carregando os livros…</div>}>
           <RotuloAula.Provider value={rotuloAula}>
           <Livro
             tela={telaLivro}
@@ -645,7 +645,7 @@ export default function CursoCompleto({
               setTelaMapas({ tipo: "mapa", aula });
               setView("mapas");
             }}
-            onAbrirAula={(aula) => abrirConteudo({ grupo: "transito", aula })}
+            onAbrirAula={(aula, grupo) => abrirConteudo({ grupo, aula })}
             onQuestoes={(aula) => fixarAula(aula, QUESTOES_POR_AULA, "livro")}
             questoesDaAula={(aula) => questoesDaAula(banco, aula).length}
           />

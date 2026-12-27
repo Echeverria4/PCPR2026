@@ -12562,6 +12562,44 @@ img.emoji {
 /* Na Central o título da seção já está no topo. */
 .cx-livro-curso .prf-livro > h2.secao-titulo:first-child { display: none; }
 
+/* ---------- Livros da lei (26/12/26): estante com CTB, CF, CP e CPP ---------- */
+.prf-livro-estante { margin-top: 16px; }
+.prf-livro-capa { min-height: 150px; text-align: left; }
+.prf-livro-capa-nomes { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.prf-livro-capa-sigla {
+  font-family: var(--fonte-cond);
+  font-size: 0.8rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: var(--cor-materia, var(--ouro-forte));
+}
+.prf-livro-capa-resumo { font-size: 0.88rem; line-height: 1.45; color: var(--texto-fraco); }
+.prf-livro-grupo {
+  margin: 26px 0 0;
+  font-family: var(--fonte-cond);
+  font-size: 0.9rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  line-height: 1.35;
+  text-transform: uppercase;
+  color: var(--ouro-forte);
+}
+.prf-livro-grupo + .prf-livro-capitulos { margin-top: 10px; }
+.prf-livro-tem-aula { color: var(--verde); }
+.prf-livro-kicker {
+  margin: 0;
+  font-family: var(--fonte-cond);
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: var(--texto-fraco);
+}
+.prf-livro-resultado-nome { color: var(--texto); font-style: italic; }
+/* O nome do crime (rubrica) acima do artigo ou no meio dele, como na lei. */
+.prf-livro-epi { margin: 0 0 4px; font-style: italic; font-weight: 700; color: var(--texto); }
+.prf-livro-art > .prf-livro-epi:not(:first-child) { margin-top: 14px; }
+
 /* Resoluções do CONTRAN: lista no fim do início e a tela de cada uma */
 .prf-livro-resolucoes { margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--borda-forte); scroll-margin-top: 90px; }
 .prf-livro-res-titulo { margin: 0 0 6px; font-family: var(--fonte-titulo); font-size: 1.35rem; line-height: 1.25; color: var(--texto); }
