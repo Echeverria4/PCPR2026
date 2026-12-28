@@ -53,6 +53,14 @@
    "adm-a-13": {
     "nome": "Vencimento e Remuneração · Indenizações · Gratificações e Adicionais …",
     "n": 15
+   },
+   "adm-a-14": {
+    "nome": "Responsabilidades · Deveres e Proibições · Advertência e Suspensão …",
+    "n": 15
+   },
+   "adm-a-15": {
+    "nome": "Lei de Acesso a Informação - Noções Gerais · Acesso à Informação …",
+    "n": 12
    }
   }
  },
@@ -110,6 +118,10 @@
    "adm-b-13": {
     "nome": "Lei de Acesso à Informação - noções iniciais …",
     "n": 18
+   },
+   "adm-b-14": {
+    "nome": "Revisão - Princípios da Administração Pública",
+    "n": 30
    }
   }
  },
@@ -276,6 +288,14 @@
     "nome": "Lei do SUSP (Lei nº 13.675/2018)",
     "n": 12
    },
+   "especial-09": {
+    "nome": "Lei do SUSP: resumo e questões comentadas",
+    "n": 12
+   },
+   "especial-10": {
+    "nome": "Decreto nº 1.655/1995 e art. 47 do Decreto nº 9.662/2019",
+    "n": 12
+   },
    "especial-12": {
     "nome": "Abuso de autoridade (Lei nº 13.869/2019)",
     "n": 28
@@ -374,6 +394,10 @@
     "nome": "Crimes contra a administração pública estrangeira …",
     "n": 13
    },
+   "penal-13": {
+    "nome": "Crimes em licitações e contratos administrativos",
+    "n": 12
+   },
    "penal-14": {
     "nome": "Crimes contra a incolumidade pública",
     "n": 30
@@ -459,6 +483,14 @@
    "transito-14": {
     "nome": "Resolução CONTRAN nº 810/2020",
     "n": 30
+   },
+   "transito-15": {
+    "nome": "Resolução CONTRAN nº 735/2018",
+    "n": 26
+   },
+   "transito-16": {
+    "nome": "Resoluções CONTRAN nº 525/2015 e nº 508/2014",
+    "n": 26
    }
   }
  }
