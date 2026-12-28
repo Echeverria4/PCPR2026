@@ -10,7 +10,17 @@ import ppfBrasao from "../assets/ppf-brasao.png";
 import prfBrasao from "../assets/prf-brasao.png";
 import receitaLogo from "../assets/receita-logo.png";
 import { Emoji } from "../icones/Emoji";
-import { BLOCOS, FASES, RADAR, RADAR_ATUALIZADO, linkNoticias, type ConcursoRadar, type Noticia } from "./radar";
+import {
+  BLOCOS,
+  FASES,
+  RADAR,
+  RADAR_ATUALIZADO,
+  RADAR_CONFERIDO,
+  linkNoticias,
+  textoConferido,
+  type ConcursoRadar,
+  type Noticia,
+} from "./radar";
 
 /*
  * Radar de concursos (pedido de 26/12/26), única coisa na aba Concursos 2027: os concursos acompanhados, em blocos de
@@ -95,6 +105,7 @@ function mudouHaPouco(c: ConcursoRadar): boolean {
 
 export default function RadarConcursos() {
   const manchetes = useManchetes();
+  const conferido = textoConferido(RADAR_CONFERIDO);
   return (
     <>
       <section className="cx-card rd-topo">
@@ -103,7 +114,15 @@ export default function RadarConcursos() {
         </h2>
         <p>
           {RADAR.length} concursos acompanhados. O sistema confere as notícias todo dia e atualiza sozinho quando algo
-          muda (última mudança em {RADAR_ATUALIZADO}). Para incluir ou tirar um concurso, é só pedir no chat.
+          muda. Para incluir ou tirar um concurso, é só pedir no chat.
+        </p>
+        <p className="rd-conferido">
+          {conferido && (
+            <>
+              <Emoji e="✅" /> Última conferência: <b>{conferido}</b> ·{" "}
+            </>
+          )}
+          Última mudança: <b>{RADAR_ATUALIZADO}</b>
         </p>
       </section>
 

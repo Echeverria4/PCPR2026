@@ -88,6 +88,22 @@ export interface ConcursoRadar {
 
 export const RADAR_ATUALIZADO: string = dados.atualizado;
 
+/** Quando a revisão diária conferiu as notícias pela última vez ("aaaa-mm-ddTHH:MM"), com ou sem mudança. */
+export const RADAR_CONFERIDO: string | undefined = (dados as { conferido?: string }).conferido;
+
+/** "hoje às 7h45", "ontem às 10h03" ou "em 26/12 às 21h49". */
+export function textoConferido(iso: string | undefined, agora = new Date()): string | null {
+  const m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(iso ?? "");
+  if (!m) return null;
+  const hora = `${Number(m[4])}h${m[5]}`;
+  const dia = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+  const hoje = new Date(agora.getFullYear(), agora.getMonth(), agora.getDate());
+  const dias = Math.round((hoje.getTime() - dia.getTime()) / 86_400_000);
+  if (dias <= 0) return `hoje às ${hora}`;
+  if (dias === 1) return `ontem às ${hora}`;
+  return `em ${m[3]}/${m[2]} às ${hora}`;
+}
+
 export const RADAR = dados.concursos as ConcursoRadar[];
 
 /** Link da busca de notícias novas do concurso (abre fora do app). */
