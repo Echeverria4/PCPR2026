@@ -1,1 +1,150 @@
-{"atualizado": "", "mudancas": [], "questoes": {}}
+{
+ "atualizado": "28/12/2026",
+ "mudancas": [
+  {
+   "id": "2026-12-15-especial-lei-15-587-2026",
+   "lei": "especial",
+   "nome_lei": "Lei dos Crimes Ambientais",
+   "norma": "Lei 15.587/2026",
+   "data": "15/12/2026",
+   "vigencia": "Desde 16/12/2026",
+   "artigos": [
+    "art-29",
+    "art-29-a",
+    "art-30",
+    "art-31",
+    "art-32"
+   ],
+   "resumo": "Cria o crime de tráfico de animais silvestres e exóticos. Transportar esses animais ilegalmente, mesmo de graça, pode gerar reclusão de 2 a 5 anos e multa. No transporte interestadual e em outras situações qualificadas, são 3 a 8 anos e multa. Aumenta outras penas contra a fauna. Estabelece penas específicas para maus-tratos contra animais silvestres e equídeos. Revoga o art. 31 e a possibilidade de dispensa da pena prevista no antigo art. 29, § 2º.",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15587.htm",
+   "termos": [
+    "animais silvestres",
+    "fauna silvestre",
+    "fauna exótica",
+    "tráfico de animais",
+    "animais em cativeiro",
+    "equídeos",
+    "maus-tratos",
+    "fauna exótica invasora"
+   ],
+   "numero_lei": "9.605",
+   "questoes": 3
+  },
+  {
+   "id": "2026-12-14-especial-lei-15-582-2026",
+   "lei": "especial",
+   "nome_lei": "Estatuto da Pessoa Idosa",
+   "norma": "Lei 15.582/2026",
+   "data": "14/12/2026",
+   "vigencia": "Após 180 dias da publicação de 15/12/2026",
+   "artigos": [
+    "art-15"
+   ],
+   "resumo": "A atenção integral à saúde da pessoa idosa passará a incluir acesso e capacitação para usar tecnologias de informação e comunicação. O objetivo é prevenir e tratar transtornos mentais e cognitivos.",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15582.htm",
+   "termos": [
+    "saúde mental",
+    "saúde cognitiva",
+    "transtornos cognitivos",
+    "tecnologias de informação",
+    "pessoa idosa"
+   ],
+   "numero_lei": "10.741",
+   "questoes": 0
+  },
+  {
+   "id": "2026-12-11-cf-ec-143-2026",
+   "lei": "cf",
+   "nome_lei": "Constituição Federal",
+   "norma": "EC 143/2026",
+   "data": "11/12/2026",
+   "vigencia": "Desde 13/12/2026, com regras específicas de transição",
+   "artigos": [
+    "art-17",
+    "art-37",
+    "art-100",
+    "art-109",
+    "art-149",
+    "art-164-b",
+    "art-164-c",
+    "art-165-a",
+    "art-165-b",
+    "art-166",
+    "art-175-a",
+    "art-195",
+    "art-212-a",
+    "adct-art-126",
+    "adct-art-126-a"
+   ],
+   "resumo": "Exige divulgação individual e detalhada de todos os pagamentos recebidos por agentes públicos. Permite centros de serviços compartilhados e doações eleitorais de pessoas físicas e jurídicas, conforme a lei. Prevê análise de conformidade de precatórios pelo CNJ e conciliação prévia para precatórios federais de elevado valor. Altera também regras de competência judicial, benefícios sociais, tributação e controle dos gastos públicos.",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm",
+   "termos": [
+    "financiamento de campanhas",
+    "doações de pessoas jurídicas",
+    "portal da transparência",
+    "portal nacional de remunerações",
+    "precatório",
+    "incidente de conformidade",
+    "serviços compartilhados",
+    "serviços digitais"
+   ],
+   "caps": {
+    "art-17": "tii-cv",
+    "art-37": "tiii-cvii",
+    "art-100": "tiv-ciii",
+    "art-109": "tiv-ciii",
+    "art-149": "tvi-ci",
+    "art-164-b": "tvi-cii",
+    "art-164-c": "tvi-cii",
+    "art-165-a": "tvi-cii",
+    "art-165-b": "tvi-cii",
+    "art-166": "tvi-cii",
+    "art-175-a": "tvii-ci",
+    "art-195": "tviii-cii",
+    "art-212-a": "tviii-ciii",
+    "adct-art-126": "adct",
+    "adct-art-126-a": "adct"
+   },
+   "questoes": 1
+  },
+  {
+   "id": "2026-12-03-especial-mp-1-405-2026",
+   "lei": "especial",
+   "nome_lei": "Lei de Drogas",
+   "norma": "MP 1.405/2026",
+   "data": "03/12/2026",
+   "vigencia": "Desde 04/12/2026, provisoriamente",
+   "artigos": [
+    "art-63",
+    "art-63-c",
+    "art-64"
+   ],
+   "resumo": "Após a condenação definitiva, o juiz envia ao Ministério da Justiça a relação dos bens perdidos em favor da União. Esse ministério decide a destinação dos bens confiscados que ainda não foram leiloados. Os dois ministérios podem firmar convênios sobre políticas de drogas, conforme suas competências.",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm",
+   "termos": [
+    "bens apreendidos",
+    "perdimento de bens",
+    "alienação cautelar",
+    "destinação dos bens",
+    "Funad",
+    "Ministério da Justiça"
+   ],
+   "numero_lei": "11.343",
+   "questoes": 0
+  }
+ ],
+ "questoes": {
+  "ce-pol-adm-a-04-05-1": [
+   "2026-12-11-cf-ec-143-2026"
+  ],
+  "ce-pol-especial-01-09-1": [
+   "2026-12-15-especial-lei-15-587-2026"
+  ],
+  "pol-pmro22-p-esp-i39s2": [
+   "2026-12-15-especial-lei-15-587-2026"
+  ],
+  "pol-prova-pf21-i036": [
+   "2026-12-15-especial-lei-15-587-2026"
+  ]
+ }
+}
