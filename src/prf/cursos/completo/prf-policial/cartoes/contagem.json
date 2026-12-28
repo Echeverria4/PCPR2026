@@ -29,6 +29,10 @@
    "adm-a-07": {
     "nome": "Licitações Públicas - Conceito e Legislação …",
     "n": 30
+   },
+   "adm-a-08": {
+    "nome": "Contratação Direta - Introdução · Inexigibilidade …",
+    "n": 30
    }
   }
  },
@@ -58,6 +62,14 @@
    "adm-b-06": {
     "nome": "Organização Administrativa -Noções Gerais …",
     "n": 19
+   },
+   "adm-b-07": {
+    "nome": "Conceitos e Classificação · Cargo, Emprego e Função …",
+    "n": 30
+   },
+   "adm-b-08": {
+    "nome": "Noções Introdutórias · Formas de Provimento Cargo, Nomeação e Promoção …",
+    "n": 30
    }
   }
  },
@@ -104,6 +116,10 @@
    "con-07": {
     "nome": "Direitos Políticos (conceito, regime político, soberania popular, sufrágio) …",
     "n": 12
+   },
+   "con-08": {
+    "nome": "Teoria Geral do Estado O Estado …",
+    "n": 26
    }
   }
  },
@@ -133,6 +149,10 @@
    "dh-06": {
     "nome": "Direitos Humanos na Constituição Federal",
     "n": 22
+   },
+   "dh-08": {
+    "nome": "Tratados Internacionais de Direitos Humanos",
+    "n": 23
    }
   }
  },
@@ -170,6 +190,14 @@
    },
    "especial-04": {
     "nome": "Lei N° 55531968 Dispõe Sobre a Apresentação e o uso de Documentos de Identificação Pessoal …",
+    "n": 12
+   },
+   "especial-05": {
+    "nome": "ECA - Atos Infracionais e Medidas Socioeducativas …",
+    "n": 12
+   },
+   "especial-06": {
+    "nome": "Lei de identificação criminal - Lei120372009 …",
     "n": 12
    },
    "especial-12": {
@@ -298,6 +326,10 @@
    },
    "transito-08": {
     "nome": "Penalidades · Legislação de Trânsito - Medidas Administrativas …",
+    "n": 30
+   },
+   "transito-09": {
+    "nome": "Infrações",
     "n": 30
    }
   }
