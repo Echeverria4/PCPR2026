@@ -49,6 +49,10 @@
    "adm-a-12": {
     "nome": "Noções Preliminares e Abrangência …",
     "n": 14
+   },
+   "adm-a-13": {
+    "nome": "Vencimento e Remuneração · Indenizações · Gratificações e Adicionais …",
+    "n": 15
    }
   }
  },
@@ -98,6 +102,14 @@
    "adm-b-11": {
     "nome": "Responsabilidade Civil do Estado - noções gerais · Evolução Histórica …",
     "n": 13
+   },
+   "adm-b-12": {
+    "nome": "Controle da Administração - Introdução …",
+    "n": 19
+   },
+   "adm-b-13": {
+    "nome": "Lei de Acesso à Informação - noções iniciais …",
+    "n": 18
    }
   }
  },
@@ -160,6 +172,10 @@
    "con-11": {
     "nome": "Noções Gerais, Pressupostos, Titularidades, Conselhos …",
     "n": 12
+   },
+   "con-12": {
+    "nome": "Da Ordem Social · Seguridade Social · Direito à Saúde …",
+    "n": 16
    }
   }
  },
@@ -256,6 +272,10 @@
     "nome": "Lei nº 8.0721990 – Crimes Hediondos – Art. 1º …",
     "n": 12
    },
+   "especial-08": {
+    "nome": "Lei do SUSP (Lei nº 13.675/2018)",
+    "n": 12
+   },
    "especial-12": {
     "nome": "Abuso de autoridade (Lei nº 13.869/2019)",
     "n": 28
@@ -346,6 +366,14 @@
     "nome": "Crimes Funcionais - Introdução …",
     "n": 12
    },
+   "penal-11": {
+    "nome": "Introdução Crimes praticados por particular contra a administração em geral …",
+    "n": 14
+   },
+   "penal-12": {
+    "nome": "Crimes contra a administração pública estrangeira …",
+    "n": 13
+   },
    "penal-14": {
     "nome": "Crimes contra a incolumidade pública",
     "n": 30
@@ -427,6 +455,10 @@
    "transito-13": {
     "nome": "Resolução CONTRAN nº 993/2023",
     "n": 20
+   },
+   "transito-14": {
+    "nome": "Resolução CONTRAN nº 810/2020",
+    "n": 30
    }
   }
  }
