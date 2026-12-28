@@ -217,6 +217,14 @@ export function progressoDoCurso(curso: string): ProgressoCurso {
     gravar(lsErradas, fila.slice(0, MAX_ERRADAS));
   }
 
+  // Em branco (formato Cebraspe): não é tentativa (fica fora da quantidade e do percentual), mas vai para a fila de revisão.
+  // Responder a questão depois tira ou mantém ela na fila, como qualquer resposta.
+  function emBranco(questionId: string) {
+    const fila = erradas().filter((id) => id !== questionId);
+    fila.unshift(questionId);
+    gravar(lsErradas, fila.slice(0, MAX_ERRADAS));
+  }
+
   function atualizarConfianca(questionId: string, respondidaEm: string, confianca: Confianca | undefined) {
     const alvo = marca(questionId, respondidaEm);
     for (const [chave, lista] of [
@@ -267,6 +275,6 @@ export function progressoDoCurso(curso: string): ProgressoCurso {
       );
       return restantes;
     },
-    gravacao: { registrar, atualizarConfianca },
+    gravacao: { registrar, atualizarConfianca, emBranco },
   };
 }

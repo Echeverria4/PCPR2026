@@ -420,7 +420,7 @@ export default function TreinoUnido() {
       respostas,
       iniciadoEm: sessao.iniciadoEm,
       finalizadoEm: new Date().toISOString(),
-      emBranco: extra?.emBranco.length,
+      emBranco: extra?.emBranco,
     });
     setSessao(null);
     setRodada((r) => r + 1);
@@ -442,9 +442,9 @@ export default function TreinoUnido() {
 
   function revisarErros() {
     if (!resultado) return;
-    const erradas = resultado.respostas
-      .filter((r) => !r.acertou)
-      .map((r) => POR_ID.get(r.questionId))
+    // Formato Cebraspe: as deixadas em branco voltam junto com as erradas.
+    const erradas = [...resultado.respostas.filter((r) => !r.acertou).map((r) => r.questionId), ...(resultado.emBranco ?? [])]
+      .map((id) => POR_ID.get(id))
       .filter((q): q is QuestaoCurso => Boolean(q));
     iniciar(paraSessao(shuffle(erradas)));
   }
@@ -458,6 +458,7 @@ export default function TreinoUnido() {
           blocos={BLOCOS}
           nomes={NOMES}
           registrar={progresso.gravacao.registrar}
+          emBranco={progresso.gravacao.emBranco}
           envolver={comCaneta}
           onPausar={sairDaProva}
           onVoltar={sairDaProva}

@@ -403,7 +403,7 @@ export default function CursoCompleto({
   function finalizarQuiz(respostas: TentativaCurso[], extra?: { emBranco: string[] }) {
     if (!sessao) return;
     setResultado({
-      emBranco: extra?.emBranco.length,
+      emBranco: extra?.emBranco,
       mode: sessao.mode,
       total: respostas.length,
       acertos: respostas.filter((r) => r.acertou).length,

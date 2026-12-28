@@ -154,6 +154,8 @@ interface Props {
   nomes: Record<string, string>;
   /** Sem ele, as respostas não entram no progresso do curso. */
   registrar?: (r: AttemptRecord<string>) => void | Promise<void>;
+  /** Item deixado em branco na entrega: vai para a fila de revisão e entra no "Treinar" do resultado. */
+  emBranco?: (questionId: string) => void;
   envolver?: (questaoId: string, conteudo: ReactNode) => ReactNode;
   /** Sai sem entregar: a prova continua salva. */
   onPausar: () => void;
@@ -281,7 +283,11 @@ export default function ProvaCentral(props: Props) {
     const registrar = props.registrar;
     p.itens.forEach((it, k) => {
       const r = p.respostas[k];
-      if (r === null || !registrar) return;
+      if (r === null) {
+        props.emBranco?.(it.id);
+        return;
+      }
+      if (!registrar) return;
       void registrar({
         questionId: it.id,
         materia: questoes[k].materia,
@@ -318,10 +324,11 @@ export default function ProvaCentral(props: Props) {
         nomes={nomes}
         onVoltar={props.onVoltar}
         onRefazer={props.onRefazer}
+        refazerBranco={Boolean(props.emBranco)}
         titulo={props.tituloResultado ?? "Simulado PRF entregue"}
         nota={
           props.notaResultado ??
-          "As respondidas entraram no seu progresso da PRF Policial (as erradas vão para a revisão). Nota no estilo da banca: cada errada anula uma certa; em branco não ganha nem perde ponto."
+          `As respondidas entraram no seu progresso da PRF Policial (as erradas${props.emBranco ? " e as em branco" : ""} vão para a revisão). Nota no estilo da banca: cada errada anula uma certa; em branco não ganha nem perde ponto.`
         }
         cebraspe
         numeracao={numeracao}
@@ -492,6 +499,7 @@ function ResultadoProva({
   nomes,
   onVoltar,
   onRefazer,
+  refazerBranco,
   titulo,
   nota,
   cebraspe,
@@ -503,6 +511,8 @@ function ResultadoProva({
   nomes: Record<string, string>;
   onVoltar: () => void;
   onRefazer?: (ids: string[]) => void;
+  /** As em branco também entram no "Treinar". */
+  refazerBranco?: boolean;
   titulo: string;
   nota: ReactNode;
   cebraspe?: boolean;
@@ -551,7 +561,10 @@ function ResultadoProva({
 
   const [filtro, setFiltro] = useState<Filtro>(erradas > 0 ? "erradas" : branco > 0 ? "branco" : "todas");
   const [verCorrecao, setVerCorrecao] = useState(false);
-  const paraRefazer = onRefazer ? prova.itens.filter((_, k) => situacao[k] === "errada").map((it) => it.id) : [];
+  const paraRefazer = onRefazer
+    ? prova.itens.filter((_, k) => situacao[k] === "errada" || (refazerBranco && situacao[k] === "branco")).map((it) => it.id)
+    : [];
+  const brancoNoTreino = refazerBranco ? branco : 0;
   const lista = questoes
     .map((q, k) => ({ q, k }))
     .filter(({ k }) =>
@@ -630,7 +643,11 @@ function ResultadoProva({
           </button>
           {onRefazer && paraRefazer.length > 0 && (
             <button type="button" className="botao" onClick={() => onRefazer(paraRefazer)}>
-              Treinar as {paraRefazer.length === 1 ? "1 errada" : `${paraRefazer.length} erradas`}
+              {brancoNoTreino > 0
+                ? erradas > 0
+                  ? `Treinar as ${erradas} ${erradas === 1 ? "errada" : "erradas"} e ${brancoNoTreino} em branco`
+                  : `Treinar ${brancoNoTreino === 1 ? "a 1 em branco" : `as ${brancoNoTreino} em branco`}`
+                : `Treinar as ${paraRefazer.length === 1 ? "1 errada" : `${paraRefazer.length} erradas`}`}
             </button>
           )}
           <button type="button" className="botao" onClick={onVoltar}>

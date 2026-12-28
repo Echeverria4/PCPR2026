@@ -17,6 +17,8 @@ const LETRAS_CE = ["C", "E"];
 export interface GravacaoQuiz<M extends string> {
   registrar: (registro: AttemptRecord<M>) => void | Promise<void>;
   atualizarConfianca: (questionId: string, respondidaEm: string, confianca: Confianca | undefined) => void;
+  /** Formato Cebraspe: questão deixada em branco entra na fila de revisão (sem contar como tentativa). */
+  emBranco?: (questionId: string) => void;
 }
 
 const GRAVACAO_PCPR: GravacaoQuiz<SubjectId> = { registrar: recordAttempt, atualizarConfianca };
@@ -208,6 +210,7 @@ export default function Quiz<M extends string = SubjectId>({
     setTempoRespostaMs(null);
     setSelecionada(-1);
     setEmBranco((prev) => [...prev, questao.id]);
+    grava.emBranco?.(questao.id);
   }
 
   // A confiança vale mais marcada antes de clicar na resposta, mas pode ser ajustada até a próxima questão.
@@ -409,7 +412,7 @@ export default function Quiz<M extends string = SubjectId>({
                 {questao.prova.pendencia && ` ${questao.prova.pendencia}`}
               </p>
             )}
-            {!branco && selecionada !== questao.correta && (curso === "prf-adm" || curso === "prf-policial") && questao.prova?.compatibilidade !== "C" && (
+            {(branco ? Boolean(grava.emBranco) : selecionada !== questao.correta) && (curso === "prf-adm" || curso === "prf-policial") && questao.prova?.compatibilidade !== "C" && (
               <p className="explicacao-revisao">
                 Registrado para revisão: {questao.topico}
                 {questao.subassunto && ` › ${questao.subassunto}`}. A questão entrou na fila de revisão dos errados.

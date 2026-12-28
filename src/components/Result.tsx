@@ -23,7 +23,7 @@ export default function Result<M extends string = SubjectId>({
 }: ResultProps<M>) {
   const percentual = resultado.total > 0 ? Math.round((resultado.acertos / resultado.total) * 100) : 0;
   const erros = resultado.respostas.filter((r) => !r.acertou).length;
-  const emBranco = resultado.emBranco ?? 0;
+  const emBranco = resultado.emBranco?.length ?? 0;
   const liquida = resultado.acertos - erros;
 
   const porMateria = new Map<M, { total: number; acertos: number }>();
@@ -97,9 +97,13 @@ export default function Result<M extends string = SubjectId>({
         <button className="botao botao-ouro" onClick={onVoltarHome}>
           Voltar ao início
         </button>
-        {erros > 0 && (
+        {erros + emBranco > 0 && (
           <button className="botao" onClick={onRevisarErros}>
-            Revisar questões erradas agora
+            {cebraspe && emBranco > 0
+              ? erros > 0
+                ? "Revisar erradas e em branco agora"
+                : "Revisar as em branco agora"
+              : "Revisar questões erradas agora"}
           </button>
         )}
       </div>
