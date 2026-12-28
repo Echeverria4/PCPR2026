@@ -5,6 +5,22 @@
    "adm-a-01": {
     "nome": "Regime Jurídico-Administrativo Noções Gerais · Princípios Expressos …",
     "n": 22
+   },
+   "adm-a-02": {
+    "nome": "Conceito de Direito Administrativo …",
+    "n": 21
+   },
+   "adm-a-03": {
+    "nome": "Organização Administrativa - Noções Gerais …",
+    "n": 19
+   },
+   "adm-a-04": {
+    "nome": "Conceito, Criação e Extinção …",
+    "n": 13
+   },
+   "adm-a-05": {
+    "nome": "Deveres Administrativos …",
+    "n": 19
    }
   }
  },
@@ -14,6 +30,26 @@
    "adm-b-01": {
     "nome": "Princípios da Administração - Introdução …",
     "n": 15
+   },
+   "adm-b-02": {
+    "nome": "Direito Administrativo Origem & Conceito …",
+    "n": 12
+   },
+   "adm-b-03": {
+    "nome": "Poderes da Administração Pública · Deveres Administrativos …",
+    "n": 12
+   },
+   "adm-b-04": {
+    "nome": "Noções Introdutórias · Atributos dos Atos Administrativos …",
+    "n": 12
+   },
+   "adm-b-05": {
+    "nome": "Espécies de Atos Administrativos · Extinção dos Atos Administrativos …",
+    "n": 12
+   },
+   "adm-b-06": {
+    "nome": "Organização Administrativa -Noções Gerais …",
+    "n": 19
    }
   }
  },
@@ -23,6 +59,10 @@
    "carreira-01": {
     "nome": "Lei nº 9.654/1998 e alterações (carreira de PRF)",
     "n": 20
+   },
+   "carreira-02": {
+    "nome": "Lei nº 13.712/2018 (indenização PRF) e Decreto nº 8.282/2014",
+    "n": 16
    }
   }
  },
@@ -32,6 +72,64 @@
    "con-01": {
     "nome": "Aplicabilidade das Normas Constitucionais · Hierarquia das Normas …",
     "n": 12
+   },
+   "con-02": {
+    "nome": "Gerações dos Direitos Fundamentais …",
+    "n": 11
+   },
+   "con-03": {
+    "nome": "Noções Gerais e Direito à vida · Direito à Igualdade …",
+    "n": 21
+   },
+   "con-04": {
+    "nome": "Irretroatividade da Lei, Direito Adquirido, Ato Jurídico Perfeito e Coisa Julgada …",
+    "n": 22
+   },
+   "con-05": {
+    "nome": "Teoria Geral dos Direitos Sociais - Noções Gerais …",
+    "n": 13
+   }
+  }
+ },
+ "dh": {
+  "nome": "Direitos Humanos",
+  "aulas": {
+   "dh-01": {
+    "nome": "Conceito, Terminologia e Fundamento dos Direitos Humanos",
+    "n": 8
+   },
+   "dh-02": {
+    "nome": "Histórico dos Direitos Humanos no Brasil · Princípios Fundamentais …",
+    "n": 14
+   },
+   "dh-03": {
+    "nome": "Tratados Internacionais de Direitos Humanos …",
+    "n": 12
+   },
+   "dh-04": {
+    "nome": "Declaração Universal dos Direitos Humanos · DUDH (Questões CESPE)",
+    "n": 15
+   },
+   "dh-05": {
+    "nome": "Pacto de San José da Costa Rica - Informações Gerais · Direito à Vida …",
+    "n": 22
+   }
+  }
+ },
+ "eca": {
+  "nome": "ECA",
+  "aulas": {
+   "eca-01": {
+    "nome": "Disposições Preliminares do ECA · Direitos Fundamentais …",
+    "n": 25
+   },
+   "eca-02": {
+    "nome": "Prevenção Regras Gerais (teoria) · Prevenção Especial (teoria) …",
+    "n": 18
+   },
+   "eca-03": {
+    "nome": "Acesso À Justiça (disposições Gerais) …",
+    "n": 27
    }
   }
  },
@@ -41,12 +139,48 @@
    "especial-01": {
     "nome": "Lei dos Crimes Ambientais - Lei 96051998",
     "n": 14
+   },
+   "especial-02": {
+    "nome": "Lei de Drogas - N° 113432006 - Título I - Disposições Preliminares; Título Ii - do Sistema Nacional …",
+    "n": 12
+   },
+   "especial-03": {
+    "nome": "Lei de Tortura …",
+    "n": 12
+   },
+   "especial-12": {
+    "nome": "Abuso de autoridade (Lei nº 13.869/2019)",
+    "n": 28
+   },
+   "especial-13": {
+    "nome": "Estatuto do Desarmamento (Lei nº 10.826/2003)",
+    "n": 30
    }
   }
  },
  "etica": {
   "nome": "Ética no Serviço Público",
   "aulas": {
+   "etica-01": {
+    "nome": "Ética - Introdução · A Ética · A Moral …",
+    "n": 9
+   },
+   "etica-02": {
+    "nome": "Decreto Nº 11711994 - Ética na Função Pública e Integridade …",
+    "n": 12
+   },
+   "etica-03": {
+    "nome": "Decreto n° 60292007",
+    "n": 12
+   },
+   "etica-04": {
+    "nome": "Código de Conduta da Alta Administração",
+    "n": 12
+   },
+   "etica-05": {
+    "nome": "Decreto n 9203 2017",
+    "n": 12
+   },
    "etica-06": {
     "nome": "Ética no serviço público",
     "n": 30
@@ -59,6 +193,26 @@
    "penal-01": {
     "nome": "Princípio da Legalidade …",
     "n": 12
+   },
+   "penal-02": {
+    "nome": "Classificação das Normas Penais · Lei penal no tempo …",
+    "n": 12
+   },
+   "penal-03": {
+    "nome": "Conceito de crime. Crime e contravenção penal …",
+    "n": 12
+   },
+   "penal-04": {
+    "nome": "Culpabilidade · Causas de exclusão da culpabilidade …",
+    "n": 12
+   },
+   "penal-05": {
+    "nome": "Extinção da Punibilidade - Introdução …",
+    "n": 12
+   },
+   "penal-06": {
+    "nome": "Crimes contra a vida - Introdução · Homicídio doloso simples …",
+    "n": 13
    }
   }
  },
@@ -68,6 +222,18 @@
    "proc-01": {
     "nome": "Ação penal - Conceito, espécies e condições · Ação penal pública …",
     "n": 13
+   },
+   "proc-02": {
+    "nome": "Teoria Geral da Prova · Provas Ilegais …",
+    "n": 12
+   },
+   "proc-03": {
+    "nome": "Exame de corpo de delito e perícias em geral · Cadeia de custódia …",
+    "n": 24
+   },
+   "proc-04": {
+    "nome": "Inquérito Policial - Conceito, Características e Instauração …",
+    "n": 30
    }
   }
  },
@@ -76,6 +242,26 @@
   "aulas": {
    "transito-01": {
     "nome": "Disposições Preliminares; e Vias e Velocidades …",
+    "n": 30
+   },
+   "transito-02": {
+    "nome": "Anexo · Normas Gerais de Circulação e Conduta …",
+    "n": 30
+   },
+   "transito-03": {
+    "nome": "Bônus · Lei 14.5992023",
+    "n": 30
+   },
+   "transito-04": {
+    "nome": "Legislação de Trânsito - Sistema Nacional de Trânsito …",
+    "n": 30
+   },
+   "transito-05": {
+    "nome": "Sinalização de Trânsito",
+    "n": 30
+   },
+   "transito-06": {
+    "nome": "Da Engenharia de Tráfego, da Operação, da Fiscalização e do Policiamento Ostensivo de Trânsito …",
     "n": 30
    },
    "transito-08": {
