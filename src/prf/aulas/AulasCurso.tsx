@@ -38,6 +38,7 @@ import GraficoDias, { type Dia } from "./GraficoDias";
 import { aulaParaRetomar, pendente, progresso, videosDoGrupo, type Motivo } from "./progresso";
 import { metaDoDia, useMeta } from "./meta";
 import { MetaDoDia, MetaMini } from "./MetaDoDia";
+import OuvirResumo, { trechosDoResumo } from "./OuvirResumo";
 import type { ResumoAula } from "./resumos";
 import { corDoGrupo, iconeGrupo, nomeAula, tituloAula } from "./rotulos";
 import type { ArquivoCurso, AulaCurso, GrupoCurso } from "./tipos";
@@ -869,9 +870,22 @@ function AjudaDrive({ id, coisa, onAbrir }: { id: string; coisa: string; onAbrir
 
 /** O que a aula ensinou, em poucas linhas: o que cada coisa faz e como reconhecer na prova. */
 export function ResumoRapido({ resumo }: { resumo: ResumoAula }) {
+  // Item que a voz está lendo agora (0 = ideia, i + 1 = item i, n + 1 = cuidado; -1 = nenhum): fica destacado.
+  const [lendo, setLendo] = useState(-1);
+  const caixa = useRef<HTMLDivElement>(null);
+  const trechos = useMemo(() => trechosDoResumo(resumo), [resumo]);
+  useEffect(() => {
+    if (lendo < 0) return;
+    const calmo = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    caixa.current?.querySelector(`[data-fala="${lendo}"]`)?.scrollIntoView({ block: "nearest", behavior: calmo ? "auto" : "smooth" });
+  }, [lendo]);
+  const marca = (i: number) => (lendo === i ? " prf-resumo-lendo" : "");
   return (
-    <div className="prf-resumo-cartao">
-      <p className="prf-resumo-ideia">{resumo.ideia}</p>
+    <div className="prf-resumo-cartao" ref={caixa}>
+      <OuvirResumo trechos={trechos} onAlvo={setLendo} />
+      <p className={`prf-resumo-ideia${marca(0)}`} data-fala={0}>
+        {resumo.ideia}
+      </p>
       <ul className="prf-resumo-itens">
         {resumo.itens.flatMap((it, i) => [
           ...(it.parte
@@ -881,7 +895,7 @@ export function ResumoRapido({ resumo }: { resumo: ResumoAula }) {
                 </li>,
               ]
             : []),
-          <li key={`item-${i}`} className="prf-resumo-item">
+          <li key={`item-${i}`} className={`prf-resumo-item${marca(i + 1)}`} data-fala={i + 1}>
             <b className="prf-resumo-termo">{it.termo}</b>
             <span className="prf-resumo-faz">{it.faz}</span>
             {it.entenda && (
@@ -898,7 +912,7 @@ export function ResumoRapido({ resumo }: { resumo: ResumoAula }) {
         ])}
       </ul>
       {resumo.cuidado && (
-        <p className="prf-resumo-cuidado">
+        <p className={`prf-resumo-cuidado${marca(resumo.itens.length + 1)}`} data-fala={resumo.itens.length + 1}>
           <span className="prf-resumo-rotulo">Cuidado:</span> {resumo.cuidado}
         </p>
       )}

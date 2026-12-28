@@ -8418,6 +8418,48 @@ button.prf-bloco-link {
   color: var(--ouro-forte);
 }
 
+/* Ouvir o resumo (voz do aparelho, 28/12/26) e o item que está sendo lido */
+.prf-ouvir {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.prf-ouvir button {
+  min-height: 38px;
+  padding: 6px 16px;
+  border: 1px solid rgba(79, 163, 227, 0.55);
+  border-radius: 999px;
+  background: rgba(79, 163, 227, 0.14);
+  color: var(--texto);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.prf-ouvir button:hover {
+  background: rgba(79, 163, 227, 0.26);
+}
+
+.prf-ouvir button:focus-visible {
+  outline: 2px solid var(--azul);
+  outline-offset: 2px;
+}
+
+.prf-ouvir .prf-ouvir-vel {
+  min-width: 60px;
+  padding: 6px 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.prf-resumo-lendo {
+  outline: 2px solid var(--azul);
+  outline-offset: 2px;
+  background: rgba(79, 163, 227, 0.14);
+}
+
 /* Nivelamento: aviso de que não há questões */
 .prf-nivel-nota {
   display: flex;
