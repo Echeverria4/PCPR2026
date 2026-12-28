@@ -108,6 +108,63 @@
    "questoes": 1
   },
   {
+   "id": "2026-12-03-cf-emenda-constitucional-142-2026",
+   "lei": "cf",
+   "nome_lei": "Constituição Federal",
+   "norma": "Emenda Constitucional 142/2026",
+   "data": "03/12/2026",
+   "vigencia": "Desde 03/12/2026. O art. 140 do ADCT tem aplicação gradual de 2027 a 2029.",
+   "artigos": [
+    "art-5",
+    "art-15",
+    "art-22",
+    "art-23",
+    "art-24",
+    "art-40",
+    "art-49",
+    "art-84",
+    "art-103-b",
+    "art-130-a",
+    "art-144",
+    "art-144-a",
+    "art-144-b",
+    "adct-art-76",
+    "adct-art-139",
+    "adct-art-140"
+   ],
+   "resumo": "A PRF passa a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, respeitadas as competências das Forças Armadas. A Polícia Ferroviária Federal sai da Constituição. A União pode autorizar ou determinar novas atuações da PRF, conforme a lei. A Constituição também prevê polícias municipais e incorpora o Sistema Único de Segurança Pública.",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm",
+   "termos": [
+    "polícia rodoviária federal",
+    "polícia ferroviária federal",
+    "policiamento ostensivo",
+    "ferrovias",
+    "hidrovias",
+    "polícia municipal",
+    "polícias municipais",
+    "prisão provisória"
+   ],
+   "caps": {
+    "art-5": "tii-ci",
+    "art-15": "tii-civ",
+    "art-22": "tiii-cii",
+    "art-23": "tiii-cii",
+    "art-24": "tiii-cii",
+    "art-40": "tiii-cvii",
+    "art-49": "tiv-ci",
+    "art-84": "tiv-cii",
+    "art-103-b": "tiv-ciii",
+    "art-130-a": "tiv-civ",
+    "art-144": "tv-ciii",
+    "art-144-a": "tv-ciii",
+    "art-144-b": "tv-ciii",
+    "adct-art-76": "adct",
+    "adct-art-139": "adct",
+    "adct-art-140": "adct"
+   },
+   "questoes": 15
+  },
+  {
    "id": "2026-12-03-especial-mp-1-405-2026",
    "lei": "especial",
    "nome_lei": "Lei de Drogas",
@@ -145,6 +202,51 @@
   ],
   "pol-prova-pf21-i036": [
    "2026-12-15-especial-lei-15-587-2026"
+  ],
+  "pol-especial-15-11": [
+   "2026-12-03-cf-emenda-constitucional-142-2026"
+  ],
+  "pol-especial-15-111": [
+   "2026-12-03-cf-emenda-constitucional-142-2026"
+  ],
+  "pol-especial-15-112": [
+   "2026-12-03-cf-emenda-constitucional-142-2026"
+  ],
+  "pol-cachoeiro24-cb-i24": [
+   "2026-12-03-cf-emenda-constitucional-142-2026"
+  ],
+  "pol-cachoeiro24-esp-i66": [
+   "2026-12-03-cf-emenda-constitucional-142-2026"
+  ],
+  "pol-cachoeiro24-esp-i67": [
+   "2026-12-03-cf-emenda-constitucional-142-2026"
+  ],
+  "ce-cmp-adm-prf-leg-007-1": [
+   "2026-12-03-cf-emenda-constitucional-142-2026"
+  ],
+  "ce-cmp-adm-prf-leg-004-1": [
+   "2026-12-03-cf-emenda-constitucional-142-2026"
+  ],
+  "pol-pmsc23-p-esp-i21s1": [
+   "2026-12-03-cf-emenda-constitucional-142-2026"
+  ],
+  "pol-prova-prf21-i109": [
+   "2026-12-03-cf-emenda-constitucional-142-2026"
+  ],
+  "pol-prova-prf13-i110": [
+   "2026-12-03-cf-emenda-constitucional-142-2026"
+  ],
+  "pol-pcma26-1-esp-i32s1": [
+   "2026-12-03-cf-emenda-constitucional-142-2026"
+  ],
+  "pol-pcma26-1-esp-i32s2": [
+   "2026-12-03-cf-emenda-constitucional-142-2026"
+  ],
+  "pol-pcal26-c1-esp-i67": [
+   "2026-12-03-cf-emenda-constitucional-142-2026"
+  ],
+  "pol-pcal26-c2-esp-i68": [
+   "2026-12-03-cf-emenda-constitucional-142-2026"
   ]
  }
 }
