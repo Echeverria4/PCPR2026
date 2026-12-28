@@ -9,6 +9,8 @@ interface ResultProps<M extends string> {
   nomes?: Record<M, string>;
   /** Quantas destas você já tinha respondido antes (ficaram fora da contagem e do percentual geral). */
   repetidas?: number;
+  /** Formato Cebraspe: mostra a nota líquida (certas − erradas) e as em branco. */
+  cebraspe?: boolean;
 }
 
 export default function Result<M extends string = SubjectId>({
@@ -17,9 +19,12 @@ export default function Result<M extends string = SubjectId>({
   onRevisarErros,
   nomes,
   repetidas = 0,
+  cebraspe = false,
 }: ResultProps<M>) {
   const percentual = resultado.total > 0 ? Math.round((resultado.acertos / resultado.total) * 100) : 0;
   const erros = resultado.respostas.filter((r) => !r.acertou).length;
+  const emBranco = resultado.emBranco ?? 0;
+  const liquida = resultado.acertos - erros;
 
   const porMateria = new Map<M, { total: number; acertos: number }>();
   for (const r of resultado.respostas) {
@@ -32,12 +37,32 @@ export default function Result<M extends string = SubjectId>({
   return (
     <div>
       <div className="resultado-hero">
-        <div className="resultado-numero">
-          {resultado.acertos} / {resultado.total}
-        </div>
-        <div className="resultado-legenda">
-          {percentual}% de acerto nesta sessão · {erros} questão(ões) para revisar
-        </div>
+        {cebraspe ? (
+          <>
+            <div className="resultado-numero">{liquida}</div>
+            <div className="resultado-legenda">
+              {Math.abs(liquida) === 1 ? "ponto líquido" : "pontos líquidos"} em {resultado.total + emBranco}{" "}
+              {resultado.total + emBranco === 1 ? "item" : "itens"}
+            </div>
+            <div className="resultado-cebraspe-conta">
+              ✓ {resultado.acertos} {resultado.acertos === 1 ? "certa" : "certas"} − ✗ {erros}{" "}
+              {erros === 1 ? "errada" : "erradas"} = {liquida} · ○ {emBranco} em branco
+            </div>
+            <div className="resultado-legenda">
+              Como na prova: cada errada anula uma certa; em branco vale zero.
+              {resultado.total > 0 && ` Acerto entre as respondidas: ${percentual}%.`}
+            </div>
+          </>
+        ) : (
+          <>
+            <div className="resultado-numero">
+              {resultado.acertos} / {resultado.total}
+            </div>
+            <div className="resultado-legenda">
+              {percentual}% de acerto nesta sessão · {erros} questão(ões) para revisar
+            </div>
+          </>
+        )}
         {repetidas > 0 && (
           <div className="resultado-repetidas">
             🔁 {repetidas === 1 ? "1 destas você já tinha respondido antes" : `${repetidas} destas você já tinha respondido antes`}:

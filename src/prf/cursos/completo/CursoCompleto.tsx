@@ -118,6 +118,8 @@ export default function CursoCompleto({
   // Curso com aulas próprias e conteúdo de outro (PRF Policial 2): as respostas ficam no curso de origem.
   const cursoConteudo = conteudo?.curso ?? curso;
   const progresso = useMemo(() => progressoDoCurso(cursoConteudo), [cursoConteudo]);
+  // PRF Policial (e a PRF 2, que usa o conteúdo dela): questões no formato da prova Cebraspe, com nota líquida.
+  const cebraspe = cursoConteudo === "prf-policial";
   const [view, setView] = useState<View>(() =>
     abaDaEntrada<AbaCurso>(
       entrada,
@@ -398,9 +400,10 @@ export default function CursoCompleto({
     if (view !== "cronograma") setAvisoEntrada(null);
   }, [view]);
 
-  function finalizarQuiz(respostas: TentativaCurso[]) {
+  function finalizarQuiz(respostas: TentativaCurso[], extra?: { emBranco: string[] }) {
     if (!sessao) return;
     setResultado({
+      emBranco: extra?.emBranco.length,
       mode: sessao.mode,
       total: respostas.length,
       acertos: respostas.filter((r) => r.acertou).length,
@@ -709,6 +712,7 @@ export default function CursoCompleto({
             curso={cursoConteudo}
             envolverQuestao={comCaneta}
             jaRespondidas={sessao.jaRespondidas}
+            cebraspe={cebraspe}
           />
           {/* Espaço no fim para a barra da caneta não cobrir os últimos botões. */}
           <div className="prf-caneta-espaco" aria-hidden="true" />
@@ -721,6 +725,7 @@ export default function CursoCompleto({
           onRevisarErros={() => iniciarQuiz("revisao")}
           nomes={nomes}
           repetidas={repetidasNoResultado}
+          cebraspe={cebraspe}
         />
       )}
     </LayoutCurso>

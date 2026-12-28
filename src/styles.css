@@ -1350,6 +1350,44 @@ button {
   font-family: var(--fonte-mono);
 }
 
+/* Formato Cebraspe (PRF 2): placar com a nota líquida acima da questão. */
+.quiz-placar-cebraspe {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  margin: -10px 0 18px;
+  padding: 8px 12px;
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--ouro);
+  border-radius: var(--raio);
+  background: var(--bg-card);
+  font-size: 0.85rem;
+}
+
+.quiz-placar-cebraspe strong {
+  font-family: var(--fonte-mono);
+  font-size: 1.05rem;
+  color: var(--ouro-forte);
+}
+
+.quiz-placar-detalhe {
+  font-family: var(--fonte-mono);
+  color: var(--texto-fraco);
+}
+
+.quiz-placar-regra {
+  flex-basis: 100%;
+  font-size: 0.78rem;
+  color: var(--texto-fraco);
+}
+
+.resultado-cebraspe-conta {
+  margin-top: 8px;
+  font-family: var(--fonte-mono);
+  font-size: 0.95rem;
+}
+
 .quiz-cronometro {
   font-weight: 700;
   color: var(--azul);

@@ -264,4 +264,6 @@ export interface QuizSessionResult<M extends string = SubjectId> {
   respostas: AttemptRecord<M>[];
   iniciadoEm: string;
   finalizadoEm: string;
+  /** Formato Cebraspe: quantas ficaram em branco (valem zero; não entram em respostas). */
+  emBranco?: number;
 }

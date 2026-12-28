@@ -134,7 +134,7 @@ function umItemSo(q: BancoCurso["questoes"][number]): BancoCurso["questoes"][num
  * Banco todo em Certo/Errado nível 5 (pedido de 11/12/26): a questão que já ganhou itens C/E nível 5 (ids ce-<id da original>-N,
  * fila do Gemini) sai do treino e dos simulados, e entram só os itens. Vale para as nossas questões (múltipla escolha e C/E abaixo do nível 5).
  * Item de prova real (origem "prova") fica sempre, em qualquer nível, junto com os itens C/E feitos a partir dele (decisão do usuário, 11/12/26).
- * Sem itens ainda, a original continua.
+ * Sem itens ainda, a original continua (só se já for Certo/Errado: desde 28/12/26, múltipla escolha nunca entra).
  */
 function soCertoErrado(banco: BancoCurso): BancoCurso {
   const trocadas = new Set<string>();
@@ -142,7 +142,9 @@ function soCertoErrado(banco: BancoCurso): BancoCurso {
     const m = /^ce-(.+)-\d+$/.exec(q.id);
     if (m) trocadas.add(m[1]);
   }
-  return { ...banco, questoes: banco.questoes.filter((q) => (q.origem === "prova" || !trocadas.has(q.id)) && !REPETIDAS.has(q.id)).map(umItemSo).map(semSiteEstadual).map(comTopicoUnico).map(comLeiNova).map(comExplicacaoExata).map(comRevisao) };
+  // 28/12/26: tudo no formato Cebraspe (treino, fim da aula e simulado). Item de múltipla escolha sai do banco;
+  // os de prova continuam inteiros em Provas anteriores e entram no treino pelos itens C/E feitos a partir deles.
+  return { ...banco, questoes: banco.questoes.filter((q) => q.alternativas.length === 2 && (q.origem === "prova" || !trocadas.has(q.id)) && !REPETIDAS.has(q.id)).map(umItemSo).map(semSiteEstadual).map(comTopicoUnico).map(comLeiNova).map(comExplicacaoExata).map(comRevisao) };
 }
 
 /** Exatas (Física e RLM): explicação didática passo a passo (gerar_ex.py); o resto do item fica igual. */

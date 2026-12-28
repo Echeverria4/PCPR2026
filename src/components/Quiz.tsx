@@ -84,7 +84,8 @@ function seloProvaPrf(q: Pick<Question<string>, "origem" | "prova" | "compartilh
 interface QuizProps<M extends string> {
   questions: Question<M>[];
   modo: QuizMode;
-  onFinalizar: (respostas: AttemptRecord<M>[]) => void;
+  /** emBranco: ids deixados em branco (só no formato Cebraspe). */
+  onFinalizar: (respostas: AttemptRecord<M>[], extra?: { emBranco: string[] }) => void;
   onSair: () => void;
   /** Sem isso, grava no armazenamento da PCPR. */
   gravacao?: GravacaoQuiz<M>;
@@ -98,6 +99,11 @@ interface QuizProps<M extends string> {
   envolverQuestao?: (questaoId: string, conteudo: ReactNode) => ReactNode;
   /** Questões que você já tinha respondido antes desta sessão: ganham um aviso de que não entram no percentual. */
   jaRespondidas?: ReadonlySet<string>;
+  /**
+   * Formato da prova Cebraspe: placar com nota líquida (cada errada anula uma certa) e botão "Deixar em branco"
+   * (vale zero e não grava tentativa). Sem isso, a tela fica como sempre.
+   */
+  cebraspe?: boolean;
 }
 
 export default function Quiz<M extends string = SubjectId>({
@@ -111,6 +117,7 @@ export default function Quiz<M extends string = SubjectId>({
   onProgresso,
   envolverQuestao,
   jaRespondidas,
+  cebraspe = false,
 }: QuizProps<M>) {
   const grava = gravacao ?? (GRAVACAO_PCPR as unknown as GravacaoQuiz<M>);
   const envolver = envolverQuestao ?? ((_id: string, conteudo: ReactNode) => conteudo);
@@ -125,6 +132,8 @@ export default function Quiz<M extends string = SubjectId>({
   /** Alternativas riscadas pelo usuário na questão atual (só visual, some ao responder). */
   const [eliminadas, setEliminadas] = useState<number[]>([]);
   const registroRef = useRef<AttemptRecord<M> | null>(null);
+  /** Questões deixadas em branco nesta sessão (formato Cebraspe). */
+  const [emBranco, setEmBranco] = useState<string[]>([]);
   const onProgressoRef = useRef(onProgresso);
 
   useEffect(() => {
@@ -166,6 +175,11 @@ export default function Quiz<M extends string = SubjectId>({
   const selo = curso === "prf-adm" || questao.compartilhada || questao.prova?.selo ? seloProvaPrf(questao) : null;
   const certoErrado = questao.alternativas.length === 2;
   const letras = certoErrado ? LETRAS_CE : LETRAS;
+  /** selecionada === -1: a questão ficou em branco. */
+  const branco = selecionada === -1;
+  const certas = respostas.filter((r) => r.acertou).length;
+  const erradas = respostas.length - certas;
+  const liquida = certas - erradas;
 
   function escolher(idx: number) {
     if (selecionada !== null) return;
@@ -188,6 +202,14 @@ export default function Quiz<M extends string = SubjectId>({
     void grava.registrar(registro);
   }
 
+  function deixarEmBranco() {
+    if (selecionada !== null) return;
+    if (intervalRef.current) clearInterval(intervalRef.current);
+    setTempoRespostaMs(null);
+    setSelecionada(-1);
+    setEmBranco((prev) => [...prev, questao.id]);
+  }
+
   // A confiança vale mais marcada antes de clicar na resposta, mas pode ser ajustada até a próxima questão.
   function marcarConfianca(c: Confianca) {
     const nova = confianca === c ? undefined : c;
@@ -207,7 +229,7 @@ export default function Quiz<M extends string = SubjectId>({
 
   function avancar() {
     if (ultimaQuestao) {
-      onFinalizar(respostas);
+      onFinalizar(respostas, cebraspe ? { emBranco } : undefined);
       return;
     }
     setIndice((i) => i + 1);
@@ -235,6 +257,17 @@ export default function Quiz<M extends string = SubjectId>({
           style={{ width: `${((indice + (selecionada !== null ? 1 : 0)) / questions.length) * 100}%` }}
         />
       </div>
+      {cebraspe && (
+        <div className="quiz-placar-cebraspe" aria-live="polite">
+          <span>
+            Nota líquida: <strong>{liquida}</strong>
+          </span>
+          <span className="quiz-placar-detalhe">
+            ✓ {certas} {certas === 1 ? "certa" : "certas"} · ✗ {erradas} {erradas === 1 ? "errada" : "erradas"} · ○ {emBranco.length} em branco
+          </span>
+          <span className="quiz-placar-regra">Cada errada anula uma certa. Em branco vale zero.</span>
+        </div>
+      )}
 
       <div className="questao-card">
         {selo && (
@@ -318,7 +351,17 @@ export default function Quiz<M extends string = SubjectId>({
         {selecionada !== null && (
           <div className="explicacao">
             <AvisoLei id={questao.id} />
-            <strong>{selecionada === questao.correta ? "Correto. " : "Incorreto. "}</strong>
+            <strong>
+              {branco
+                ? "Em branco (vale zero). "
+                : selecionada === questao.correta
+                  ? cebraspe
+                    ? "Correto (+1 ponto). "
+                    : "Correto. "
+                  : cebraspe
+                    ? "Incorreto (−1 ponto: anula uma certa). "
+                    : "Incorreto. "}
+            </strong>
             {(questao.prova || questao.dificuldade) && (
               <strong>
                 Gabarito: {certoErrado ? questao.alternativas[questao.correta] : LETRAS[questao.correta]}
@@ -366,7 +409,7 @@ export default function Quiz<M extends string = SubjectId>({
                 {questao.prova.pendencia && ` ${questao.prova.pendencia}`}
               </p>
             )}
-            {selecionada !== questao.correta && (curso === "prf-adm" || curso === "prf-policial") && questao.prova?.compatibilidade !== "C" && (
+            {!branco && selecionada !== questao.correta && (curso === "prf-adm" || curso === "prf-policial") && questao.prova?.compatibilidade !== "C" && (
               <p className="explicacao-revisao">
                 Registrado para revisão: {questao.topico}
                 {questao.subassunto && ` › ${questao.subassunto}`}. A questão entrou na fila de revisão dos errados.
@@ -389,6 +432,11 @@ export default function Quiz<M extends string = SubjectId>({
           >
             Encerrar
           </button>
+          {cebraspe && selecionada === null && (
+            <button className="botao" onClick={deixarEmBranco} title="Na prova, deixar em branco não ganha nem perde ponto">
+              Deixar em branco
+            </button>
+          )}
           {selecionada !== null && (
             <button className="botao botao-ouro" onClick={avancar}>
               {ultimaQuestao ? "Ver resultado" : "Próxima questão →"}

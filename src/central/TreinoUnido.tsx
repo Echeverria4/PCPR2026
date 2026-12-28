@@ -410,7 +410,7 @@ export default function TreinoUnido() {
     setCotas(c);
   }
 
-  function finalizar(respostas: TentativaCurso[]) {
+  function finalizar(respostas: TentativaCurso[], extra?: { emBranco: string[] }) {
     if (!sessao) return;
     setRepetidas(respostas.filter((r) => sessao.jaRespondidas.has(r.questionId)).length);
     setResultado({
@@ -420,6 +420,7 @@ export default function TreinoUnido() {
       respostas,
       iniciadoEm: sessao.iniciadoEm,
       finalizadoEm: new Date().toISOString(),
+      emBranco: extra?.emBranco.length,
     });
     setSessao(null);
     setRodada((r) => r + 1);
@@ -479,6 +480,7 @@ export default function TreinoUnido() {
           curso={CURSO}
           envolverQuestao={comCaneta}
           jaRespondidas={sessao.jaRespondidas}
+          cebraspe
         />
         {/* Espaço no fim para a barra da caneta não cobrir os últimos botões. */}
         <div className="prf-caneta-espaco" aria-hidden="true" />
@@ -495,6 +497,7 @@ export default function TreinoUnido() {
           onRevisarErros={revisarErros}
           nomes={NOMES}
           repetidas={repetidas}
+          cebraspe
         />
         <ConfiancaDaRodada tentativas={resultado.respostas} acasoDe={acasoDe} />
       </div>
