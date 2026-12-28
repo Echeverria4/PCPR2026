@@ -6,6 +6,7 @@ import { formatarSegundos } from "../lib/format";
 import { ROTULO_CONFIANCA } from "../data/retaFinal";
 import { ROTULO_MODO, ROTULO_NIVEL } from "../lib/quizEngine";
 import Alternativa from "./Alternativa";
+import LeiNoTexto from "../prf/cursos/completo/prf-policial/livro/LeiNoTexto";
 
 const LETRAS = ["A", "B", "C", "D", "E"];
 /** Itens de julgamento (Cebraspe): duas opções, Certo e Errado. */
@@ -324,10 +325,11 @@ export default function Quiz<M extends string = SubjectId>({
                 {!questao.prova && ". "}
               </strong>
             )}
-            {questao.explicacao}
+            <LeiNoTexto texto={questao.explicacao} materia={questao.materia} contexto={questao.enunciado} />
             {questao.explicacaoErradas && (
               <p className="explicacao-erradas">
-                <strong>Por que as outras estão erradas:</strong> {questao.explicacaoErradas}
+                <strong>Por que as outras estão erradas:</strong>{" "}
+                <LeiNoTexto texto={questao.explicacaoErradas} materia={questao.materia} contexto={questao.enunciado} />
               </p>
             )}
             {(questao.pegadinha || questao.conhecimento || questao.subassunto) && (

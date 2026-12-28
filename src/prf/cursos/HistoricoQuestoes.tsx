@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import type { QuestaoCurso, TentativaCurso } from "./completo/tipos";
+import LeiNoTexto from "./completo/prf-policial/livro/LeiNoTexto";
 
 /*
  * Histórico das questões na aba Semana (pedido de 12/12/26): números do período, evolução por dia/semana/mês
@@ -702,8 +703,14 @@ function Respondidas({
                           </li>
                         ))}
                       </ol>
-                      <p className="hq-resp-expl">{q.explicacao}</p>
-                      {q.explicacaoErradas && <p className="hq-resp-expl">{q.explicacaoErradas}</p>}
+                      <p className="hq-resp-expl">
+                        <LeiNoTexto texto={q.explicacao} materia={q.materia} contexto={q.enunciado} />
+                      </p>
+                      {q.explicacaoErradas && (
+                        <p className="hq-resp-expl">
+                          <LeiNoTexto texto={q.explicacaoErradas} materia={q.materia} contexto={q.enunciado} />
+                        </p>
+                      )}
                     </div>
                   )}
                 </details>

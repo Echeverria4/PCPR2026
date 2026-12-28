@@ -1076,7 +1076,8 @@ function Parte({ parte, rotuloArt, notas }: { parte: ParteArtigo; rotuloArt?: st
   );
 }
 
-function ItemLei({ item, notas, destaque }: { item: ItemCapitulo; notas: boolean; destaque: string | null }) {
+/** Um item da lei (artigo, termo, seção). Exportado para a janela do artigo citado na explicação (LeiNoTexto, 28/12/26). */
+export function ItemLei({ item, notas, destaque }: { item: ItemCapitulo; notas: boolean; destaque: string | null }) {
   if (item.k === "secao") return <h3 className="prf-livro-secao">{item.t}</h3>;
   if (item.k === "txt") return <p className="prf-livro-intro">{item.t}</p>;
 

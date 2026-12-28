@@ -4,6 +4,7 @@ import { shuffle } from "../lib/quizEngine";
 import { ROTULO_CONFIANCA } from "../data/retaFinal";
 import type { AttemptRecord, Confianca, Question } from "../lib/types";
 import { Emoji } from "../icones/Emoji";
+import LeiNoTexto from "../prf/cursos/completo/prf-policial/livro/LeiNoTexto";
 
 /**
  * Simulado PRF em modo prova (13/11/26): como no dia da prova, o gabarito só aparece depois de entregar. Dá para
@@ -729,10 +730,11 @@ function ItemCorrecao({
         </div>
         <div className="explicacao">
           <strong>Gabarito: {q.alternativas.length === 2 ? (q.alternativas as string[])[q.correta] : letras[q.correta]}. </strong>
-          {q.explicacao}
+          <LeiNoTexto texto={q.explicacao} materia={q.materia} contexto={q.enunciado} />
           {q.explicacaoErradas && (
             <p className="explicacao-erradas">
-              <strong>Por que as outras estão erradas:</strong> {q.explicacaoErradas}
+              <strong>Por que as outras estão erradas:</strong>{" "}
+              <LeiNoTexto texto={q.explicacaoErradas} materia={q.materia} contexto={q.enunciado} />
             </p>
           )}
           {q.pegadinha && (
