@@ -23,8 +23,7 @@ type NaSessao = Cartao & { aula: string; m: string };
 
 const CONT = CONTAGEM as unknown as Contagem;
 const ARQUIVOS = import.meta.glob<{ default: Record<string, Cartao[]> }>([
-  "../prf/cursos/completo/prf-policial/cartoes/*.json",
-  "!../prf/cursos/completo/prf-policial/cartoes/contagem.json",
+  "../prf/cursos/completo/prf-policial/cartoes/c-*.json", // prefixo c-: "con.json" não pode existir no Windows
 ]);
 const CHAVE = "prf:cartoes:v1";
 const POR_SESSAO = 10;
@@ -51,7 +50,7 @@ function lerCaixas(): Caixas {
 async function carregar(materias: string[]): Promise<NaSessao[]> {
   const todos: NaSessao[] = [];
   for (const m of materias) {
-    const ler = Object.entries(ARQUIVOS).find(([k]) => k.endsWith(`/${m}.json`))?.[1];
+    const ler = Object.entries(ARQUIVOS).find(([k]) => k.endsWith(`/c-${m}.json`))?.[1];
     if (!ler) continue;
     const dados = (await ler()).default;
     for (const [aula, lista] of Object.entries(dados)) for (const c of lista) todos.push({ ...c, aula, m });

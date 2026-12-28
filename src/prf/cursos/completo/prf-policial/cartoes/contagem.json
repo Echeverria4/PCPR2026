@@ -1,7 +1,83 @@
 {
+ "adm-a": {
+  "nome": "Direito Administrativo",
+  "aulas": {
+   "adm-a-01": {
+    "nome": "Regime Jurídico-Administrativo Noções Gerais · Princípios Expressos …",
+    "n": 22
+   }
+  }
+ },
+ "adm-b": {
+  "nome": "Direito Administrativo (II)",
+  "aulas": {
+   "adm-b-01": {
+    "nome": "Princípios da Administração - Introdução …",
+    "n": 15
+   }
+  }
+ },
+ "carreira": {
+  "nome": "Carreira da PRF",
+  "aulas": {
+   "carreira-01": {
+    "nome": "Lei nº 9.654/1998 e alterações (carreira de PRF)",
+    "n": 20
+   }
+  }
+ },
+ "con": {
+  "nome": "Direito Constitucional",
+  "aulas": {
+   "con-01": {
+    "nome": "Aplicabilidade das Normas Constitucionais · Hierarquia das Normas …",
+    "n": 12
+   }
+  }
+ },
+ "especial": {
+  "nome": "Legislação Penal Especial",
+  "aulas": {
+   "especial-01": {
+    "nome": "Lei dos Crimes Ambientais - Lei 96051998",
+    "n": 14
+   }
+  }
+ },
+ "etica": {
+  "nome": "Ética no Serviço Público",
+  "aulas": {
+   "etica-06": {
+    "nome": "Ética no serviço público",
+    "n": 30
+   }
+  }
+ },
+ "penal": {
+  "nome": "Direito Penal",
+  "aulas": {
+   "penal-01": {
+    "nome": "Princípio da Legalidade …",
+    "n": 12
+   }
+  }
+ },
+ "proc": {
+  "nome": "Processo Penal",
+  "aulas": {
+   "proc-01": {
+    "nome": "Ação penal - Conceito, espécies e condições · Ação penal pública …",
+    "n": 13
+   }
+  }
+ },
  "transito": {
   "nome": "Legislação de Trânsito",
   "aulas": {
+   "transito-01": {
+    "nome": "Disposições Preliminares; e Vias e Velocidades …",
+    "n": 30
+   },
    "transito-08": {
     "nome": "Penalidades · Legislação de Trânsito - Medidas Administrativas …",
     "n": 30
