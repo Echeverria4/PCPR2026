@@ -7,6 +7,7 @@ import { ROTULO_CONFIANCA } from "../data/retaFinal";
 import { ROTULO_MODO, ROTULO_NIVEL } from "../lib/quizEngine";
 import Alternativa from "./Alternativa";
 import LeiNoTexto from "../prf/cursos/completo/prf-policial/livro/LeiNoTexto";
+import AvisoLei from "../prf/cursos/completo/prf-policial/livro/AvisoLei";
 
 const LETRAS = ["A", "B", "C", "D", "E"];
 /** Itens de julgamento (Cebraspe): duas opções, Certo e Errado. */
@@ -316,6 +317,7 @@ export default function Quiz<M extends string = SubjectId>({
 
         {selecionada !== null && (
           <div className="explicacao">
+            <AvisoLei id={questao.id} />
             <strong>{selecionada === questao.correta ? "Correto. " : "Incorreto. "}</strong>
             {(questao.prova || questao.dificuldade) && (
               <strong>

@@ -36,7 +36,7 @@ import { QUESTOES_CE } from "./ce";
 import { QUESTOES_FX } from "./fx";
 import { QUESTOES_ENVIADAS } from "./enviadas";
 import { comTopicoUnico } from "./topicos";
-import { comLeiNova } from "./leiNova";
+import { comLeiNova, temLeiNova } from "./leiNova";
 import { EXPLICACOES_EXATAS } from "./explicacoesExatas";
 import { REVISOES } from "./revisoes";
 import { QUESTOES_DEPEN20 } from "./treino/depen20";
@@ -154,7 +154,7 @@ function comExplicacaoExata(q: BancoCurso["questoes"][number]): BancoCurso["ques
 /** Explicações que estavam curtas demais, reescritas pela fila (gerar_rv.py, 27/12/26): só explicacao e explicacaoErradas mudam. */
 function comRevisao(q: BancoCurso["questoes"][number]): BancoCurso["questoes"][number] {
   const r = REVISOES[q.id];
-  return r ? { ...q, ...r } : q;
+  return r && !temLeiNova(q.id) ? { ...q, ...r } : q;
 }
 
 /** Cada matéria entra aqui quando o lote dela fica pronto. */

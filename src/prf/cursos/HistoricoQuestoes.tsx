@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import type { QuestaoCurso, TentativaCurso } from "./completo/tipos";
 import LeiNoTexto from "./completo/prf-policial/livro/LeiNoTexto";
+import AvisoLei from "./completo/prf-policial/livro/AvisoLei";
 
 /*
  * Histórico das questões na aba Semana (pedido de 12/12/26): números do período, evolução por dia/semana/mês
@@ -703,6 +704,7 @@ function Respondidas({
                           </li>
                         ))}
                       </ol>
+                      <AvisoLei id={q.id} />
                       <p className="hq-resp-expl">
                         <LeiNoTexto texto={q.explicacao} materia={q.materia} contexto={q.enunciado} />
                       </p>

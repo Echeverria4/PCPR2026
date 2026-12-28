@@ -1,4 +1,5 @@
 import type { Question } from "../../../../lib/types";
+import { TROCAS_AUTO } from "./leiNovaAuto";
 
 /**
  * Questões acertadas para a lei em vigor (17/12/26). Este arquivo é escrito à mão e passa por cima do banco gerado,
@@ -10,7 +11,8 @@ import type { Question } from "../../../../lib/types";
  *
  * Item de prova real: o enunciado e o gabarito da banca não mudam; muda só o comentário, com o aviso do que a lei nova trouxe.
  */
-type Troca = Partial<Pick<Question<string>, "enunciado" | "correta" | "explicacao" | "pegadinha" | "conhecimento">> & {
+type Troca = Partial<Pick<Question<string>, "enunciado" | "correta" | "explicacao" | "explicacaoErradas" | "pegadinha" | "conhecimento">> & {
+  alternativas?: string[];
   /** Aviso ao lado da fonte, nos itens de prova real. */
   aviso?: string;
 };
@@ -150,12 +152,24 @@ const TROCAS: Record<string, Troca> = {
   },
 };
 
+/** A questão foi acertada para uma lei nova (à mão ou pelo radar de leis): nenhuma outra troca de texto passa por cima. */
+export function temLeiNova(id: string): boolean {
+  return id in TROCAS || id in TROCAS_AUTO;
+}
+
 export function comLeiNova<T extends Question<string>>(q: T): T {
-  const troca = TROCAS[q.id];
+  const mao = TROCAS[q.id];
+  const troca = mao ?? (TROCAS_AUTO[q.id] as Troca | undefined);
   if (!troca) return q;
   const { aviso, ...campos } = troca;
-  if (!aviso || !q.prova) return { ...q, ...campos };
+  // troca automática em item de prova real nunca muda enunciado, alternativas nem gabarito da banca (garantia também no gerar_lei.py)
+  if (!mao && q.prova) {
+    delete campos.enunciado;
+    delete campos.alternativas;
+    delete campos.correta;
+  }
+  if (!aviso || !q.prova) return { ...q, ...campos } as T;
   // A Central mostra os dois campos; o treino, só `pendencia`. Guardar num só evita aviso repetido.
-  return { ...q, ...campos, prova: { ...q.prova, observacao: undefined, pendencia: aviso } };
+  return { ...q, ...campos, prova: { ...q.prova, observacao: undefined, pendencia: aviso } } as T;
 }
 

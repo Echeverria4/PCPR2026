@@ -5,6 +5,7 @@ import { ROTULO_CONFIANCA } from "../data/retaFinal";
 import type { AttemptRecord, Confianca, Question } from "../lib/types";
 import { Emoji } from "../icones/Emoji";
 import LeiNoTexto from "../prf/cursos/completo/prf-policial/livro/LeiNoTexto";
+import AvisoLei from "../prf/cursos/completo/prf-policial/livro/AvisoLei";
 
 /**
  * Simulado PRF em modo prova (13/11/26): como no dia da prova, o gabarito só aparece depois de entregar. Dá para
@@ -729,6 +730,7 @@ function ItemCorrecao({
           ))}
         </div>
         <div className="explicacao">
+          <AvisoLei id={q.id} />
           <strong>Gabarito: {q.alternativas.length === 2 ? (q.alternativas as string[])[q.correta] : letras[q.correta]}. </strong>
           <LeiNoTexto texto={q.explicacao} materia={q.materia} contexto={q.enunciado} />
           {q.explicacaoErradas && (

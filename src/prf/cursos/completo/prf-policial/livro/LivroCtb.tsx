@@ -11,6 +11,8 @@ import { GRUPOS } from "../grupos";
 import { nomeAula } from "../../../../aulas/rotulos";
 import { Emoji, TextoEmoji } from "../../../../../icones/Emoji";
 import type { PropsLivro } from "../../tipos";
+import { MUDANCAS_LEI, mudancasDoLivro, rotuloArtigo, type MudancaLei } from "./radarLeis";
+import "./leiNoTexto.css";
 
 /** Toda aula do curso, com a matéria dela: um capítulo de qualquer livro pode apontar para qualquer matéria. */
 const AULAS = new Map(GRUPOS.flatMap((g) => g.aulas.map((a) => [a.id, { info: a, grupo: g.id }] as const)));
@@ -309,11 +311,84 @@ function Estante({ progresso, onTela }: { progresso: ProgressoLivro; onTela: (t:
           );
         })}
       </div>
+      <NovidadesLei onTela={onTela} />
       <p className="prf-mapa-aviso">
         O texto de cada lei é o oficial, sem cortes, conferido no Planalto; o que foi revogado ou vetado aparece marcado.
         O que você marca como lido fica guardado só neste navegador.
       </p>
     </div>
+  );
+}
+
+const LIVRO_DA_MUDANCA = new Set<string>(["ctb", "cf", "cp", "cpp"]);
+
+/** Radar de leis (28/12/26): as últimas mudanças de lei achadas pela revisão diária, com link para o artigo e a fonte oficial. */
+function NovidadesLei({ onTela }: { onTela: (t: TelaLivro) => void }) {
+  const [todas, setTodas] = useState(false);
+  if (!MUDANCAS_LEI.length) return null;
+  const lista = todas ? MUDANCAS_LEI : MUDANCAS_LEI.slice(0, 5);
+  return (
+    <section className="lei-novidades" data-lei-novidades>
+      <h3 className="secao-titulo">
+        <Emoji e="🆕" /> Novidades na lei
+      </h3>
+      <p className="conteudo-intro">Mudanças recentes nas leis do curso. O que muda no gabarito das questões é conferido pela revisão.</p>
+      <ul>
+        {lista.map((m) => {
+          const primeiro = m.artigos.find((a) => m.caps?.[a]);
+          return (
+            <li key={m.id}>
+              <span className="lei-novidades-topo">
+                <strong>{m.norma}</strong>
+                <span className="lei-novidades-data">
+                  {m.nome_lei} · {m.data}
+                </span>
+              </span>
+              <span className="lei-novidades-resumo"> {m.resumo}</span>
+              {m.vigencia && <span className="lei-novidades-data"> Vigência: {m.vigencia}.</span>}
+              <span className="lei-novidades-acoes">
+                {primeiro && LIVRO_DA_MUDANCA.has(m.lei) && (
+                  <button onClick={() => onTela({ tipo: "capitulo", livro: m.lei as IdLivro, id: m.caps![primeiro], art: primeiro })}>
+                    Ver {rotuloArtigo(primeiro)} no livro
+                  </button>
+                )}
+                <a href={m.url} target="_blank" rel="noreferrer">
+                  Texto oficial
+                </a>
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+      {MUDANCAS_LEI.length > 5 && (
+        <button className="botao prf-mapa-botao" onClick={() => setTodas(!todas)}>
+          {todas ? "Mostrar só as últimas" : `Ver todas (${MUDANCAS_LEI.length})`}
+        </button>
+      )}
+    </section>
+  );
+}
+
+/** Faixa acima do artigo que mudou por lei recente. */
+function ArtigoMudou({ ms }: { ms: MudancaLei[] }) {
+  const pendente = ms.some((m) => m.livro_pendente);
+  return (
+    <p className="lei-mudou" data-lei-mudou>
+      <Emoji e="🆕" /> <strong>Este artigo mudou:</strong>{" "}
+      {ms.map((m, i) => (
+        <Fragment key={m.id}>
+          {i > 0 && "; "}
+          <a href={m.url} target="_blank" rel="noreferrer">
+            {m.norma}
+          </a>
+          , de {m.data}
+        </Fragment>
+      ))}
+      .{" "}
+      {pendente
+        ? "O texto abaixo ainda é o anterior: confira a redação nova no texto oficial."
+        : "O texto abaixo já está com a redação nova."}
+    </p>
   );
 }
 
@@ -699,6 +774,7 @@ function TelaCapitulo(props: TelaCapituloProps) {
   const chave = chaveLido(livro, capitulo.id);
   const lidoEm = progresso.lidos[chave];
   const [destaque, setDestaque] = useState<string | null>(null);
+  const mudados = useMemo(() => mudancasDoLivro(livro), [livro]);
 
   function rolarPara(alvo: string, suave: boolean) {
     const el = document.getElementById(`ctb-${alvo}`);
@@ -808,7 +884,10 @@ function TelaCapitulo(props: TelaCapituloProps) {
 
         <div className="prf-livro-texto">
           {capitulo.itens.map((item, i) => (
-            <ItemLei key={i} item={item} notas={progresso.notas} destaque={destaque} />
+            <Fragment key={i}>
+              {item.k === "art" && mudados.has(item.id) && <ArtigoMudou ms={mudados.get(item.id)!} />}
+              <ItemLei item={item} notas={progresso.notas} destaque={destaque} />
+            </Fragment>
           ))}
         </div>
       </section>
