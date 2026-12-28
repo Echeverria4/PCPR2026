@@ -1,6 +1,6 @@
 {
-  "atualizado": "26/12/2026",
-  "conferido": "2026-12-28T07:45",
+  "atualizado": "28/12/2026",
+  "conferido": "2026-12-28T16:18",
   "concursos": [
     {
       "id": "pppr",
@@ -198,6 +198,12 @@
       ],
       "noticias": [
         {
+          "quando": "28/12/2026",
+          "texto": "Documentos da academia da PF preveem um 4º curso de formação em março de 2027 para excedentes de 2025, incluindo agente. A PF pediu aval para chamar 447 aprovados (333 agentes), mas ainda falta resposta.",
+          "fonte": "Folha Qconcursos",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlRAiHP4cSgCQjCLJBlpwmzB_J7_OVHxo2iiakqwfM6sORkQ8Tg3qI-4rkd9zKAonSZVP4-16nCOaK4zA85PHq0ZAlYImkHEANtgdF_9l5j0UiT87-E-gRGJ1uQLfczDxvnFbAATsp-5zj8hosZ3zjhfOj3A=="
+        },
+        {
           "quando": "18/12/2026",
           "texto": "A PF concluiu o curso de formação de agentes e confirmou que todos os formandos já foram nomeados.",
           "fonte": "Polícia Federal",
@@ -221,7 +227,7 @@
           "url": "https://folha.qconcursos.com/n/concurso-pf-2027-diretor-espera-novo-edital"
         }
       ],
-      "mudou": "2026-12-26"
+      "mudou": "2026-12-28"
     },
     {
       "id": "trtpr",
@@ -395,7 +401,7 @@
       "nome": "Polícia Civil do Amazonas",
       "bloco": "passivo",
       "fase": "planejamento",
-      "situacao": "O novo governo do Estado planeja concursos da segurança em 2027, ainda sem vagas, banca ou datas.",
+      "situacao": "O novo governo prepara mudanças nas leis do Estado para liberar concursos da segurança, incluindo a PC-AM. Ainda não há divisão de vagas, banca ou datas.",
       "previsao": "2º semestre de 2027 ou 2028 (estimativa)",
       "detalhes": [
         "Último edital: 2021, 362 vagas, FGV",
@@ -413,6 +419,12 @@
       ],
       "noticias": [
         {
+          "quando": "22/12/2026",
+          "texto": "O futuro secretário de Segurança, Dan Câmara, disse que o novo governo prepara mudanças nas leis estaduais para liberar concursos da PC-AM e outras forças, ainda sem divisão de vagas ou datas.",
+          "fonte": "Folha Qconcursos",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyZ87cnCe-g3b96UFVflWMUjhdwML9-YTpnR6QsPqscEIzSMeSH36_f3hj3U5NyG7diM8pjn7KlSFhNjyip382Lgo_0wAFGmj0eLC2dMkHDH7PD0o23sdUNxFaXLKGbZZDdB2GMeBEoMbVc1mS59mCxOwhF1dLiEDxUYj1T6U="
+        },
+        {
           "quando": "out/2026",
           "texto": "Os concursos da Polícia Civil e da PM entraram nos planos do novo governo do Estado.",
           "fonte": "Focus Concursos",
@@ -423,7 +435,8 @@
           "fonte": "Nova Concursos",
           "url": "https://www.novaconcursos.com.br/portal/noticias/edital-concurso-pc-am-previsto/"
         }
-      ]
+      ],
+      "mudou": "2026-12-28"
     },
     {
       "id": "receita",
