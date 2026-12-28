@@ -33,6 +33,10 @@
    "adm-a-08": {
     "nome": "Contratação Direta - Introdução · Inexigibilidade …",
     "n": 30
+   },
+   "adm-a-09": {
+    "nome": "Conceito e Classificação · Classificação · Controle Administrativo …",
+    "n": 23
    }
   }
  },
@@ -70,6 +74,10 @@
    "adm-b-08": {
     "nome": "Noções Introdutórias · Formas de Provimento Cargo, Nomeação e Promoção …",
     "n": 30
+   },
+   "adm-b-09": {
+    "nome": "Nova Lei de Licitações e Contratos - Introdução …",
+    "n": 22
    }
   }
  },
@@ -120,6 +128,10 @@
    "con-08": {
     "nome": "Teoria Geral do Estado O Estado …",
     "n": 26
+   },
+   "con-09": {
+    "nome": "Poder Derivado, Estrutura da Constituição e Poder Derivado Reformador (Iniciativa) …",
+    "n": 12
    }
   }
  },
@@ -153,6 +165,10 @@
    "dh-08": {
     "nome": "Tratados Internacionais de Direitos Humanos",
     "n": 23
+   },
+   "dh-09": {
+    "nome": "Controle de convencionalidade",
+    "n": 15
    }
   }
  },
@@ -206,6 +222,10 @@
    },
    "especial-13": {
     "nome": "Estatuto do Desarmamento (Lei nº 10.826/2003)",
+    "n": 30
+   },
+   "especial-14": {
+    "nome": "Organizações criminosas (Lei nº 12.850/2013)",
     "n": 30
    }
   }
@@ -269,6 +289,14 @@
    "penal-07": {
     "nome": "Furto - Furto simples (“Caput”) …",
     "n": 12
+   },
+   "penal-08": {
+    "nome": "Crimes contra a Liberdade Sexual - Estupro …",
+    "n": 12
+   },
+   "penal-14": {
+    "nome": "Crimes contra a incolumidade pública",
+    "n": 30
    }
   }
  },
@@ -330,6 +358,10 @@
    },
    "transito-09": {
     "nome": "Infrações",
+    "n": 30
+   },
+   "transito-10": {
+    "nome": "Crimes de Trânsito",
     "n": 30
    }
   }
