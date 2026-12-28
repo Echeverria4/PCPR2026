@@ -37,6 +37,10 @@
    "adm-a-09": {
     "nome": "Conceito e Classificação · Classificação · Controle Administrativo …",
     "n": 23
+   },
+   "adm-a-10": {
+    "nome": "Responsabilidade Civil do Estado - Introdução …",
+    "n": 16
    }
   }
  },
@@ -78,6 +82,10 @@
    "adm-b-09": {
     "nome": "Nova Lei de Licitações e Contratos - Introdução …",
     "n": 22
+   },
+   "adm-b-10": {
+    "nome": "Fases da Licitação · Contratação Direta · Inexigibilidade de Licitação …",
+    "n": 16
    }
   }
  },
@@ -132,6 +140,10 @@
    "con-09": {
     "nome": "Poder Derivado, Estrutura da Constituição e Poder Derivado Reformador (Iniciativa) …",
     "n": 12
+   },
+   "con-10": {
+    "nome": "Poder Executivo · Poder Executivo - Do Presidente …",
+    "n": 14
    }
   }
  },
@@ -169,6 +181,14 @@
    "dh-09": {
     "nome": "Controle de convencionalidade",
     "n": 15
+   },
+   "dh-10": {
+    "nome": "Combate ao racismo estrutural e institucional",
+    "n": 25
+   },
+   "dh-11": {
+    "nome": "Violência contra a mulher: Lei Maria da Penha e leis de proteção",
+    "n": 27
    }
   }
  },
@@ -227,6 +247,10 @@
    "especial-14": {
     "nome": "Organizações criminosas (Lei nº 12.850/2013)",
     "n": 30
+   },
+   "especial-15": {
+    "nome": "Novas atribuições da PRF: rodovias, ferrovias e hidrovias (EC nº 142/2026)",
+    "n": 22
    }
   }
  },
@@ -292,6 +316,10 @@
    },
    "penal-08": {
     "nome": "Crimes contra a Liberdade Sexual - Estupro …",
+    "n": 12
+   },
+   "penal-09": {
+    "nome": "Moeda falsa · Falsidade de títulos e outros papéis públicos …",
     "n": 12
    },
    "penal-14": {
@@ -363,6 +391,10 @@
    "transito-10": {
     "nome": "Crimes de Trânsito",
     "n": 30
+   },
+   "transito-11": {
+    "nome": "Resolução CONTRAN nº 1.031/2026 (embriaguez ao volante)",
+    "n": 27
    }
   }
  }
