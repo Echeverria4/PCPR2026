@@ -21,6 +21,14 @@
    "adm-a-05": {
     "nome": "Deveres Administrativos …",
     "n": 19
+   },
+   "adm-a-06": {
+    "nome": "Conceito de atos administrativos, atos da Administração e fatos administrativos …",
+    "n": 30
+   },
+   "adm-a-07": {
+    "nome": "Licitações Públicas - Conceito e Legislação …",
+    "n": 30
    }
   }
  },
@@ -88,6 +96,14 @@
    "con-05": {
     "nome": "Teoria Geral dos Direitos Sociais - Noções Gerais …",
     "n": 13
+   },
+   "con-06": {
+    "nome": "Direitos de Nacionalidade - Noções Gerais …",
+    "n": 12
+   },
+   "con-07": {
+    "nome": "Direitos Políticos (conceito, regime político, soberania popular, sufrágio) …",
+    "n": 12
    }
   }
  },
@@ -112,6 +128,10 @@
    },
    "dh-05": {
     "nome": "Pacto de San José da Costa Rica - Informações Gerais · Direito à Vida …",
+    "n": 22
+   },
+   "dh-06": {
+    "nome": "Direitos Humanos na Constituição Federal",
     "n": 22
    }
   }
@@ -146,6 +166,10 @@
    },
    "especial-03": {
     "nome": "Lei de Tortura …",
+    "n": 12
+   },
+   "especial-04": {
+    "nome": "Lei N° 55531968 Dispõe Sobre a Apresentação e o uso de Documentos de Identificação Pessoal …",
     "n": 12
    },
    "especial-12": {
@@ -213,6 +237,10 @@
    "penal-06": {
     "nome": "Crimes contra a vida - Introdução · Homicídio doloso simples …",
     "n": 13
+   },
+   "penal-07": {
+    "nome": "Furto - Furto simples (“Caput”) …",
+    "n": 12
    }
   }
  },
@@ -262,6 +290,10 @@
    },
    "transito-06": {
     "nome": "Da Engenharia de Tráfego, da Operação, da Fiscalização e do Policiamento Ostensivo de Trânsito …",
+    "n": 30
+   },
+   "transito-07": {
+    "nome": "Registro de Veículos · Licenciamento · Condução de Escolares …",
     "n": 30
    },
    "transito-08": {
