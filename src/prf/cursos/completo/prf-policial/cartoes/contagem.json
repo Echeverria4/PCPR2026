@@ -61,6 +61,14 @@
    "adm-a-15": {
     "nome": "Lei de Acesso a Informação - Noções Gerais · Acesso à Informação …",
     "n": 12
+   },
+   "adm-a-16": {
+    "nome": "Vedação ao nepotismo (Decreto nº 7.203/2010)",
+    "n": 13
+   },
+   "adm-a-17": {
+    "nome": "Conflito de interesses (Lei nº 12.813/2013)",
+    "n": 20
    }
   }
  },
@@ -296,6 +304,10 @@
     "nome": "Decreto nº 1.655/1995 e art. 47 do Decreto nº 9.662/2019",
     "n": 12
    },
+   "especial-11": {
+    "nome": "Lei nº 9.099-1995 - Juizados Especiais Criminais - Capítulo 3 …",
+    "n": 13
+   },
    "especial-12": {
     "nome": "Abuso de autoridade (Lei nº 13.869/2019)",
     "n": 28
@@ -491,6 +503,26 @@
    "transito-16": {
     "nome": "Resoluções CONTRAN nº 525/2015 e nº 508/2014",
     "n": 26
+   },
+   "transito-17": {
+    "nome": "Resolução CONTRAN nº 970/2022",
+    "n": 20
+   },
+   "transito-19": {
+    "nome": "Resolução CONTRAN nº 809/2020",
+    "n": 30
+   },
+   "transito-20": {
+    "nome": "Resolução CONTRAN nº 960/2022",
+    "n": 21
+   },
+   "transito-21": {
+    "nome": "Resolução CONTRAN nº 968/2022",
+    "n": 30
+   },
+   "transito-22": {
+    "nome": "Resoluções CONTRAN nº 946/2022 e nº 945/2022",
+    "n": 28
    }
   }
  }
