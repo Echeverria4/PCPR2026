@@ -41,6 +41,14 @@
    "adm-a-10": {
     "nome": "Responsabilidade Civil do Estado - Introdução …",
     "n": 16
+   },
+   "adm-a-11": {
+    "nome": "Conceito e Classificação · Agentes Administrativos e Agente de Fato …",
+    "n": 30
+   },
+   "adm-a-12": {
+    "nome": "Noções Preliminares e Abrangência …",
+    "n": 14
    }
   }
  },
@@ -86,6 +94,10 @@
    "adm-b-10": {
     "nome": "Fases da Licitação · Contratação Direta · Inexigibilidade de Licitação …",
     "n": 16
+   },
+   "adm-b-11": {
+    "nome": "Responsabilidade Civil do Estado - noções gerais · Evolução Histórica …",
+    "n": 13
    }
   }
  },
@@ -144,6 +156,10 @@
    "con-10": {
     "nome": "Poder Executivo · Poder Executivo - Do Presidente …",
     "n": 14
+   },
+   "con-11": {
+    "nome": "Noções Gerais, Pressupostos, Titularidades, Conselhos …",
+    "n": 12
    }
   }
  },
@@ -236,6 +252,10 @@
     "nome": "Lei de identificação criminal - Lei120372009 …",
     "n": 12
    },
+   "especial-07": {
+    "nome": "Lei nº 8.0721990 – Crimes Hediondos – Art. 1º …",
+    "n": 12
+   },
    "especial-12": {
     "nome": "Abuso de autoridade (Lei nº 13.869/2019)",
     "n": 28
@@ -322,6 +342,10 @@
     "nome": "Moeda falsa · Falsidade de títulos e outros papéis públicos …",
     "n": 12
    },
+   "penal-10": {
+    "nome": "Crimes Funcionais - Introdução …",
+    "n": 12
+   },
    "penal-14": {
     "nome": "Crimes contra a incolumidade pública",
     "n": 30
@@ -395,6 +419,14 @@
    "transito-11": {
     "nome": "Resolução CONTRAN nº 1.031/2026 (embriaguez ao volante)",
     "n": 27
+   },
+   "transito-12": {
+    "nome": "Resolução CONTRAN nº 110/2000 (calendário de licenciamento)",
+    "n": 12
+   },
+   "transito-13": {
+    "nome": "Resolução CONTRAN nº 993/2023",
+    "n": 20
    }
   }
  }
