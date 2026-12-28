@@ -16,8 +16,9 @@ const Tempo = lazy(() => import("./Tempo"));
 const Provas = lazy(() => import("./ProvasAnteriores"));
 const Livro = lazy(() => import("./LivroCentral"));
 const Concursos = lazy(() => import("./Concursos"));
+const Cartoes = lazy(() => import("./CartoesLei"));
 
-export type Secao = "inicio" | "cursos" | "questoes" | "provas" | "mapas" | "livro" | "redacoes" | "tempo" | "concursos";
+export type Secao = "inicio" | "cursos" | "questoes" | "provas" | "mapas" | "livro" | "cartoes" | "redacoes" | "tempo" | "concursos";
 
 const SECOES: { id: Secao; rotulo: string; titulo: string; icone: string }[] = [
   { id: "inicio", rotulo: "Início", titulo: "Início", icone: "🏠" },
@@ -26,6 +27,7 @@ const SECOES: { id: Secao; rotulo: string; titulo: string; icone: string }[] = [
   { id: "provas", rotulo: "Provas anteriores", titulo: "Provas anteriores", icone: "📄" },
   { id: "mapas", rotulo: "Mapas Mentais", titulo: "Mapas Mentais", icone: "🧠" },
   { id: "livro", rotulo: "Livros da lei", titulo: "Livros da lei", icone: "📖" },
+  { id: "cartoes", rotulo: "Cartões de lei", titulo: "Cartões de lei seca", icone: "⚡" },
   { id: "redacoes", rotulo: "Redações", titulo: "Redações", icone: "✍️" },
   { id: "tempo", rotulo: "Tempo semanal", titulo: "Tempo semanal", icone: "⏱️" },
   { id: "concursos", rotulo: "Concursos 2027", titulo: "Concursos 2027", icone: "🗂️" },
@@ -154,6 +156,7 @@ export default function Central({ onAbrir }: { onAbrir: AbrirCurso }) {
             {secao === "provas" && <Provas />}
             {secao === "mapas" && <Mapas onAbrir={onAbrir} />}
             {secao === "livro" && <Livro onAbrir={onAbrir} onIr={ir} />}
+            {secao === "cartoes" && <Cartoes />}
             {secao === "redacoes" && <Redacoes onAbrir={onAbrir} />}
             {secao === "tempo" && <Tempo onAbrir={onAbrir} />}
             {secao === "concursos" && <Concursos />}
