@@ -13458,3 +13458,62 @@ details[open] .hq-resp-enun { display: none; }
   .prf-novas-lei-texto .paragrafo { padding-left: 6px; }
   .prf-novas-lei-texto .inciso { padding-left: 14px; }
 }
+
+/* ---------- Sub-abas do curso (28/12/26): Semana + Cronograma; Resumos + Mapas + Cartões de lei ---------- */
+.prf-subabas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 18px;
+  padding: 4px;
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  background: rgba(10, 21, 36, 0.5);
+  width: fit-content;
+  max-width: 100%;
+}
+
+.prf-subabas button {
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--texto-fraco);
+  padding: 8px 14px;
+  font-family: var(--fonte-cond);
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.prf-subabas button:hover {
+  color: var(--texto);
+}
+
+.prf-subabas button.ativa {
+  background: rgba(202, 160, 58, 0.18);
+  color: var(--ouro-forte);
+  box-shadow: inset 0 0 0 1px var(--ouro);
+}
+
+@media (max-width: 480px) {
+  .prf-subabas {
+    width: 100%;
+    flex-wrap: nowrap;
+    gap: 4px;
+  }
+  .prf-subabas button {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 8px 4px;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    white-space: normal;
+  }
+}
+
+/* Os cartões de lei vêm da Central, que guarda o raio dos cartões na variável dela. */
+.prf-cartoes-curso {
+  --cx-raio: 12px;
+}

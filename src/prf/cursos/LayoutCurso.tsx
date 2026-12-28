@@ -14,6 +14,7 @@ export type AbaCurso =
   | "resumos"
   | "redacao"
   | "mapas"
+  | "cartoes"
   | "livro"
   | "atribuicoes";
 

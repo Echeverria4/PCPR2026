@@ -11,6 +11,7 @@ import { abrirCaderno } from "../../caderno/painel";
 import CanetaPrf from "../../caneta/CanetaPrf";
 import { avisoSemDestino, type Destino } from "../cronograma/plano";
 import LayoutCurso, { type AbaCurso } from "../LayoutCurso";
+import SubAbasCurso from "../SubAbasCurso";
 import { progressoDoCurso } from "./armazenamento";
 import InicioCurso from "./InicioCurso";
 import {
@@ -40,16 +41,29 @@ const COM_MAIS_TARDE: CursoId[] = ["prf-policial-2"];
 const SemanaCurso = lazy(() => import("../SemanaCurso"));
 const ResumosCurso = lazy(() => import("./ResumosCurso"));
 const CronogramaCurso = lazy(() => import("../cronograma/CronogramaCurso"));
+/** Cartões de lei seca (feitos dos resumos da PRF Policial): só no curso principal. */
+const CartoesLei = lazy(() => import("../../../central/CartoesLei"));
+const COM_CARTOES: CursoId[] = ["prf-policial-2"];
 
 type View = AbaCurso | "quiz" | "result";
 
+/**
+ * Abas da barra. Desde 28/12/26 ("vamos economizar espaço") o Cronograma fica dentro da Semana, e os Mapas mentais e
+ * os Cartões de lei dentro dos Resumos: cada um continua sendo uma tela própria, trocada pelo seletor do topo.
+ */
 const ABAS: { id: AbaCurso; rotulo: string }[] = [
   { id: "treino", rotulo: "🎯 Treino" },
   { id: "aulas", rotulo: "🎬 Aulas" },
   { id: "semana", rotulo: "📈 Semana" },
-  { id: "cronograma", rotulo: "📅 Cronograma" },
   { id: "resumos", rotulo: "📚 Resumos" },
 ];
+
+/** Aba da barra acesa para cada tela que mora dentro de outra. */
+const ABA_DA_TELA: Partial<Record<AbaCurso, AbaCurso>> = {
+  cronograma: "semana",
+  mapas: "resumos",
+  cartoes: "resumos",
+};
 
 const NOTA_SEM_QUESTOES =
   "Esta parte é só de leitura: aqui não tem questões. Elas ficam no fim de cada aula das matérias, só sobre o assunto daquela aula.";
@@ -115,6 +129,7 @@ export default function CursoCompleto({
         "cronograma",
         "resumos",
         ...(dados.mapas ? (["mapas"] as const) : []),
+        ...(COM_CARTOES.includes(curso) ? (["cartoes"] as const) : []),
         ...(dados.novas ? (["atribuicoes"] as const) : []),
         ...(dados.livro ? (["livro"] as const) : []),
         ...(dados.redacao ? (["redacao"] as const) : []),
@@ -168,12 +183,24 @@ export default function CursoCompleto({
   useEffect(() => {
     if (view === "maisTarde" && !temMaisTarde) setView("aulas");
   }, [view, temMaisTarde]);
+  const comCartoes = COM_CARTOES.includes(curso);
+  /** O que mora dentro da aba Semana e da aba Resumos (seletor do topo). */
+  const subSemana: { id: AbaCurso; rotulo: string }[] = [
+    { id: "semana", rotulo: "📈 Semana" },
+    { id: "cronograma", rotulo: "📅 Cronograma" },
+  ];
+  const subResumos: { id: AbaCurso; rotulo: string }[] = [
+    { id: "resumos", rotulo: "📚 Resumos" },
+    ...(Mapas ? [{ id: "mapas" as const, rotulo: "🧠 Mapas mentais" }] : []),
+    ...(comCartoes ? [{ id: "cartoes" as const, rotulo: "⚡ Cartões de lei" }] : []),
+  ];
   const abas = useMemo(
     () => [
-      ...ABAS.flatMap((a) =>
-        a.id === "aulas" && temMaisTarde ? [a, { id: "maisTarde" as const, rotulo: "⏰ Mais tarde" }] : [a],
-      ),
-      ...(Mapas ? [{ id: "mapas" as const, rotulo: "🧠 Mapas Mentais" }] : []),
+      ...ABAS.flatMap((a) => {
+        if (a.id === "aulas" && temMaisTarde) return [a, { id: "maisTarde" as const, rotulo: "⏰ Mais tarde" }];
+        if (a.id === "resumos" && Mapas) return [{ ...a, rotulo: "📚 Resumos e mapas" }];
+        return [a];
+      }),
       ...(Novas ? [{ id: "atribuicoes" as const, rotulo: "🚆 Novas atribuições" }] : []),
       ...(Livro ? [{ id: "livro" as const, rotulo: "📖 Livros da lei" }] : []),
       ...(Redacao ? [{ id: "redacao" as const, rotulo: "✍️ Redação" }] : []),
@@ -523,7 +550,7 @@ export default function CursoCompleto({
       nome={nome}
       brasao={brasao}
       brasaoAlt={brasaoAlt}
-      abaAtiva={view === "quiz" || view === "result" ? "treino" : view}
+      abaAtiva={view === "quiz" || view === "result" ? "treino" : (ABA_DA_TELA[view] ?? view)}
       onTrocarAba={trocarAba}
       onTrocarCurso={onTrocarCurso}
       abas={abas}
@@ -560,6 +587,12 @@ export default function CursoCompleto({
         <Suspense fallback={<div className="vazio">Carregando os vídeos guardados…</div>}>
           <MaisTardeCurso onAbrir={abrirAula} />
         </Suspense>
+      )}
+      {(view === "semana" || view === "cronograma") && (
+        <SubAbasCurso itens={subSemana} ativa={view} onTrocar={trocarAba} />
+      )}
+      {(view === "resumos" || view === "mapas" || view === "cartoes") && (
+        <SubAbasCurso itens={subResumos} ativa={view} onTrocar={trocarAba} />
       )}
       {view === "semana" && (
         <Suspense fallback={<div className="vazio">Carregando o acompanhamento…</div>}>
@@ -609,6 +642,14 @@ export default function CursoCompleto({
           <RotuloAula.Provider value={rotuloAula}>
             <Mapas tela={telaMapas} onTela={setTelaMapas} grupos={gruposConteudo} onAbrirAula={abrirConteudo} />
           </RotuloAula.Provider>
+        </Suspense>
+      )}
+      {view === "cartoes" && comCartoes && (
+        <Suspense fallback={<div className="vazio">Carregando os cartões…</div>}>
+          <div className="prf-cartoes-curso">
+            <h2 className="secao-titulo">Cartões de lei seca</h2>
+            <CartoesLei />
+          </div>
         </Suspense>
       )}
       {view === "atribuicoes" && Novas && (
