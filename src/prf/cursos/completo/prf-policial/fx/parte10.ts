@@ -563,6 +563,186 @@ export const FX_10: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-especial-09-3-01",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização vertical",
+  "subassunto": "Formato dos sinais especiais de advertência",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o formato retangular é exclusivo das placas de indicação.",
+  "enunciado": "Uma placa permanente de fundo amarelo com mensagem em preto pode integrar a sinalização vertical de advertência mesmo que tenha formato retangular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A placa de advertência comum é quadrada e fica com uma diagonal na vertical. O Manual de Sinalização, volume II, prevê também placas especiais de advertência retangulares, em amarelo e preto.",
+  "pegadinha": "O retângulo também aparece fora da sinalização de indicação.",
+  "conhecimento": "Os sinais especiais de advertência admitem placa retangular.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-3-02",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Segurança e classificação dos veículos",
+  "subassunto": "Espécies previstas para triciclo e quadriciclo",
+  "dificuldade": 5,
+  "raciocinio": "Compare as listas de passageiros, de carga e de veículos especiais.",
+  "enunciado": "O triciclo e o quadriciclo figuram no CTB tanto entre os veículos de passageiros quanto entre os de carga e ambos constam também do rol de veículos da espécie especial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 96, II, do CTB inclui os dois nas listas de passageiros e de carga. Na lista de veículos especiais da alínea “f”, consta apenas o triciclo entre os dois.",
+  "pegadinha": "A coincidência das duas primeiras listas não se repete na terceira.",
+  "conhecimento": "O triciclo consta das três listas e o quadriciclo fica fora da espécie especial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-3-03",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Obras, eventos e engenharia de tráfego",
+  "subassunto": "Limite da multa inicial e acréscimos diários",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o teto da multa inicial do total devido após o prazo de regularização.",
+  "enunciado": "Se a multa pelo início de obra não autorizada que interrompe a circulação for fixada em R$ 488,10, o total devido poderá ultrapassar essa quantia já no primeiro dia de atraso na regularização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 95, § 3º, do CTB fixa em R$ 488,10 o máximo da multa inicial. Vencido o prazo dado pela autoridade, soma-se por dia o mesmo valor da multa aplicada. Nesse caso, o primeiro dia de atraso eleva o total a R$ 976,20.",
+  "pegadinha": "O teto da multa inicial não limita a soma das cobranças.",
+  "conhecimento": "A multa diária pode elevar o total acima do máximo previsto para a multa inicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-3-04",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Habilitação: categorias e requisitos",
+  "subassunto": "Mudança direta da categoria B para a D",
+  "dificuldade": 5,
+  "raciocinio": "Confira se o tempo na categoria B basta e quantas gravíssimas impedem a mudança.",
+  "enunciado": "Aos 23 anos, uma condutora habilitada há dois anos na categoria B, com uma gravíssima e nenhuma outra infração nos últimos doze meses, atende aos requisitos de idade, tempo e prontuário para passar diretamente à D.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 145, I a III, do CTB exige idade superior a 21 anos e admite dois anos na B ou um ano na C. A passagem pela C é dispensável nesse caso. Só mais de uma gravíssima nos últimos doze meses impede a mudança por esse critério.",
+  "pegadinha": "O tempo na categoria C é uma alternativa ao tempo na B.",
+  "conhecimento": "A mudança da B para a D admite dois anos na B e até uma gravíssima nos últimos doze meses, cumpridos os demais requisitos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-3-05",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "Regulamentação municipal do transporte escolar",
+  "dificuldade": 5,
+  "raciocinio": "Separe a autorização para circular das exigências locais do serviço.",
+  "enunciado": "A autorização do órgão executivo estadual de trânsito para a circulação de veículo escolar não impede que o município exija do transportador o cumprimento de seu regulamento de transporte escolar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 136 do CTB trata da autorização para o veículo circular. O art. 139 preserva a competência do município para aplicar as regras locais de transporte escolar. As duas exigências podem coexistir.",
+  "pegadinha": "A autoridade que autoriza a circulação não concentra toda a competência sobre o serviço.",
+  "conhecimento": "O município pode aplicar seu regulamento de transporte escolar mesmo após a autorização estadual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-3-06",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Curso de reciclagem e advertência por escrito",
+  "subassunto": "Contumácia e reciclagem obrigatória",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a repetição habitual de infrações permanece como fundamento autônomo.",
+  "enunciado": "Além de exigir a reciclagem de quem teve suspenso o direito de dirigir, o CTB permite à autoridade impor o curso ao infrator contumaz apenas em razão da prática habitual de infrações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A suspensão exige o curso pelo art. 268, II, do CTB. O inciso I, que permitia exigir o curso de quem cometia infrações habitualmente, foi revogado. A repetição, por si só, não basta.",
+  "pegadinha": "A segunda hipótese fazia parte da redação anterior do artigo.",
+  "conhecimento": "A contumácia deixou de ser motivo autônomo para impor a reciclagem.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-3-07",
+  "materia": "transito",
+  "aula": "transito-08",
+  "topico": "Curso de reciclagem e advertência por escrito",
+  "subassunto": "Efeito de advertência anterior sobre nova infração",
+  "dificuldade": 5,
+  "raciocinio": "Observe se a lei considera a infração anterior ou a multa paga.",
+  "enunciado": "O condutor que cometeu infração leve há oito meses e por ela recebeu advertência por escrito não faz jus a nova advertência por infração média hoje cometida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 267 do CTB exige que o infrator não tenha cometido outra infração nos doze meses anteriores. A advertência substituiu a multa, mas a infração leve continua contando nesse período.",
+  "pegadinha": "A ausência de multa anterior pode ser confundida com a ausência de infração.",
+  "conhecimento": "Uma infração punida com advertência impede nova advertência por outra infração cometida nos doze meses seguintes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-3-08",
+  "materia": "transito",
+  "aula": "transito-09",
+  "topico": "Fiscalização de velocidade",
+  "subassunto": "Redução de velocidade em cruzamento e na ultrapassagem",
+  "dificuldade": 5,
+  "raciocinio": "Compare a gravidade atribuída a cada situação no art. 220.",
+  "enunciado": "Deixar de reduzir a velocidade de forma compatível com a segurança do trânsito constitui infração grave tanto ao passar por cruzamento não sinalizado quanto ao ultrapassar ciclista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 220, IV, do CTB classifica como grave a falta de redução no cruzamento sem sinalização. Ao ultrapassar ciclista, a mesma omissão é gravíssima, conforme o inciso XIII.",
+  "pegadinha": "A obrigação é a mesma, mas a classificação muda com a situação.",
+  "conhecimento": "A falta de redução é grave no cruzamento não sinalizado e gravíssima na ultrapassagem de ciclista.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-3-09",
+  "materia": "transito",
+  "aula": "transito-10",
+  "topico": "Homicídio e lesão culposos no trânsito",
+  "subassunto": "Indenização e arrependimento posterior",
+  "dificuldade": 5,
+  "raciocinio": "Identifique se o pagamento à família repara o resultado do homicídio.",
+  "enunciado": "No homicídio culposo na direção de veículo automotor, o pagamento voluntário de toda a indenização acordada com a família da vítima antes do recebimento da denúncia autoriza a redução da pena por arrependimento posterior.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No homicídio do art. 302 do CTB, a indenização pode compensar prejuízos da família. Segundo o STJ, no REsp 1.561.276, o pagamento não repara a perda da vida. Por isso, não cabe a redução do art. 16 do Código Penal.",
+  "pegadinha": "O pagamento no prazo legal não torna reparável a perda da vida.",
+  "conhecimento": "O acordo indenizatório com a família não autoriza o arrependimento posterior no homicídio culposo de trânsito.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-especial-10-1-01",
   "materia": "especial",
   "aula": "especial-01",
@@ -5820,186 +6000,6 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "O art. 352 pune o preso que se evade ou tenta evadir-se usando violência contra a pessoa. A violência contra coisa, como serrar grades ou arrombar a porta, não basta. A fuga sem violência contra pessoa não é crime para o preso, que pode responder pelo dano e sofrer sanção disciplinar.",
   "pegadinha": "O estrago na cela parece ser a violência exigida pelo tipo.",
   "conhecimento": "Evasão (art. 352): só com violência contra a pessoa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-12-1-02",
-  "materia": "penal",
-  "aula": "penal-12",
-  "topico": "Crimes contra a administração da Justiça e as finanças públicas",
-  "subassunto": "Coação no curso do processo",
-  "dificuldade": 5,
-  "raciocinio": "Veja o tipo de processo: dignidade sexual atrai o aumento.",
-  "enunciado": "O irmão do réu que ameaça gravemente a vítima de estupro para que ela mude a versão em juízo comete coação no curso do processo, com a pena aumentada de um terço até a metade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 344 pune o uso de violência ou grave ameaça contra autoridade, parte ou qualquer pessoa que atua no processo, para favorecer interesse próprio ou alheio. É crime comum: não precisa ser o réu. O parágrafo único, incluído em 2021, aumenta a pena de 1/3 até a metade quando o processo envolve crime contra a dignidade sexual.",
-  "pegadinha": "Achar que só o próprio réu pode cometer o crime.",
-  "conhecimento": "Coação no processo: crime comum; aumento de 1/3 até a metade em processo de crime contra a dignidade sexual.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-12-1-03",
-  "materia": "penal",
-  "aula": "penal-12",
-  "topico": "Crimes contra a administração da Justiça e as finanças públicas",
-  "subassunto": "Patrocínio infiel",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se houve traição consciente ou só falha.",
-  "enunciado": "O advogado que, por esquecimento, perde o prazo do recurso e causa a derrota do cliente comete patrocínio infiel, crime que, na forma do caput, é material e exige prejuízo ao cliente.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 355 exige que o advogado traia o dever profissional, de forma dolosa, prejudicando interesse que lhe foi confiado. Não há modalidade culposa: o descuido ou a negligência pode gerar responsabilidade civil e disciplinar, mas não o crime. A segunda parte é correta: o caput é material e exige prejuízo.",
-  "pegadinha": "A parte correta sobre o prejuízo esconde a falta de dolo no caso.",
-  "conhecimento": "Patrocínio infiel: só doloso; mero descuido do advogado não é crime.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-12-1-04",
-  "materia": "penal",
-  "aula": "penal-12",
-  "topico": "Crimes contra a administração da Justiça e as finanças públicas",
-  "subassunto": "Cancelamento de restos a pagar",
-  "dificuldade": 5,
-  "raciocinio": "Some as três exigências: omissão, tentativa e pena máxima.",
-  "enunciado": "Deixar de ordenar o cancelamento de restos a pagar inscritos acima do limite legal é crime omissivo próprio, que não admite tentativa e, pela pena máxima, é de menor potencial ofensivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 359-F pune quem deixa de ordenar, autorizar ou promover o cancelamento de restos a pagar inscritos em valor superior ao permitido em lei. A pena é de detenção de 6 meses a 2 anos, o que o torna infração de menor potencial ofensivo. Por ser omissivo puro, consuma-se ao fim do prazo e não admite tentativa.",
-  "pegadinha": "Supor que todo crime contra as finanças públicas é grave demais para o juizado.",
-  "conhecimento": "Art. 359-F: omissivo puro, sem tentativa, pena máxima de 2 anos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-12-1-05",
-  "materia": "penal",
-  "aula": "penal-13",
-  "topico": "Crimes em licitações e contratos",
-  "subassunto": "Aprovação de contas",
-  "dificuldade": 5,
-  "raciocinio": "Lembre a independência entre a esfera de contas e a penal.",
-  "enunciado": "A aprovação, pelo tribunal de contas, das contas do gestor que contratou diretamente fora das hipóteses legais não impede a ação penal pelo crime de contratação direta ilegal, que é pública incondicionada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As esferas são independentes: a decisão do tribunal de contas, órgão administrativo de controle, não vincula o juízo criminal. Por isso, a aprovação das contas não afasta, por si só, o crime do art. 337-E. Todos os crimes em licitações e contratos do Código Penal são de ação penal pública incondicionada.",
-  "pegadinha": "A aprovação pelo órgão de controle parece provar a regularidade da contratação.",
-  "conhecimento": "Contas aprovadas não afastam o crime; a ação penal é pública incondicionada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-12-1-06",
-  "materia": "penal",
-  "aula": "penal-13",
-  "topico": "Crimes em licitações e contratos",
-  "subassunto": "Suspensão condicional do processo",
-  "dificuldade": 5,
-  "raciocinio": "Confira a pena mínima de cada crime citado.",
-  "enunciado": "O servidor denunciado por modificação irregular do contrato em favor do contratado pode receber proposta de suspensão condicional do processo, assim como o acusado de perturbação de processo licitatório.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A suspensão condicional do processo cabe quando a pena mínima é de até 1 ano. A perturbação de processo licitatório (art. 337-I) tem pena mínima de 6 meses e admite o benefício. A modificação ou o pagamento irregular em contrato (art. 337-H) tem reclusão de 4 a 8 anos, pena mínima que impede a suspensão.",
-  "pegadinha": "A segunda parte verdadeira dá credibilidade à primeira.",
-  "conhecimento": "Suspensão do processo: pena mínima de até 1 ano. Art. 337-H (mínimo de 4 anos) fica de fora.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-12-1-07",
-  "materia": "penal",
-  "aula": "penal-13",
-  "topico": "Crimes em licitações e contratos",
-  "subassunto": "Projetista e benefício",
-  "dificuldade": 5,
-  "raciocinio": "Leia o § 2º: com o fim de obter, não depois de obter.",
-  "enunciado": "O projetista que omite condição de contorno relevante no projeto básico, para frustrar o caráter competitivo, só responde pelo crime se obtiver o benefício visado, caso em que a pena é aplicada em dobro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 337-O é crime formal: consuma-se com a omissão ou a alteração dos dados, sem depender do resultado. O § 2º manda aplicar a pena em dobro quando o crime é praticado com o fim de obter benefício, direto ou indireto, próprio ou de outrem. Basta a finalidade; não se exige que o benefício seja alcançado.",
-  "pegadinha": "A ligação entre benefício e aumento faz supor que o resultado é exigido.",
-  "conhecimento": "Projetista (art. 337-O): formal; pena em dobro pela finalidade de benefício, mesmo sem obtê-lo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-12-1-08",
-  "materia": "penal",
-  "aula": "penal-13",
-  "topico": "Crimes em licitações e contratos",
-  "subassunto": "Lei penal no tempo",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se a conduta continua prevista em outro tipo e qual pena é melhor ao réu.",
-  "enunciado": "A contratação direta fora das hipóteses legais praticada antes da Lei 14.133/2021 continua punível após a revogação do antigo crime da Lei 8.666/1993, mas com a pena da lei anterior, por ser mais branda.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Houve continuidade normativo-típica: o art. 337-E do CP sucedeu o antigo art. 89 da Lei 8.666/1993, e a conduta não deixou de ser crime, o que afasta a abolitio criminis. Como a pena nova (reclusão de 4 a 8 anos) é mais grave que a antiga (detenção de 3 a 5 anos), ela não retroage aos fatos anteriores.",
-  "pegadinha": "A revogação do artigo antigo sugere abolitio criminis.",
-  "conhecimento": "Contratação direta ilegal: continuidade normativo-típica; a pena nova, mais grave, não retroage.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-12-2-01",
-  "materia": "penal",
-  "aula": "penal-12",
-  "topico": "Crimes contra a administração da Justiça e as finanças públicas",
-  "subassunto": "Motim de presos",
-  "dificuldade": 5,
-  "raciocinio": "Ver quem pode cometer o crime, se exige resultado e o que acontece com a violência empregada.",
-  "enunciado": "O motim de presos só pode ser praticado por pessoas presas, em grupo, e exige a efetiva perturbação da ordem ou da disciplina da prisão; se houver violência, a pena a ela correspondente se soma à do motim.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No art. 354 do Código Penal, os presos se amotinam e perturbam a ordem ou a disciplina da prisão: só presos podem cometer, em concurso de várias pessoas, e o crime é material. A pena é de detenção de seis meses a dois anos, além da pena correspondente à violência.",
-  "pegadinha": "Achar que o simples ajuste entre os presos, sem perturbar a ordem da prisão, já consuma o motim.",
-  "conhecimento": "Motim: crime próprio de presos, coletivo, material e com soma da pena da violência.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-01",
-  "materia": "penal",
-  "aula": "penal-06",
-  "topico": "Crimes de perigo, omissão de socorro, maus-tratos e rixa",
-  "subassunto": "Omissão de socorro no trânsito",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se o omitente estava envolvido no sinistro; se sim, a lei especial cobra dele o socorro mesmo que outro o preste.",
-  "enunciado": "O condutor que, sem culpa, se envolve em sinistro de trânsito e se afasta sem socorrer a vítima não pratica crime se a omissão for suprida por terceiros que prestam o socorro logo em seguida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O condutor envolvido no sinistro sem culpa não responde pelo art. 135 do CP, mas pelo art. 304 do CTB, norma especial. O parágrafo único desse artigo diz que o crime existe ainda que a omissão seja suprida por terceiros, ou que a vítima tenha morte instantânea ou ferimentos leves. O socorro alheio, portanto, não apaga o dever do envolvido.",
-  "pegadinha": "O socorro prestado por outra pessoa parece tornar a omissão irrelevante.",
-  "conhecimento": "Envolvido sem culpa que não socorre: art. 304 do CTB, mesmo com socorro prestado por terceiros.",
   "origem": "inedita"
  }
 ];

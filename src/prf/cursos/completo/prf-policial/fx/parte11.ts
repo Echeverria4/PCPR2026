@@ -3,6 +3,186 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_11: QuestaoCurso[] = [
  {
+  "id": "mn-penal-12-1-02",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Crimes contra a administração da Justiça e as finanças públicas",
+  "subassunto": "Coação no curso do processo",
+  "dificuldade": 5,
+  "raciocinio": "Veja o tipo de processo: dignidade sexual atrai o aumento.",
+  "enunciado": "O irmão do réu que ameaça gravemente a vítima de estupro para que ela mude a versão em juízo comete coação no curso do processo, com a pena aumentada de um terço até a metade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 344 pune o uso de violência ou grave ameaça contra autoridade, parte ou qualquer pessoa que atua no processo, para favorecer interesse próprio ou alheio. É crime comum: não precisa ser o réu. O parágrafo único, incluído em 2021, aumenta a pena de 1/3 até a metade quando o processo envolve crime contra a dignidade sexual.",
+  "pegadinha": "Achar que só o próprio réu pode cometer o crime.",
+  "conhecimento": "Coação no processo: crime comum; aumento de 1/3 até a metade em processo de crime contra a dignidade sexual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-12-1-03",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Crimes contra a administração da Justiça e as finanças públicas",
+  "subassunto": "Patrocínio infiel",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se houve traição consciente ou só falha.",
+  "enunciado": "O advogado que, por esquecimento, perde o prazo do recurso e causa a derrota do cliente comete patrocínio infiel, crime que, na forma do caput, é material e exige prejuízo ao cliente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 355 exige que o advogado traia o dever profissional, de forma dolosa, prejudicando interesse que lhe foi confiado. Não há modalidade culposa: o descuido ou a negligência pode gerar responsabilidade civil e disciplinar, mas não o crime. A segunda parte é correta: o caput é material e exige prejuízo.",
+  "pegadinha": "A parte correta sobre o prejuízo esconde a falta de dolo no caso.",
+  "conhecimento": "Patrocínio infiel: só doloso; mero descuido do advogado não é crime.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-12-1-04",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Crimes contra a administração da Justiça e as finanças públicas",
+  "subassunto": "Cancelamento de restos a pagar",
+  "dificuldade": 5,
+  "raciocinio": "Some as três exigências: omissão, tentativa e pena máxima.",
+  "enunciado": "Deixar de ordenar o cancelamento de restos a pagar inscritos acima do limite legal é crime omissivo próprio, que não admite tentativa e, pela pena máxima, é de menor potencial ofensivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 359-F pune quem deixa de ordenar, autorizar ou promover o cancelamento de restos a pagar inscritos em valor superior ao permitido em lei. A pena é de detenção de 6 meses a 2 anos, o que o torna infração de menor potencial ofensivo. Por ser omissivo puro, consuma-se ao fim do prazo e não admite tentativa.",
+  "pegadinha": "Supor que todo crime contra as finanças públicas é grave demais para o juizado.",
+  "conhecimento": "Art. 359-F: omissivo puro, sem tentativa, pena máxima de 2 anos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-12-1-05",
+  "materia": "penal",
+  "aula": "penal-13",
+  "topico": "Crimes em licitações e contratos",
+  "subassunto": "Aprovação de contas",
+  "dificuldade": 5,
+  "raciocinio": "Lembre a independência entre a esfera de contas e a penal.",
+  "enunciado": "A aprovação, pelo tribunal de contas, das contas do gestor que contratou diretamente fora das hipóteses legais não impede a ação penal pelo crime de contratação direta ilegal, que é pública incondicionada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As esferas são independentes: a decisão do tribunal de contas, órgão administrativo de controle, não vincula o juízo criminal. Por isso, a aprovação das contas não afasta, por si só, o crime do art. 337-E. Todos os crimes em licitações e contratos do Código Penal são de ação penal pública incondicionada.",
+  "pegadinha": "A aprovação pelo órgão de controle parece provar a regularidade da contratação.",
+  "conhecimento": "Contas aprovadas não afastam o crime; a ação penal é pública incondicionada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-12-1-06",
+  "materia": "penal",
+  "aula": "penal-13",
+  "topico": "Crimes em licitações e contratos",
+  "subassunto": "Suspensão condicional do processo",
+  "dificuldade": 5,
+  "raciocinio": "Confira a pena mínima de cada crime citado.",
+  "enunciado": "O servidor denunciado por modificação irregular do contrato em favor do contratado pode receber proposta de suspensão condicional do processo, assim como o acusado de perturbação de processo licitatório.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A suspensão condicional do processo cabe quando a pena mínima é de até 1 ano. A perturbação de processo licitatório (art. 337-I) tem pena mínima de 6 meses e admite o benefício. A modificação ou o pagamento irregular em contrato (art. 337-H) tem reclusão de 4 a 8 anos, pena mínima que impede a suspensão.",
+  "pegadinha": "A segunda parte verdadeira dá credibilidade à primeira.",
+  "conhecimento": "Suspensão do processo: pena mínima de até 1 ano. Art. 337-H (mínimo de 4 anos) fica de fora.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-12-1-07",
+  "materia": "penal",
+  "aula": "penal-13",
+  "topico": "Crimes em licitações e contratos",
+  "subassunto": "Projetista e benefício",
+  "dificuldade": 5,
+  "raciocinio": "Leia o § 2º: com o fim de obter, não depois de obter.",
+  "enunciado": "O projetista que omite condição de contorno relevante no projeto básico, para frustrar o caráter competitivo, só responde pelo crime se obtiver o benefício visado, caso em que a pena é aplicada em dobro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 337-O é crime formal: consuma-se com a omissão ou a alteração dos dados, sem depender do resultado. O § 2º manda aplicar a pena em dobro quando o crime é praticado com o fim de obter benefício, direto ou indireto, próprio ou de outrem. Basta a finalidade; não se exige que o benefício seja alcançado.",
+  "pegadinha": "A ligação entre benefício e aumento faz supor que o resultado é exigido.",
+  "conhecimento": "Projetista (art. 337-O): formal; pena em dobro pela finalidade de benefício, mesmo sem obtê-lo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-12-1-08",
+  "materia": "penal",
+  "aula": "penal-13",
+  "topico": "Crimes em licitações e contratos",
+  "subassunto": "Lei penal no tempo",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a conduta continua prevista em outro tipo e qual pena é melhor ao réu.",
+  "enunciado": "A contratação direta fora das hipóteses legais praticada antes da Lei 14.133/2021 continua punível após a revogação do antigo crime da Lei 8.666/1993, mas com a pena da lei anterior, por ser mais branda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Houve continuidade normativo-típica: o art. 337-E do CP sucedeu o antigo art. 89 da Lei 8.666/1993, e a conduta não deixou de ser crime, o que afasta a abolitio criminis. Como a pena nova (reclusão de 4 a 8 anos) é mais grave que a antiga (detenção de 3 a 5 anos), ela não retroage aos fatos anteriores.",
+  "pegadinha": "A revogação do artigo antigo sugere abolitio criminis.",
+  "conhecimento": "Contratação direta ilegal: continuidade normativo-típica; a pena nova, mais grave, não retroage.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-12-2-01",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Crimes contra a administração da Justiça e as finanças públicas",
+  "subassunto": "Motim de presos",
+  "dificuldade": 5,
+  "raciocinio": "Ver quem pode cometer o crime, se exige resultado e o que acontece com a violência empregada.",
+  "enunciado": "O motim de presos só pode ser praticado por pessoas presas, em grupo, e exige a efetiva perturbação da ordem ou da disciplina da prisão; se houver violência, a pena a ela correspondente se soma à do motim.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No art. 354 do Código Penal, os presos se amotinam e perturbam a ordem ou a disciplina da prisão: só presos podem cometer, em concurso de várias pessoas, e o crime é material. A pena é de detenção de seis meses a dois anos, além da pena correspondente à violência.",
+  "pegadinha": "Achar que o simples ajuste entre os presos, sem perturbar a ordem da prisão, já consuma o motim.",
+  "conhecimento": "Motim: crime próprio de presos, coletivo, material e com soma da pena da violência.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-01",
+  "materia": "penal",
+  "aula": "penal-06",
+  "topico": "Crimes de perigo, omissão de socorro, maus-tratos e rixa",
+  "subassunto": "Omissão de socorro no trânsito",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o omitente estava envolvido no sinistro; se sim, a lei especial cobra dele o socorro mesmo que outro o preste.",
+  "enunciado": "O condutor que, sem culpa, se envolve em sinistro de trânsito e se afasta sem socorrer a vítima não pratica crime se a omissão for suprida por terceiros que prestam o socorro logo em seguida.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O condutor envolvido no sinistro sem culpa não responde pelo art. 135 do CP, mas pelo art. 304 do CTB, norma especial. O parágrafo único desse artigo diz que o crime existe ainda que a omissão seja suprida por terceiros, ou que a vítima tenha morte instantânea ou ferimentos leves. O socorro alheio, portanto, não apaga o dever do envolvido.",
+  "pegadinha": "O socorro prestado por outra pessoa parece tornar a omissão irrelevante.",
+  "conhecimento": "Envolvido sem culpa que não socorre: art. 304 do CTB, mesmo com socorro prestado por terceiros.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-penal-especial-03-1-02",
   "materia": "penal",
   "aula": "penal-08",
@@ -5820,186 +6000,6 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "Localize “encerrada”, “souberam” e “havia durado”. Quando os ouvintes souberam da duração do debate? “Encerrada a transmissão” equivale a “depois que a transmissão terminou” e forma uma oração. “Souberam” e a locução “havia durado” formam as outras duas.",
   "pegadinha": "Uma forma verbal sem marca de pessoa também pode organizar uma oração.",
   "conhecimento": "O particípio pode formar oração própria quando expressa um fato com sujeito próprio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-11",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Frase verbal com oração no lugar de um nome",
-  "dificuldade": 5,
-  "raciocinio": "Compare o trecho inicial com a expressão “a comparação dos registros”.",
-  "enunciado": "Em “Comparar os registros de entrada com os de saída revelou uma falha no controle”, a frase verbal corresponde a um período composto por subordinação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Encontre “comparar” e “revelou”. O que revelou a falha? Toda a parte que começa em “comparar” ocupa o lugar do sujeito de “revelou”. Essa função liga uma oração à outra por subordinação.",
-  "pegadinha": "A atividade descrita no começo parece um simples nome.",
-  "conhecimento": "Um verbo no infinitivo pode iniciar uma oração que funciona como sujeito de outra.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-12",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Valor adversativo de “e”",
-  "dificuldade": 5,
-  "raciocinio": "Compare o resultado esperado das buscas com o resultado relatado.",
-  "enunciado": "“Os técnicos vasculharam cada centímetro do túnel e nem assim localizaram a origem do ruído.” A segunda oração coordenada tem, no contexto, valor aditivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “vasculharam” e “localizaram”. Que resultado se esperava de uma busca tão minuciosa? A descoberta da origem do ruído. “E nem assim” contraria essa expectativa e tem valor adversativo, de oposição.",
-  "pegadinha": "A leitura habitual de “e” como soma encobre a quebra de expectativa.",
-  "conhecimento": "O sentido de “e” pode ser de oposição quando a segunda oração contraria a expectativa criada pela primeira.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-13",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Coordenação assindética e sindética",
-  "dificuldade": 5,
-  "raciocinio": "Distinga a ligação entre nomes da ligação entre orações.",
-  "enunciado": "“O fiscal conferiu lacres e etiquetas, fotografou a carga e registrou a ocorrência.” Entre as orações que se seguem à primeira, apenas a última é coordenada sindética.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Separe “conferiu”, “fotografou” e “registrou”. Que palavras o primeiro “e” une? Dois nomes, “lacres” e “etiquetas”. “Fotografou” entra sem palavra de ligação, mas “registrou” vem ligado por “e”. Só esta última é sindética, isto é, ligada por conjunção.",
-  "pegadinha": "Há dois conectivos iguais atuando em níveis diferentes.",
-  "conhecimento": "A classificação como sindética depende da conjunção que liga a oração a outra.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-14",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Explicação de uma hipótese",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o indício usado pelo observador da causa do fato observado.",
-  "enunciado": "Em “Deve ter chovido na cabeceira do rio, pois a água chegou barrenta ao povoado”, a oração introduzida por “pois” é coordenada explicativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Observe “deve ter chovido” e “chegou”. A água barrenta provocou a chuva ou deu uma pista ao observador? Ela serviu de pista. A segunda oração é explicativa porque justifica a suposição de quem fala.",
-  "pegadinha": "O efeito da chuva serve de argumento para supor que choveu.",
-  "conhecimento": "A coordenada explicativa pode apresentar o motivo de uma afirmação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-15",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Alternância entre orações",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se as ações se acumulam ou se revezam.",
-  "enunciado": "“Durante a restauração, ora faltava material, ora os artesãos interrompiam o trabalho por falta de luz.” A segunda oração é coordenada sindética aditiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ache “faltava” e “interrompiam”. Como os problemas se distribuíam no tempo? Em certos momentos faltava material, em outros faltava luz. O par “ora… ora” indica revezamento e torna a segunda oração alternativa.",
-  "pegadinha": "Os dois problemas ocorreram na mesma obra.",
-  "conhecimento": "A coordenação alternativa pode indicar fatos que se revezam.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-16",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Conclusão e explicação com “pois”",
-  "dificuldade": 5,
-  "raciocinio": "Identifique qual declaração oferece a base para a outra.",
-  "enunciado": "“Nenhum exemplar da primeira edição sobreviveu ao incêndio, o volume em exposição pertence, pois, a uma edição posterior.” No trecho, “pois” introduz uma explicação para a perda dos exemplares.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “sobreviveu” e “pertence”. O que se deduz da perda de todos os exemplares iniciais? O volume exposto só pode ser posterior. “Pois” vem depois de “pertence” e indica uma conclusão.",
-  "pegadinha": "A ordem em que os fatos aparecem pode ocultar a direção do raciocínio.",
-  "conhecimento": "Na coordenação conclusiva, “pois” vem depois do verbo da oração que apresenta a conclusão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-17",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Independência sintática e retomada",
-  "dificuldade": 5,
-  "raciocinio": "Verifique a função de “essa medida” dentro da segunda oração.",
-  "enunciado": "“O arquivo ampliou o horário de consulta e essa medida atraiu novos leitores.” A referência de “essa medida” ao fato anterior é compatível com a independência sintática das duas orações.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “ampliou” e “atraiu”. O que atraiu novos leitores? “Essa medida” é o sujeito de “atraiu” e remete à ampliação do horário. As ideias estão ligadas, mas nenhuma oração funciona como parte da outra.",
-  "pegadinha": "É preciso voltar ao início para entender a expressão “essa medida”.",
-  "conhecimento": "Orações coordenadas podem depender do contexto para a compreensão e ter estruturas sintáticas independentes.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-18",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Causa de um acontecimento",
-  "dificuldade": 5,
-  "raciocinio": "Reconstrua a sequência física dos fatos e determine o papel da oração inicial.",
-  "enunciado": "Em “Como a água congelou dentro do cano, a tubulação rompeu durante a noite”, a oração anteposta à de verbo “rompeu” classifica-se como coordenada explicativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “congelou” e “rompeu”. Por que a tubulação rompeu? O congelamento da água provocou a ruptura. A primeira oração indica a causa do fato e depende da segunda, por isso é subordinada adverbial causal.",
-  "pegadinha": "A explicação de um fenômeno também pode indicar sua causa real.",
-  "conhecimento": "A oração que indica a causa do acontecimento funciona como subordinada adverbial causal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-19",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Adição de fatos negativos",
-  "dificuldade": 5,
-  "raciocinio": "Teste o sentido de “e também não” no lugar de “nem”.",
-  "enunciado": "“Não houve alteração no trajeto nem aumentou o tempo de viagem.” A oração cujo verbo é “aumentou” classifica-se como coordenada sindética aditiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Identifique “houve” e “aumentou”. O que se acrescenta à informação sobre o trajeto? O tempo de viagem também não aumentou. “Nem” liga as orações e soma duas negativas, o que caracteriza a adição.",
-  "pegadinha": "A presença de duas negativas pode sugerir exclusão entre possibilidades.",
-  "conhecimento": "A conjunção “nem” pode somar uma negação a outra.",
   "origem": "inedita"
  }
 ];

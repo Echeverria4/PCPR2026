@@ -3,6 +3,186 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_12: QuestaoCurso[] = [
  {
+  "id": "mn-pt-08-1-11",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Frase verbal com oração no lugar de um nome",
+  "dificuldade": 5,
+  "raciocinio": "Compare o trecho inicial com a expressão “a comparação dos registros”.",
+  "enunciado": "Em “Comparar os registros de entrada com os de saída revelou uma falha no controle”, a frase verbal corresponde a um período composto por subordinação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Encontre “comparar” e “revelou”. O que revelou a falha? Toda a parte que começa em “comparar” ocupa o lugar do sujeito de “revelou”. Essa função liga uma oração à outra por subordinação.",
+  "pegadinha": "A atividade descrita no começo parece um simples nome.",
+  "conhecimento": "Um verbo no infinitivo pode iniciar uma oração que funciona como sujeito de outra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-12",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Valor adversativo de “e”",
+  "dificuldade": 5,
+  "raciocinio": "Compare o resultado esperado das buscas com o resultado relatado.",
+  "enunciado": "“Os técnicos vasculharam cada centímetro do túnel e nem assim localizaram a origem do ruído.” A segunda oração coordenada tem, no contexto, valor aditivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “vasculharam” e “localizaram”. Que resultado se esperava de uma busca tão minuciosa? A descoberta da origem do ruído. “E nem assim” contraria essa expectativa e tem valor adversativo, de oposição.",
+  "pegadinha": "A leitura habitual de “e” como soma encobre a quebra de expectativa.",
+  "conhecimento": "O sentido de “e” pode ser de oposição quando a segunda oração contraria a expectativa criada pela primeira.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-13",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Coordenação assindética e sindética",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a ligação entre nomes da ligação entre orações.",
+  "enunciado": "“O fiscal conferiu lacres e etiquetas, fotografou a carga e registrou a ocorrência.” Entre as orações que se seguem à primeira, apenas a última é coordenada sindética.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Separe “conferiu”, “fotografou” e “registrou”. Que palavras o primeiro “e” une? Dois nomes, “lacres” e “etiquetas”. “Fotografou” entra sem palavra de ligação, mas “registrou” vem ligado por “e”. Só esta última é sindética, isto é, ligada por conjunção.",
+  "pegadinha": "Há dois conectivos iguais atuando em níveis diferentes.",
+  "conhecimento": "A classificação como sindética depende da conjunção que liga a oração a outra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-14",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Explicação de uma hipótese",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o indício usado pelo observador da causa do fato observado.",
+  "enunciado": "Em “Deve ter chovido na cabeceira do rio, pois a água chegou barrenta ao povoado”, a oração introduzida por “pois” é coordenada explicativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Observe “deve ter chovido” e “chegou”. A água barrenta provocou a chuva ou deu uma pista ao observador? Ela serviu de pista. A segunda oração é explicativa porque justifica a suposição de quem fala.",
+  "pegadinha": "O efeito da chuva serve de argumento para supor que choveu.",
+  "conhecimento": "A coordenada explicativa pode apresentar o motivo de uma afirmação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-15",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Alternância entre orações",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se as ações se acumulam ou se revezam.",
+  "enunciado": "“Durante a restauração, ora faltava material, ora os artesãos interrompiam o trabalho por falta de luz.” A segunda oração é coordenada sindética aditiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ache “faltava” e “interrompiam”. Como os problemas se distribuíam no tempo? Em certos momentos faltava material, em outros faltava luz. O par “ora… ora” indica revezamento e torna a segunda oração alternativa.",
+  "pegadinha": "Os dois problemas ocorreram na mesma obra.",
+  "conhecimento": "A coordenação alternativa pode indicar fatos que se revezam.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-16",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Conclusão e explicação com “pois”",
+  "dificuldade": 5,
+  "raciocinio": "Identifique qual declaração oferece a base para a outra.",
+  "enunciado": "“Nenhum exemplar da primeira edição sobreviveu ao incêndio, o volume em exposição pertence, pois, a uma edição posterior.” No trecho, “pois” introduz uma explicação para a perda dos exemplares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Encontre “sobreviveu” e “pertence”. O que se deduz da perda de todos os exemplares iniciais? O volume exposto só pode ser posterior. “Pois” vem depois de “pertence” e indica uma conclusão.",
+  "pegadinha": "A ordem em que os fatos aparecem pode ocultar a direção do raciocínio.",
+  "conhecimento": "Na coordenação conclusiva, “pois” vem depois do verbo da oração que apresenta a conclusão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-17",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Independência sintática e retomada",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a função de “essa medida” dentro da segunda oração.",
+  "enunciado": "“O arquivo ampliou o horário de consulta e essa medida atraiu novos leitores.” A referência de “essa medida” ao fato anterior é compatível com a independência sintática das duas orações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “ampliou” e “atraiu”. O que atraiu novos leitores? “Essa medida” é o sujeito de “atraiu” e remete à ampliação do horário. As ideias estão ligadas, mas nenhuma oração funciona como parte da outra.",
+  "pegadinha": "É preciso voltar ao início para entender a expressão “essa medida”.",
+  "conhecimento": "Orações coordenadas podem depender do contexto para a compreensão e ter estruturas sintáticas independentes.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-18",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Causa de um acontecimento",
+  "dificuldade": 5,
+  "raciocinio": "Reconstrua a sequência física dos fatos e determine o papel da oração inicial.",
+  "enunciado": "Em “Como a água congelou dentro do cano, a tubulação rompeu durante a noite”, a oração anteposta à de verbo “rompeu” classifica-se como coordenada explicativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “congelou” e “rompeu”. Por que a tubulação rompeu? O congelamento da água provocou a ruptura. A primeira oração indica a causa do fato e depende da segunda, por isso é subordinada adverbial causal.",
+  "pegadinha": "A explicação de um fenômeno também pode indicar sua causa real.",
+  "conhecimento": "A oração que indica a causa do acontecimento funciona como subordinada adverbial causal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-19",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Adição de fatos negativos",
+  "dificuldade": 5,
+  "raciocinio": "Teste o sentido de “e também não” no lugar de “nem”.",
+  "enunciado": "“Não houve alteração no trajeto nem aumentou o tempo de viagem.” A oração cujo verbo é “aumentou” classifica-se como coordenada sindética aditiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Identifique “houve” e “aumentou”. O que se acrescenta à informação sobre o trajeto? O tempo de viagem também não aumentou. “Nem” liga as orações e soma duas negativas, o que caracteriza a adição.",
+  "pegadinha": "A presença de duas negativas pode sugerir exclusão entre possibilidades.",
+  "conhecimento": "A conjunção “nem” pode somar uma negação a outra.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-08-1-20",
   "materia": "pt",
   "aula": "pt-08",
@@ -4703,6 +4883,186 @@ export const FX_12: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-rlm-05-4-01",
+  "materia": "rlm",
+  "aula": "rlm-04",
+  "topico": "Unidades de medida e notação científica",
+  "subassunto": "Vazão, tempo decimal, capacidade e notação científica",
+  "dificuldade": 5,
+  "raciocinio": "Converter 2,5 h em segundos, multiplicar pela vazão em cm³/s (= mL/s), passar para notação científica e comparar em litros com 4,5 m³.",
+  "enunciado": "Um reservatório com 4,5 m³ de água é esvaziado por uma bomba de vazão constante igual a 450 cm³/s durante 2,5 h. Ao fim desse período, o volume retirado equivale a 4,05 × 10⁶ mL, restando exatamente 450 L no reservatório.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em esvaziar uma caixa d'água com uma mangueira de jato fixo por segundo. Para medir a saída e a sobra sem erro, colocamos tempo e volume na mesma unidade.\nFórmula: Volume = vazão × tempo, com tempo em segundos (1 h = 3.600 s), 1 cm³ = 1 mL e 1 m³ = 1.000 L. Na notação científica, A × 10ⁿ exige 1 ≤ A < 10.\nPasso 1: converter horas para segundos. 2,5 × 3.600 = 9.000 s.\nPasso 2: multiplicar vazão pelo tempo. 450 × 9.000 = 4.050.000 cm³ = 4.050.000 mL.\nPasso 3: escrever em notação científica. 4.050.000 mL = 4,05 × 10⁶ mL.\nPasso 4: passar tudo para litros e subtrair. 4,5 m³ = 4.500 L e 4.050.000 mL = 4.050 L; sobram 4.500 − 4.050 = 450 L.\nConclusão: saíram 4,05 × 10⁶ mL e restaram 450 L, batendo com o enunciado.\nRegra rápida: converta hora decimal multiplicando por 3.600 s e use 1 cm³ = 1 mL e 1 m³ = 1.000 L.",
+  "pegadinha": "Ler 2,5 h como 2 h 50 min ou errar a equivalência entre cm³, mL e m³.",
+  "conhecimento": "Em vazão, tempo e volume precisam estar compatíveis: 1 h = 3.600 s, 1 cm³ = 1 mL e 1 m³ = 1.000 L.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-4-02",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Sistemas lineares",
+  "subassunto": "Sistema linear 2 × 2 com porcentagens e subgrupos complementares",
+  "dificuldade": 5,
+  "raciocinio": "Resolver o sistema para achar inscritos de cada grupo e, depois, calcular quem não concluiu em cada grupo antes de comparar.",
+  "enunciado": "Em um curso com 150 inscritos entre novatos e veteranos, concluíram a etapa 20% dos novatos e 35% dos veteranos, somando 42 concluintes. Assim, há mais veteranos do que novatos tanto entre os inscritos quanto entre os que não concluíram a etapa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Duas turmas fazem a mesma prova. Uma turma pode ter mais inscritos e, ainda assim, menos reprovados, se aprovar uma fatia bem maior.\nFórmula: Sistema 2 × 2 com N (novatos) e V (veteranos): N + V = 150 e 0,20N + 0,35V = 42. Usa-se quando há duas incógnitas e duas informações.\nPasso 1: isolar N = 150 − V e substituir na segunda equação. 0,20 × (150 − V) + 0,35V = 42 → 30 + 0,15V = 42.\nPasso 2: achar V e N. 0,15V = 12 → V = 12 ÷ 0,15 = 80 veteranos e N = 150 − 80 = 70 novatos.\nPasso 3: contar quem não concluiu. Concluintes: 0,20 × 70 = 14 novatos e 0,35 × 80 = 28 veteranos. Não concluintes: 70 − 14 = 56 novatos e 80 − 28 = 52 veteranos.\nConclusão: veteranos são maioria nos inscritos (80 > 70), mas minoria nos não concluintes (52 < 56). O erro vem de assumir que o maior grupo no total também lidera nas sobras.\nRegra rápida: calcule sempre o complemento de cada grupo antes de comparar quem ficou de fora.",
+  "pegadinha": "Achar 80 veteranos contra 70 novatos e concluir sem conta que há mais veteranos também entre os não concluintes.",
+  "conhecimento": "Um grupo mais numeroso pode ter menos não concluintes quando sua taxa de conclusão é suficientemente maior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-4-03",
+  "materia": "rlm",
+  "aula": "rlm-08",
+  "topico": "Sistemas lineares",
+  "subassunto": "Classificação de sistema linear 2 × 2 com parâmetro nas duas equações",
+  "dificuldade": 5,
+  "raciocinio": "Igualar as razões dos coeficientes de x e y para achar os dois valores reais de k e testar cada um nos termos independentes.",
+  "enunciado": "No sistema linear formado pelas equações kx + 4y = 10 e 9x + ky = 15, em que k é número real, o sistema é impossível somente para k = −6, admitindo infinitas soluções apenas quando k = 6.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Cada equação desenha uma reta. Retas que se cruzam dão 1 solução; paralelas dão nenhuma; retas sobrepostas dão infinitas.\nFórmula: Para não haver solução única, a razão dos coeficientes de x iguala a de y (a₁ ÷ a₂ = b₁ ÷ b₂). Se o termo livre seguir a mesma razão, há infinitas soluções; se divergir, o sistema é impossível.\nPasso 1: igualar as razões de x e y. k ÷ 9 = 4 ÷ k → k² = 36 → k = 6 ou k = −6. Nos demais valores, há solução única.\nPasso 2: testar k = 6. 6x + 4y = 10 (÷ 2 vira 3x + 2y = 5) e 9x + 6y = 15 (÷ 3 vira 3x + 2y = 5). Equações iguais: infinitas soluções.\nPasso 3: testar k = −6. −6x + 4y = 10 (÷ −2 vira 3x − 2y = −5) e 9x − 6y = 15 (÷ 3 vira 3x − 2y = 5). Como −5 ≠ 5, é impossível.\nConclusão: impossível somente para k = −6 e infinitas soluções apenas para k = 6, exatamente o que o item afirma.\nRegra rápida: em k² = número, teste os dois sinais (positivo e negativo) nos termos livres para separar impossível de indeterminado.",
+  "pegadinha": "Esquecer o valor negativo k = −6 ao resolver k² = 36 ou supor que ambos os valores tornam o sistema impossível.",
+  "conhecimento": "Com coeficientes de x e y proporcionais, termo livre proporcional gera infinitas soluções e termo livre não proporcional torna o sistema impossível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-4-04",
+  "materia": "rlm",
+  "aula": "rlm-09",
+  "topico": "Funções: domínio, imagem, composta e inversa",
+  "subassunto": "Composta bijetora e valor numérico da função inversa",
+  "dificuldade": 5,
+  "raciocinio": "Montar h(x) = f(g(x)) na ordem certa, verificar a bijeção em ℝ e resolver h(x) = 11 para obter h⁻¹(11).",
+  "enunciado": "Considere as funções reais f(x) = 2x + 1 e g(x) = 3x − 4, ambas de ℝ em ℝ. A função composta h(x) = f(g(x)) é bijetora em ℝ e sua inversa satisfaz h⁻¹(11) = 2.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Uma função composta é uma esteira de duas máquinas: a peça passa primeiro por g e depois por f. A inversa faz o trajeto de volta, desfazendo da saída até a entrada.\nFórmula: Em h(x) = f(g(x)), trocamos o x de f pela expressão inteira de g. Para achar h⁻¹(11) sem montar a inversa toda, resolvemos h(x) = 11.\nPasso 1: montar h(x) = f(g(x)). h(x) = 2 × (3x − 4) + 1 = 6x − 8 + 1 = 6x − 7.\nPasso 2: conferir se é bijetora em ℝ. Como h(x) = 6x − 7 é reta inclinada (coeficiente 6 ≠ 0), cada y real vem de um único x real; logo, é bijetora.\nPasso 3: calcular h⁻¹(11) resolvendo h(x) = 11. 6x − 7 = 11 → 6x = 18 → x = 18 ÷ 6 = 3.\nConclusão: h é bijetora, mas h⁻¹(11) vale 3, e não 2. O valor 2 aparece se o candidato inverter a ordem da composta para g(f(x)) = 6x − 1 e fizer 6x − 1 = 11, ou se calcular f⁻¹(g⁻¹(11)) na ordem errada.\nRegra rápida: em f(g(x)), aplique sempre a função de dentro primeiro e resolva h(x) = k para achar h⁻¹(k).",
+  "pegadinha": "Trocar f(g(x)) por g(f(x)) ou inverter a composta na ordem f⁻¹(g⁻¹(11)), erros que levam ao resultado 2.",
+  "conhecimento": "A composição não é comutativa, e o valor da inversa h⁻¹(k) é obtido diretamente resolvendo h(x) = k.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-4-05",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão aritmética",
+  "subassunto": "Termo individual obtido a partir do total acumulado Sₙ",
+  "dificuldade": 5,
+  "raciocinio": "Subtrair acumulados consecutivos para achar o 1º termo e a razão da PA diária e aplicar o termo geral com n − 1.",
+  "enunciado": "Em uma operação, o total acumulado de abordagens até o n-ésimo dia segue a lei Sₙ = 3n² + 2n, para n inteiro positivo. Nessas condições, as quantidades diárias formam uma progressão aritmética em que ocorrem 65 abordagens apenas no 10º dia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense num cofrinho onde você anota o saldo acumulado ao fim de cada dia. O valor colocado apenas num dia específico é o saldo daquele dia menos o saldo do dia anterior.\nFórmula: Na PA, cada dia soma a mesma razão r, e o termo da posição n é aₙ = a₁ + (n − 1) × r. Com o total acumulado Sₙ, cada parcela diária sai de aₙ = Sₙ − Sₙ₋₁.\nPasso 1: achar os primeiros acumulados. S₁ = 3 × 1² + 2 × 1 = 5; S₂ = 3 × 2² + 2 × 2 = 16; S₃ = 3 × 3² + 2 × 3 = 33.\nPasso 2: subtrair para achar as quantidades diárias. Dia 1: 5. Dia 2: 16 − 5 = 11. Dia 3: 33 − 16 = 17. É uma PA de a₁ = 5 e razão r = 6.\nPasso 3: calcular o 10º dia. a₁₀ = 5 + (10 − 1) × 6 = 5 + 54 = 59. Conferindo pelo acumulado: S₁₀ − S₉ = 320 − 261 = 59.\nConclusão: no 10º dia ocorrem 59 abordagens, e não 65. O número 65 surge quando se faz 5 + 10 × 6, esquecendo que do 1º ao 10º dia há 9 saltos.\nRegra rápida: do total acumulado, subtraia Sₙ − Sₙ₋₁ para achar a parcela do dia n, e no termo geral use sempre n − 1.",
+  "pegadinha": "Encontrar corretamente a₁ = 5 e r = 6, mas multiplicar a razão por 10 em vez de 9 no cálculo do 10º termo.",
+  "conhecimento": "A parcela do n-ésimo dia é Sₙ − Sₙ₋₁, e o termo geral da PA usa n − 1 saltos a partir do primeiro termo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-4-06",
+  "materia": "rlm",
+  "aula": "rlm-14",
+  "topico": "Progressão geométrica",
+  "subassunto": "Interpolação geométrica com expoente par e diferença entre somas",
+  "dificuldade": 5,
+  "raciocinio": "Contar 5 termos ao todo, resolver q⁴ = 16 considerando q = 2 e q = −2, verificar o termo central e subtrair as duas somas.",
+  "enunciado": "Ao interpolar três meios geométricos reais entre 5 e 80, obtêm-se duas progressões geométricas distintas com o mesmo termo central, e a diferença entre a maior e a menor soma dos cinco termos é igual a 100.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Interpolar é preencher degraus entre dois valores com uma multiplicação fixa. Com número par de saltos, a razão pode ser positiva (só cresce) ou negativa (alterna sinais).\nFórmula: Na PG, aₙ = a₁ × qⁿ⁻¹, sendo n o total de termos (meios inseridos mais as 2 pontas). A soma Sₙ junta os termos encontrados.\nPasso 1: contar termos e achar q. Três meios mais 2 pontas dão 5 termos: 80 = 5 × q⁴ → q⁴ = 16 → q = 2 ou q = −2.\nPasso 2: calcular com q = 2. Termos: 5, 10, 20, 40, 80. Central = 20; soma = 5 + 10 + 20 + 40 + 80 = 155.\nPasso 3: calcular com q = −2. Termos: 5, −10, 20, −40, 80. Central = 20; soma = 5 − 10 + 20 − 40 + 80 = 55.\nPasso 4: achar a diferença entre as somas. 155 − 55 = 100.\nConclusão: existem duas PGs distintas com termo central 20 e diferença de somas igual a 100, como o item afirma.\nRegra rápida: some 2 aos meios inseridos e, com expoente par em q, considere sempre +q e −q.",
+  "pegadinha": "Descartar a razão negativa q = −2 e achar que existe apenas uma progressão possível.",
+  "conhecimento": "Interpolar k meios gera k + 2 termos; quando k + 1 é par, a razão real assume dois valores opostos (+q e −q).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-4-07",
+  "materia": "rlm",
+  "aula": "rlm-20",
+  "topico": "Média",
+  "subassunto": "Desigualdade das médias e relação G² = A × H para dois valores positivos",
+  "dificuldade": 5,
+  "raciocinio": "Usar que A ≠ H obriga os valores a serem distintos e aplicar G² = A × H diretamente sem determinar cada valor.",
+  "enunciado": "Se dois valores positivos têm média aritmética igual a 25 e média harmônica igual a 16, então eles são necessariamente distintos entre si e sua média geométrica independe da identificação individual desses valores, equivalendo a 20.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Três médias resumem os mesmos dois números por ângulos diferentes: soma (aritmética), produto (geométrica) e inversos (harmônica). Só quando os dois números são iguais é que os três resumos empatam.\nFórmula: Para dois positivos a e b, A = (a + b) ÷ 2, G = √(a × b) e H = 2ab ÷ (a + b). Multiplicando A por H, o (a + b) e o 2 se cancelam, deixando G² = A × H. E vale H ≤ G ≤ A, com igualdade só se a = b.\nPasso 1: verificar se os valores são distintos. Como A = 25 é diferente de H = 16, os dois números não podem ser iguais.\nPasso 2: usar a relação direta entre as médias, sem achar a nem b. G² = A × H = 25 × 16 = 400.\nPasso 3: tirar a raiz positiva. G = √400 = 20. (Os números seriam 10 e 40, mas não precisamos achá-los.)\nConclusão: os valores são necessariamente distintos e a média geométrica é 20 sem precisar identificá-los, confirmando o enunciado.\nRegra rápida: para dois positivos, G² = A × H; se A ≠ H, os dois números são obrigatoriamente diferentes.",
+  "pegadinha": "Achar que faltam dados para obter G ou calcular a média aritmética entre 25 e 16, obtendo 20,5.",
+  "conhecimento": "Para dois valores positivos, vale H ≤ G ≤ A (com igualdade apenas se forem iguais) e G² = A × H.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-4-08",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutações",
+  "subassunto": "Permutação com repetição em malha quadriculada com ponto interditado",
+  "dificuldade": 5,
+  "raciocinio": "Calcular o total de trajetos por permutação com repetição e subtrair o produto dos trajetos até o bloqueio pelos trajetos após o bloqueio.",
+  "enunciado": "Sobre as linhas de uma malha quadriculada, uma viatura vai da esquina (0, 0) até (4, 3) avançando apenas para leste ou para norte. Sem bloqueios, existem 35 trajetos mínimos distintos, mas, interditada a esquina (2, 1), restam exatamente 26 trajetos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Andar por quarteirões só para leste (L) e norte (N) equivale a embaralhar passos L e N. Uma esquina bloqueada retira do total todos os trajetos que passam por ela.\nFórmula: Caminhos em malha: (d + c)! ÷ (d! × c!), com d passos a leste e c a norte. Evitar um ponto = total − (até o ponto × do ponto ao fim).\nPasso 1: total de (0, 0) a (4, 3), com 4 L e 3 N. 7! ÷ (4! × 3!) = 5.040 ÷ 144 = 35.\nPasso 2: de (0, 0) a (2, 1), com 2 L e 1 N. 3! ÷ (2! × 1!) = 6 ÷ 2 = 3.\nPasso 3: de (2, 1) a (4, 3), com 2 L e 2 N. 4! ÷ (2! × 2!) = 24 ÷ 4 = 6.\nPasso 4: multiplicar os dois trechos proibidos e subtrair. Proibidos = 3 × 6 = 18; válidos = 35 − 18 = 17.\nConclusão: sem bloqueio há 35 trajetos, mas com a interdição restam 17, e não 26. O 26 nasce de somar 3 + 6 = 9 em vez de multiplicar 3 × 6 = 18.\nRegra rápida: em etapas em sequência na malha, multiplique os trechos do ponto proibido antes de subtrair do total.",
+  "pegadinha": "Somar os 3 trajetos até (2, 1) com os 6 trajetos depois de (2, 1), subtraindo 9 em vez de 18.",
+  "conhecimento": "Os trajetos que passam por um ponto intermediário resultam do produto dos caminhos de cada etapa, e evitar o ponto exige subtrair esse produto do total.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-05-4-09",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutações",
+  "subassunto": "Permutação circular com grupos em blocos comparada à fila reta",
+  "dificuldade": 5,
+  "raciocinio": "Tratar cada equipe como 1 bloco, permutar os 3 blocos na roda em (3 − 1)! formas, multiplicar pelas trocas internas e comparar com 3! na fila.",
+  "enunciado": "Oito agentes de três equipes com 3, 3 e 2 membros sentam-se em mesa circular, ficando juntos os de cada equipe. Desconsideradas rotações equivalentes, há 144 disposições possíveis, exatamente um terço das que haveria em fila reta sob a mesma regra.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em três grupos de amigos numa mesa redonda que não querem se separar. Cada grupo vira um bloco único: primeiro organizamos os blocos na roda e depois multiplicamos pelas trocas dentro de cada bloco.\nFórmula: Blocos em mesa circular = (b − 1)! × trocas internas, onde b é o número de blocos (gira-se a roda, por isso tira-se 1). Em fila reta, os b blocos se organizam em b! formas.\nPasso 1: organizar os 3 blocos na mesa circular. (3 − 1)! = 2! = 2 maneiras.\nPasso 2: calcular as trocas internas das equipes de 3, 3 e 2 membros. 3! × 3! × 2! = 6 × 6 × 2 = 72.\nPasso 3: multiplicar para achar o total na roda. 2 × 72 = 144 disposições.\nPasso 4: comparar com a fila reta. Na fila são 3! × 72 = 6 × 72 = 432, e 144 ÷ 432 = 1/3.\nConclusão: há 144 disposições na roda, exatamente um terço das 432 da fila (a razão é 3 blocos, não 8 pessoas), confirmando o item.\nRegra rápida: com grupos juntos na roda, reduza 1 do número de blocos em (b − 1)!, nunca do total de pessoas.",
+  "pegadinha": "Dividir o total da fila pelo número de pessoas (8) em vez do número de blocos (3), achando que a razão seria um oitavo.",
+  "conhecimento": "Em permutação circular com b blocos juntos, conta-se (b − 1)! vezes as permutações internas, correspondendo a 1/b do total em fila reta.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-rlm-10-1-01",
   "materia": "rlm",
   "aula": "rlm-14",
@@ -5640,355 +6000,6 @@ export const FX_12: QuestaoCurso[] = [
   "explicacao": "Ideia: Pense em uma carteira com moedas claras e escuras. Tirar do total a quantidade de moedas claras devolve a quantidade de escuras, mesmo que os dois grupos sejam desiguais.\nRegra: King usa a frequência posterior sobre a soma das vizinhas. Czuber usa a vantagem sobre a anterior dividida pela soma das duas vantagens. Se a frequência central é a soma das vizinhas, descontar a anterior deixa a posterior e descontar a posterior deixa a anterior. As frações ficam idênticas e se aplicam à mesma largura a partir do mesmo limite.\nConclusão: Os métodos coincidem mesmo com vizinhas desiguais nessa situação. O erro é exigir a igualdade que faria ambas as estimativas caírem no centro da classe.\nRegra rápida: Diferencie a coincidência entre dois métodos da coincidência de ambos com o ponto médio.",
   "pegadinha": "Uma condição suficiente para a igualdade foi tratada como necessária.",
   "conhecimento": "Quando a frequência modal é a soma das vizinhas, as frações de King e de Czuber coincidem.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-12",
-  "materia": "rlm",
-  "aula": "rlm-22",
-  "topico": "Moda",
-  "subassunto": "Perda da moda após fusão de categorias",
-  "dificuldade": 5,
-  "raciocinio": "Reúna as categorias indicadas e verifique se alguma se destaca.",
-  "enunciado": "Nos 48 chamados de um plantão, houve 16 pedidos de guincho, 10 de auxílio por pane elétrica, 6 por pane mecânica e os demais por falta de combustível. Se as duas panes forem reunidas sob um único rótulo, a distribuição passará de bimodal a amodal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Imagine uma votação em que dois candidatos menores formem uma chapa. Juntos, podem alcançar os dois líderes e deixar todas as opções empatadas.\nFórmula: Duas categorias empatadas acima das demais dão duas modas. Se todas as categorias observadas têm a mesma contagem de chamados, a distribuição é amodal. A fusão soma as contagens das panes.\nPasso 1: Os três tipos com contagens conhecidas somam 16 + 10 + 6 = 32 chamados.\nPasso 2: Falta de combustível responde por 48 − 32 = 16. Há dois líderes com 16, acima de 10 e 6.\nPasso 3: As panes reunidas somam 10 + 6 = 16 chamados. Restam três categorias, todas com 16.\nConclusão: A classificação muda de bimodal para amodal, como indicado.\nRegra rápida: Verifique se o empate no topo abrange todas as categorias.",
-  "pegadinha": "Um empate geral pode parecer um caso de três modas.",
-  "conhecimento": "Na convenção adotada, frequências todas iguais caracterizam uma distribuição amodal.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-13",
-  "materia": "rlm",
-  "aula": "rlm-22",
-  "topico": "Moda",
-  "subassunto": "Consolidação de tempos em unidades diferentes",
-  "dificuldade": 5,
-  "raciocinio": "Converta as frações de minuto antes de reunir tempos equivalentes.",
-  "enunciado": "Um painel registrou 11 paradas de 90 s e 8 de 75 s. Outro registrou 6 paradas de 1,25 min e 4 de 1,5 min. Reunidos os registros dos dois painéis, referentes a paradas distintas, a diferença entre as frequências da duração modal e da outra duração é de três paradas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: É como reunir vendas anotadas em gramas e em quilos. Duas etiquetas diferentes podem indicar a mesma quantidade.\nFórmula: Tempo em segundos = tempo em minutos × 60. As duas listas medem duração, então os registros de tempos equivalentes contam juntos para a moda.\nPasso 1: Converta os tempos do segundo painel. Temos 1,25 × 60 = 75 s e 1,5 × 60 = 90 s.\nPasso 2: Para 90 s, a contagem é 11 + 4 = 15 paradas. Para 75 s, é 8 + 6 = 14 paradas.\nPasso 3: A duração modal é 90 s. Sua vantagem é de 15 − 14 = 1 ocorrência.\nConclusão: A diferença é de uma ocorrência. As três ocorrências vêm de comparar 11 − 8 = 3 no primeiro painel sem agregar as durações equivalentes.\nRegra rápida: Uniformize as unidades antes de contar as repetições.",
-  "pegadinha": "Escritas diferentes podem ocultar tempos iguais.",
-  "conhecimento": "A frequência de uma duração inclui todos os registros equivalentes após a conversão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-14",
-  "materia": "rlm",
-  "aula": "rlm-24",
-  "topico": "Permutações",
-  "subassunto": "Ordens relativas em duas equipes",
-  "dificuldade": 5,
-  "raciocinio": "Separe as ordens internas obrigatórias das posições livres na fila.",
-  "enunciado": "Oito viaturas distintas formarão uma fila. Três pertencem a uma equipe e quatro a outra, cada equipe com ordem interna previamente fixada, admitida a intercalação. A oitava viatura é independente. Nessas condições, há 35 filas possíveis.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Imagine intercalar páginas de dois relatórios sem mudar a sequência de cada um. Uma folha avulsa ainda pode entrar em vários pontos.\nFórmula: Total = 8! ÷ (3! × 4!). O símbolo ! indica o produto dos inteiros de 1 até o número dado. Contamos filas e retiramos as trocas internas proibidas em cada equipe.\nPasso 1: Sem restrições, há 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1 = 40.320 filas.\nPasso 2: As três viaturas admitem 3 × 2 × 1 = 6 ordens e as quatro admitem 4 × 3 × 2 × 1 = 24. Só uma ordem de cada equipe serve.\nPasso 3: Divida pelas 6 × 24 = 144 ordens internas. O total é 40.320 ÷ 144 = 280 filas.\nConclusão: Há 280 filas. O valor 35 equivale a 280 ÷ 8 e deixa a viatura independente presa a uma posição.\nRegra rápida: Ordem interna fixa permite intercalar elementos de fora.",
-  "pegadinha": "A viatura sem equipe continua livre para ocupar qualquer posição.",
-  "conhecimento": "Para grupos disjuntos em ordem relativa fixa, divide-se o fatorial total pelos fatoriais dos tamanhos dos grupos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-15",
-  "materia": "rlm",
-  "aula": "rlm-24",
-  "topico": "Permutações",
-  "subassunto": "Permutação caótica com um posto previamente fixado",
-  "dificuldade": 5,
-  "raciocinio": "Retire o posto mantido e impeça todos os demais retornos.",
-  "enunciado": "Seis agentes ocupam seis postos distintos, um por posto. Em uma redistribuição, o agente da portaria permanecerá ali e todos os demais deverão mudar de posto. Há exatamente 44 maneiras de realizar essa redistribuição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Imagine devolver cinco malas a cinco viajantes, uma por pessoa, sem entregar a ninguém a própria mala. A mala de um sexto viajante já foi devolvida corretamente.\nFórmula: D(n) = (n − 1) × [D(n − 1) + D(n − 2)]. D(n) conta redistribuições de n agentes sem retorno ao posto original. A regra vale para os agentes que precisam mudar.\nPasso 1: Retire a portaria. Sobram 6 − 1 = 5 agentes. Com um só, D(1) = 0. Com dois, só há a troca entre eles, então D(2) = 1.\nPasso 2: Para três agentes, D(3) = 2 × (1 + 0) = 2.\nPasso 3: Para quatro, D(4) = 3 × (2 + 1) = 3 × 3 = 9.\nPasso 4: Para cinco, D(5) = 4 × (9 + 2) = 4 × 11 = 44.\nConclusão: Há 44 redistribuições, como afirmado. O agente que permanece já foi identificado.\nRegra rápida: Retire os postos fixados antes de contar as trocas sem retorno.",
-  "pegadinha": "Não há escolha de quem permanece na portaria.",
-  "conhecimento": "Uma permutação caótica desloca todos os elementos considerados.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-16",
-  "materia": "rlm",
-  "aula": "rlm-24",
-  "topico": "Permutações",
-  "subassunto": "Alternância em assentos numerados",
-  "dificuldade": 5,
-  "raciocinio": "Confira se girar todos os ocupantes preserva a atribuição dos assentos.",
-  "enunciado": "Em torno de uma mesa circular há oito cadeiras numeradas de 1 a 8 em sentido horário. Quatro fiscais e quatro motoristas, todos distintos, ocuparão as cadeiras alternadamente. Há 144 distribuições possíveis de pessoas pelos números das cadeiras.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Em uma roda de brinquedo, mudar todos de lugar pode preservar os vizinhos. Se cada pessoa recebe um bilhete com o número do assento, a mudança exige novos bilhetes.\nFórmula: Total = 2 × 4! × 4!. Há dois padrões de alternância nas cadeiras identificadas. Cada 4! conta as ordens de quatro pessoas, multiplicando os inteiros de 1 a 4.\nPasso 1: Os fiscais podem ficar nas cadeiras 1, 3, 5 e 7 ou nas cadeiras 2, 4, 6 e 8. São dois padrões.\nPasso 2: Em cada padrão, os fiscais têm 4 × 3 × 2 × 1 = 24 ordens. Os motoristas também têm 24.\nPasso 3: Combine as escolhas. São 2 × 24 × 24 = 2 × 576 = 1.152 distribuições.\nConclusão: Há 1.152 distribuições. Dividir por oito dá 1.152 ÷ 8 = 144 e trata como iguais as rotações que mudam os números ocupados.\nRegra rápida: Assentos numerados distinguem posições mesmo em uma roda.",
-  "pegadinha": "O formato circular da mesa sugere descontar rotações.",
-  "conhecimento": "Em lugares identificados, cada mudança de pessoa por assento produz uma distribuição distinta.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-17",
-  "materia": "rlm",
-  "aula": "rlm-24",
-  "topico": "Permutações",
-  "subassunto": "Permutação com repetição e simetria",
-  "dificuldade": 5,
-  "raciocinio": "Determine quais símbolos precisam aparecer na primeira metade.",
-  "enunciado": "Uma fileira de sinalização terá quatro luzes vermelhas, quatro amarelas e duas verdes, indistinguíveis dentro de cada cor. Exigindo-se a mesma sequência de cores nos dois sentidos de leitura, podem ser formadas 60 fileiras distintas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Ao dobrar uma tira de papel ao meio, cada marca deve coincidir com outra da mesma cor. Escolher as marcas de uma metade determina a outra.\nFórmula: Total = 5! ÷ (2! × 2!). O sinal ! indica a multiplicação dos inteiros de 1 até o valor indicado. Permutamos cinco posições e descontamos as trocas invisíveis de cada cor repetida.\nPasso 1: Cada metade tem 4 ÷ 2 = 2 vermelhas, 4 ÷ 2 = 2 amarelas e 2 ÷ 2 = 1 verde.\nPasso 2: Se as cinco luzes fossem distintas, teríamos 5 × 4 × 3 × 2 × 1 = 120 ordens.\nPasso 3: As duas vermelhas admitem 2 × 1 = 2 ordens e as amarelas também. Restam 120 ÷ (2 × 2) = 120 ÷ 4 = 30 sequências.\nConclusão: Há 30 fileiras. O total 60 vem de dividir 120 por 2 uma só vez, esquecendo a segunda cor repetida.\nRegra rápida: Em uma sequência simétrica de comprimento par, permute uma metade e espelhe a outra.",
-  "pegadinha": "Há dois pares de cores repetidas na metade livre.",
-  "conhecimento": "Cada grupo de elementos iguais exige seu próprio divisor fatorial na permutação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-18",
-  "materia": "rlm",
-  "aula": "rlm-24",
-  "topico": "Permutações",
-  "subassunto": "Bloco com restrição parcial de ordem",
-  "dificuldade": 5,
-  "raciocinio": "Conte as posições do bloco e as ordens internas que respeitam a precedência.",
-  "enunciado": "Sete veículos distintos formarão um comboio. Os três veículos de apoio deverão seguir em posições consecutivas, com o guincho em posição anterior à da ambulância, ambos integrantes desse trio. Nessas condições, existem 360 ordens possíveis para o comboio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense em três livros presos por uma cinta. O pacote muda de lugar na estante e ainda é possível escolher a ordem dos livros antes de apertar a cinta.\nFórmula: Total = 5! × (3! ÷ 2). O sinal ! indica o produto dos inteiros de 1 até o número dado. O trio ocupa um bloco, e a precedência entre dois de seus veículos mantém metade das ordens internas.\nPasso 1: Fora do trio há 7 − 3 = 4 veículos. Com o bloco, são 4 + 1 = 5 unidades.\nPasso 2: Ordene as unidades de 5 × 4 × 3 × 2 × 1 = 120 formas.\nPasso 3: O trio admite 3 × 2 × 1 = 6 ordens. Trocar guincho e ambulância liga cada ordem válida a uma inválida. Sobram 6 ÷ 2 = 3.\nPasso 4: Combine as escolhas. São 120 × 3 = 360 ordens.\nConclusão: O total de 360 está correto. O terceiro veículo de apoio pode inclusive ficar entre os outros dois.\nRegra rápida: Conte separadamente a posição do bloco e a ordem permitida dentro dele.",
-  "pegadinha": "Exigir precedência entre dois veículos não fixa a posição do terceiro.",
-  "conhecimento": "Um grupo consecutivo funciona como uma unidade externa com permutações internas próprias.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-01",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "critério de classificação",
-  "dificuldade": 5,
-  "enunciado": "A transferência de uma rodovia do patrimônio da União para o de um município, mantidas a pavimentação e a utilização da via, não altera a sua classificação para os fins do CTB.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 60 classifica as vias de acordo com a utilização. Quem administra a via não entra na conta. A mudança de administração altera apenas o órgão com circunscrição sobre ela.",
-  "pegadinha": "Achar que via do município é sempre via urbana.",
-  "conhecimento": "Vias são classificadas pela utilização, não por quem as administra (art. 60).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-02",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "via de trânsito rápido",
-  "dificuldade": 5,
-  "enunciado": "A via urbana de trânsito rápido caracteriza-se por acessos especiais com trânsito livre, sem acesso direto aos lotes lindeiros, admitidas interseções em nível desde que controladas por semáforo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A via de trânsito rápido não tem nenhuma interseção em nível, com semáforo ou sem ele. Cruzamento em nível com semáforo é marca da via arterial. O resto da definição está de acordo com o Anexo I.",
-  "pegadinha": "O começo é a definição legal; o erro entra só no final.",
-  "conhecimento": "Trânsito rápido: sem interseção em nível, sem acesso direto aos lotes e sem travessia de pedestres em nível.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-03",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "travessia de pedestres em nível",
-  "dificuldade": 5,
-  "enunciado": "Uma via urbana com acessos especiais e sem cruzamentos em nível, mas dotada de faixa para travessia de pedestres no mesmo plano da pista, não atende ao conceito legal de via de trânsito rápido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "São três ausências obrigatórias: interseção em nível, acesso direto aos lotes lindeiros e travessia de pedestres em nível. Se existe faixa de pedestres no chão da pista, uma delas falhou e a via não é de trânsito rápido.",
-  "pegadinha": "Olhar só o cruzamento e esquecer a travessia de pedestres.",
-  "conhecimento": "Basta faltar uma das três ausências do Anexo I para a via não ser de trânsito rápido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-04",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "via coletora",
-  "dificuldade": 5,
-  "enunciado": "A via coletora é aquela destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das rodovias e estradas, possibilitando o trânsito dentro das regiões da cidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A coletora recebe e distribui o trânsito das vias de trânsito rápido e das arteriais, que são urbanas. O item trocou essas vias por rodovias e estradas, que são rurais.",
-  "pegadinha": "Só as vias de origem foram trocadas; o final está certo.",
-  "conhecimento": "Coletora: coleta e distribui o trânsito das vias de trânsito rápido ou arteriais.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-05",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "arterial e coletora",
-  "dificuldade": 5,
-  "enunciado": "Pela definição legal, a via arterial possibilita o trânsito entre as regiões da cidade, ao passo que a via coletora possibilita o trânsito dentro dessas regiões.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Essa é a diferença que o Anexo I traz entre as duas. A arterial liga uma região à outra. A coletora serve a circulação interna de cada região.",
-  "pegadinha": "A troca de “entre” por “dentro” é a cobrança mais comum.",
-  "conhecimento": "Arterial: entre regiões. Coletora: dentro das regiões.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-06",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "via local",
-  "dificuldade": 5,
-  "enunciado": "Considera-se via local aquela caracterizada por interseções em nível semaforizadas, destinada apenas ao acesso local ou a áreas restritas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Na via local, as interseções em nível são não semaforizadas. O semáforo aparece na definição da via arterial, e não na da local.",
-  "pegadinha": "Uma única palavra muda a resposta: “semaforizadas”.",
-  "conhecimento": "Via local: interseções em nível não semaforizadas, só para acesso local ou áreas restritas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-07",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "rodovia e estrada",
-  "dificuldade": 5,
-  "enunciado": "Uma estrada que receba pavimentação em toda a sua extensão passa a se enquadrar no conceito de rodovia, ainda que conserve o mesmo traçado, a mesma largura e o mesmo órgão responsável.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "No CTB, rodovia é a via rural pavimentada e estrada é a via rural não pavimentada. O pavimento é o que separa as duas. Traçado, largura e órgão não entram na definição.",
-  "pegadinha": "Achar que é preciso um ato do órgão ou mais faixas para virar rodovia.",
-  "conhecimento": "Rodovia é via rural pavimentada; estrada é via rural não pavimentada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-08",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "rodovia de pista simples",
-  "dificuldade": 5,
-  "enunciado": "Entre as vias rurais pavimentadas, classifica-se como rodovia a que possui pista dupla e como estrada a que possui pista simples.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Toda via rural pavimentada é rodovia, seja de pista dupla, seja de pista simples. A estrada é a via rural sem pavimento. O número de pistas só muda a velocidade máxima.",
-  "pegadinha": "Misturar a classificação da via com a regra de velocidade.",
-  "conhecimento": "Pista dupla ou simples não altera o tipo da via; o pavimento, sim.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-09",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "acesso aos lotes na arterial",
-  "dificuldade": 5,
-  "enunciado": "Por possibilitar o trânsito entre as regiões da cidade, a via arterial não oferece acessibilidade direta aos lotes lindeiros, reservada às vias coletoras e locais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A definição da arterial inclui acessibilidade aos lotes lindeiros e às vias secundárias e locais. Quem não dá acesso direto aos lotes é a via de trânsito rápido.",
-  "pegadinha": "A finalidade descrita é verdadeira, mas a característica é de outra via.",
-  "conhecimento": "A via arterial tem acesso aos lotes lindeiros; a de trânsito rápido, não.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-10",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "conceito de via urbana",
-  "dificuldade": 5,
-  "enunciado": "O conceito legal de via urbana alcança vielas e caminhos abertos à circulação pública, situados na área urbana e caracterizados principalmente por possuírem imóveis edificados ao longo de sua extensão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O Anexo I fala em ruas, avenidas, vielas, ou caminhos e similares abertos à circulação pública, na área urbana. O que marca a via urbana são os imóveis ao longo dela, e não a largura.",
-  "pegadinha": "Pensar que viela e caminho ficam fora por serem estreitos.",
-  "conhecimento": "Via urbana: ruas, avenidas, vielas, caminhos e similares, com imóveis edificados ao longo da extensão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-11",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "caso de via local",
-  "dificuldade": 5,
-  "enunciado": "Uma rua urbana com cruzamentos em nível sem semáforo, usada apenas pelos moradores para chegar às suas casas, classifica-se como via coletora.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Cruzamento em nível sem semáforo e uso apenas para acesso local são as marcas da via local. A coletora recolhe e distribui o trânsito que entra ou sai das vias de trânsito rápido e arteriais.",
-  "pegadinha": "O caso descreve uma via e dá o nome de outra.",
-  "conhecimento": "Só acesso local, com interseções não semaforizadas: via local.",
   "origem": "inedita"
  }
 ];

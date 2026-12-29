@@ -3,6 +3,355 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_13: QuestaoCurso[] = [
  {
+  "id": "mn-rlm-21-1-12",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda",
+  "subassunto": "Perda da moda após fusão de categorias",
+  "dificuldade": 5,
+  "raciocinio": "Reúna as categorias indicadas e verifique se alguma se destaca.",
+  "enunciado": "Nos 48 chamados de um plantão, houve 16 pedidos de guincho, 10 de auxílio por pane elétrica, 6 por pane mecânica e os demais por falta de combustível. Se as duas panes forem reunidas sob um único rótulo, a distribuição passará de bimodal a amodal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine uma votação em que dois candidatos menores formem uma chapa. Juntos, podem alcançar os dois líderes e deixar todas as opções empatadas.\nFórmula: Duas categorias empatadas acima das demais dão duas modas. Se todas as categorias observadas têm a mesma contagem de chamados, a distribuição é amodal. A fusão soma as contagens das panes.\nPasso 1: Os três tipos com contagens conhecidas somam 16 + 10 + 6 = 32 chamados.\nPasso 2: Falta de combustível responde por 48 − 32 = 16. Há dois líderes com 16, acima de 10 e 6.\nPasso 3: As panes reunidas somam 10 + 6 = 16 chamados. Restam três categorias, todas com 16.\nConclusão: A classificação muda de bimodal para amodal, como indicado.\nRegra rápida: Verifique se o empate no topo abrange todas as categorias.",
+  "pegadinha": "Um empate geral pode parecer um caso de três modas.",
+  "conhecimento": "Na convenção adotada, frequências todas iguais caracterizam uma distribuição amodal.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-13",
+  "materia": "rlm",
+  "aula": "rlm-22",
+  "topico": "Moda",
+  "subassunto": "Consolidação de tempos em unidades diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Converta as frações de minuto antes de reunir tempos equivalentes.",
+  "enunciado": "Um painel registrou 11 paradas de 90 s e 8 de 75 s. Outro registrou 6 paradas de 1,25 min e 4 de 1,5 min. Reunidos os registros dos dois painéis, referentes a paradas distintas, a diferença entre as frequências da duração modal e da outra duração é de três paradas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: É como reunir vendas anotadas em gramas e em quilos. Duas etiquetas diferentes podem indicar a mesma quantidade.\nFórmula: Tempo em segundos = tempo em minutos × 60. As duas listas medem duração, então os registros de tempos equivalentes contam juntos para a moda.\nPasso 1: Converta os tempos do segundo painel. Temos 1,25 × 60 = 75 s e 1,5 × 60 = 90 s.\nPasso 2: Para 90 s, a contagem é 11 + 4 = 15 paradas. Para 75 s, é 8 + 6 = 14 paradas.\nPasso 3: A duração modal é 90 s. Sua vantagem é de 15 − 14 = 1 ocorrência.\nConclusão: A diferença é de uma ocorrência. As três ocorrências vêm de comparar 11 − 8 = 3 no primeiro painel sem agregar as durações equivalentes.\nRegra rápida: Uniformize as unidades antes de contar as repetições.",
+  "pegadinha": "Escritas diferentes podem ocultar tempos iguais.",
+  "conhecimento": "A frequência de uma duração inclui todos os registros equivalentes após a conversão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-14",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutações",
+  "subassunto": "Ordens relativas em duas equipes",
+  "dificuldade": 5,
+  "raciocinio": "Separe as ordens internas obrigatórias das posições livres na fila.",
+  "enunciado": "Oito viaturas distintas formarão uma fila. Três pertencem a uma equipe e quatro a outra, cada equipe com ordem interna previamente fixada, admitida a intercalação. A oitava viatura é independente. Nessas condições, há 35 filas possíveis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine intercalar páginas de dois relatórios sem mudar a sequência de cada um. Uma folha avulsa ainda pode entrar em vários pontos.\nFórmula: Total = 8! ÷ (3! × 4!). O símbolo ! indica o produto dos inteiros de 1 até o número dado. Contamos filas e retiramos as trocas internas proibidas em cada equipe.\nPasso 1: Sem restrições, há 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1 = 40.320 filas.\nPasso 2: As três viaturas admitem 3 × 2 × 1 = 6 ordens e as quatro admitem 4 × 3 × 2 × 1 = 24. Só uma ordem de cada equipe serve.\nPasso 3: Divida pelas 6 × 24 = 144 ordens internas. O total é 40.320 ÷ 144 = 280 filas.\nConclusão: Há 280 filas. O valor 35 equivale a 280 ÷ 8 e deixa a viatura independente presa a uma posição.\nRegra rápida: Ordem interna fixa permite intercalar elementos de fora.",
+  "pegadinha": "A viatura sem equipe continua livre para ocupar qualquer posição.",
+  "conhecimento": "Para grupos disjuntos em ordem relativa fixa, divide-se o fatorial total pelos fatoriais dos tamanhos dos grupos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-15",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutações",
+  "subassunto": "Permutação caótica com um posto previamente fixado",
+  "dificuldade": 5,
+  "raciocinio": "Retire o posto mantido e impeça todos os demais retornos.",
+  "enunciado": "Seis agentes ocupam seis postos distintos, um por posto. Em uma redistribuição, o agente da portaria permanecerá ali e todos os demais deverão mudar de posto. Há exatamente 44 maneiras de realizar essa redistribuição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Imagine devolver cinco malas a cinco viajantes, uma por pessoa, sem entregar a ninguém a própria mala. A mala de um sexto viajante já foi devolvida corretamente.\nFórmula: D(n) = (n − 1) × [D(n − 1) + D(n − 2)]. D(n) conta redistribuições de n agentes sem retorno ao posto original. A regra vale para os agentes que precisam mudar.\nPasso 1: Retire a portaria. Sobram 6 − 1 = 5 agentes. Com um só, D(1) = 0. Com dois, só há a troca entre eles, então D(2) = 1.\nPasso 2: Para três agentes, D(3) = 2 × (1 + 0) = 2.\nPasso 3: Para quatro, D(4) = 3 × (2 + 1) = 3 × 3 = 9.\nPasso 4: Para cinco, D(5) = 4 × (9 + 2) = 4 × 11 = 44.\nConclusão: Há 44 redistribuições, como afirmado. O agente que permanece já foi identificado.\nRegra rápida: Retire os postos fixados antes de contar as trocas sem retorno.",
+  "pegadinha": "Não há escolha de quem permanece na portaria.",
+  "conhecimento": "Uma permutação caótica desloca todos os elementos considerados.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-16",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutações",
+  "subassunto": "Alternância em assentos numerados",
+  "dificuldade": 5,
+  "raciocinio": "Confira se girar todos os ocupantes preserva a atribuição dos assentos.",
+  "enunciado": "Em torno de uma mesa circular há oito cadeiras numeradas de 1 a 8 em sentido horário. Quatro fiscais e quatro motoristas, todos distintos, ocuparão as cadeiras alternadamente. Há 144 distribuições possíveis de pessoas pelos números das cadeiras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Em uma roda de brinquedo, mudar todos de lugar pode preservar os vizinhos. Se cada pessoa recebe um bilhete com o número do assento, a mudança exige novos bilhetes.\nFórmula: Total = 2 × 4! × 4!. Há dois padrões de alternância nas cadeiras identificadas. Cada 4! conta as ordens de quatro pessoas, multiplicando os inteiros de 1 a 4.\nPasso 1: Os fiscais podem ficar nas cadeiras 1, 3, 5 e 7 ou nas cadeiras 2, 4, 6 e 8. São dois padrões.\nPasso 2: Em cada padrão, os fiscais têm 4 × 3 × 2 × 1 = 24 ordens. Os motoristas também têm 24.\nPasso 3: Combine as escolhas. São 2 × 24 × 24 = 2 × 576 = 1.152 distribuições.\nConclusão: Há 1.152 distribuições. Dividir por oito dá 1.152 ÷ 8 = 144 e trata como iguais as rotações que mudam os números ocupados.\nRegra rápida: Assentos numerados distinguem posições mesmo em uma roda.",
+  "pegadinha": "O formato circular da mesa sugere descontar rotações.",
+  "conhecimento": "Em lugares identificados, cada mudança de pessoa por assento produz uma distribuição distinta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-17",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutações",
+  "subassunto": "Permutação com repetição e simetria",
+  "dificuldade": 5,
+  "raciocinio": "Determine quais símbolos precisam aparecer na primeira metade.",
+  "enunciado": "Uma fileira de sinalização terá quatro luzes vermelhas, quatro amarelas e duas verdes, indistinguíveis dentro de cada cor. Exigindo-se a mesma sequência de cores nos dois sentidos de leitura, podem ser formadas 60 fileiras distintas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Ao dobrar uma tira de papel ao meio, cada marca deve coincidir com outra da mesma cor. Escolher as marcas de uma metade determina a outra.\nFórmula: Total = 5! ÷ (2! × 2!). O sinal ! indica a multiplicação dos inteiros de 1 até o valor indicado. Permutamos cinco posições e descontamos as trocas invisíveis de cada cor repetida.\nPasso 1: Cada metade tem 4 ÷ 2 = 2 vermelhas, 4 ÷ 2 = 2 amarelas e 2 ÷ 2 = 1 verde.\nPasso 2: Se as cinco luzes fossem distintas, teríamos 5 × 4 × 3 × 2 × 1 = 120 ordens.\nPasso 3: As duas vermelhas admitem 2 × 1 = 2 ordens e as amarelas também. Restam 120 ÷ (2 × 2) = 120 ÷ 4 = 30 sequências.\nConclusão: Há 30 fileiras. O total 60 vem de dividir 120 por 2 uma só vez, esquecendo a segunda cor repetida.\nRegra rápida: Em uma sequência simétrica de comprimento par, permute uma metade e espelhe a outra.",
+  "pegadinha": "Há dois pares de cores repetidas na metade livre.",
+  "conhecimento": "Cada grupo de elementos iguais exige seu próprio divisor fatorial na permutação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-rlm-21-1-18",
+  "materia": "rlm",
+  "aula": "rlm-24",
+  "topico": "Permutações",
+  "subassunto": "Bloco com restrição parcial de ordem",
+  "dificuldade": 5,
+  "raciocinio": "Conte as posições do bloco e as ordens internas que respeitam a precedência.",
+  "enunciado": "Sete veículos distintos formarão um comboio. Os três veículos de apoio deverão seguir em posições consecutivas, com o guincho em posição anterior à da ambulância, ambos integrantes desse trio. Nessas condições, existem 360 ordens possíveis para o comboio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Ideia: Pense em três livros presos por uma cinta. O pacote muda de lugar na estante e ainda é possível escolher a ordem dos livros antes de apertar a cinta.\nFórmula: Total = 5! × (3! ÷ 2). O sinal ! indica o produto dos inteiros de 1 até o número dado. O trio ocupa um bloco, e a precedência entre dois de seus veículos mantém metade das ordens internas.\nPasso 1: Fora do trio há 7 − 3 = 4 veículos. Com o bloco, são 4 + 1 = 5 unidades.\nPasso 2: Ordene as unidades de 5 × 4 × 3 × 2 × 1 = 120 formas.\nPasso 3: O trio admite 3 × 2 × 1 = 6 ordens. Trocar guincho e ambulância liga cada ordem válida a uma inválida. Sobram 6 ÷ 2 = 3.\nPasso 4: Combine as escolhas. São 120 × 3 = 360 ordens.\nConclusão: O total de 360 está correto. O terceiro veículo de apoio pode inclusive ficar entre os outros dois.\nRegra rápida: Conte separadamente a posição do bloco e a ordem permitida dentro dele.",
+  "pegadinha": "Exigir precedência entre dois veículos não fixa a posição do terceiro.",
+  "conhecimento": "Um grupo consecutivo funciona como uma unidade externa com permutações internas próprias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-01",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "critério de classificação",
+  "dificuldade": 5,
+  "enunciado": "A transferência de uma rodovia do patrimônio da União para o de um município, mantidas a pavimentação e a utilização da via, não altera a sua classificação para os fins do CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 60 classifica as vias de acordo com a utilização. Quem administra a via não entra na conta. A mudança de administração altera apenas o órgão com circunscrição sobre ela.",
+  "pegadinha": "Achar que via do município é sempre via urbana.",
+  "conhecimento": "Vias são classificadas pela utilização, não por quem as administra (art. 60).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-02",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "via de trânsito rápido",
+  "dificuldade": 5,
+  "enunciado": "A via urbana de trânsito rápido caracteriza-se por acessos especiais com trânsito livre, sem acesso direto aos lotes lindeiros, admitidas interseções em nível desde que controladas por semáforo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A via de trânsito rápido não tem nenhuma interseção em nível, com semáforo ou sem ele. Cruzamento em nível com semáforo é marca da via arterial. O resto da definição está de acordo com o Anexo I.",
+  "pegadinha": "O começo é a definição legal; o erro entra só no final.",
+  "conhecimento": "Trânsito rápido: sem interseção em nível, sem acesso direto aos lotes e sem travessia de pedestres em nível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-03",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "travessia de pedestres em nível",
+  "dificuldade": 5,
+  "enunciado": "Uma via urbana com acessos especiais e sem cruzamentos em nível, mas dotada de faixa para travessia de pedestres no mesmo plano da pista, não atende ao conceito legal de via de trânsito rápido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São três ausências obrigatórias: interseção em nível, acesso direto aos lotes lindeiros e travessia de pedestres em nível. Se existe faixa de pedestres no chão da pista, uma delas falhou e a via não é de trânsito rápido.",
+  "pegadinha": "Olhar só o cruzamento e esquecer a travessia de pedestres.",
+  "conhecimento": "Basta faltar uma das três ausências do Anexo I para a via não ser de trânsito rápido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-04",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "via coletora",
+  "dificuldade": 5,
+  "enunciado": "A via coletora é aquela destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das rodovias e estradas, possibilitando o trânsito dentro das regiões da cidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A coletora recebe e distribui o trânsito das vias de trânsito rápido e das arteriais, que são urbanas. O item trocou essas vias por rodovias e estradas, que são rurais.",
+  "pegadinha": "Só as vias de origem foram trocadas; o final está certo.",
+  "conhecimento": "Coletora: coleta e distribui o trânsito das vias de trânsito rápido ou arteriais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-05",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "arterial e coletora",
+  "dificuldade": 5,
+  "enunciado": "Pela definição legal, a via arterial possibilita o trânsito entre as regiões da cidade, ao passo que a via coletora possibilita o trânsito dentro dessas regiões.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Essa é a diferença que o Anexo I traz entre as duas. A arterial liga uma região à outra. A coletora serve a circulação interna de cada região.",
+  "pegadinha": "A troca de “entre” por “dentro” é a cobrança mais comum.",
+  "conhecimento": "Arterial: entre regiões. Coletora: dentro das regiões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-06",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "via local",
+  "dificuldade": 5,
+  "enunciado": "Considera-se via local aquela caracterizada por interseções em nível semaforizadas, destinada apenas ao acesso local ou a áreas restritas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na via local, as interseções em nível são não semaforizadas. O semáforo aparece na definição da via arterial, e não na da local.",
+  "pegadinha": "Uma única palavra muda a resposta: “semaforizadas”.",
+  "conhecimento": "Via local: interseções em nível não semaforizadas, só para acesso local ou áreas restritas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-07",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "rodovia e estrada",
+  "dificuldade": 5,
+  "enunciado": "Uma estrada que receba pavimentação em toda a sua extensão passa a se enquadrar no conceito de rodovia, ainda que conserve o mesmo traçado, a mesma largura e o mesmo órgão responsável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "No CTB, rodovia é a via rural pavimentada e estrada é a via rural não pavimentada. O pavimento é o que separa as duas. Traçado, largura e órgão não entram na definição.",
+  "pegadinha": "Achar que é preciso um ato do órgão ou mais faixas para virar rodovia.",
+  "conhecimento": "Rodovia é via rural pavimentada; estrada é via rural não pavimentada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-08",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "rodovia de pista simples",
+  "dificuldade": 5,
+  "enunciado": "Entre as vias rurais pavimentadas, classifica-se como rodovia a que possui pista dupla e como estrada a que possui pista simples.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Toda via rural pavimentada é rodovia, seja de pista dupla, seja de pista simples. A estrada é a via rural sem pavimento. O número de pistas só muda a velocidade máxima.",
+  "pegadinha": "Misturar a classificação da via com a regra de velocidade.",
+  "conhecimento": "Pista dupla ou simples não altera o tipo da via; o pavimento, sim.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-09",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "acesso aos lotes na arterial",
+  "dificuldade": 5,
+  "enunciado": "Por possibilitar o trânsito entre as regiões da cidade, a via arterial não oferece acessibilidade direta aos lotes lindeiros, reservada às vias coletoras e locais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A definição da arterial inclui acessibilidade aos lotes lindeiros e às vias secundárias e locais. Quem não dá acesso direto aos lotes é a via de trânsito rápido.",
+  "pegadinha": "A finalidade descrita é verdadeira, mas a característica é de outra via.",
+  "conhecimento": "A via arterial tem acesso aos lotes lindeiros; a de trânsito rápido, não.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-10",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "conceito de via urbana",
+  "dificuldade": 5,
+  "enunciado": "O conceito legal de via urbana alcança vielas e caminhos abertos à circulação pública, situados na área urbana e caracterizados principalmente por possuírem imóveis edificados ao longo de sua extensão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Anexo I fala em ruas, avenidas, vielas, ou caminhos e similares abertos à circulação pública, na área urbana. O que marca a via urbana são os imóveis ao longo dela, e não a largura.",
+  "pegadinha": "Pensar que viela e caminho ficam fora por serem estreitos.",
+  "conhecimento": "Via urbana: ruas, avenidas, vielas, caminhos e similares, com imóveis edificados ao longo da extensão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-01-1-11",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Classificação das vias",
+  "subassunto": "caso de via local",
+  "dificuldade": 5,
+  "enunciado": "Uma rua urbana com cruzamentos em nível sem semáforo, usada apenas pelos moradores para chegar às suas casas, classifica-se como via coletora.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Cruzamento em nível sem semáforo e uso apenas para acesso local são as marcas da via local. A coletora recolhe e distribui o trânsito que entra ou sai das vias de trânsito rápido e arteriais.",
+  "pegadinha": "O caso descreve uma via e dá o nome de outra.",
+  "conhecimento": "Só acesso local, com interseções não semaforizadas: via local.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-transito-01-1-12",
   "materia": "transito",
   "aula": "transito-01",
@@ -3883,6 +4232,26 @@ export const FX_13: QuestaoCurso[] = [
   "explicacao": "Para veículos de carga, o CTB exige o registrador quando o peso bruto total passa de 4.536 kg. O caminhão de 4.000 kg fica abaixo disso. O número 3.500 kg aparece em outras regras, como a da categoria de habilitação.",
   "pegadinha": "O item troca o limite por outro número famoso do trânsito.",
   "conhecimento": "Veículo de carga: registrador obrigatório acima de 4.536 kg de peso bruto total.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-transito-20-1-01",
+  "materia": "transito",
+  "aula": "transito-20",
+  "topico": "Vidros e películas",
+  "subassunto": "Exclusões da área indispensável à dirigibilidade no para-brisa",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o caminhão supera 3.500 kg de PBT para aplicar a exclusão da faixa inferior de 20 cm do para-brisa.",
+  "enunciado": "Em caminhão com peso bruto total de 4.000 kg, embora a faixa periférica de serigrafia e a banda degradê, quando existente, não integrem a área envidraçada indispensável à dirigibilidade, a faixa de 20 cm na parte inferior do para-brisa compõe essa área.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 4º, § 1º, I, da Resolução CONTRAN nº 960/2022, a faixa periférica de serigrafia e a banda degradê, quando existente, ficam fora da área envidraçada indispensável à dirigibilidade. Nos ônibus, nos micro-ônibus e nos veículos de carga com peso bruto total acima de 3.500 kg, a faixa de 20 cm na parte inferior do para-brisa também é excluída dessa área. Como o caminhão citado tem peso bruto total de 4.000 kg, acima do limite de 3.500 kg, esses 20 cm inferiores não compõem a área indispensável à dirigibilidade.",
+  "pegadinha": "Trazer duas exclusões verdadeiras no início para fazer parecer que a faixa inferior de 20 cm do para-brisa seria área indispensável mesmo em veículo de carga acima de 3.500 kg.",
+  "conhecimento": "A faixa de 20 cm na parte inferior do para-brisa de ônibus, micro-ônibus e veículos de carga com PBT superior a 3.500 kg é excluída da área indispensável à dirigibilidade.",
   "origem": "inedita"
  }
 ];

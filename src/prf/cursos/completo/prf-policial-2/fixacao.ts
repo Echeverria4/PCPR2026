@@ -2302,7 +2302,16 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-especial-09-2-23",
   "mn-especial-09-2-24",
   "mn-especial-09-2-25",
-  "mn-especial-09-2-26"
+  "mn-especial-09-2-26",
+  "mn-especial-09-3-01",
+  "mn-especial-09-3-02",
+  "mn-especial-09-3-03",
+  "mn-especial-09-3-04",
+  "mn-especial-09-3-05",
+  "mn-especial-09-3-06",
+  "mn-especial-09-3-07",
+  "mn-especial-09-3-08",
+  "mn-especial-09-3-09"
  ],
  "especial-10": [
   "pol-especial-01-01",
@@ -6645,6 +6654,15 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-rlm-05-2-21",
   "mn-rlm-05-2-22",
   "mn-rlm-05-3-01",
+  "mn-rlm-05-4-01",
+  "mn-rlm-05-4-02",
+  "mn-rlm-05-4-03",
+  "mn-rlm-05-4-04",
+  "mn-rlm-05-4-05",
+  "mn-rlm-05-4-06",
+  "mn-rlm-05-4-07",
+  "mn-rlm-05-4-08",
+  "mn-rlm-05-4-09",
   "-ce-pol-rlm-05-02-1",
   "-ce-pol-rlm-05-02-2"
  ],
