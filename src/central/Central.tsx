@@ -20,14 +20,16 @@ const Cartoes = lazy(() => import("./CartoesLei"));
 
 export type Secao = "inicio" | "cursos" | "questoes" | "provas" | "mapas" | "livro" | "cartoes" | "redacoes" | "tempo" | "concursos";
 
-const SECOES: { id: Secao; rotulo: string; titulo: string; icone: string }[] = [
+// Mapas Mentais e Cartões de lei saíram do menu (28/12/26): ficam dentro do curso (aba Resumos). As telas continuam
+// abrindo pelos atalhos do Início (mapa do dia) e do Livro da lei, por isso a seção existe, só não aparece no menu.
+const SECOES: { id: Secao; rotulo: string; titulo: string; icone: string; foraDoMenu?: true }[] = [
   { id: "inicio", rotulo: "Início", titulo: "Início", icone: "🏠" },
   { id: "cursos", rotulo: "Meus Cursos", titulo: "Meus Cursos", icone: "📚" },
   { id: "questoes", rotulo: "Questões", titulo: "Questões", icone: "✅" },
   { id: "provas", rotulo: "Provas anteriores", titulo: "Provas anteriores", icone: "📄" },
-  { id: "mapas", rotulo: "Mapas Mentais", titulo: "Mapas Mentais", icone: "🧠" },
+  { id: "mapas", rotulo: "Mapas Mentais", titulo: "Mapas Mentais", icone: "🧠", foraDoMenu: true },
   { id: "livro", rotulo: "Livros da lei", titulo: "Livros da lei", icone: "📖" },
-  { id: "cartoes", rotulo: "Cartões de lei", titulo: "Cartões de lei seca", icone: "⚡" },
+  { id: "cartoes", rotulo: "Cartões de lei", titulo: "Cartões de lei seca", icone: "⚡", foraDoMenu: true },
   { id: "redacoes", rotulo: "Redações", titulo: "Redações", icone: "✍️" },
   { id: "tempo", rotulo: "Tempo semanal", titulo: "Tempo semanal", icone: "⏱️" },
   { id: "concursos", rotulo: "Concursos 2027", titulo: "Concursos 2027", icone: "🗂️" },
@@ -109,7 +111,7 @@ export default function Central({ onAbrir }: { onAbrir: AbrirCurso }) {
           </button>
         </div>
         <nav className="cx-nav">
-          {SECOES.map((s) => (
+          {SECOES.filter((s) => !s.foraDoMenu).map((s) => (
             <button
               key={s.id}
               type="button"
