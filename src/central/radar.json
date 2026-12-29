@@ -1,6 +1,6 @@
 {
-  "atualizado": "28/12/2026",
-  "conferido": "2026-12-28T16:18",
+  "atualizado": "29/12/2026",
+  "conferido": "2026-12-29T07:05",
   "concursos": [
     {
       "id": "pppr",
@@ -308,7 +308,7 @@
       "nome": "Banco do Brasil",
       "bloco": "passivo",
       "fase": "planejamento",
-      "situacao": "O banco não abriu edital em 2026 por causa das eleições e estuda uma nova seleção. A banca ainda não foi escolhida.",
+      "situacao": "O banco reconheceu que precisa de funcionários em algumas localidades. Antes de decidir sobre o concurso, pretende reorganizar sua rede de atendimento. Ainda não há banca definida.",
       "previsao": "Expectativa: 1º semestre de 2027 (sem confirmação)",
       "detalhes": [
         "Cargo esperado: Escriturário (nível médio)"
@@ -321,6 +321,12 @@
       ],
       "noticias": [
         {
+          "quando": "28/08/2026",
+          "texto": "Em negociação com os funcionários, o BB reconheceu a falta de profissionais em algumas localidades e informou que vai reorganizar a rede antes de avaliar um novo concurso.",
+          "fonte": "Bancários Niterói",
+          "url": "https://bancariosnit.org.br/clausulas-financeiras-e-novo-concurso-sao-destaques-em-negociacao-com-banco-do-brasil/"
+        },
+        {
           "quando": "ago/2026",
           "texto": "O banco descartou edital em 2026; o novo concurso deve ficar para 2027.",
           "fonte": "Nova Concursos",
@@ -331,7 +337,8 @@
           "fonte": "Folha Qconcursos",
           "url": "https://folha.qconcursos.com/n/concurso-banco-do-brasil-categoria-pressiona-por-edital-em-2027"
         }
-      ]
+      ],
+      "mudou": "2026-12-29"
     },
     {
       "id": "prfadm",
@@ -339,7 +346,7 @@
       "nome": "PRF · Agente Administrativo",
       "bloco": "passivo",
       "fase": "pedido",
-      "situacao": "Dentro do pedido de 533 vagas da PRF, 264 são de agente administrativo (nível médio).",
+      "situacao": "A PRF pediu 264 vagas de agente administrativo, de nível médio. O órgão avalia participar do próximo Concurso Nacional Unificado ou realizar uma seleção própria.",
       "previsao": "2027, sem autorização",
       "prf": "Português, RLM, Informática, Constitucional e Administrativo vêm da PRF 2.",
       "busca": "concurso PRF agente administrativo",
@@ -352,11 +359,18 @@
       ],
       "noticias": [
         {
+          "quando": "14/12/2026",
+          "texto": "A PRF informou que estuda incluir a carreira administrativa no próximo Concurso Nacional Unificado. A alternativa é fazer uma seleção própria. Ainda falta autorização.",
+          "fonte": "Folha Qconcursos",
+          "url": "https://folha.qconcursos.com/n/concurso-prf-2026-avalia-adesao-cnu-3"
+        },
+        {
           "texto": "Os pedidos da PRF somam 533 vagas: 269 de policial e 264 de agente administrativo.",
           "fonte": "Folha Qconcursos",
           "url": "https://folha.qconcursos.com/n/concurso-prf-2026-pedidos-de-autorizacao"
         }
-      ]
+      ],
+      "mudou": "2026-12-29"
     },
     {
       "id": "pfadm",
@@ -454,6 +468,12 @@
       ],
       "noticias": [
         {
+          "quando": "22/12/2026",
+          "texto": "A FGV publicou um guia para pagar a taxa de inscrição. O próprio candidato deve gerar a guia de pagamento (DARF) no site da Receita Federal.",
+          "fonte": "FGV Conhecimento",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/receita_concurso_darf_orientacoes_2026-1.pdf"
+        },
+        {
           "quando": "21/12/2026",
           "texto": "Inscrições abertas até 4 de fevereiro de 2027.",
           "fonte": "O Povo",
@@ -465,7 +485,8 @@
           "fonte": "Focus Concursos",
           "url": "https://noticias.focusconcursos.com.br/noticias/receita-federal-publicado-edital-com-146-vagas-e-salarios-de-ate-rs-229-mil"
         }
-      ]
+      ],
+      "mudou": "2026-12-29"
     }
   ]
 }
