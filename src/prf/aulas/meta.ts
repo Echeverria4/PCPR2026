@@ -253,6 +253,28 @@ export function aproveitamento(e: EstadoEstudo, m: EstadoMeta, agora: number): A
   return { batidos, dias };
 }
 
+export interface SequenciaMetas {
+  /** Dias seguidos com a meta batida até hoje (hoje só entra se já foi batida). */
+  atual: number;
+  /** A maior sequência desde o começo da meta, contando a atual. */
+  recorde: number;
+}
+
+/** Sequência de dias com a meta batida (28/12/26, para a comemoração). Dia com meta zero não conta nem quebra. */
+export function sequenciaDeMetas(e: EstadoEstudo, m: EstadoMeta, agora: number): SequenciaMetas {
+  const hoje = meiaNoite(agora);
+  let atual = 0;
+  let recorde = 0;
+  for (const d of diasDaMeta(e, agora)) {
+    const meta = metaDoDia(m, d.dia);
+    if (meta === 0) continue;
+    if (d.ms >= meta) atual++;
+    else if (d.dia < hoje) atual = 0;
+    recorde = Math.max(recorde, atual);
+  }
+  return { atual, recorde };
+}
+
 export interface Proposta {
   /** Meia-noite do dia em que a meta foi passada. */
   dia: number;

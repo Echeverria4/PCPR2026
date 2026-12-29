@@ -12888,19 +12888,49 @@ button.prf-snt-cab:focus-visible { outline: 3px solid var(--poster-laranja); out
   opacity: 0.85;
 }
 
-/* Comemoração da meta do dia (cursos): a mesma festa do simulado aprovado, numa tela curta. */
+/* Comemoração da meta do dia (cursos). 28/12/26: o anel enche contando o tempo de hoje (0,15s a 1,4s), bate no alvo
+   (flash, ondas, raios, faíscas) e o título entra letra por letra; depois a sequência de dias. Tempos iguais aos do TSX. */
 .cm-overlay {
   display: grid;
   place-items: center;
   padding: 24px 16px;
 }
 
+.cm-raios-caixa {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.cm-raios {
+  position: absolute;
+  left: var(--cx, 50%);
+  top: var(--cy, 32%);
+  width: 1600px;
+  height: 1600px;
+  margin: -800px 0 0 -800px;
+  background: repeating-conic-gradient(rgba(242, 193, 78, 0.13) 0deg 6deg, transparent 6deg 20deg);
+  -webkit-mask-image: radial-gradient(circle, #000 4%, transparent 40%);
+  mask-image: radial-gradient(circle, #000 4%, transparent 40%);
+  opacity: 0;
+  animation:
+    cm-acende-camada 0.9s ease-out 1.4s forwards,
+    cm-gira 50s linear infinite;
+}
+
 .cm-brilho {
   position: fixed;
   inset: 0;
   pointer-events: none;
-  background: radial-gradient(circle at 50% 38%, rgba(242, 193, 78, 0.26), transparent 62%);
-  animation: fds-aparece 0.9s ease-out both;
+  background: radial-gradient(circle at var(--cx, 50%) var(--cy, 32%), rgba(242, 193, 78, 0.3), transparent 55%);
+  opacity: 0;
+  animation: cm-acende-camada 0.9s ease-out 1.4s forwards;
+}
+
+.cm-flash {
+  background: #fff6d6;
+  animation: cm-flash 0.45s ease-out 1.4s both;
 }
 
 .cm-conteudo {
@@ -12908,12 +12938,84 @@ button.prf-snt-cab:focus-visible { outline: 3px solid var(--poster-laranja); out
   z-index: 2;
   width: min(420px, 100%);
   text-align: center;
+  animation: cm-tremor 0.4s linear 1.4s;
+}
+
+/* Anel da meta */
+.cm-anel {
+  position: relative;
+  width: clamp(128px, 36vw, 156px);
+  aspect-ratio: 1;
+  margin: 0 auto;
+  animation: cm-pulso 0.6s cubic-bezier(0.2, 1.6, 0.4, 1) 1.4s both;
+}
+
+.cm-anel-svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+  overflow: visible;
+  animation: cm-anel-brilha 1.2s ease-out 1.4s both;
+}
+
+.cm-anel-trilho,
+.cm-anel-carga {
+  fill: none;
+  stroke-width: 9;
+}
+
+.cm-anel-trilho {
+  stroke: rgba(255, 255, 255, 0.1);
+}
+
+.cm-anel-carga {
+  stroke: var(--ouro-forte);
+  stroke-linecap: round;
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: cm-carrega 1.25s cubic-bezier(0.5, 0, 0.8, 0.6) 0.15s forwards;
+}
+
+.cm-onda {
+  position: absolute;
+  inset: 4%;
+  border: 3px solid rgba(255, 233, 168, 0.9);
+  border-radius: 50%;
+  opacity: 0;
+  pointer-events: none;
+  animation: cm-onda 0.95s ease-out 1.4s both;
+}
+
+.cm-onda-2 {
+  animation-delay: 1.56s;
+}
+
+.cm-onda-3 {
+  border-width: 2px;
+  animation-delay: 1.74s;
+}
+
+.cm-contador {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #fff6d6;
+  font-family: var(--fonte-cond);
+  font-size: clamp(1.5rem, 7vw, 2rem);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  animation: cm-contador-sai 0.25s ease-in 1.4s forwards;
 }
 
 .cm-alvo {
-  font-size: 4.4rem;
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: clamp(3rem, 14vw, 3.9rem);
   line-height: 1;
-  animation: cm-pula 0.9s cubic-bezier(0.2, 1.6, 0.4, 1) 0.1s both;
+  animation: cm-pula 0.75s cubic-bezier(0.2, 1.6, 0.4, 1) 1.42s both;
 }
 
 .cm-alvo .emoji {
@@ -12922,54 +13024,92 @@ button.prf-snt-cab:focus-visible { outline: 3px solid var(--poster-laranja); out
   filter: drop-shadow(0 0 18px rgba(242, 193, 78, 0.6));
 }
 
+/* Textos */
 .cm-kicker {
-  margin: 14px 0 0;
+  margin: 16px 0 0;
   color: var(--ouro-forte);
   font-size: 0.95rem;
   font-weight: 800;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  animation: cm-sobe 0.5s ease-out 0.3s both;
+  animation: cm-sobe 0.5s ease-out 1.5s both;
 }
 
 .cm-titulo {
   margin: 4px 0 0;
-  font-size: clamp(2.5rem, 12vw, 4.2rem);
+  font-size: clamp(2.3rem, 11vw, 4rem);
   font-weight: 900;
   line-height: 1.02;
   letter-spacing: 0.02em;
   text-transform: uppercase;
+  animation: cm-respira 2.8s ease-in-out 2.5s infinite;
+}
+
+.cm-letra {
+  display: inline-block;
   background: linear-gradient(180deg, #fff6d6 0%, var(--ouro-forte) 48%, #b8832a 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
   filter: drop-shadow(0 3px 0 #6b4a12) drop-shadow(0 0 14px rgba(242, 193, 78, 0.55));
-  animation: cm-estoura 0.7s cubic-bezier(0.2, 1.5, 0.4, 1) 0.15s both;
+  animation: cm-carimbo 0.5s cubic-bezier(0.2, 1.5, 0.4, 1) calc(1.5s + var(--i) * 45ms) both;
 }
 
 .cm-sub {
   margin: 18px 0 0;
   color: var(--texto);
   font-family: var(--fonte-corpo);
-  font-size: 1.1rem;
+  font-size: 1.08rem;
   line-height: 1.5;
-  animation: cm-sobe 0.5s ease-out 0.6s both;
+  animation: cm-sobe 0.5s ease-out 2.05s both;
 }
 
 .cm-sub b {
   color: var(--ouro-forte);
 }
 
+.cm-sequencia {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 16px 0 0;
+  padding: 8px 14px;
+  border: 1px solid rgba(242, 193, 78, 0.45);
+  border-radius: 999px;
+  background: rgba(242, 193, 78, 0.1);
+  color: var(--texto);
+  font-family: var(--fonte-corpo);
+  font-size: 0.96rem;
+  line-height: 1.35;
+  text-align: left;
+  animation: cm-pop 0.55s cubic-bezier(0.2, 1.6, 0.4, 1) 2.4s both;
+}
+
+.cm-sequencia .emoji {
+  width: 1.4em;
+  height: 1.4em;
+  flex: none;
+}
+
+.cm-sequencia b {
+  color: var(--ouro-forte);
+}
+
+.cm-recorde {
+  color: var(--verde);
+  font-weight: 700;
+}
+
 .cm-frase {
-  margin: 12px 0 0;
+  margin: 14px 0 0;
   color: rgba(233, 238, 247, 0.78);
   font-family: var(--fonte-corpo);
   font-size: 0.98rem;
-  animation: cm-sobe 0.5s ease-out 0.8s both;
+  animation: cm-sobe 0.5s ease-out 2.7s both;
 }
 
 .cm-botao {
-  margin-top: 26px;
+  margin-top: 24px;
   min-width: 220px;
   min-height: 48px;
   padding: 12px 22px;
@@ -12984,7 +13124,7 @@ button.prf-snt-cab:focus-visible { outline: 3px solid var(--poster-laranja); out
   text-transform: uppercase;
   cursor: pointer;
   box-shadow: 0 6px 24px rgba(242, 193, 78, 0.35);
-  animation: cm-sobe 0.5s ease-out 1s both;
+  animation: cm-sobe 0.5s ease-out 2.95s both;
   transition: transform 0.1s;
 }
 
@@ -12995,6 +13135,103 @@ button.prf-snt-cab:focus-visible { outline: 3px solid var(--poster-laranja); out
 .cm-botao:focus-visible {
   outline: 2px solid #fff;
   outline-offset: 3px;
+}
+
+@keyframes cm-carrega {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes cm-anel-brilha {
+  0% {
+    filter: none;
+  }
+  25% {
+    filter: drop-shadow(0 0 18px #ffe9a8) brightness(1.35);
+  }
+  100% {
+    filter: drop-shadow(0 0 8px rgba(242, 193, 78, 0.7));
+  }
+}
+
+@keyframes cm-pulso {
+  0% {
+    transform: scale(1);
+  }
+  35% {
+    transform: scale(1.14);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes cm-onda {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  8% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.7);
+  }
+}
+
+@keyframes cm-contador-sai {
+  to {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+}
+
+@keyframes cm-acende-camada {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes cm-gira {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes cm-flash {
+  0% {
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.4;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes cm-tremor {
+  0%,
+  100% {
+    transform: none;
+  }
+  15% {
+    transform: translate(-5px, 2px);
+  }
+  30% {
+    transform: translate(5px, -3px);
+  }
+  45% {
+    transform: translate(-4px, -2px);
+  }
+  60% {
+    transform: translate(3px, 3px);
+  }
+  80% {
+    transform: translate(-2px, 1px);
+  }
 }
 
 @keyframes cm-pula {
@@ -13008,10 +13245,34 @@ button.prf-snt-cab:focus-visible { outline: 3px solid var(--poster-laranja); out
   }
 }
 
-@keyframes cm-estoura {
+@keyframes cm-carimbo {
   from {
     opacity: 0;
-    transform: scale(1.8);
+    transform: translateY(-28px) scale(2.2) rotate(-8deg);
+  }
+  60% {
+    opacity: 1;
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes cm-respira {
+  0%,
+  100% {
+    filter: none;
+  }
+  50% {
+    filter: brightness(1.2);
+  }
+}
+
+@keyframes cm-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
   }
   to {
     opacity: 1;
@@ -13030,16 +13291,36 @@ button.prf-snt-cab:focus-visible { outline: 3px solid var(--poster-laranja); out
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .cm-brilho,
-  .cm-alvo,
-  .cm-kicker,
-  .cm-titulo,
-  .cm-sub,
-  .cm-frase,
-  .cm-botao {
-    animation: none;
-  }
+/* Movimento reduzido: tudo já no lugar (anel cheio, alvo, raios parados); só o som toca. */
+.cm-parado .cm-conteudo,
+.cm-parado .cm-anel,
+.cm-parado .cm-anel-svg,
+.cm-parado .cm-alvo,
+.cm-parado .cm-kicker,
+.cm-parado .cm-titulo,
+.cm-parado .cm-letra,
+.cm-parado .cm-sub,
+.cm-parado .cm-sequencia,
+.cm-parado .cm-frase,
+.cm-parado .cm-botao {
+  animation: none;
+}
+
+.cm-parado .cm-raios,
+.cm-parado .cm-brilho {
+  animation: none;
+  opacity: 1;
+}
+
+.cm-parado .cm-anel-carga {
+  animation: none;
+  stroke-dashoffset: 0;
+}
+
+.cm-parado .cm-contador,
+.cm-parado .cm-onda,
+.cm-parado .cm-flash {
+  display: none;
 }
 
 /* ---------- Módulo extra dentro de uma matéria (aba Aulas) ---------- */
