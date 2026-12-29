@@ -3,6 +3,346 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_11: QuestaoCurso[] = [
  {
+  "id": "mn-info-07-1-03",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "DNS",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte: há nome para traduzir? Se a entrada já é o IP, o DNS não participa.",
+  "enunciado": "Se o servidor DNS configurado em uma estação ficar indisponível, o usuário não conseguirá abrir o sítio desejado nem mesmo digitando diretamente no navegador o endereço IP do servidor web, pois toda conexão HTTP depende da prévia resolução de nome pelo serviço responsável por traduzir endereços léxicos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O DNS só traduz nomes em endereços IP; ele existe porque decorar números seria impraticável. Quando o próprio IP é digitado, não há nome a traduzir, e o navegador conecta direto ao servidor. Sem DNS, cai o acesso por nome, mas o acesso pelo IP continua possível. A frase erra ao tornar a resolução obrigatória em todos os casos.",
+  "pegadinha": "Confundir o serviço de tradução com a própria conexão ao servidor.",
+  "conhecimento": "DNS traduz nome em IP; quem digita o IP dispensa a tradução.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-04",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "URL",
+  "dificuldade": 5,
+  "raciocinio": "Recorte a URL peça por peça e veja qual parte mudou.",
+  "enunciado": "Na URL https://portal.exemplo.org:8443/consulta/autos.html?placa=AB12C34&pg=2#lista, a porta precisa constar do endereço por não ser a padrão do HTTPS, a query reúne dois pares chave=valor separados por &, o trecho após # é o fragmento, e a troca de autos.html por multas.html altera a URL sem alterar o domínio.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A porta padrão do HTTPS é a 443 e pode ser omitida; qualquer outra, como 8443, tem de aparecer depois dos dois-pontos. A query começa em ? e separa os pares com &. O fragmento vem depois de #. O domínio é só o nome do servidor (portal.exemplo.org): mudar caminho ou recurso muda a URL, mas o domínio continua o mesmo.",
+  "pegadinha": "Tratar URL e domínio como sinônimos ou achar que toda porta pode ser omitida.",
+  "conhecimento": "URL = protocolo://domínio:porta/caminho/recurso?query#fragmento; domínio é só o servidor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-05",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "Domínios .br",
+  "dificuldade": 5,
+  "raciocinio": "Confira as regras uma a uma: tamanho, letra obrigatória e hífen.",
+  "enunciado": "No registro .br, o nome de domínio formado apenas por algarismos, como 1590.com.br, é aceito, desde que tenha de 2 a 26 caracteres, contados sem a categoria, e não comece nem termine com hífen, regra que vale também para os nomes com acento ou cedilha.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As regras do registro .br pedem de 2 a 26 caracteres sem contar a categoria, mas exigem também pelo menos uma letra: nome só com números é inválido. Além disso, não pode começar nem terminar com hífen, e acento e cedilha são aceitos. O limite de tamanho está certo; o erro está em aceitar nome só numérico.",
+  "pegadinha": "Acertar o tamanho para esconder a exigência de letra.",
+  "conhecimento": "Nome .br: 2 a 26 caracteres, ao menos uma letra, sem hífen nas pontas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-06",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "HTTP: códigos de status",
+  "dificuldade": 5,
+  "raciocinio": "Olhe o primeiro dígito: ele decide a classe.",
+  "enunciado": "A resposta HTTP 304 informa que a cópia guardada no cache do navegador continua válida, ao passo que a 301 indica que o recurso passou a outro endereço, e ambas pertencem à classe de redirecionamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os códigos 3XX são de redirecionamento. O 301 avisa que a página mudou de lugar de forma permanente. O 304 diz que o conteúdo não mudou e que o navegador pode usar a cópia que já tem em cache. Os dois começam com 3, por isso estão na mesma classe, ainda que o 304 não leve o usuário a outro endereço.",
+  "pegadinha": "Supor que o 304 é erro por não trazer a página de novo.",
+  "conhecimento": "1XX informação, 2XX sucesso, 3XX redirecionamento, 4XX cliente, 5XX servidor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-07",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "HTTP: códigos de status",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte de quem é a culpa: do pedido (4) ou de quem responde (5)?",
+  "enunciado": "Quando um grande serviço on-line sai do ar por pane em seus próprios servidores, o navegador do usuário exibe, em regra, o código 403, que pertence à classe dos erros atribuídos ao servidor, diferentemente do código 404, que sinaliza recurso inexistente no endereço pedido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O 403 significa proibido e é da classe 4XX, a dos erros do lado do cliente, como pedir recurso sem permissão ou inexistente (404). Falha nos servidores do próprio serviço gera código da classe 5XX. A frase acerta a situação, mas troca a classe e o código.",
+  "pegadinha": "Associar o 403 a pane do servidor porque o acesso falhou.",
+  "conhecimento": "4XX = problema no pedido do cliente; 5XX = falha no servidor.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-08",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "HTTPS e certificado",
+  "dificuldade": 5,
+  "raciocinio": "Separe o que o certificado prova (identidade e sigilo do canal) do que não prova.",
+  "enunciado": "O cadeado exibido ao lado de endereço iniciado por https:// indica que o certificado digital do servidor foi recebido e validado pelo navegador, o que não equivale a garantia absoluta de que o sítio seja confiável.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O HTTPS acrescenta SSL/TLS ao HTTP, com criptografia, integridade e autenticação do servidor. O cadeado mostra que o certificado chegou, foi conferido e está válido. Isso prova a identidade técnica do servidor e protege o trajeto, mas não atesta a honestidade de quem mantém o sítio. Por isso o cadeado não é garantia absoluta.",
+  "pegadinha": "Transformar o cadeado em garantia total de segurança.",
+  "conhecimento": "Cadeado = certificado válido e canal cifrado; não é atestado de idoneidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-09",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "FTP",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte quantos canais o FTP usa e o que passa por cada um.",
+  "enunciado": "Para transferir arquivos entre a estação e o servidor, o FTP mantém uma única conexão TCP, na porta 21, pela qual trafegam alternadamente os comandos de controle, como listar, renomear e apagar pastas, e o conteúdo dos arquivos enviados ou baixados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O FTP abre duas conexões TCP: a de controle, na porta 21, para comandos como listar, renomear e apagar; e a de dados, na porta 20, para o conteúdo dos arquivos. Essa separação torna a transferência mais eficiente. A porta 21 está certa, mas só para o controle.",
+  "pegadinha": "Citar a porta certa para esconder a segunda conexão.",
+  "conhecimento": "FTP: 21 controle, 20 dados; duas conexões.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-10",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "Webmail",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte qual programa o usuário abre: navegador (HTTP) ou cliente de e-mail (POP3 ou IMAP).",
+  "enunciado": "O usuário que consulta a caixa postal pelo navegador, em serviço de webmail, comunica-se com o servidor por HTTP ou HTTPS, e não por IMAP, ainda que as mensagens permaneçam armazenadas no servidor do provedor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O navegador não fala IMAP nem POP3: o webmail é uma página web, acessada por HTTP ou HTTPS. Do lado do provedor, as mensagens continuam guardadas no servidor, como no IMAP, o que permite abrir a caixa de qualquer aparelho. O que muda é o protocolo entre o usuário e o servidor web.",
+  "pegadinha": "Concluir que é IMAP só porque as mensagens ficam no servidor.",
+  "conhecimento": "Webmail = HTTP ou HTTPS; IMAP e POP3 são de programas de e-mail.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-11",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "SMTP",
+  "dificuldade": 5,
+  "raciocinio": "Localize o trecho: entre servidores (SMTP) ou do servidor ao usuário (POP3 ou IMAP)?",
+  "enunciado": "No trajeto de uma mensagem do servidor de correio do remetente até o servidor do destinatário, o SMTP atua apenas na saída, cabendo ao POP3 ou ao IMAP receber a mensagem no servidor de destino.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Entre servidores, o SMTP faz as duas pontas: o servidor de origem envia e o de destino recebe pelo próprio SMTP. POP3 e IMAP entram só depois, quando o destinatário, com seu programa, busca a mensagem na caixa postal. Logo, eles não fazem a recepção entre servidores.",
+  "pegadinha": "Aplicar ao trecho entre servidores a regra de que POP3 e IMAP recebem.",
+  "conhecimento": "SMTP: cliente→servidor e servidor→servidor; POP3 e IMAP: caixa→usuário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-12",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "NAT e IP privado",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte em que rede o endereço vale: só na local ou na internet?",
+  "enunciado": "Duas estações situadas em redes domésticas distintas, ambas com o endereço privado 192.168.0.10, podem navegar ao mesmo tempo na internet sem conflito, pois o NAT de cada roteador substitui esse endereço pelo IP público do próprio roteador e guarda uma tabela para devolver as respostas à máquina certa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O IP privado vale só dentro da rede local e não circula na internet; por isso o mesmo número pode se repetir em redes diferentes. O NAT troca o endereço privado pelo IP público do roteador no cabeçalho e registra a correspondência; na volta, consulta a tabela e entrega à estação. Na internet, aparecem dois IPs públicos distintos.",
+  "pegadinha": "Achar que dois IPs iguais sempre geram conflito, mesmo em redes separadas.",
+  "conhecimento": "IP privado repete-se entre redes; na internet só circula o público, via NAT.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-13",
+  "materia": "info",
+  "aula": "info-02",
+  "topico": "Internet: endereços, domínios e serviços",
+  "subassunto": "IPv6",
+  "dificuldade": 5,
+  "raciocinio": "Conte quantas vezes aparece o :: e veja se o total de grupos ainda pode ser recuperado.",
+  "enunciado": "O endereço IPv6 2001:0DB8:0000:0000:0008:0000:0000:0417 pode ser abreviado como 2001:DB8::8::417, com a supressão dos zeros à esquerda e a substituição das duas sequências de grupos zerados por dois-pontos duplos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os zeros à esquerda podem sair, mas o :: só pode aparecer uma vez no endereço; com dois, não se sabe quantos grupos zerados há em cada trecho. Formas válidas seriam 2001:DB8::8:0:0:417 ou 2001:DB8:0:0:8::417. A primeira parte da regra está certa; o erro está no uso duplo do ::.",
+  "pegadinha": "Aplicar corretamente a primeira regra para esconder a violação da segunda.",
+  "conhecimento": "IPv6: corta zeros à esquerda à vontade; :: só uma vez.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-14",
+  "materia": "info",
+  "aula": "info-03",
+  "topico": "Intranet, extranet e VPN",
+  "subassunto": "Tipos de VPN",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte o que está em cada ponta do túnel: um aparelho ou uma rede?",
+  "enunciado": "Na VPN do tipo client-to-site, o canal criptografado estabelece-se entre dois gateways, um em cada extremidade do trajeto pela internet, razão pela qual essa modalidade também é denominada roteador a roteador ou gateway a gateway.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Canal entre dois gateways, chamado gateway a gateway ou roteador a roteador, é a VPN site-to-site, que liga duas redes inteiras, como duas unidades. A client-to-site, ou de acesso remoto, liga um único aparelho a uma rede remota, como o servidor que usa o programa de VPN no notebook. A frase descreve o tipo vizinho.",
+  "pegadinha": "Trocar a descrição de um tipo de VPN pela do outro.",
+  "conhecimento": "Client-to-site: aparelho com rede; site-to-site: rede com rede.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-07-1-15",
+  "materia": "info",
+  "aula": "info-03",
+  "topico": "Intranet, extranet e VPN",
+  "subassunto": "VPN: funcionamento",
+  "dificuldade": 5,
+  "raciocinio": "Siga o pacote: cifra, encapsula, viaja, desencapsula, decifra.",
+  "enunciado": "Na VPN, o pacote é criptografado e encapsulado com um cabeçalho adicional antes de atravessar a internet, sendo desencapsulado e descriptografado no destino, e a rede é chamada virtual porque se apoia em infraestrutura pública, e não em enlaces próprios.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O passo a passo é: criptografar (o pacote fica ilegível se interceptado), encapsular (ganha cabeçalho extra), atravessar a internet e, no destino, desencapsular e descriptografar. O termo virtual vem de o túnel ser lógico, montado sobre a rede pública. O caminho é público, mas o conteúdo segue protegido.",
+  "pegadinha": "Achar que virtual significa sem criptografia ou que a VPN usa linha dedicada.",
+  "conhecimento": "VPN = túnel lógico cifrado sobre a internet; virtual porque não usa cabo próprio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-13-1-01",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Antivírus e proteção do computador",
+  "subassunto": "Dois antimalwares ao mesmo tempo",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se os dois ficam ativos em tempo real; se ficam, há conflito, lentidão e desacordo, e a segurança cai.",
+  "enunciado": "Para reforçar a proteção de uma estação que trata dados sigilosos, um técnico instalou um segundo antimalware com proteção residente, ao lado do primeiro; o procedimento eleva a segurança, pois bases diferentes cobrem as lacunas uma da outra e reduzem os falsos negativos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Dois antimalwares residentes juntos diminuem a segurança: brigam pelos mesmos arquivos (conflito), varrem tudo em tempo real ao mesmo tempo (concorrência), discordam entre si e geram falsos positivos e negativos (desacordo) e gastam mais memória e processador. Para uma segunda opinião, usa-se uma ferramenta sob demanda, acionada de forma pontual e manual.",
+  "pegadinha": "A ideia de que duas bases somam proteção parece lógica, mas o desacordo entre elas aumenta justamente os falsos negativos e positivos.",
+  "conhecimento": "Um antimalware residente só; o segundo, se houver, roda sob demanda.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-13-1-02",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Antivírus e proteção do computador",
+  "subassunto": "Interceptação de comportamento",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o que dispara o bloqueio: se é a ação suspeita em curso, e não o nome do arquivo, trata-se de interceptação.",
+  "enunciado": "Um programa ausente de qualquer base de assinaturas começa a cifrar dezenas de arquivos do usuário em poucos segundos; uma proteção que vigia em tempo real chamadas sensíveis ao sistema pode interromper o processo mesmo sem reconhecer o programa, ao custo de mais recursos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A proteção de terceira geração não depende de saber quem é o programa: intercepta em tempo real ações suspeitas, como cifrar muitos arquivos de uma vez, e barra o processo pelo que ele faz. É útil contra ameaças novas, como o sequestro de dados, mas pesa mais no sistema e pode acusar falsos positivos.",
+  "pegadinha": "O fato de o programa não estar em nenhuma base induz a pensar que nada o detecta, mas a vigilância de ações não precisa de assinatura.",
+  "conhecimento": "Assinatura reconhece o conhecido; interceptação barra pelo comportamento, mesmo o desconhecido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-info-13-1-03",
+  "materia": "info",
+  "aula": "info-13",
+  "topico": "Firewall e redes seguras",
+  "subassunto": "NGFW e inspeção profunda",
+  "dificuldade": 5,
+  "raciocinio": "Separe as duas partes: ver o conteúdo explica barrar ataque em porta aberta; ser equipamento de rede explica não substituir o antivírus local.",
+  "enunciado": "Um firewall de próxima geração pode barrar um ataque que chega por uma porta liberada, pois analisa o conteúdo do tráfego e reconhece o aplicativo em uso mesmo em conexão segura; ainda assim, não dispensa o antivírus instalado em cada máquina da rede.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O NGFW vai além de porta e protocolo: faz inspeção profunda do conteúdo, controla aplicações, previne intrusões e usa bases atualizadas de ameaças. Por isso pega ataque escondido em porta permitida. Mesmo trazendo antimalware voltado para a rede, ele complementa, e não substitui, o antivírus de cada estação.",
+  "pegadinha": "A ressalva final parece contradizer a força do NGFW, mas é exatamente a regra: ele complementa a proteção das máquinas.",
+  "conhecimento": "NGFW inspeciona conteúdo e aplicação; o antivírus da estação continua necessário.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-12-1-01",
+  "materia": "penal",
+  "aula": "penal-12",
+  "topico": "Crimes contra a administração da Justiça e as finanças públicas",
+  "subassunto": "Evasão mediante violência",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte contra quem a violência foi dirigida.",
+  "enunciado": "O preso que, durante a madrugada, serra as grades da cela e foge sem encostar em ninguém comete o crime de evasão mediante violência, pois o tipo alcança a violência empregada contra coisa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 352 pune o preso que se evade ou tenta evadir-se usando violência contra a pessoa. A violência contra coisa, como serrar grades ou arrombar a porta, não basta. A fuga sem violência contra pessoa não é crime para o preso, que pode responder pelo dano e sofrer sanção disciplinar.",
+  "pegadinha": "O estrago na cela parece ser a violência exigida pelo tipo.",
+  "conhecimento": "Evasão (art. 352): só com violência contra a pessoa.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-penal-12-1-02",
   "materia": "penal",
   "aula": "penal-12",
@@ -5660,346 +6000,6 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "Defectivo é o verbo que não tem algumas formas. “Polir” e “sortir” têm todas, mas com mudança no radical: “polir” faz “pulo”, “pules”, “pule”; “sortir” (abastecer) faz “surto”, “surtes”. Também não são defectivos “caber”, “valer”, “rir” e “sacudir”.",
   "pegadinha": "Confundir verbo irregular com verbo defectivo.",
   "conhecimento": "Polir: pulo; sortir: surto. Irregulares, não defectivos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-06-1-19",
-  "materia": "pt",
-  "aula": "pt-05",
-  "topico": "Verbos irregulares e formas nominais",
-  "subassunto": "Valores do gerúndio",
-  "dificuldade": 5,
-  "raciocinio": "Desenvolva a oração com “como”, “quando” ou “se” e veja qual cabe.",
-  "enunciado": "Em “Sendo estreita a pista, a carreta não conseguiu manobrar”, a oração de gerúndio tem valor de causa e pode ser reescrita como “Como a pista era estreita”, sem alteração de sentido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Fora de locução, o gerúndio abre oração reduzida e pode indicar tempo, causa, condição, modo ou concessão. Aqui, a pista estreita explica por que a carreta não manobrou: causa. A forma desenvolvida “como a pista era estreita” mantém o sentido.",
-  "pegadinha": "Ler todo gerúndio como ação em curso.",
-  "conhecimento": "Gerúndio solto: tempo, causa, condição, modo ou concessão, conforme o contexto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-06-1-20",
-  "materia": "pt",
-  "aula": "pt-05",
-  "topico": "Verbos irregulares e formas nominais",
-  "subassunto": "Infinitivo pessoal no singular",
-  "dificuldade": 5,
-  "raciocinio": "Ponha o sujeito no plural e veja se o verbo flexiona.",
-  "enunciado": "Em “É importante ele revisar o laudo antes da audiência”, o infinitivo “revisar” é impessoal, pois está no singular e não se flexiona para concordar com nenhum sujeito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Infinitivo no singular não é sempre impessoal. Em “é importante ele revisar”, o verbo tem sujeito próprio, “ele”: é infinitivo pessoal, cuja forma na 3ª pessoa do singular coincide com a impessoal. Com “eles”, a flexão apareceria: “eles revisarem”.",
-  "pegadinha": "Classificar pela forma, sem procurar o sujeito.",
-  "conhecimento": "Infinitivo com sujeito próprio é pessoal, mesmo sem marca visível.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-06-1-21",
-  "materia": "pt",
-  "aula": "pt-05",
-  "topico": "Verbos irregulares e formas nominais",
-  "subassunto": "Gerúndio e oração com que",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se a ação ocorria no momento observado.",
-  "enunciado": "Em “O agente viu o condutor usando o celular” e “O agente viu o condutor que usa o celular”, a troca altera o sentido: a primeira indica flagrante da ação; a segunda, apenas um hábito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O gerúndio mostra a ação em curso no momento em que foi vista: o condutor estava usando o celular. A oração “que usa o celular” atribui ao condutor uma característica habitual, sem dizer que ele usava o aparelho naquele instante. As duas são corretas, com sentidos distintos.",
-  "pegadinha": "Tratar as duas construções como equivalentes.",
-  "conhecimento": "Gerúndio: ação em curso. Que + presente: hábito ou característica.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-06-1-22",
-  "materia": "pt",
-  "aula": "pt-05",
-  "topico": "Verbos irregulares e formas nominais",
-  "subassunto": "Particípio com valor de circunstância",
-  "dificuldade": 5,
-  "raciocinio": "Desenvolva com “embora” e com “porque” e veja qual mantém o sentido.",
-  "enunciado": "Em “Cercado pelas equipes, o suspeito não se rendeu”, o particípio expressa concessão, equivalendo a “mesmo cercado”, e não causa, como ocorreria se a rendição tivesse acontecido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Solto na frase, o particípio pode indicar tempo, condição, causa ou concessão. Aqui, o cerco seria motivo para a rendição, mas ela não ocorreu: há quebra de expectativa, ou seja, concessão (= embora estivesse cercado). Se o suspeito tivesse se rendido, o valor seria de causa.",
-  "pegadinha": "Ver causa em todo particípio que antecede a oração principal.",
-  "conhecimento": "Particípio solto: tempo, condição, causa ou concessão.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-06-1-23",
-  "materia": "pt",
-  "aula": "pt-05",
-  "topico": "Tempos do subjuntivo e modo imperativo",
-  "subassunto": "Como se",
-  "dificuldade": 5,
-  "raciocinio": "Troque por “estava” e veja se a ideia de hipótese some.",
-  "enunciado": "Em “O motorista seguia viagem como se a pista estivesse livre”, a locução “como se” introduz comparação com situação imaginada e leva o verbo ao imperfeito do subjuntivo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "“Como se” compara o fato real com algo apenas imaginado: a pista não estava livre, mas o motorista agia como se estivesse. Essa comparação hipotética pede o imperfeito do subjuntivo (“estivesse”), e não o indicativo (“estava”).",
-  "pegadinha": "Usar o indicativo depois de “como se”.",
-  "conhecimento": "“Como se” + imperfeito do subjuntivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-06-1-24",
-  "materia": "pt",
-  "aula": "pt-05",
-  "topico": "Tempos do subjuntivo e modo imperativo",
-  "subassunto": "Indicativo e subjuntivo",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se os motoristas já são conhecidos ou se são exigência.",
-  "enunciado": "Nos anúncios “A transportadora procura motoristas que têm habilitação especial” e “A transportadora procura motoristas que tenham habilitação especial”, a troca de modo não altera o sentido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Com o indicativo (“têm”), fala-se de motoristas que existem e já têm a habilitação. Com o subjuntivo (“tenham”), a habilitação vira requisito: procura-se quem a tenha, sem saber se essas pessoas existem. As duas são corretas, mas o sentido muda.",
-  "pegadinha": "Achar que a troca de modo é só questão de estilo.",
-  "conhecimento": "Indicativo: fato existente. Subjuntivo: requisito ou hipótese.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-06-1-25",
-  "materia": "pt",
-  "aula": "pt-05",
-  "topico": "Tempos do subjuntivo e modo imperativo",
-  "subassunto": "Imperativo e subjuntivo",
-  "dificuldade": 5,
-  "raciocinio": "Veja se há ordem ou se uma conjunção puxa o verbo.",
-  "enunciado": "Em “Apresente os documentos, senhor” e “Embora o condutor apresente os documentos, será autuado”, a forma “apresente” é a mesma, mas só na primeira frase está no imperativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O imperativo de “você” e de “o senhor” usa a forma do presente do subjuntivo. Na primeira frase, há ordem dirigida ao condutor: imperativo. Na segunda, a forma é puxada pela conjunção “embora”: presente do subjuntivo. A forma é igual; o papel é diferente.",
-  "pegadinha": "Classificar pela aparência da forma, sem olhar a função.",
-  "conhecimento": "Mesma forma: ordem = imperativo; depois de conjunção = subjuntivo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-01",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Frase nominal e período",
-  "dificuldade": 5,
-  "raciocinio": "Separe os avisos e procure verbos em cada um.",
-  "enunciado": "“Risco de queda de barreiras. Há desvios nos dois sentidos. Tráfego lento na serra.” Das três frases do boletim, apenas a segunda constitui período.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “há”, que equivale a “existem”. Há verbo nos outros avisos? “Queda” e “tráfego” dão nome a fatos. Os dois avisos têm sentido completo sem verbo e são frases nominais. Só o aviso central tem oração e forma período.",
-  "pegadinha": "Um nome de ação pode parecer verbo.",
-  "conhecimento": "Uma frase nominal transmite uma mensagem sem formar oração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-02",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Limites da oração",
-  "dificuldade": 5,
-  "raciocinio": "Isole o trecho entre o nome e o verbo da declaração principal.",
-  "enunciado": "Em “O sinal que a antena captou durante a madrugada desapareceu ao meio-dia”, o segmento “que a antena captou durante a madrugada” constitui, por si só, um período simples.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os verbos são “captou” e “desapareceu”. Que sinal desapareceu? O trecho com “captou” identifica esse sinal. É uma oração dentro do período composto e depende do restante para completar a mensagem.",
-  "pegadinha": "Um trecho com verbo pode depender do que ficou fora dele.",
-  "conhecimento": "Uma oração pode integrar uma frase sem constituir sozinha um período.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-03",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Ordem indireta com complemento antecipado",
-  "dificuldade": 5,
-  "raciocinio": "Recoloque depois do verbo aquilo que foi examinado.",
-  "enunciado": "Em “Essas imagens os peritos examinaram durante a vistoria”, a posição de “os peritos” imediatamente antes de “examinaram” permite classificar a oração como de ordem direta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “examinaram”. Quem examinou o quê? Os peritos examinaram essas imagens. O complemento, que indica o que eles examinaram, veio primeiro e tornou a ordem indireta.",
-  "pegadinha": "O sujeito está junto do verbo, mas outro termo saiu da posição habitual.",
-  "conhecimento": "Na ordem direta, o complemento verbal vem depois do verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-04",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Locução verbal e infinitivo",
-  "dificuldade": 5,
-  "raciocinio": "Verifique quais formas exprimem juntas uma ação e qual indica a finalidade.",
-  "enunciado": "Em “Para estimar a idade das árvores, a equipe tem recolhido amostras de madeira”, contam-se apenas duas orações no período composto por subordinação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Procure “estimar” e “tem recolhido”. Para que a equipe tem recolhido amostras? “Para estimar a idade das árvores” indica a finalidade da coleta e depende dela. “Tem recolhido” é uma locução verbal, duas formas que funcionam como um só verbo.",
-  "pegadinha": "Os três verbos escritos não têm o mesmo peso na contagem.",
-  "conhecimento": "Uma locução conta como um verbo e um infinitivo que indica finalidade pode formar outra oração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-05",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Período simples e termos em série",
-  "dificuldade": 5,
-  "raciocinio": "Examine o que cada ocorrência de “e” une.",
-  "enunciado": "“O ruído dos motores e a vibração das janelas impediam o descanso dos moradores e a gravação das entrevistas.” O trecho constitui um período simples em ordem direta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O único verbo é “impediam”. O que impedia o descanso e a gravação? O ruído e a vibração formam o sujeito, que vem antes do verbo. O descanso e a gravação vêm depois do verbo, na mesma oração.",
-  "pegadinha": "A repetição de “e” sugere mais de uma oração.",
-  "conhecimento": "Vários termos podem ocupar juntos a mesma posição na ordem direta de uma única oração.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-06",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Período composto por coordenação",
-  "dificuldade": 5,
-  "raciocinio": "Confira se a repetição do agente reduz o número de ações verbais.",
-  "enunciado": "“Deixei o veículo no pátio, apresentei os documentos ao fiscal e aguardei a liberação.” O relato constitui uma única frase verbal formada por duas orações.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “deixei”, “apresentei” e “aguardei”. Quem realiza as três ações? A mesma pessoa, identificada como “eu”. Cada verbo forma uma oração independente, de modo que há três orações coordenadas na mesma frase.",
-  "pegadinha": "A pessoa que fala aparece nas três ações sem repetir “eu”.",
-  "conhecimento": "Verbos independentes com o mesmo sujeito podem formar orações distintas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-07",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Período misto com oração intercalada",
-  "dificuldade": 5,
-  "raciocinio": "Retire mentalmente o trecho que caracteriza a ponte e examine as duas declarações restantes.",
-  "enunciado": "“A ponte que liga as comunidades resistiu ao temporal e o transporte escolar voltou ao horário habitual.” A supressão de “que liga as comunidades” converteria o período misto em composto por coordenação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “liga”, “resistiu” e “voltou”. Qual trecho identifica a ponte? A oração com “liga” depende do nome “ponte”. Sem ela, restam duas declarações independentes unidas por “e”.",
-  "pegadinha": "A oração dependente aparece dentro da primeira declaração.",
-  "conhecimento": "O período misto reúne subordinação e coordenação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-08",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Ordem direta e sujeito posposto",
-  "dificuldade": 5,
-  "raciocinio": "Descubra o que surgiu e teste a posição desse grupo no fim da oração.",
-  "enunciado": "Em “No verso do recibo surgiram duas assinaturas”, bastaria deslocar “No verso do recibo” para o final da oração para restabelecer a ordem direta.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ache “surgiram”. O que surgiu? Duas assinaturas. Com a mudança proposta, o verbo ainda viria antes do sujeito. A ordem direta seria “Duas assinaturas surgiram no verso do recibo”.",
-  "pegadinha": "Há duas diferenças em relação à ordem direta.",
-  "conhecimento": "Na ordem direta, o sujeito expresso antecede o verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-09",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Subordinação em sequência",
-  "dificuldade": 5,
-  "raciocinio": "Observe a ligação da última oração com o nome imediatamente anterior.",
-  "enunciado": "“A pesquisadora confirmou que o arquivo contém as cartas que faltavam.” O período, constituído de três orações, classifica-se como misto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os verbos são “confirmou”, “contém” e “faltavam”. O que a pesquisadora confirmou? A parte iniciada pelo primeiro “que” completa “confirmou”. A última oração identifica as cartas. As duas relações são de subordinação, pois uma parte exerce função dentro de outra.",
-  "pegadinha": "Três orações podem estar ligadas pelo mesmo tipo de relação.",
-  "conhecimento": "A classificação como misto exige que também haja coordenação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-10",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Frase, oração e período",
-  "subassunto": "Oração com particípio",
-  "dificuldade": 5,
-  "raciocinio": "Desenvolva o trecho inicial com “depois que” e reconte os grupos verbais.",
-  "enunciado": "“Encerrada a transmissão, os ouvintes souberam que o debate havia durado a tarde inteira.” O período contém três orações, a primeira das quais termina em “transmissão”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “encerrada”, “souberam” e “havia durado”. Quando os ouvintes souberam da duração do debate? “Encerrada a transmissão” equivale a “depois que a transmissão terminou” e forma uma oração. “Souberam” e a locução “havia durado” formam as outras duas.",
-  "pegadinha": "Uma forma verbal sem marca de pessoa também pode organizar uma oração.",
-  "conhecimento": "O particípio pode formar oração própria quando expressa um fato com sujeito próprio.",
   "origem": "inedita"
  }
 ];

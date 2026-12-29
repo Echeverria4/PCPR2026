@@ -3,6 +3,346 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_12: QuestaoCurso[] = [
  {
+  "id": "mn-pt-06-1-19",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Valores do gerúndio",
+  "dificuldade": 5,
+  "raciocinio": "Desenvolva a oração com “como”, “quando” ou “se” e veja qual cabe.",
+  "enunciado": "Em “Sendo estreita a pista, a carreta não conseguiu manobrar”, a oração de gerúndio tem valor de causa e pode ser reescrita como “Como a pista era estreita”, sem alteração de sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Fora de locução, o gerúndio abre oração reduzida e pode indicar tempo, causa, condição, modo ou concessão. Aqui, a pista estreita explica por que a carreta não manobrou: causa. A forma desenvolvida “como a pista era estreita” mantém o sentido.",
+  "pegadinha": "Ler todo gerúndio como ação em curso.",
+  "conhecimento": "Gerúndio solto: tempo, causa, condição, modo ou concessão, conforme o contexto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-20",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Infinitivo pessoal no singular",
+  "dificuldade": 5,
+  "raciocinio": "Ponha o sujeito no plural e veja se o verbo flexiona.",
+  "enunciado": "Em “É importante ele revisar o laudo antes da audiência”, o infinitivo “revisar” é impessoal, pois está no singular e não se flexiona para concordar com nenhum sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Infinitivo no singular não é sempre impessoal. Em “é importante ele revisar”, o verbo tem sujeito próprio, “ele”: é infinitivo pessoal, cuja forma na 3ª pessoa do singular coincide com a impessoal. Com “eles”, a flexão apareceria: “eles revisarem”.",
+  "pegadinha": "Classificar pela forma, sem procurar o sujeito.",
+  "conhecimento": "Infinitivo com sujeito próprio é pessoal, mesmo sem marca visível.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-21",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Gerúndio e oração com que",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se a ação ocorria no momento observado.",
+  "enunciado": "Em “O agente viu o condutor usando o celular” e “O agente viu o condutor que usa o celular”, a troca altera o sentido: a primeira indica flagrante da ação; a segunda, apenas um hábito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O gerúndio mostra a ação em curso no momento em que foi vista: o condutor estava usando o celular. A oração “que usa o celular” atribui ao condutor uma característica habitual, sem dizer que ele usava o aparelho naquele instante. As duas são corretas, com sentidos distintos.",
+  "pegadinha": "Tratar as duas construções como equivalentes.",
+  "conhecimento": "Gerúndio: ação em curso. Que + presente: hábito ou característica.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-22",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Verbos irregulares e formas nominais",
+  "subassunto": "Particípio com valor de circunstância",
+  "dificuldade": 5,
+  "raciocinio": "Desenvolva com “embora” e com “porque” e veja qual mantém o sentido.",
+  "enunciado": "Em “Cercado pelas equipes, o suspeito não se rendeu”, o particípio expressa concessão, equivalendo a “mesmo cercado”, e não causa, como ocorreria se a rendição tivesse acontecido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Solto na frase, o particípio pode indicar tempo, condição, causa ou concessão. Aqui, o cerco seria motivo para a rendição, mas ela não ocorreu: há quebra de expectativa, ou seja, concessão (= embora estivesse cercado). Se o suspeito tivesse se rendido, o valor seria de causa.",
+  "pegadinha": "Ver causa em todo particípio que antecede a oração principal.",
+  "conhecimento": "Particípio solto: tempo, condição, causa ou concessão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-23",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Tempos do subjuntivo e modo imperativo",
+  "subassunto": "Como se",
+  "dificuldade": 5,
+  "raciocinio": "Troque por “estava” e veja se a ideia de hipótese some.",
+  "enunciado": "Em “O motorista seguia viagem como se a pista estivesse livre”, a locução “como se” introduz comparação com situação imaginada e leva o verbo ao imperfeito do subjuntivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "“Como se” compara o fato real com algo apenas imaginado: a pista não estava livre, mas o motorista agia como se estivesse. Essa comparação hipotética pede o imperfeito do subjuntivo (“estivesse”), e não o indicativo (“estava”).",
+  "pegadinha": "Usar o indicativo depois de “como se”.",
+  "conhecimento": "“Como se” + imperfeito do subjuntivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-24",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Tempos do subjuntivo e modo imperativo",
+  "subassunto": "Indicativo e subjuntivo",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se os motoristas já são conhecidos ou se são exigência.",
+  "enunciado": "Nos anúncios “A transportadora procura motoristas que têm habilitação especial” e “A transportadora procura motoristas que tenham habilitação especial”, a troca de modo não altera o sentido.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Com o indicativo (“têm”), fala-se de motoristas que existem e já têm a habilitação. Com o subjuntivo (“tenham”), a habilitação vira requisito: procura-se quem a tenha, sem saber se essas pessoas existem. As duas são corretas, mas o sentido muda.",
+  "pegadinha": "Achar que a troca de modo é só questão de estilo.",
+  "conhecimento": "Indicativo: fato existente. Subjuntivo: requisito ou hipótese.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-06-1-25",
+  "materia": "pt",
+  "aula": "pt-05",
+  "topico": "Tempos do subjuntivo e modo imperativo",
+  "subassunto": "Imperativo e subjuntivo",
+  "dificuldade": 5,
+  "raciocinio": "Veja se há ordem ou se uma conjunção puxa o verbo.",
+  "enunciado": "Em “Apresente os documentos, senhor” e “Embora o condutor apresente os documentos, será autuado”, a forma “apresente” é a mesma, mas só na primeira frase está no imperativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O imperativo de “você” e de “o senhor” usa a forma do presente do subjuntivo. Na primeira frase, há ordem dirigida ao condutor: imperativo. Na segunda, a forma é puxada pela conjunção “embora”: presente do subjuntivo. A forma é igual; o papel é diferente.",
+  "pegadinha": "Classificar pela aparência da forma, sem olhar a função.",
+  "conhecimento": "Mesma forma: ordem = imperativo; depois de conjunção = subjuntivo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-01",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Frase nominal e período",
+  "dificuldade": 5,
+  "raciocinio": "Separe os avisos e procure verbos em cada um.",
+  "enunciado": "“Risco de queda de barreiras. Há desvios nos dois sentidos. Tráfego lento na serra.” Das três frases do boletim, apenas a segunda constitui período.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “há”, que equivale a “existem”. Há verbo nos outros avisos? “Queda” e “tráfego” dão nome a fatos. Os dois avisos têm sentido completo sem verbo e são frases nominais. Só o aviso central tem oração e forma período.",
+  "pegadinha": "Um nome de ação pode parecer verbo.",
+  "conhecimento": "Uma frase nominal transmite uma mensagem sem formar oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-02",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Limites da oração",
+  "dificuldade": 5,
+  "raciocinio": "Isole o trecho entre o nome e o verbo da declaração principal.",
+  "enunciado": "Em “O sinal que a antena captou durante a madrugada desapareceu ao meio-dia”, o segmento “que a antena captou durante a madrugada” constitui, por si só, um período simples.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os verbos são “captou” e “desapareceu”. Que sinal desapareceu? O trecho com “captou” identifica esse sinal. É uma oração dentro do período composto e depende do restante para completar a mensagem.",
+  "pegadinha": "Um trecho com verbo pode depender do que ficou fora dele.",
+  "conhecimento": "Uma oração pode integrar uma frase sem constituir sozinha um período.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-03",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Ordem indireta com complemento antecipado",
+  "dificuldade": 5,
+  "raciocinio": "Recoloque depois do verbo aquilo que foi examinado.",
+  "enunciado": "Em “Essas imagens os peritos examinaram durante a vistoria”, a posição de “os peritos” imediatamente antes de “examinaram” permite classificar a oração como de ordem direta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “examinaram”. Quem examinou o quê? Os peritos examinaram essas imagens. O complemento, que indica o que eles examinaram, veio primeiro e tornou a ordem indireta.",
+  "pegadinha": "O sujeito está junto do verbo, mas outro termo saiu da posição habitual.",
+  "conhecimento": "Na ordem direta, o complemento verbal vem depois do verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-04",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Locução verbal e infinitivo",
+  "dificuldade": 5,
+  "raciocinio": "Verifique quais formas exprimem juntas uma ação e qual indica a finalidade.",
+  "enunciado": "Em “Para estimar a idade das árvores, a equipe tem recolhido amostras de madeira”, contam-se apenas duas orações no período composto por subordinação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Procure “estimar” e “tem recolhido”. Para que a equipe tem recolhido amostras? “Para estimar a idade das árvores” indica a finalidade da coleta e depende dela. “Tem recolhido” é uma locução verbal, duas formas que funcionam como um só verbo.",
+  "pegadinha": "Os três verbos escritos não têm o mesmo peso na contagem.",
+  "conhecimento": "Uma locução conta como um verbo e um infinitivo que indica finalidade pode formar outra oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-05",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Período simples e termos em série",
+  "dificuldade": 5,
+  "raciocinio": "Examine o que cada ocorrência de “e” une.",
+  "enunciado": "“O ruído dos motores e a vibração das janelas impediam o descanso dos moradores e a gravação das entrevistas.” O trecho constitui um período simples em ordem direta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O único verbo é “impediam”. O que impedia o descanso e a gravação? O ruído e a vibração formam o sujeito, que vem antes do verbo. O descanso e a gravação vêm depois do verbo, na mesma oração.",
+  "pegadinha": "A repetição de “e” sugere mais de uma oração.",
+  "conhecimento": "Vários termos podem ocupar juntos a mesma posição na ordem direta de uma única oração.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-06",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Período composto por coordenação",
+  "dificuldade": 5,
+  "raciocinio": "Confira se a repetição do agente reduz o número de ações verbais.",
+  "enunciado": "“Deixei o veículo no pátio, apresentei os documentos ao fiscal e aguardei a liberação.” O relato constitui uma única frase verbal formada por duas orações.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Encontre “deixei”, “apresentei” e “aguardei”. Quem realiza as três ações? A mesma pessoa, identificada como “eu”. Cada verbo forma uma oração independente, de modo que há três orações coordenadas na mesma frase.",
+  "pegadinha": "A pessoa que fala aparece nas três ações sem repetir “eu”.",
+  "conhecimento": "Verbos independentes com o mesmo sujeito podem formar orações distintas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-07",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Período misto com oração intercalada",
+  "dificuldade": 5,
+  "raciocinio": "Retire mentalmente o trecho que caracteriza a ponte e examine as duas declarações restantes.",
+  "enunciado": "“A ponte que liga as comunidades resistiu ao temporal e o transporte escolar voltou ao horário habitual.” A supressão de “que liga as comunidades” converteria o período misto em composto por coordenação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “liga”, “resistiu” e “voltou”. Qual trecho identifica a ponte? A oração com “liga” depende do nome “ponte”. Sem ela, restam duas declarações independentes unidas por “e”.",
+  "pegadinha": "A oração dependente aparece dentro da primeira declaração.",
+  "conhecimento": "O período misto reúne subordinação e coordenação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-08",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Ordem direta e sujeito posposto",
+  "dificuldade": 5,
+  "raciocinio": "Descubra o que surgiu e teste a posição desse grupo no fim da oração.",
+  "enunciado": "Em “No verso do recibo surgiram duas assinaturas”, bastaria deslocar “No verso do recibo” para o final da oração para restabelecer a ordem direta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ache “surgiram”. O que surgiu? Duas assinaturas. Com a mudança proposta, o verbo ainda viria antes do sujeito. A ordem direta seria “Duas assinaturas surgiram no verso do recibo”.",
+  "pegadinha": "Há duas diferenças em relação à ordem direta.",
+  "conhecimento": "Na ordem direta, o sujeito expresso antecede o verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-09",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Subordinação em sequência",
+  "dificuldade": 5,
+  "raciocinio": "Observe a ligação da última oração com o nome imediatamente anterior.",
+  "enunciado": "“A pesquisadora confirmou que o arquivo contém as cartas que faltavam.” O período, constituído de três orações, classifica-se como misto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os verbos são “confirmou”, “contém” e “faltavam”. O que a pesquisadora confirmou? A parte iniciada pelo primeiro “que” completa “confirmou”. A última oração identifica as cartas. As duas relações são de subordinação, pois uma parte exerce função dentro de outra.",
+  "pegadinha": "Três orações podem estar ligadas pelo mesmo tipo de relação.",
+  "conhecimento": "A classificação como misto exige que também haja coordenação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-10",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Frase, oração e período",
+  "subassunto": "Oração com particípio",
+  "dificuldade": 5,
+  "raciocinio": "Desenvolva o trecho inicial com “depois que” e reconte os grupos verbais.",
+  "enunciado": "“Encerrada a transmissão, os ouvintes souberam que o debate havia durado a tarde inteira.” O período contém três orações, a primeira das quais termina em “transmissão”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “encerrada”, “souberam” e “havia durado”. Quando os ouvintes souberam da duração do debate? “Encerrada a transmissão” equivale a “depois que a transmissão terminou” e forma uma oração. “Souberam” e a locução “havia durado” formam as outras duas.",
+  "pegadinha": "Uma forma verbal sem marca de pessoa também pode organizar uma oração.",
+  "conhecimento": "O particípio pode formar oração própria quando expressa um fato com sujeito próprio.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-08-1-11",
   "materia": "pt",
   "aula": "pt-08",
@@ -5660,346 +6000,6 @@ export const FX_12: QuestaoCurso[] = [
   "explicacao": "Ideia: Imagine uma caixa de fichas que aceita envelopes com números soltos. Um envelope contendo outro envelope traz um objeto de tipo diferente.\nRegra: Para B estar contido em P(A), cada elemento de B deve ser um subconjunto de A. O vazio serve, assim como {2, 5}. Já {{8}} tem como único elemento o conjunto {8}. Em A aparece o número 8, mas não o conjunto {8}. Logo, {{8}} fica fora de P(A). Além disso, B não é subconjunto de A, pois ∅ não aparece em A.\nConclusão: A segunda afirmação é verdadeira. A inclusão inicial falha por causa de uma camada extra de chaves em {{8}}.\nRegra rápida: Para testar inclusão em P(A), examine os elementos de cada conjunto candidato.",
   "pegadinha": "Abrir duas camadas de chaves de uma vez transforma {8} em 8.",
   "conhecimento": "Uma coleção está contida em P(A) quando cada membro dela é subconjunto de A.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-17-1-20",
-  "materia": "rlm",
-  "aula": "rlm-01",
-  "topico": "Conjuntos: pertinência, inclusão e partes",
-  "subassunto": "Conjunto das partes aplicado duas vezes",
-  "dificuldade": 5,
-  "raciocinio": "Liste os subconjuntos antes de passar à segunda aplicação.",
-  "enunciado": "Se A = {∅} e P indica o conjunto das partes, então P(P(A)) possui exatamente quatro elementos, entre os quais figuram o próprio A e o conjunto {A}.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Uma pasta vazia ainda conta como um objeto na gaveta. Ao fazer uma lista de escolhas, levar essa pasta é diferente de sair sem nada.\nFórmula: P(X) reúne todos os subconjuntos de X. Com n elementos distintos, há 2ⁿ escolhas, pois cada elemento pode entrar ou ficar fora. Aqui n é uma contagem sem unidade.\nPasso 1: A tem um elemento, o vazio. Há 2¹ = 2 escolhas. Assim, P(A) = {∅, A}.\nPasso 2: Agora há dois elementos disponíveis. O total passa a 2² = 2 × 2 = 4.\nPasso 3: Liste as escolhas de P(A). São ∅, {∅}, {A} e {∅, A}. Como {∅} = A, aparecem A e {A}.\nConclusão: Os quatro elementos incluem os dois conjuntos indicados. A afirmação procede.\nRegra rápida: A cada aplicação de P, use como ponto de partida a coleção obtida na etapa anterior.",
-  "pegadinha": "Confundir A com o vazio reduz a contagem desde o início.",
-  "conhecimento": "O conjunto das partes de uma coleção unitária tem dois elementos e o das partes desse resultado tem quatro.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-17-1-21",
-  "materia": "rlm",
-  "aula": "rlm-01",
-  "topico": "Conjuntos: pertinência, inclusão e partes",
-  "subassunto": "Subconjuntos com inclusão e exclusão obrigatórias",
-  "dificuldade": 5,
-  "raciocinio": "Retire das escolhas livres os equipamentos com destino fixado.",
-  "enunciado": "Entre oito equipamentos distintos, um kit deve incluir os dois rádios, excluir a única câmera e conter ao menos um equipamento além dos rádios. Nessas condições, há exatamente 31 kits possíveis.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Ao arrumar uma mala, deixe dentro o uniforme obrigatório e guarde em casa o objeto proibido. Só as demais peças geram escolhas.\nFórmula: Para n objetos livres, existem 2ⁿ subconjuntos. Cada objeto entra ou fica fora. A letra n conta objetos, sem unidade de medida. As escolhas já impostas não duplicam as possibilidades.\nPasso 1: Separe os dois rádios e a câmera. Sobram 8 − 2 − 1 = 5 equipamentos livres.\nPasso 2: Conte as seleções desses cinco. São 2⁵ = 2 × 2 × 2 × 2 × 2 = 32.\nPasso 3: Exclua a seleção vazia dos extras, que deixaria só os rádios. Restam 32 − 1 = 31 kits.\nConclusão: O total de 31 kits corresponde ao indicado.\nRegra rápida: Conte as decisões livres e desconte as seleções proibidas.",
-  "pegadinha": "O kit com os dois rádios é não vazio, mas ainda viola a exigência de um extra.",
-  "conhecimento": "Fixar a presença ou a ausência de um elemento elimina uma escolha binária.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-17-1-22",
-  "materia": "rlm",
-  "aula": "rlm-01",
-  "topico": "Conjuntos: pertinência, inclusão e partes",
-  "subassunto": "Recuperação de elementos pela lista de subconjuntos",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se a lista inclui subconjuntos formados por combinações dos elementos exigidos.",
-  "enunciado": "Um conjunto A tem exatamente oito subconjuntos. Se {3, 6} e {6, 9} pertencem ao conjunto das partes de A, então, entre os subconjuntos próprios de A, exatamente dois contêm o elemento 6.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense em uma gaveta com divisórias. Duas fotografias podem mostrar parte do conteúdo e ainda deixar de fora uma forma de separá-lo.\nFórmula: Um conjunto com n elementos tem 2ⁿ subconjuntos. A letra n conta elementos, sem unidade. Um subconjunto próprio exclui o conjunto inteiro. O total dado permite recuperar n.\nPasso 1: Como 8 = 2 × 2 × 2 = 2³, A tem três elementos.\nPasso 2: Os dois subconjuntos informados exigem 3, 6 e 9. As três vagas ficam preenchidas. Logo, A = {3, 6, 9}.\nPasso 3: Mantendo 6, as escolhas são {6}, {3, 6}, {6, 9} e {3, 6, 9}. Retire o próprio A. Sobram 4 − 1 = 3.\nConclusão: Há três subconjuntos próprios com 6. O total dois deixa de fora o conjunto unitário {6}.\nRegra rápida: Ao listar subconjuntos que contêm certo elemento, comece por ele sozinho.",
-  "pegadinha": "Os dois pares citados parecem esgotar os subconjuntos próprios que contêm 6.",
-  "conhecimento": "Todo elemento de um conjunto com mais de um elemento forma sozinho um subconjunto próprio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-17-1-23",
-  "materia": "rlm",
-  "aula": "rlm-03",
-  "topico": "Potenciação, radiciação e expressões",
-  "subassunto": "Racionalização e cancelamento",
-  "dificuldade": 5,
-  "raciocinio": "Multiplique cada fração pelo conjugado adequado e compare os termos restantes.",
-  "enunciado": "Ao se efetuar a diferença 6 ÷ (√7 − 1) − 6 ÷ (√7 + 1), obtém-se o mesmo resultado que ao se calcular a raiz cúbica de 8.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense em duas compras com um produto em comum. Ao comparar os totais, o preço desse produto desaparece da diferença.\nFórmula: A identidade (a − b) × (a + b) = a² − b² elimina a raiz do denominador. Aqui a = √7 e b = 1 são números sem unidade. Multiplicar em cima e embaixo pelo mesmo fator preserva a fração.\nPasso 1: Calcule o produto dos denominadores. (√7 − 1) × (√7 + 1) = 7 − 1 = 6.\nPasso 2: Na primeira fração, use √7 + 1. O resultado é 6 × (√7 + 1) ÷ 6 = √7 + 1.\nPasso 3: Na segunda, use √7 − 1. O resultado é 6 × (√7 − 1) ÷ 6 = √7 − 1.\nPasso 4: Subtraia os blocos. (√7 + 1) − (√7 − 1) = √7 + 1 − √7 + 1 = 2.\nConclusão: Como 2³ = 2 × 2 × 2 = 8, temos ∛8 = 2. Os resultados coincidem.\nRegra rápida: Ao subtrair um bloco, inverta o sinal de cada termo dele.",
-  "pegadinha": "O sinal de menos também atinge o termo −1 da segunda fração.",
-  "conhecimento": "O produto de duas expressões conjugadas é uma diferença de quadrados.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-17-1-24",
-  "materia": "rlm",
-  "aula": "rlm-03",
-  "topico": "Potenciação, radiciação e expressões",
-  "subassunto": "Raízes sucessivas de uma fração",
-  "dificuldade": 5,
-  "raciocinio": "Determine o índice da raiz composta antes de aplicar o expoente negativo.",
-  "enunciado": "Ao atribuir a x o valor 1/1024, o resultado da expressão (√(∛x))⁻³ é igual a 64, considerando-se as raízes reais positivas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Imagine desmanchar duas etapas de embalagem. Se cada caixa tem dois pacotes e cada pacote tem três peças, uma caixa reúne seis peças.\nFórmula: A raiz quadrada da raiz cúbica equivale à raiz de índice 2 × 3 = 6. O expoente −3 inverte a base e eleva ao cubo. Aqui x é uma fração sem unidade.\nPasso 1: Escreva a raiz composta como potência. √(∛x) = x elevado a 1/6.\nPasso 2: Multiplique os expoentes. (1/6) × (−3) = −3/6 = −1/2. O resultado é 1 ÷ √x.\nPasso 3: Substitua x. A raiz de 1/1024 é 1/32, pois 32² = 32 × 32 = 1024. Assim, 1 ÷ (1/32) = 32.\nConclusão: O resultado é 32. O valor 64 surge ao somar os índices, obtendo 2 + 3 = 5. Nesse caso, a quinta raiz de 1/1024 seria 1/4 e (1/4)⁻³ = 4³ = 64.\nRegra rápida: Em raízes encaixadas, multiplique os índices.",
-  "pegadinha": "Somar os índices produz uma raiz quinta no lugar da sexta.",
-  "conhecimento": "Uma raiz de outra raiz positiva tem índice igual ao produto dos índices.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-17-1-25",
-  "materia": "rlm",
-  "aula": "rlm-03",
-  "topico": "Potenciação, radiciação e expressões",
-  "subassunto": "Reagrupamento de potências de base dois",
-  "dificuldade": 5,
-  "raciocinio": "Junte parcelas de mesmo valor até que todos os expoentes sejam distintos.",
-  "enunciado": "Um arquivo ocupa 2⁹ + 3 × 2⁸ + 2⁷ + 2⁷ unidades de memória. Na decomposição desse total em soma de potências de 2 com expoentes inteiros não negativos distintos, a menor parcela é 2⁹.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Ao trocar duas moedas de mesmo valor por uma que vale o dobro, o saldo se conserva. As parcelas iguais podem ser agrupadas do mesmo jeito.\nFórmula: Para um expoente inteiro n, somar duas parcelas 2ⁿ produz 2 × 2ⁿ, a potência seguinte. O expoente n não tem unidade. Cada parcela mede unidades de memória.\nPasso 1: Agrupe as duas últimas parcelas. 2⁷ + 2⁷ = 2 × 128 = 256 = 2⁸.\nPasso 2: Junte essa parcela às três de mesmo valor. 3 × 2⁸ + 2⁸ = 4 × 2⁸ = 2² × 2⁸ = 2¹⁰.\nPasso 3: Recupere a parcela inicial. O total é 2⁹ + 2¹⁰ = 512 + 1.024 = 1.536 unidades de memória.\nConclusão: Os expoentes distintos são 9 e 10. A menor parcela é mesmo 2⁹, equivalente a 512 unidades.\nRegra rápida: Agrupe parcelas iguais até que cada potência apareça uma única vez.",
-  "pegadinha": "A menor potência da escrita inicial desaparece quando as parcelas iguais são reunidas.",
-  "conhecimento": "Cada inteiro positivo tem uma única decomposição em potências distintas de 2 com expoentes inteiros não negativos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-01",
-  "materia": "rlm",
-  "aula": "rlm-20",
-  "topico": "Média",
-  "subassunto": "Reconstrução de dois dias pela média móvel",
-  "dificuldade": 5,
-  "raciocinio": "Identifique os dois dias que saíram da janela e os dois que entraram.",
-  "enunciado": "A média diária de abordagens de segunda a sexta-feira foi 36 e a de quarta-feira a domingo da mesma semana foi 39. Se houve 46 abordagens no sábado, 42 no domingo e 35 na terça-feira, então houve 38 abordagens na segunda-feira.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense em um quadro com cinco espaços para os totais diários. Ao avançar dois dias, você apaga duas anotações e escreve duas novas.\nFórmula: S = 5 × M. S é a soma das abordagens e M é a média em abordagens por dia. Cada quadro cobre cinco dias.\nPasso 1: De segunda a sexta, houve 5 × 36 = 180 abordagens. De quarta a domingo, 5 × 39 = 195.\nPasso 2: Os três dias comuns se compensam. A soma aumentou em 195 − 180 = 15 abordagens.\nPasso 3: Entraram 46 + 42 = 88 abordagens. Saíram, portanto, 88 − 15 = 73.\nPasso 4: Desconte a terça-feira do total que saiu. Na segunda houve 73 − 35 = 38 abordagens.\nConclusão: As 38 abordagens de segunda-feira confirmam a afirmação.\nRegra rápida: Compare as somas das janelas e descarte os dias comuns.",
-  "pegadinha": "A variação de três unidades ocorre na média diária.",
-  "conhecimento": "A mudança na soma é igual ao total que entra menos o total que sai.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-02",
-  "materia": "rlm",
-  "aula": "rlm-22",
-  "topico": "Moda",
-  "subassunto": "Correção mínima para inverter a moda",
-  "dificuldade": 5,
-  "raciocinio": "Acompanhe a perda de uma ocorrência e o ganho de outra a cada correção.",
-  "enunciado": "Em 40 fichas de socorro, a causa registrada foi pane elétrica em 19, pneu furado em 13 e falta de combustível nas demais. Para que pneu furado passe a ser a única moda, o mínimo de fichas a reclassificar de pane elétrica para pneu furado é três.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Ao transferir uma bola de uma caixa para outra, a mais cheia perde uma e a mais vazia ganha uma. A distância entre as duas contagens cai de dois em dois.\nFórmula: Após k trocas, as contagens são 19 − k e 13 + k. A letra k indica o número de fichas corrigidas. A moda única exige liderança sem empate.\nPasso 1: A terceira causa tem 40 − 19 − 13 = 8 fichas e fica inalterada.\nPasso 2: Com três trocas, as contagens ficam em 19 − 3 = 16 e 13 + 3 = 16. Antes disso, pane elétrica ainda lidera.\nPasso 3: Com quatro, ficam em 19 − 4 = 15 e 13 + 4 = 17. A terceira causa segue com 8.\nConclusão: O mínimo é quatro. O valor três encerra a vantagem inicial, mas produz duas modas.\nRegra rápida: Para obter moda única, ultrapasse a maior contagem rival.",
-  "pegadinha": "O empate já inclui a nova categoria entre as modas.",
-  "conhecimento": "Uma distribuição tem moda única quando um valor supera todos os demais em frequência.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-03",
-  "materia": "rlm",
-  "aula": "rlm-22",
-  "topico": "Moda",
-  "subassunto": "Moda na reunião de dois levantamentos",
-  "dificuldade": 5,
-  "raciocinio": "Some as frequências de cada tipo de carga nos dois turnos.",
-  "enunciado": "Pela manhã, registraram-se 18 cargas de grãos, 15 de frutas e 6 de madeira. À tarde, foram 7 de grãos, 14 de frutas e 17 de madeira. A moda do tipo de carga no dia, restrito a esses dois turnos, foi uma categoria que não liderou em nenhum deles.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Um atleta que termina duas etapas em segundo lugar pode somar mais pontos que os vencedores de cada etapa.\nFórmula: A frequência diária de cada tipo é a soma das suas contagens de cargas nos dois turnos. A maior soma indica a moda do dia.\nPasso 1: De manhã, 18 supera 15 e 6. Lideram os grãos. À tarde, 17 supera 14 e 7. Lidera a madeira.\nPasso 2: Some por tipo. Grãos têm 18 + 7 = 25 cargas. Frutas têm 15 + 14 = 29. Madeira tem 6 + 17 = 23.\nPasso 3: Compare os totais. As 29 cargas de frutas superam as 25 de grãos e as 23 de madeira.\nConclusão: “Frutas” é a categoria modal do dia, embora tenha ficado em segundo lugar nos dois turnos, como afirma o enunciado.\nRegra rápida: Reúna as contagens antes de escolher a moda do conjunto.",
-  "pegadinha": "Os líderes parciais podem perder a liderança no total.",
-  "conhecimento": "A moda conjunta depende das frequências de todas as categorias nos grupos reunidos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-04",
-  "materia": "rlm",
-  "aula": "rlm-22",
-  "topico": "Moda",
-  "subassunto": "Frequência desconhecida e três modas",
-  "dificuldade": 5,
-  "raciocinio": "Verifique quantos valores podem atingir a maior frequência com as fichas restantes.",
-  "enunciado": "Dos 31 veículos de uma amostra, 8 tinham um ocupante, 8 tinham dois e 3 tinham cinco. Os demais tinham três ou quatro ocupantes. Se a distribuição do número de ocupantes é trimodal, um dos dois últimos grupos mencionados contém exatamente 4 veículos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Imagine um pódio com três campeões empatados. Se dois já marcaram oito pontos, falta descobrir quanto sobra para quem fica fora do pódio.\nFórmula: Três modas exigem três números de ocupantes com a mesma contagem máxima de veículos. O total da amostra limita as contagens em aberto.\nPasso 1: Já se conhecem 8 + 8 + 3 = 19 veículos. Restam 31 − 19 = 12.\nPasso 2: Só dois grupos estão em aberto. Se algum superar 8, haverá no máximo dois líderes. Logo, o empate triplo tem de ocorrer em 8.\nPasso 3: Um dos grupos recebe 8 veículos para completar o trio. O outro recebe 12 − 8 = 4.\nConclusão: O grupo de 4 veículos existe em ambas as distribuições possíveis, como afirmado.\nRegra rápida: Conte quantos grupos ainda podem alcançar o topo.",
-  "pegadinha": "A condição determina o tamanho do grupo sem identificar seu número de ocupantes.",
-  "conhecimento": "Uma distribuição trimodal tem exatamente três valores empatados na frequência máxima.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-05",
-  "materia": "rlm",
-  "aula": "rlm-22",
-  "topico": "Moda",
-  "subassunto": "Moda por frequências acumuladas",
-  "dificuldade": 5,
-  "raciocinio": "Recupere as contagens individuais antes de comparar os tempos.",
-  "enunciado": "Entre 60 atendimentos com duração de 1, 2, 3, 4 ou 5 minutos, 8 duraram até 1 minuto, 25 até 2 minutos, 41 até 3 minutos e 54 até 4 minutos. Nesse levantamento, a duração modal foi de 3 minutos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: O contador de uma catraca mostra todos os que já passaram. Para saber quantos passaram no último intervalo, desconte a leitura anterior.\nFórmula: A frequência de cada duração, em atendimentos, é o acumulado até ela menos o acumulado anterior. A expressão “até” inclui as durações menores.\nPasso 1: Com 1 minuto há 8 atendimentos. Com 2 minutos há 25 − 8 = 17.\nPasso 2: Com 3 minutos há 41 − 25 = 16. Com 4 minutos há 54 − 41 = 13.\nPasso 3: Com 5 minutos restam 60 − 54 = 6. A maior contagem entre 8, 17, 16, 13 e 6 é 17.\nConclusão: A moda é 2 minutos. O valor 3 surge ao escolher a duração em que o acumulado ultrapassa metade dos 60 casos. Esse critério não mede a frequência individual.\nRegra rápida: Desconte integralmente o acumulado anterior.",
-  "pegadinha": "A passagem pela metade do total não identifica o valor mais repetido.",
-  "conhecimento": "A moda é o valor de maior frequência individual.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-06",
-  "materia": "rlm",
-  "aula": "rlm-22",
-  "topico": "Moda",
-  "subassunto": "Efeito do agrupamento sobre a moda",
-  "dificuldade": 5,
-  "raciocinio": "Compare o valor mais repetido com o centro da faixa mais populosa.",
-  "enunciado": "Uma oficina registrou 9 reparos de 12 min, 6 de 21 min, 5 de 27 min e 8 de 35 min. Ao agrupar as durações nas classes [10, 20), [20, 30) e [30, 40), em minutos, a moda bruta supera em 9 min a moda dos dados originais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Uma rua pode ter a casa com mais moradores e, ainda assim, perder para outra rua na soma dos moradores de todas as casas.\nFórmula: A moda original é a duração mais frequente. Para faixas de mesma largura, a moda bruta é (limite inferior + limite superior) ÷ 2 na faixa mais cheia, em minutos.\nPasso 1: A maior contagem individual é 9. Ela corresponde a 12 min.\nPasso 2: As faixas reúnem 9, 6 + 5 = 11 e 8 reparos. Vence a faixa de 20 a menos de 30 min.\nPasso 3: O centro vale (20 + 30) ÷ 2 = 50 ÷ 2 = 25 min. O aumento é 25 − 12 = 13 min.\nConclusão: O aumento é de 13 min. Os 9 min vêm de usar a duração mais frequente dentro da faixa vencedora, fazendo 21 − 12 = 9.\nRegra rápida: Na moda bruta, use o centro da classe modal.",
-  "pegadinha": "A duração mais comum dentro da faixa pode estar fora do centro.",
-  "conhecimento": "A moda bruta representa a classe modal pelo ponto médio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-07",
-  "materia": "rlm",
-  "aula": "rlm-22",
-  "topico": "Moda",
-  "subassunto": "Efeito da alteração da frequência central em King",
-  "dificuldade": 5,
-  "raciocinio": "Verifique se a classe modal muda e quais frequências entram na fração.",
-  "enunciado": "Nas faixas [0, 15), [15, 30) e [30, 45), em km, registraram-se, respectivamente, 12, 24 e 18 reboques. Se forem excluídos cinco registros da segunda faixa, a estimativa da moda pelo método de King permanecerá em 24 km.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Imagine uma placa entre dois ímãs. Se só os ímãs laterais determinam a posição da placa, reforçar o suporte central não a desloca.\nFórmula: Pelo método de King, moda = L + h × p ÷ (a + p). L é o início da classe modal e h é sua largura, em km. As letras a e p indicam os registros nas classes anterior e posterior. As larguras são iguais.\nPasso 1: A segunda faixa lidera com 24 registros. Após a exclusão, tem 24 − 5 = 19, ainda acima de 18 e 12.\nPasso 2: Nos dois casos, a soma das vizinhas é 12 + 18 = 30 registros.\nPasso 3: O avanço na faixa é 15 × 18 ÷ 30 = 270 ÷ 30 = 9 km. Some 15 + 9 = 24 km.\nConclusão: A estimativa permanece em 24 km, conforme afirmado.\nRegra rápida: Em King, confira a liderança antes de usar as vizinhas.",
-  "pegadinha": "A redução da frequência central pode preservar a estimativa.",
-  "conhecimento": "Mantida a classe modal, King depende das frequências laterais e dos limites da classe.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-08",
-  "materia": "rlm",
-  "aula": "rlm-22",
-  "topico": "Moda",
-  "subassunto": "Czuber na última classe",
-  "dificuldade": 5,
-  "raciocinio": "Determine em qual lado da classe modal falta uma vizinha.",
-  "enunciado": "Os tempos de espera de uma fila distribuíram-se pelas faixas [0, 12), [12, 24) e [24, 36), em minutos, com 7, 16 e 24 observações, respectivamente. Pelo método de Czuber, a moda estimada para esses tempos é de 33 minutos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense no último degrau de uma escada desenhada num gráfico. Depois desse degrau, a altura cai até o chão.\nFórmula: Em Czuber, moda = L + h × d₁ ÷ (d₁ + d₂). L e h são início e largura da faixa modal em minutos. d₁ e d₂ são as diferenças entre sua contagem e as das vizinhas anterior e posterior. Na ponta, a vizinha ausente tem contagem zero.\nPasso 1: A última faixa lidera com 24 casos. Seu início é 24 min e sua largura é 36 − 24 = 12 min.\nPasso 2: As diferenças são d₁ = 24 − 16 = 8 e d₂ = 24 − 0 = 24 casos.\nPasso 3: O avanço é 12 × 8 ÷ (8 + 24) = 96 ÷ 32 = 3 min. A moda é 24 + 3 = 27 min.\nConclusão: A estimativa é 27 min. Usar a diferença posterior no numerador dá 24 + 12 × 24 ÷ 32 = 33 min.\nRegra rápida: A partir do limite inferior, use a diferença com a classe anterior no numerador.",
-  "pegadinha": "A ausência da classe seguinte não zera a diferença posterior.",
-  "conhecimento": "Em Czuber, cada diferença é calculada subtraindo da frequência modal a frequência vizinha.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-09",
-  "materia": "rlm",
-  "aula": "rlm-22",
-  "topico": "Moda",
-  "subassunto": "Recuperação da frequência anterior em Czuber",
-  "dificuldade": 5,
-  "raciocinio": "Reconstitua a razão entre as diferenças pelas distâncias aos limites.",
-  "enunciado": "Os percursos de uma frota foram agrupados em [0, 20), [20, 40) e [40, 60), em km. A segunda faixa, modal, reuniu 32 percursos, e a terceira, 26. Se a moda de Czuber foi exatamente 35 km, então a primeira faixa reuniu 14 percursos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Uma marca divide uma fita em dois pedaços. Pelo tamanho de um pedaço em relação ao outro, dá para recuperar a proporção usada para marcar a fita.\nFórmula: Em Czuber, d₁ ÷ d₂ = (M − L) ÷ (U − M). M é a moda, L e U são os limites da faixa modal, em km. d₁ e d₂ medem a vantagem em percursos sobre a faixa anterior e a posterior. A posição conhecida permite inverter a conta.\nPasso 1: A moda fica a 35 − 20 = 15 km do início e a 40 − 35 = 5 km do fim.\nPasso 2: A razão é 15 ÷ 5 = 3. A vantagem sobre a terceira faixa é d₂ = 32 − 26 = 6 percursos.\nPasso 3: A vantagem sobre a primeira é d₁ = 3 × 6 = 18 percursos. A primeira tem 32 − 18 = 14 percursos.\nConclusão: Os 14 percursos indicados produzem exatamente a posição informada.\nRegra rápida: Em Czuber, as distâncias aos limites reproduzem a razão das diferenças.",
-  "pegadinha": "A razão entre os segmentos se aplica às vantagens da classe modal.",
-  "conhecimento": "A frequência anterior é a frequência modal menos a primeira diferença.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-10",
-  "materia": "rlm",
-  "aula": "rlm-22",
-  "topico": "Moda",
-  "subassunto": "Interpolação de King com densidades",
-  "dificuldade": 5,
-  "raciocinio": "Calcule as alturas das três faixas antes de interpolar.",
-  "enunciado": "Em um pátio, as permanências nas faixas [0, 4), [4, 10) e [10, 20), em horas, tiveram frequências de 8, 30 e 40 veículos, respectivamente. Aplicado às densidades de frequência, o método de King fornece moda de 8 horas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Imagine três estacionamentos de tamanhos diferentes. Para comparar a lotação, vale observar quantos carros cabem em cada trecho de mesmo tamanho.\nFórmula: Densidade = veículos ÷ largura em horas. Em King, moda = L + h × p ÷ (a + p). L e h são início e largura da classe modal, em horas. Como as larguras variam, a e p são densidades anterior e posterior, em veículos por hora.\nPasso 1: As larguras são 4 − 0 = 4, 10 − 4 = 6 e 20 − 10 = 10 horas.\nPasso 2: As densidades são 8 ÷ 4 = 2, 30 ÷ 6 = 5 e 40 ÷ 10 = 4. A segunda classe lidera.\nPasso 3: O avanço é 6 × 4 ÷ (2 + 4) = 24 ÷ 6 = 4 horas. A estimativa é 4 + 4 = 8 horas.\nConclusão: O resultado de 8 horas confirma a afirmação, embora a última faixa reúna mais veículos.\nRegra rápida: Com larguras diferentes, use densidades também na fração de King.",
-  "pegadinha": "Escolher a faixa por densidade e interpolar por contagem mistura critérios.",
-  "conhecimento": "A altura de cada classe no histograma de densidades é a frequência dividida pela largura.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-rlm-21-1-11",
-  "materia": "rlm",
-  "aula": "rlm-22",
-  "topico": "Moda",
-  "subassunto": "Coincidência de King e Czuber",
-  "dificuldade": 5,
-  "raciocinio": "Teste se as diferenças podem reproduzir as frequências vizinhas em ordem inversa.",
-  "enunciado": "Em uma tabela com três classes de mesma largura, a classe central é a única modal e sua frequência é a soma das frequências positivas das outras duas. Nessas condições, as modas de King e de Czuber só coincidem se as classes extremas tiverem frequências iguais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ideia: Pense em uma carteira com moedas claras e escuras. Tirar do total a quantidade de moedas claras devolve a quantidade de escuras, mesmo que os dois grupos sejam desiguais.\nRegra: King usa a frequência posterior sobre a soma das vizinhas. Czuber usa a vantagem sobre a anterior dividida pela soma das duas vantagens. Se a frequência central é a soma das vizinhas, descontar a anterior deixa a posterior e descontar a posterior deixa a anterior. As frações ficam idênticas e se aplicam à mesma largura a partir do mesmo limite.\nConclusão: Os métodos coincidem mesmo com vizinhas desiguais nessa situação. O erro é exigir a igualdade que faria ambas as estimativas caírem no centro da classe.\nRegra rápida: Diferencie a coincidência entre dois métodos da coincidência de ambos com o ponto médio.",
-  "pegadinha": "Uma condição suficiente para a igualdade foi tratada como necessária.",
-  "conhecimento": "Quando a frequência modal é a soma das vizinhas, as frações de King e de Czuber coincidem.",
   "origem": "inedita"
  }
 ];

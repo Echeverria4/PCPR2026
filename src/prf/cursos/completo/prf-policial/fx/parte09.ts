@@ -2763,6 +2763,346 @@ export const FX_09: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-dh-09-1-01",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Quórum de aprovação",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o universo sobre o qual incide a fração exigida.",
+  "enunciado": "Tratado de direitos humanos votado duas vezes em cada Casa alcançou três quintos dos presentes em todos os turnos e três quintos dos membros em apenas três deles. O tratado equivale a emenda constitucional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, § 3º, da Constituição exige o apoio de três quintos do total de membros de cada Casa. Essa marca precisa ser atingida nos dois turnos de cada uma. Uma votação abaixo dela impede a equivalência.",
+  "pegadinha": "A fração está certa, mas a base de cálculo muda.",
+  "conhecimento": "O quórum qualificado incide sobre a composição total de cada Casa em cada turno.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-09-1-02",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Mora na jurisdição interna",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a pendência do recurso é justificada.",
+  "enunciado": "A Comissão Interamericana pode admitir petição de um grupo de pessoas ainda que esteja pendente recurso interno apto a proteger o direito, se houver demora injustificada em julgá-lo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Em regra, é preciso esgotar os recursos internos. A demora injustificada dispensa essa exigência, mesmo quando existe recurso adequado. A Convenção Americana prevê a petição coletiva no art. 44 e a exceção no art. 46, item 2, alínea c.",
+  "pegadinha": "A existência de recurso útil pode encobrir a demora na decisão.",
+  "conhecimento": "A demora injustificada no julgamento permite dispensar o esgotamento dos recursos internos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-09-1-03",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Protocolo facultativo como parâmetro",
+  "dificuldade": 5,
+  "raciocinio": "Confira o rito seguido na aprovação do instrumento acessório.",
+  "enunciado": "O Protocolo Facultativo à Convenção sobre os Direitos das Pessoas com Deficiência pode, por si só, servir de parâmetro ao controle concentrado de convencionalidade de lei federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Congresso aprovou a convenção e o protocolo pelo rito do art. 5º, § 3º, da Constituição. Isso consta do Decreto 6.949/2009. Ambos têm força de emenda e podem fundamentar o controle concentrado.",
+  "pegadinha": "A palavra “facultativo” pode sugerir força jurídica inferior.",
+  "conhecimento": "O protocolo aprovado pelo rito especial tem a mesma hierarquia constitucional da convenção que acompanha.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-09-1-04",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Alcance temporal da denúncia",
+  "dificuldade": 5,
+  "raciocinio": "Separe a exigência atual de aprovação dos efeitos sobre atos anteriores.",
+  "enunciado": "Segundo o STF, a denúncia presidencial de tratado aprovado pelo Congresso exige anuência parlamentar para produzir efeitos internos, inclusive se anterior ao julgamento da ADC 39.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Na ADC 39, o STF preservou as denúncias anteriores ao julgamento. A exigência de aprovação parlamentar para produzir efeitos internos vale para o futuro. Os atos anteriores dispensam nova votação.",
+  "pegadinha": "A tese atual é aplicada retroativamente.",
+  "conhecimento": "O STF preservou os efeitos das denúncias anteriores ao julgamento da ADC 39.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-09-1-05",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Medidas provisórias antes da remessa do caso",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem pode provocar a Corte nessa fase.",
+  "enunciado": "Em assunto ainda na Comissão Interamericana, o denunciante pode pedir diretamente à Corte medidas provisórias para evitar dano irreparável a pessoas em situação de extrema gravidade e urgência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O grupo pode apresentar a denúncia à Comissão. Enquanto o assunto não chegar à Corte, cabe à Comissão pedir a medida provisória. Essa distinção decorre dos arts. 44 e 63, item 2, da Convenção Americana.",
+  "pegadinha": "Confunde-se a autoria da petição com a legitimidade para pedir a medida à Corte.",
+  "conhecimento": "Em assunto ainda não submetido à Corte, a atuação cautelar desta depende de pedido da Comissão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-09-1-06",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Controle difuso em tribunal superior",
+  "dificuldade": 5,
+  "raciocinio": "Observe como a questão chegou ao tribunal e o que ele vai decidir.",
+  "enunciado": "Ao julgar um recurso entre partes e examinar incidentalmente a compatibilidade de lei com tratado de direitos humanos equivalente a emenda, o STF exerce controle difuso de convencionalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O STF resolve uma questão necessária ao julgamento daquele recurso. Isso caracteriza o controle difuso. A força de emenda prevista no art. 5º, § 3º, da Constituição também permite usar o tratado nessa via.",
+  "pegadinha": "O tribunal e a hierarquia do tratado sugerem a via concentrada.",
+  "conhecimento": "O STF pode exercer controle difuso com base em tratado de hierarquia constitucional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-09-1-07",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Extensão da proteção convencional",
+  "dificuldade": 5,
+  "raciocinio": "Compare a proteção conferida pela lei com a do tratado.",
+  "enunciado": "Se lei ordinária assegurar garantia mais ampla que a prevista na Convenção Americana, a supralegalidade do tratado impõe a redução da garantia ao patamar convencional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 29, alínea b, da Convenção Americana impede que ela seja usada para reduzir um direito reconhecido pela lei interna. A garantia mais ampla deve ser mantida. A posição superior do tratado não faz dele um limite máximo de proteção.",
+  "pegadinha": "A hierarquia formal é usada para reduzir um direito.",
+  "conhecimento": "O princípio pro persona preserva a proteção interna mais ampla.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-09-1-08",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Competência temporal da Corte",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o marco de reconhecimento da data do decreto que o divulgou.",
+  "enunciado": "Uma violação consumada integralmente em 1999 pode ser examinada pela Corte Interamericana em face do País, quanto ao requisito temporal, embora o decreto que publicou o reconhecimento da competência seja de 2002.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º do Decreto 4.463/2002 abrange fatos posteriores a 10 de dezembro de 1998. A violação ocorreu depois desse marco. A data do decreto não é o início do período abrangido.",
+  "pegadinha": "A publicação do decreto é posterior ao fato examinado.",
+  "conhecimento": "A competência contenciosa reconhecida pelo País alcança fatos posteriores a 10 de dezembro de 1998.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-09-1-09",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Lei posterior incompatível",
+  "dificuldade": 5,
+  "raciocinio": "Compare o critério cronológico com a posição do tratado.",
+  "enunciado": "A edição de lei especial posterior à incorporação de tratado supralegal de direitos humanos não basta para tornar aplicável, no caso concreto, disposição dessa lei incompatível com o tratado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O tratado supralegal está acima das leis ordinárias. Conforme o STF no RE 466.343, o tratado impede a aplicação da regra legal incompatível, mesmo posterior. A especialidade da lei não altera sua posição hierárquica.",
+  "pegadinha": "Somam-se dois critérios usados em conflitos entre normas de igual nível.",
+  "conhecimento": "A eficácia da disposição legal incompatível fica paralisada mesmo quando a lei é posterior.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-09-1-10",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Objeto da consulta sobre leis internas",
+  "dificuldade": 5,
+  "raciocinio": "Confira de quem é a lei indicada no pedido de parecer.",
+  "enunciado": "No exercício do controle preventivo de convencionalidade, a Corte Interamericana pode, a pedido do País, emitir parecer sobre a compatibilidade de lei de outro membro do sistema com a Convenção Americana.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 64, item 2, da Convenção Americana permite ao solicitante consultar a Corte sobre suas próprias leis. A lei indicada pertence a outro membro. Essa modalidade de consulta não alcança a legislação alheia.",
+  "pegadinha": "A troca está na origem da lei submetida ao exame.",
+  "conhecimento": "A consulta específica sobre compatibilidade de leis internas refere-se à legislação do próprio solicitante.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-09-1-11",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Prisão civil e texto constitucional",
+  "dificuldade": 5,
+  "raciocinio": "Localize a norma que teve a eficácia paralisada.",
+  "enunciado": "A vedação da prisão civil do depositário infiel alcança o depósito judicial e subsiste sem que tenha sido suprimida a referência ao depositário no texto constitucional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, inciso LXVII, da Constituição ainda menciona o depositário infiel. O art. 7º, item 7, da Convenção Americana paralisou a aplicação das leis que autorizavam essa prisão. A Súmula Vinculante 25 abrange todas as modalidades de depósito.",
+  "pegadinha": "A menção constitucional pode sugerir uma exceção para o depósito judicial.",
+  "conhecimento": "A proibição alcança o depositário judicial sem alteração formal do texto constitucional.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-09-1-12",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Legitimidade para iniciar o processo contencioso",
+  "dificuldade": 5,
+  "raciocinio": "Separe a tramitação perante a Comissão da remessa à Corte.",
+  "enunciado": "Concluída a fase perante a Comissão Interamericana, a iniciativa de submeter o caso à decisão da Corte cabe exclusivamente à Comissão quando a denúncia tiver partido de particulares.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 61, item 1, da Convenção Americana atribui essa iniciativa à Comissão e aos países que são partes da Convenção. A origem particular da denúncia não retira essa segunda possibilidade.",
+  "pegadinha": "A origem da denúncia é usada para restringir quem pode encaminhar o caso.",
+  "conhecimento": "Somente a Comissão e os países que são partes da Convenção podem submeter casos à Corte.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-09-1-13",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Jurisprudência no controle interno",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o alcance da orientação dirigida ao Judiciário.",
+  "enunciado": "A recomendação do Conselho Nacional de Justiça sobre controle de convencionalidade alcança o uso da jurisprudência da Corte Interamericana pelo juiz de primeiro grau ao examinar a legislação interna.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 1º da Recomendação 123/2022 orienta os órgãos judiciais a exercer o controle conforme a jurisprudência da Corte Interamericana. Essa orientação alcança o juiz de primeiro grau. Ele deve considerar como a Corte interpreta os tratados.",
+  "pegadinha": "A referência internacional também orienta o julgamento na primeira instância.",
+  "conhecimento": "A orientação do Conselho abrange os tratados em vigor no País e a jurisprudência interamericana.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-09-1-14",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Abertura material do catálogo de direitos",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o reconhecimento do direito da posição formal de sua fonte.",
+  "enunciado": "Por força da abertura do catálogo constitucional de direitos, tratado de direitos humanos incorporado pelo rito comum adquire força de emenda se reconhecer direito ausente do texto constitucional.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 5º, § 2º, da Constituição admite direitos previstos em tratados mesmo que não apareçam no texto constitucional. A equivalência formal a emenda exige o rito do § 3º. Pelo rito comum, o tratado de direitos humanos é supralegal.",
+  "pegadinha": "O reconhecimento de um direito é confundido com a elevação formal do tratado.",
+  "conhecimento": "A abertura do catálogo constitucional de direitos não substitui a aprovação qualificada do tratado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-09-1-15",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Alcance da função consultiva",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie o tratado que atribui a competência dos instrumentos sujeitos a interpretação.",
+  "enunciado": "Os órgãos habilitados pela Carta da organização regional podem, no âmbito de suas atribuições, formular consultas à Corte Interamericana, restritas à interpretação da própria Convenção Americana.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 64, item 1, da Convenção Americana permite que esses órgãos consultem a Corte dentro de suas atribuições. A consulta também pode tratar da interpretação de outros tratados de proteção dos direitos humanos na região.",
+  "pegadinha": "A limitação relativa às atribuições do órgão é estendida ao objeto da consulta.",
+  "conhecimento": "A competência consultiva de interpretação abrange outros tratados de direitos humanos pertinentes à região.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-09-1-16",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Responsabilidade por ato municipal",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem responde perante a Corte pelo ato da autoridade local.",
+  "enunciado": "O compromisso convencional de cumprir uma sentença definitiva da Corte Interamericana vincula o País quando parte no caso, ainda que a violação reconhecida decorra de ato de autoridade municipal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os arts. 67 e 68, item 1, da Convenção Americana tornam a sentença definitiva e obrigatória para as partes. Perante a Corte, o País responde como um todo. A origem municipal do ato não transfere ao município a posição de parte internacional.",
+  "pegadinha": "A autoria do ato interno pode ser confundida com a responsabilidade internacional.",
+  "conhecimento": "O País responde internacionalmente também pelos atos das autoridades locais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-dh-09-1-17",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Controle de convencionalidade",
+  "subassunto": "Interpretação de ofício",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a iniciativa judicial exige pedido de afastamento da lei.",
+  "enunciado": "Havendo duas leituras possíveis de uma lei, o juiz pode, de ofício, adotar a única compatível com tratado supralegal de direitos humanos, ainda que as partes tenham defendido a outra interpretação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O controle difuso pode ocorrer por iniciativa do juiz. Se uma leitura da lei respeita o tratado, ele pode aplicá-la ao processo. A concordância das partes sobre a outra leitura não impede esse exame.",
+  "pegadinha": "O acordo entre as partes sobre o sentido da lei pode sugerir que o juiz está vinculado a ele.",
+  "conhecimento": "O controle de ofício admite interpretar a lei em conformidade com o tratado.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-eca-01-1-01",
   "materia": "eca",
   "aula": "eca-01",
@@ -5610,346 +5950,6 @@ export const FX_09: QuestaoCurso[] = [
   "explicacao": "O art. 68 tem duas regras parecidas. Na área urbana sem passeio, a lei pede bordo da pista, fila única e prioridade do pedestre. Na via rural sem acostamento, ela acrescenta o sentido contrário ao dos veículos. Por isso a exigência de andar de frente para os carros só está na regra rural.",
   "pegadinha": "Achar que o sentido contrário vale para qualquer via sem calçada.",
   "conhecimento": "Sem passeio: na área urbana, bordo e fila única; na via rural, também em sentido contrário (art. 68, §§ 2º e 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-02",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Pedestres e ciclistas",
-  "subassunto": "ciclista desmontado",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a equiparação do CTB é total ou parcial.",
-  "enunciado": "O ciclista que desmonta e atravessa a calçada empurrando a bicicleta equipara-se ao pedestre quanto aos direitos, mas permanece submetido aos deveres impostos aos condutores de veículos não motorizados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 68, § 1º, equipara o ciclista desmontado ao pedestre em direitos e também em deveres. Enquanto empurra a bicicleta, ele segue as regras de quem anda a pé. Só volta às regras do ciclista quando monta de novo.",
-  "pegadinha": "A frase acerta nos direitos e erra ao separar os deveres.",
-  "conhecimento": "Ciclista desmontado, empurrando a bicicleta, é pedestre em direitos e deveres (art. 68, § 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-03",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Pedestres e ciclistas",
-  "subassunto": "trecho urbano de via rural",
-  "dificuldade": 5,
-  "raciocinio": "Notar que o trecho é urbano, embora a via seja rural.",
-  "enunciado": "No trecho urbano de via rural, deve ser previsto passeio destinado aos pedestres, que, uma vez existente esse passeio, não devem usar o acostamento para circular.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 68, § 5º, trata dos trechos urbanos de vias rurais e das pontes e viadutos a construir. Nesses lugares deve haver passeio próprio para o pedestre. Com o passeio disponível, o acostamento deixa de ser caminho para quem anda a pé.",
-  "pegadinha": "Achar que em toda via rural o pedestre pode escolher o acostamento.",
-  "conhecimento": "Trecho urbano de via rural: passeio para o pedestre, sem uso do acostamento (art. 68, § 5º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-04",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Pedestres e ciclistas",
-  "subassunto": "prioridade na faixa com semáforo",
-  "dificuldade": 5,
-  "raciocinio": "Procurar a exceção do art. 70.",
-  "enunciado": "O pedestre que atravessa sobre a faixa a ele destinada tem prioridade de passagem, inclusive nos locais com sinalização semafórica, nos quais essa prioridade prevalece sobre as indicações luminosas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 70 dá prioridade ao pedestre na faixa, mas abre exceção para os locais com semáforo. Ali todos obedecem às luzes. O que o pedestre mantém é a preferência para concluir a travessia que já começou, mesmo que o sinal abra para os veículos.",
-  "pegadinha": "A primeira metade repete a regra, e o erro está na exceção trocada por “inclusive”.",
-  "conhecimento": "Na faixa sem semáforo, o pedestre tem prioridade; com semáforo, valem as luzes (art. 70).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-05",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Contran: composição e competências",
-  "subassunto": "avocação de processos",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que o Contran é também o coordenador do sistema.",
-  "enunciado": "Se dois órgãos do Sistema Nacional de Trânsito divergirem sobre qual deles tem circunscrição em determinado trecho, o Contran poderá avocar o processo para análise e solução, medida também cabível quando for preciso unificar decisões administrativas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Avocar é chamar o processo para si. O art. 12 permite que o Contran faça isso em conflitos de competência ou de circunscrição. A mesma regra vale quando há decisões administrativas diferentes e é preciso unificá-las.",
-  "pegadinha": "Achar que o Contran só edita normas e nunca examina processo concreto.",
-  "conhecimento": "Contran avoca processo sobre conflito de competência ou circunscrição e para unificar decisões (art. 12).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-06",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Contran: composição e competências",
-  "subassunto": "formação das Câmaras Temáticas",
-  "dificuldade": 5,
-  "raciocinio": "Conferir o critério: igualdade ou proporção.",
-  "enunciado": "As Câmaras Temáticas são órgãos técnicos vinculados ao Contran e contam com representantes de órgãos executivos da União, dos Estados e dos Municípios, em número proporcional à frota registrada em cada esfera.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 13 diz que as Câmaras Temáticas são mesmo órgãos técnicos ligados ao Contran. Só que os representantes dos três níveis de governo entram em igual número. A frota não serve de critério para dividir as vagas.",
-  "pegadinha": "O começo está na lei, e a troca fica no critério de divisão das vagas.",
-  "conhecimento": "Câmaras Temáticas: União, Estados e Municípios representados em igual número (art. 13).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-07",
-  "materia": "transito",
-  "aula": "transito-04",
-  "topico": "Contran: composição e competências",
-  "subassunto": "contribuições da consulta pública",
-  "dificuldade": 5,
-  "raciocinio": "Ver de que data o prazo começa a correr.",
-  "enunciado": "As contribuições recebidas na consulta pública sobre proposta de norma do Contran ficam à disposição do público por dois anos, prazo contado do encerramento da consulta, e não da publicação da norma aprovada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 12, § 2º, garante a transparência da consulta pública. As contribuições ficam disponíveis por dois anos. A contagem começa quando a consulta termina, mesmo que a norma demore a sair ou nem seja aprovada.",
-  "pegadinha": "Trocar o início do prazo pela data da resolução.",
-  "conhecimento": "Contribuições da consulta pública: 2 anos, contados do encerramento da consulta (art. 12, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-08",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização horizontal e semafórica",
-  "subassunto": "linha branca contínua",
-  "dificuldade": 5,
-  "raciocinio": "Ler primeiro a cor e depois o traço.",
-  "enunciado": "Se a linha que separa a faixa ocupada pelo condutor da faixa ao lado é branca, simples e contínua, conclui-se que as duas faixas seguem no mesmo sentido e que é proibido passar de uma para a outra naquele trecho.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "São duas informações em uma só marca. A cor branca mostra que os fluxos têm o mesmo sentido. O traço contínuo proíbe cruzar a linha. Juntas, elas dizem que ali não se muda de faixa.",
-  "pegadinha": "Achar que linha branca sempre permite mudar de faixa.",
-  "conhecimento": "A cor da linha indica o sentido dos fluxos; o traço indica se pode cruzar.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-09",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização horizontal e semafórica",
-  "subassunto": "linha dupla contínua e tracejada",
-  "dificuldade": 5,
-  "raciocinio": "Olhar o traço mais próximo do condutor.",
-  "enunciado": "Em pista de sentidos opostos dividida por linha dupla amarela, formada por um traço contínuo e outro seccionado, pode cruzar a marca para ultrapassar o condutor que tem junto à sua faixa o traço contínuo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Cada condutor obedece ao traço que está do seu lado. Quem tem o traço contínuo mais perto não pode cruzar. Quem tem o traço tracejado pode ultrapassar, se houver segurança. O item trocou os dois lados.",
-  "pegadinha": "A descrição da marca está perfeita, e o erro está em qual lado pode passar.",
-  "conhecimento": "Na linha dupla mista, só cruza quem está do lado da tracejada.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-10",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização horizontal e semafórica",
-  "subassunto": "função da cor preta",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar se a cor comunica algo ou se apenas destaca a marca.",
-  "enunciado": "Na sinalização horizontal, a cor preta não transmite, sozinha, ordem nem informação ao condutor, pois é empregada para dar contraste entre a marca viária e o pavimento claro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "As cores com mensagem própria são a branca, a amarela, a vermelha e a azul. A preta entra como fundo, para a marca aparecer no concreto, que é claro. Ela ajuda a enxergar o sinal, mas não é o sinal.",
-  "pegadinha": "Procurar um significado de proibição para a cor preta.",
-  "conhecimento": "Cor preta: só contraste com o pavimento claro.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-11",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização horizontal e semafórica",
-  "subassunto": "faixa de pedestres no grupo errado",
-  "dificuldade": 5,
-  "raciocinio": "Ver quais marcas cortam a pista.",
-  "enunciado": "As linhas de retenção, as de “dê a preferência” e as de estímulo à redução de velocidade são marcas transversais, ao passo que a faixa de travessia de pedestres pertence ao grupo das inscrições no pavimento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Marca transversal é a que corta a pista. A faixa de pedestres corta a pista e está nesse mesmo grupo, com a linha de retenção. Inscrições no pavimento são setas, símbolos e legendas, como a palavra “PARE”.",
-  "pegadinha": "Os três primeiros exemplos estão certos, e só o último foi para o grupo errado.",
-  "conhecimento": "Transversais: retenção, faixa de pedestres, “dê a preferência” e redução de velocidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-12",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização horizontal e semafórica",
-  "subassunto": "canalização em duas cores",
-  "dificuldade": 5,
-  "raciocinio": "Aplicar à canalização a mesma regra de cores das linhas.",
-  "enunciado": "As marcas de canalização podem ser brancas ou amarelas conforme o sentido dos fluxos que separam, e, nas duas cores, servem também para indicar áreas do pavimento que não devem ser utilizadas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A canalização orienta os fluxos e desenha as áreas zebradas, por onde não se circula. É branca quando os fluxos seguem no mesmo sentido. É amarela quando os fluxos são opostos.",
-  "pegadinha": "Achar que área zebrada é sempre amarela.",
-  "conhecimento": "Canalização: branca no mesmo sentido, amarela em sentidos opostos; a área marcada não é utilizável.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-13",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização horizontal e semafórica",
-  "subassunto": "semáforo e classes de sinais",
-  "dificuldade": 5,
-  "raciocinio": "Diferenciar o grupo (luminosos) de uma espécie dele (semáforo).",
-  "enunciado": "O art. 87 do CTB não prevê a sinalização semafórica como classe própria, pois o semáforo se enquadra entre os sinais luminosos, grupo que abrange também os painéis eletrônicos e as luzes de controle de faixa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 87 lista sinais verticais, horizontais, dispositivos auxiliares, luminosos, sonoros e gestos. O semáforo é um tipo de sinal luminoso. Painéis e luzes de faixa também são luminosos, mas não são semáforos.",
-  "pegadinha": "Procurar a palavra “semafórica” na lista do art. 87.",
-  "conhecimento": "Todo semáforo é sinal luminoso, mas nem todo sinal luminoso é semáforo (art. 87).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-14",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização horizontal e semafórica",
-  "subassunto": "marca amarela junto ao meio-fio",
-  "dificuldade": 5,
-  "raciocinio": "Perguntar o que a marca controla: o fluxo ou o estacionamento.",
-  "enunciado": "A linha amarela pintada junto ao meio-fio, que indica trecho em que é proibido estacionar ou parar, integra o grupo das marcas de canalização, por direcionar a circulação dos veículos para longe da calçada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A linha amarela ali indica mesmo a proibição. Mas ela pertence às marcas de delimitação e controle de estacionamento e parada. As de canalização servem para orientar fluxos e marcar áreas não utilizáveis.",
-  "pegadinha": "O significado da marca está certo, e a classificação está trocada.",
-  "conhecimento": "Marca que proíbe estacionar ou parar é de delimitação e controle, não de canalização.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-15",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização horizontal e semafórica",
-  "subassunto": "luz amarela fixa",
-  "dificuldade": 5,
-  "raciocinio": "Separar a regra (parar) da exceção (perigo atrás).",
-  "enunciado": "Diante da luz amarela fixa do semáforo, a regra é parar, ressalvada a hipótese em que a parada ponha em risco a segurança dos veículos que vêm atrás.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Amarelo não quer dizer acelerar nem passar com cuidado. Ele avisa que o sinal vai fechar e manda parar. A exceção existe para evitar batida na traseira quando o condutor já está muito perto.",
-  "pegadinha": "Tratar o amarelo como simples aviso para reduzir a velocidade.",
-  "conhecimento": "Amarelo fixo: parar, salvo se a parada criar perigo para quem vem atrás.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-16",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização horizontal e semafórica",
-  "subassunto": "vermelho piscando para pedestres",
-  "dificuldade": 5,
-  "raciocinio": "Diferenciar quem ainda não começou de quem já está na faixa.",
-  "enunciado": "No semáforo de pedestres, a luz vermelha piscando indica que o tempo de travessia está acabando, devendo quem já iniciou a passagem retornar à calçada de origem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O vermelho piscando avisa que a travessia não deve ser iniciada. Quem já está na faixa conclui a passagem. Voltar deixaria a pessoa mais tempo na pista e aumentaria o risco.",
-  "pegadinha": "O aviso sobre o tempo está certo, e a conduta pedida é que está errada.",
-  "conhecimento": "Vermelho piscando: não comece; se já começou, conclua a travessia.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-17",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização horizontal e semafórica",
-  "subassunto": "cor das vagas regulamentadas",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a cor de cada marca.",
-  "enunciado": "As vagas de estacionamento regulamentado são delimitadas em amarelo, a mesma cor usada para marcar os trechos em que é proibido estacionar, distinguindo-se uma situação da outra pela placa de regulamentação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As vagas regulamentadas são pintadas em branco. O amarelo fica para onde é proibido parar ou estacionar e para separar sentidos opostos. A própria cor já diferencia as duas situações.",
-  "pegadinha": "O uso do amarelo na proibição está certo, mas não vale para as vagas.",
-  "conhecimento": "Vaga permitida: branca. Proibição de parar ou estacionar: amarela.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-18",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização horizontal e semafórica",
-  "subassunto": "tachas e tachões",
-  "dificuldade": 5,
-  "raciocinio": "Olhar a função do elemento, e não onde ele foi colocado.",
-  "enunciado": "As tachas e os tachões, embora fixados diretamente no pavimento, não compõem a sinalização horizontal, e sim os dispositivos de sinalização auxiliar, com a função de delimitar a pista.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A sinalização horizontal é formada por marcas, símbolos e legendas pintados ou aplicados no chão. Tachas e tachões são peças em relevo que reforçam esses sinais. Por isso ficam no grupo dos dispositivos auxiliares, como delimitadores.",
-  "pegadinha": "Classificar o sinal só pelo lugar em que está, o pavimento.",
-  "conhecimento": "Tacha, tachão e balizador são dispositivos auxiliares delimitadores.",
   "origem": "inedita"
  }
 ];

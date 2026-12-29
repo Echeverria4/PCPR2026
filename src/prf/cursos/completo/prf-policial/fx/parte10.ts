@@ -3,6 +3,346 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_10: QuestaoCurso[] = [
  {
+  "id": "mn-especial-09-1-02",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Pedestres e ciclistas",
+  "subassunto": "ciclista desmontado",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a equiparação do CTB é total ou parcial.",
+  "enunciado": "O ciclista que desmonta e atravessa a calçada empurrando a bicicleta equipara-se ao pedestre quanto aos direitos, mas permanece submetido aos deveres impostos aos condutores de veículos não motorizados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 68, § 1º, equipara o ciclista desmontado ao pedestre em direitos e também em deveres. Enquanto empurra a bicicleta, ele segue as regras de quem anda a pé. Só volta às regras do ciclista quando monta de novo.",
+  "pegadinha": "A frase acerta nos direitos e erra ao separar os deveres.",
+  "conhecimento": "Ciclista desmontado, empurrando a bicicleta, é pedestre em direitos e deveres (art. 68, § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-03",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Pedestres e ciclistas",
+  "subassunto": "trecho urbano de via rural",
+  "dificuldade": 5,
+  "raciocinio": "Notar que o trecho é urbano, embora a via seja rural.",
+  "enunciado": "No trecho urbano de via rural, deve ser previsto passeio destinado aos pedestres, que, uma vez existente esse passeio, não devem usar o acostamento para circular.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 68, § 5º, trata dos trechos urbanos de vias rurais e das pontes e viadutos a construir. Nesses lugares deve haver passeio próprio para o pedestre. Com o passeio disponível, o acostamento deixa de ser caminho para quem anda a pé.",
+  "pegadinha": "Achar que em toda via rural o pedestre pode escolher o acostamento.",
+  "conhecimento": "Trecho urbano de via rural: passeio para o pedestre, sem uso do acostamento (art. 68, § 5º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-04",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Pedestres e ciclistas",
+  "subassunto": "prioridade na faixa com semáforo",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a exceção do art. 70.",
+  "enunciado": "O pedestre que atravessa sobre a faixa a ele destinada tem prioridade de passagem, inclusive nos locais com sinalização semafórica, nos quais essa prioridade prevalece sobre as indicações luminosas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 70 dá prioridade ao pedestre na faixa, mas abre exceção para os locais com semáforo. Ali todos obedecem às luzes. O que o pedestre mantém é a preferência para concluir a travessia que já começou, mesmo que o sinal abra para os veículos.",
+  "pegadinha": "A primeira metade repete a regra, e o erro está na exceção trocada por “inclusive”.",
+  "conhecimento": "Na faixa sem semáforo, o pedestre tem prioridade; com semáforo, valem as luzes (art. 70).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-05",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Contran: composição e competências",
+  "subassunto": "avocação de processos",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o Contran é também o coordenador do sistema.",
+  "enunciado": "Se dois órgãos do Sistema Nacional de Trânsito divergirem sobre qual deles tem circunscrição em determinado trecho, o Contran poderá avocar o processo para análise e solução, medida também cabível quando for preciso unificar decisões administrativas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Avocar é chamar o processo para si. O art. 12 permite que o Contran faça isso em conflitos de competência ou de circunscrição. A mesma regra vale quando há decisões administrativas diferentes e é preciso unificá-las.",
+  "pegadinha": "Achar que o Contran só edita normas e nunca examina processo concreto.",
+  "conhecimento": "Contran avoca processo sobre conflito de competência ou circunscrição e para unificar decisões (art. 12).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-06",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Contran: composição e competências",
+  "subassunto": "formação das Câmaras Temáticas",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o critério: igualdade ou proporção.",
+  "enunciado": "As Câmaras Temáticas são órgãos técnicos vinculados ao Contran e contam com representantes de órgãos executivos da União, dos Estados e dos Municípios, em número proporcional à frota registrada em cada esfera.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 13 diz que as Câmaras Temáticas são mesmo órgãos técnicos ligados ao Contran. Só que os representantes dos três níveis de governo entram em igual número. A frota não serve de critério para dividir as vagas.",
+  "pegadinha": "O começo está na lei, e a troca fica no critério de divisão das vagas.",
+  "conhecimento": "Câmaras Temáticas: União, Estados e Municípios representados em igual número (art. 13).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-07",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Contran: composição e competências",
+  "subassunto": "contribuições da consulta pública",
+  "dificuldade": 5,
+  "raciocinio": "Ver de que data o prazo começa a correr.",
+  "enunciado": "As contribuições recebidas na consulta pública sobre proposta de norma do Contran ficam à disposição do público por dois anos, prazo contado do encerramento da consulta, e não da publicação da norma aprovada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 12, § 2º, garante a transparência da consulta pública. As contribuições ficam disponíveis por dois anos. A contagem começa quando a consulta termina, mesmo que a norma demore a sair ou nem seja aprovada.",
+  "pegadinha": "Trocar o início do prazo pela data da resolução.",
+  "conhecimento": "Contribuições da consulta pública: 2 anos, contados do encerramento da consulta (art. 12, § 2º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-08",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "linha branca contínua",
+  "dificuldade": 5,
+  "raciocinio": "Ler primeiro a cor e depois o traço.",
+  "enunciado": "Se a linha que separa a faixa ocupada pelo condutor da faixa ao lado é branca, simples e contínua, conclui-se que as duas faixas seguem no mesmo sentido e que é proibido passar de uma para a outra naquele trecho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "São duas informações em uma só marca. A cor branca mostra que os fluxos têm o mesmo sentido. O traço contínuo proíbe cruzar a linha. Juntas, elas dizem que ali não se muda de faixa.",
+  "pegadinha": "Achar que linha branca sempre permite mudar de faixa.",
+  "conhecimento": "A cor da linha indica o sentido dos fluxos; o traço indica se pode cruzar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-09",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "linha dupla contínua e tracejada",
+  "dificuldade": 5,
+  "raciocinio": "Olhar o traço mais próximo do condutor.",
+  "enunciado": "Em pista de sentidos opostos dividida por linha dupla amarela, formada por um traço contínuo e outro seccionado, pode cruzar a marca para ultrapassar o condutor que tem junto à sua faixa o traço contínuo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Cada condutor obedece ao traço que está do seu lado. Quem tem o traço contínuo mais perto não pode cruzar. Quem tem o traço tracejado pode ultrapassar, se houver segurança. O item trocou os dois lados.",
+  "pegadinha": "A descrição da marca está perfeita, e o erro está em qual lado pode passar.",
+  "conhecimento": "Na linha dupla mista, só cruza quem está do lado da tracejada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-10",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "função da cor preta",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar se a cor comunica algo ou se apenas destaca a marca.",
+  "enunciado": "Na sinalização horizontal, a cor preta não transmite, sozinha, ordem nem informação ao condutor, pois é empregada para dar contraste entre a marca viária e o pavimento claro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As cores com mensagem própria são a branca, a amarela, a vermelha e a azul. A preta entra como fundo, para a marca aparecer no concreto, que é claro. Ela ajuda a enxergar o sinal, mas não é o sinal.",
+  "pegadinha": "Procurar um significado de proibição para a cor preta.",
+  "conhecimento": "Cor preta: só contraste com o pavimento claro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-11",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "faixa de pedestres no grupo errado",
+  "dificuldade": 5,
+  "raciocinio": "Ver quais marcas cortam a pista.",
+  "enunciado": "As linhas de retenção, as de “dê a preferência” e as de estímulo à redução de velocidade são marcas transversais, ao passo que a faixa de travessia de pedestres pertence ao grupo das inscrições no pavimento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Marca transversal é a que corta a pista. A faixa de pedestres corta a pista e está nesse mesmo grupo, com a linha de retenção. Inscrições no pavimento são setas, símbolos e legendas, como a palavra “PARE”.",
+  "pegadinha": "Os três primeiros exemplos estão certos, e só o último foi para o grupo errado.",
+  "conhecimento": "Transversais: retenção, faixa de pedestres, “dê a preferência” e redução de velocidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-12",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "canalização em duas cores",
+  "dificuldade": 5,
+  "raciocinio": "Aplicar à canalização a mesma regra de cores das linhas.",
+  "enunciado": "As marcas de canalização podem ser brancas ou amarelas conforme o sentido dos fluxos que separam, e, nas duas cores, servem também para indicar áreas do pavimento que não devem ser utilizadas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A canalização orienta os fluxos e desenha as áreas zebradas, por onde não se circula. É branca quando os fluxos seguem no mesmo sentido. É amarela quando os fluxos são opostos.",
+  "pegadinha": "Achar que área zebrada é sempre amarela.",
+  "conhecimento": "Canalização: branca no mesmo sentido, amarela em sentidos opostos; a área marcada não é utilizável.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-13",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "semáforo e classes de sinais",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar o grupo (luminosos) de uma espécie dele (semáforo).",
+  "enunciado": "O art. 87 do CTB não prevê a sinalização semafórica como classe própria, pois o semáforo se enquadra entre os sinais luminosos, grupo que abrange também os painéis eletrônicos e as luzes de controle de faixa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 87 lista sinais verticais, horizontais, dispositivos auxiliares, luminosos, sonoros e gestos. O semáforo é um tipo de sinal luminoso. Painéis e luzes de faixa também são luminosos, mas não são semáforos.",
+  "pegadinha": "Procurar a palavra “semafórica” na lista do art. 87.",
+  "conhecimento": "Todo semáforo é sinal luminoso, mas nem todo sinal luminoso é semáforo (art. 87).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-14",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "marca amarela junto ao meio-fio",
+  "dificuldade": 5,
+  "raciocinio": "Perguntar o que a marca controla: o fluxo ou o estacionamento.",
+  "enunciado": "A linha amarela pintada junto ao meio-fio, que indica trecho em que é proibido estacionar ou parar, integra o grupo das marcas de canalização, por direcionar a circulação dos veículos para longe da calçada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A linha amarela ali indica mesmo a proibição. Mas ela pertence às marcas de delimitação e controle de estacionamento e parada. As de canalização servem para orientar fluxos e marcar áreas não utilizáveis.",
+  "pegadinha": "O significado da marca está certo, e a classificação está trocada.",
+  "conhecimento": "Marca que proíbe estacionar ou parar é de delimitação e controle, não de canalização.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-15",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "luz amarela fixa",
+  "dificuldade": 5,
+  "raciocinio": "Separar a regra (parar) da exceção (perigo atrás).",
+  "enunciado": "Diante da luz amarela fixa do semáforo, a regra é parar, ressalvada a hipótese em que a parada ponha em risco a segurança dos veículos que vêm atrás.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Amarelo não quer dizer acelerar nem passar com cuidado. Ele avisa que o sinal vai fechar e manda parar. A exceção existe para evitar batida na traseira quando o condutor já está muito perto.",
+  "pegadinha": "Tratar o amarelo como simples aviso para reduzir a velocidade.",
+  "conhecimento": "Amarelo fixo: parar, salvo se a parada criar perigo para quem vem atrás.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-16",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "vermelho piscando para pedestres",
+  "dificuldade": 5,
+  "raciocinio": "Diferenciar quem ainda não começou de quem já está na faixa.",
+  "enunciado": "No semáforo de pedestres, a luz vermelha piscando indica que o tempo de travessia está acabando, devendo quem já iniciou a passagem retornar à calçada de origem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O vermelho piscando avisa que a travessia não deve ser iniciada. Quem já está na faixa conclui a passagem. Voltar deixaria a pessoa mais tempo na pista e aumentaria o risco.",
+  "pegadinha": "O aviso sobre o tempo está certo, e a conduta pedida é que está errada.",
+  "conhecimento": "Vermelho piscando: não comece; se já começou, conclua a travessia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-17",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "cor das vagas regulamentadas",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a cor de cada marca.",
+  "enunciado": "As vagas de estacionamento regulamentado são delimitadas em amarelo, a mesma cor usada para marcar os trechos em que é proibido estacionar, distinguindo-se uma situação da outra pela placa de regulamentação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As vagas regulamentadas são pintadas em branco. O amarelo fica para onde é proibido parar ou estacionar e para separar sentidos opostos. A própria cor já diferencia as duas situações.",
+  "pegadinha": "O uso do amarelo na proibição está certo, mas não vale para as vagas.",
+  "conhecimento": "Vaga permitida: branca. Proibição de parar ou estacionar: amarela.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-18",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "tachas e tachões",
+  "dificuldade": 5,
+  "raciocinio": "Olhar a função do elemento, e não onde ele foi colocado.",
+  "enunciado": "As tachas e os tachões, embora fixados diretamente no pavimento, não compõem a sinalização horizontal, e sim os dispositivos de sinalização auxiliar, com a função de delimitar a pista.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A sinalização horizontal é formada por marcas, símbolos e legendas pintados ou aplicados no chão. Tachas e tachões são peças em relevo que reforçam esses sinais. Por isso ficam no grupo dos dispositivos auxiliares, como delimitadores.",
+  "pegadinha": "Classificar o sinal só pelo lugar em que está, o pavimento.",
+  "conhecimento": "Tacha, tachão e balizador são dispositivos auxiliares delimitadores.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-especial-09-1-19",
   "materia": "transito",
   "aula": "transito-05",
@@ -5660,346 +6000,6 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "O DHCP não entrega só o IP: entrega o pacote completo de configuração (IP, máscara, gateway e DNS). Na alocação por reserva, o administrador liga um IP certo ao MAC do aparelho, e o servidor sempre devolve aquele endereço. Funciona porque o MAC, endereço físico, não muda, enquanto o IP, endereço lógico, é atribuído pela rede.",
   "pegadinha": "Achar que o DHCP só distribui IP ou que IP fixo exige sempre configuração à mão na máquina.",
   "conhecimento": "DHCP = IP + máscara + gateway + DNS; reserva = IP fixo amarrado ao MAC.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-info-07-1-03",
-  "materia": "info",
-  "aula": "info-02",
-  "topico": "Internet: endereços, domínios e serviços",
-  "subassunto": "DNS",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte: há nome para traduzir? Se a entrada já é o IP, o DNS não participa.",
-  "enunciado": "Se o servidor DNS configurado em uma estação ficar indisponível, o usuário não conseguirá abrir o sítio desejado nem mesmo digitando diretamente no navegador o endereço IP do servidor web, pois toda conexão HTTP depende da prévia resolução de nome pelo serviço responsável por traduzir endereços léxicos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O DNS só traduz nomes em endereços IP; ele existe porque decorar números seria impraticável. Quando o próprio IP é digitado, não há nome a traduzir, e o navegador conecta direto ao servidor. Sem DNS, cai o acesso por nome, mas o acesso pelo IP continua possível. A frase erra ao tornar a resolução obrigatória em todos os casos.",
-  "pegadinha": "Confundir o serviço de tradução com a própria conexão ao servidor.",
-  "conhecimento": "DNS traduz nome em IP; quem digita o IP dispensa a tradução.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-info-07-1-04",
-  "materia": "info",
-  "aula": "info-02",
-  "topico": "Internet: endereços, domínios e serviços",
-  "subassunto": "URL",
-  "dificuldade": 5,
-  "raciocinio": "Recorte a URL peça por peça e veja qual parte mudou.",
-  "enunciado": "Na URL https://portal.exemplo.org:8443/consulta/autos.html?placa=AB12C34&pg=2#lista, a porta precisa constar do endereço por não ser a padrão do HTTPS, a query reúne dois pares chave=valor separados por &, o trecho após # é o fragmento, e a troca de autos.html por multas.html altera a URL sem alterar o domínio.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A porta padrão do HTTPS é a 443 e pode ser omitida; qualquer outra, como 8443, tem de aparecer depois dos dois-pontos. A query começa em ? e separa os pares com &. O fragmento vem depois de #. O domínio é só o nome do servidor (portal.exemplo.org): mudar caminho ou recurso muda a URL, mas o domínio continua o mesmo.",
-  "pegadinha": "Tratar URL e domínio como sinônimos ou achar que toda porta pode ser omitida.",
-  "conhecimento": "URL = protocolo://domínio:porta/caminho/recurso?query#fragmento; domínio é só o servidor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-info-07-1-05",
-  "materia": "info",
-  "aula": "info-02",
-  "topico": "Internet: endereços, domínios e serviços",
-  "subassunto": "Domínios .br",
-  "dificuldade": 5,
-  "raciocinio": "Confira as regras uma a uma: tamanho, letra obrigatória e hífen.",
-  "enunciado": "No registro .br, o nome de domínio formado apenas por algarismos, como 1590.com.br, é aceito, desde que tenha de 2 a 26 caracteres, contados sem a categoria, e não comece nem termine com hífen, regra que vale também para os nomes com acento ou cedilha.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As regras do registro .br pedem de 2 a 26 caracteres sem contar a categoria, mas exigem também pelo menos uma letra: nome só com números é inválido. Além disso, não pode começar nem terminar com hífen, e acento e cedilha são aceitos. O limite de tamanho está certo; o erro está em aceitar nome só numérico.",
-  "pegadinha": "Acertar o tamanho para esconder a exigência de letra.",
-  "conhecimento": "Nome .br: 2 a 26 caracteres, ao menos uma letra, sem hífen nas pontas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-info-07-1-06",
-  "materia": "info",
-  "aula": "info-02",
-  "topico": "Internet: endereços, domínios e serviços",
-  "subassunto": "HTTP: códigos de status",
-  "dificuldade": 5,
-  "raciocinio": "Olhe o primeiro dígito: ele decide a classe.",
-  "enunciado": "A resposta HTTP 304 informa que a cópia guardada no cache do navegador continua válida, ao passo que a 301 indica que o recurso passou a outro endereço, e ambas pertencem à classe de redirecionamento.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Os códigos 3XX são de redirecionamento. O 301 avisa que a página mudou de lugar de forma permanente. O 304 diz que o conteúdo não mudou e que o navegador pode usar a cópia que já tem em cache. Os dois começam com 3, por isso estão na mesma classe, ainda que o 304 não leve o usuário a outro endereço.",
-  "pegadinha": "Supor que o 304 é erro por não trazer a página de novo.",
-  "conhecimento": "1XX informação, 2XX sucesso, 3XX redirecionamento, 4XX cliente, 5XX servidor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-info-07-1-07",
-  "materia": "info",
-  "aula": "info-02",
-  "topico": "Internet: endereços, domínios e serviços",
-  "subassunto": "HTTP: códigos de status",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte de quem é a culpa: do pedido (4) ou de quem responde (5)?",
-  "enunciado": "Quando um grande serviço on-line sai do ar por pane em seus próprios servidores, o navegador do usuário exibe, em regra, o código 403, que pertence à classe dos erros atribuídos ao servidor, diferentemente do código 404, que sinaliza recurso inexistente no endereço pedido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O 403 significa proibido e é da classe 4XX, a dos erros do lado do cliente, como pedir recurso sem permissão ou inexistente (404). Falha nos servidores do próprio serviço gera código da classe 5XX. A frase acerta a situação, mas troca a classe e o código.",
-  "pegadinha": "Associar o 403 a pane do servidor porque o acesso falhou.",
-  "conhecimento": "4XX = problema no pedido do cliente; 5XX = falha no servidor.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-info-07-1-08",
-  "materia": "info",
-  "aula": "info-02",
-  "topico": "Internet: endereços, domínios e serviços",
-  "subassunto": "HTTPS e certificado",
-  "dificuldade": 5,
-  "raciocinio": "Separe o que o certificado prova (identidade e sigilo do canal) do que não prova.",
-  "enunciado": "O cadeado exibido ao lado de endereço iniciado por https:// indica que o certificado digital do servidor foi recebido e validado pelo navegador, o que não equivale a garantia absoluta de que o sítio seja confiável.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O HTTPS acrescenta SSL/TLS ao HTTP, com criptografia, integridade e autenticação do servidor. O cadeado mostra que o certificado chegou, foi conferido e está válido. Isso prova a identidade técnica do servidor e protege o trajeto, mas não atesta a honestidade de quem mantém o sítio. Por isso o cadeado não é garantia absoluta.",
-  "pegadinha": "Transformar o cadeado em garantia total de segurança.",
-  "conhecimento": "Cadeado = certificado válido e canal cifrado; não é atestado de idoneidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-info-07-1-09",
-  "materia": "info",
-  "aula": "info-02",
-  "topico": "Internet: endereços, domínios e serviços",
-  "subassunto": "FTP",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte quantos canais o FTP usa e o que passa por cada um.",
-  "enunciado": "Para transferir arquivos entre a estação e o servidor, o FTP mantém uma única conexão TCP, na porta 21, pela qual trafegam alternadamente os comandos de controle, como listar, renomear e apagar pastas, e o conteúdo dos arquivos enviados ou baixados.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O FTP abre duas conexões TCP: a de controle, na porta 21, para comandos como listar, renomear e apagar; e a de dados, na porta 20, para o conteúdo dos arquivos. Essa separação torna a transferência mais eficiente. A porta 21 está certa, mas só para o controle.",
-  "pegadinha": "Citar a porta certa para esconder a segunda conexão.",
-  "conhecimento": "FTP: 21 controle, 20 dados; duas conexões.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-info-07-1-10",
-  "materia": "info",
-  "aula": "info-02",
-  "topico": "Internet: endereços, domínios e serviços",
-  "subassunto": "Webmail",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte qual programa o usuário abre: navegador (HTTP) ou cliente de e-mail (POP3 ou IMAP).",
-  "enunciado": "O usuário que consulta a caixa postal pelo navegador, em serviço de webmail, comunica-se com o servidor por HTTP ou HTTPS, e não por IMAP, ainda que as mensagens permaneçam armazenadas no servidor do provedor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O navegador não fala IMAP nem POP3: o webmail é uma página web, acessada por HTTP ou HTTPS. Do lado do provedor, as mensagens continuam guardadas no servidor, como no IMAP, o que permite abrir a caixa de qualquer aparelho. O que muda é o protocolo entre o usuário e o servidor web.",
-  "pegadinha": "Concluir que é IMAP só porque as mensagens ficam no servidor.",
-  "conhecimento": "Webmail = HTTP ou HTTPS; IMAP e POP3 são de programas de e-mail.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-info-07-1-11",
-  "materia": "info",
-  "aula": "info-02",
-  "topico": "Internet: endereços, domínios e serviços",
-  "subassunto": "SMTP",
-  "dificuldade": 5,
-  "raciocinio": "Localize o trecho: entre servidores (SMTP) ou do servidor ao usuário (POP3 ou IMAP)?",
-  "enunciado": "No trajeto de uma mensagem do servidor de correio do remetente até o servidor do destinatário, o SMTP atua apenas na saída, cabendo ao POP3 ou ao IMAP receber a mensagem no servidor de destino.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Entre servidores, o SMTP faz as duas pontas: o servidor de origem envia e o de destino recebe pelo próprio SMTP. POP3 e IMAP entram só depois, quando o destinatário, com seu programa, busca a mensagem na caixa postal. Logo, eles não fazem a recepção entre servidores.",
-  "pegadinha": "Aplicar ao trecho entre servidores a regra de que POP3 e IMAP recebem.",
-  "conhecimento": "SMTP: cliente→servidor e servidor→servidor; POP3 e IMAP: caixa→usuário.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-info-07-1-12",
-  "materia": "info",
-  "aula": "info-02",
-  "topico": "Internet: endereços, domínios e serviços",
-  "subassunto": "NAT e IP privado",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte em que rede o endereço vale: só na local ou na internet?",
-  "enunciado": "Duas estações situadas em redes domésticas distintas, ambas com o endereço privado 192.168.0.10, podem navegar ao mesmo tempo na internet sem conflito, pois o NAT de cada roteador substitui esse endereço pelo IP público do próprio roteador e guarda uma tabela para devolver as respostas à máquina certa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O IP privado vale só dentro da rede local e não circula na internet; por isso o mesmo número pode se repetir em redes diferentes. O NAT troca o endereço privado pelo IP público do roteador no cabeçalho e registra a correspondência; na volta, consulta a tabela e entrega à estação. Na internet, aparecem dois IPs públicos distintos.",
-  "pegadinha": "Achar que dois IPs iguais sempre geram conflito, mesmo em redes separadas.",
-  "conhecimento": "IP privado repete-se entre redes; na internet só circula o público, via NAT.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-info-07-1-13",
-  "materia": "info",
-  "aula": "info-02",
-  "topico": "Internet: endereços, domínios e serviços",
-  "subassunto": "IPv6",
-  "dificuldade": 5,
-  "raciocinio": "Conte quantas vezes aparece o :: e veja se o total de grupos ainda pode ser recuperado.",
-  "enunciado": "O endereço IPv6 2001:0DB8:0000:0000:0008:0000:0000:0417 pode ser abreviado como 2001:DB8::8::417, com a supressão dos zeros à esquerda e a substituição das duas sequências de grupos zerados por dois-pontos duplos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os zeros à esquerda podem sair, mas o :: só pode aparecer uma vez no endereço; com dois, não se sabe quantos grupos zerados há em cada trecho. Formas válidas seriam 2001:DB8::8:0:0:417 ou 2001:DB8:0:0:8::417. A primeira parte da regra está certa; o erro está no uso duplo do ::.",
-  "pegadinha": "Aplicar corretamente a primeira regra para esconder a violação da segunda.",
-  "conhecimento": "IPv6: corta zeros à esquerda à vontade; :: só uma vez.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-info-07-1-14",
-  "materia": "info",
-  "aula": "info-03",
-  "topico": "Intranet, extranet e VPN",
-  "subassunto": "Tipos de VPN",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte o que está em cada ponta do túnel: um aparelho ou uma rede?",
-  "enunciado": "Na VPN do tipo client-to-site, o canal criptografado estabelece-se entre dois gateways, um em cada extremidade do trajeto pela internet, razão pela qual essa modalidade também é denominada roteador a roteador ou gateway a gateway.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Canal entre dois gateways, chamado gateway a gateway ou roteador a roteador, é a VPN site-to-site, que liga duas redes inteiras, como duas unidades. A client-to-site, ou de acesso remoto, liga um único aparelho a uma rede remota, como o servidor que usa o programa de VPN no notebook. A frase descreve o tipo vizinho.",
-  "pegadinha": "Trocar a descrição de um tipo de VPN pela do outro.",
-  "conhecimento": "Client-to-site: aparelho com rede; site-to-site: rede com rede.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-info-07-1-15",
-  "materia": "info",
-  "aula": "info-03",
-  "topico": "Intranet, extranet e VPN",
-  "subassunto": "VPN: funcionamento",
-  "dificuldade": 5,
-  "raciocinio": "Siga o pacote: cifra, encapsula, viaja, desencapsula, decifra.",
-  "enunciado": "Na VPN, o pacote é criptografado e encapsulado com um cabeçalho adicional antes de atravessar a internet, sendo desencapsulado e descriptografado no destino, e a rede é chamada virtual porque se apoia em infraestrutura pública, e não em enlaces próprios.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O passo a passo é: criptografar (o pacote fica ilegível se interceptado), encapsular (ganha cabeçalho extra), atravessar a internet e, no destino, desencapsular e descriptografar. O termo virtual vem de o túnel ser lógico, montado sobre a rede pública. O caminho é público, mas o conteúdo segue protegido.",
-  "pegadinha": "Achar que virtual significa sem criptografia ou que a VPN usa linha dedicada.",
-  "conhecimento": "VPN = túnel lógico cifrado sobre a internet; virtual porque não usa cabo próprio.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-info-13-1-01",
-  "materia": "info",
-  "aula": "info-13",
-  "topico": "Antivírus e proteção do computador",
-  "subassunto": "Dois antimalwares ao mesmo tempo",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se os dois ficam ativos em tempo real; se ficam, há conflito, lentidão e desacordo, e a segurança cai.",
-  "enunciado": "Para reforçar a proteção de uma estação que trata dados sigilosos, um técnico instalou um segundo antimalware com proteção residente, ao lado do primeiro; o procedimento eleva a segurança, pois bases diferentes cobrem as lacunas uma da outra e reduzem os falsos negativos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Dois antimalwares residentes juntos diminuem a segurança: brigam pelos mesmos arquivos (conflito), varrem tudo em tempo real ao mesmo tempo (concorrência), discordam entre si e geram falsos positivos e negativos (desacordo) e gastam mais memória e processador. Para uma segunda opinião, usa-se uma ferramenta sob demanda, acionada de forma pontual e manual.",
-  "pegadinha": "A ideia de que duas bases somam proteção parece lógica, mas o desacordo entre elas aumenta justamente os falsos negativos e positivos.",
-  "conhecimento": "Um antimalware residente só; o segundo, se houver, roda sob demanda.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-info-13-1-02",
-  "materia": "info",
-  "aula": "info-13",
-  "topico": "Antivírus e proteção do computador",
-  "subassunto": "Interceptação de comportamento",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o que dispara o bloqueio: se é a ação suspeita em curso, e não o nome do arquivo, trata-se de interceptação.",
-  "enunciado": "Um programa ausente de qualquer base de assinaturas começa a cifrar dezenas de arquivos do usuário em poucos segundos; uma proteção que vigia em tempo real chamadas sensíveis ao sistema pode interromper o processo mesmo sem reconhecer o programa, ao custo de mais recursos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A proteção de terceira geração não depende de saber quem é o programa: intercepta em tempo real ações suspeitas, como cifrar muitos arquivos de uma vez, e barra o processo pelo que ele faz. É útil contra ameaças novas, como o sequestro de dados, mas pesa mais no sistema e pode acusar falsos positivos.",
-  "pegadinha": "O fato de o programa não estar em nenhuma base induz a pensar que nada o detecta, mas a vigilância de ações não precisa de assinatura.",
-  "conhecimento": "Assinatura reconhece o conhecido; interceptação barra pelo comportamento, mesmo o desconhecido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-info-13-1-03",
-  "materia": "info",
-  "aula": "info-13",
-  "topico": "Firewall e redes seguras",
-  "subassunto": "NGFW e inspeção profunda",
-  "dificuldade": 5,
-  "raciocinio": "Separe as duas partes: ver o conteúdo explica barrar ataque em porta aberta; ser equipamento de rede explica não substituir o antivírus local.",
-  "enunciado": "Um firewall de próxima geração pode barrar um ataque que chega por uma porta liberada, pois analisa o conteúdo do tráfego e reconhece o aplicativo em uso mesmo em conexão segura; ainda assim, não dispensa o antivírus instalado em cada máquina da rede.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O NGFW vai além de porta e protocolo: faz inspeção profunda do conteúdo, controla aplicações, previne intrusões e usa bases atualizadas de ameaças. Por isso pega ataque escondido em porta permitida. Mesmo trazendo antimalware voltado para a rede, ele complementa, e não substitui, o antivírus de cada estação.",
-  "pegadinha": "A ressalva final parece contradizer a força do NGFW, mas é exatamente a regra: ele complementa a proteção das máquinas.",
-  "conhecimento": "NGFW inspeciona conteúdo e aplicação; o antivírus da estação continua necessário.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-12-1-01",
-  "materia": "penal",
-  "aula": "penal-12",
-  "topico": "Crimes contra a administração da Justiça e as finanças públicas",
-  "subassunto": "Evasão mediante violência",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte contra quem a violência foi dirigida.",
-  "enunciado": "O preso que, durante a madrugada, serra as grades da cela e foge sem encostar em ninguém comete o crime de evasão mediante violência, pois o tipo alcança a violência empregada contra coisa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 352 pune o preso que se evade ou tenta evadir-se usando violência contra a pessoa. A violência contra coisa, como serrar grades ou arrombar a porta, não basta. A fuga sem violência contra pessoa não é crime para o preso, que pode responder pelo dano e sofrer sanção disciplinar.",
-  "pegadinha": "O estrago na cela parece ser a violência exigida pelo tipo.",
-  "conhecimento": "Evasão (art. 352): só com violência contra a pessoa.",
   "origem": "inedita"
  }
 ];
