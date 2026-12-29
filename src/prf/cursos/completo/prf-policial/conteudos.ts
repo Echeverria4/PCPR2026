@@ -108,6 +108,7 @@ Sinônimos, antônimos e campo de sentido @13 = sinon|anton|hiper|hipon
 Compreensão e interpretação de texto @13,14 = compreens|interpretac(?!ao e tipolog)|inferen
 Significação contextual de palavras @13 = *
 Redação oficial @14,15 = redacao oficial|padrao oficio|fecho|expedient|exposicao de motivos|correio|signatari|oficio|atributos d[ae] redacao|tratamento
+Redação oficial @15 = *
 Discurso direto, indireto e indireto livre @14 = discurso
 Gêneros textuais @14 = genero|cronica|noticia|charge|artigo|conto|poema|editorial|carta|manual
 Tipos textuais @14 = *
@@ -268,7 +269,8 @@ Declaração Universal dos Direitos Humanos @04 = *
 Comissão e Corte Interamericanas @05 = comissao|corte|sentenca
 Convenção Americana sobre Direitos Humanos @05 = *
 Direitos humanos e segurança pública @07 = *
-Pactos internacionais @08 = *`;
+Pactos internacionais @08 = *
+Controle de convencionalidade @09 = *`;
 
 const ESPECIAL = `
 Crimes contra a fauna @01 = fauna|anim|pesca|caca

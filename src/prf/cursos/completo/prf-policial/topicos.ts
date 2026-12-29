@@ -60,6 +60,9 @@ const NOME_CERTO: Record<string, string> = {
   "Atribuições policiais federais": "Quem faz o quê na segurança pública",
   "Injúria racial": "Crimes de racismo e injúria racial",
   "Afastamento do agressor": "Lei Maria da Penha",
+  "Crimes de racismo": "Crimes de racismo e injúria racial",
+  "Medida protetiva": "Lei Maria da Penha",
+  "Violência doméstica": "Lei Maria da Penha",
 };
 
 export function comTopicoUnico(q: QuestaoCurso): QuestaoCurso {
