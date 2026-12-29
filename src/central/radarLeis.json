@@ -1,6 +1,31 @@
 {
- "atualizado": "28/12/2026",
+ "atualizado": "29/12/2026",
  "mudancas": [
+  {
+   "id": "2026-12-28-cpp-lei-15-605-2026",
+   "lei": "cpp",
+   "nome_lei": "Código de Processo Penal",
+   "norma": "Lei 15.605/2026",
+   "data": "28/12/2026",
+   "vigencia": "Desde 29/12/2026, data da publicação.",
+   "artigos": [
+    "art-664"
+   ],
+   "resumo": "Quem apresentar habeas corpus e solicitar na petição inicial será intimado da data do julgamento e terá direito à sustentação oral. Também cabe sustentação oral no agravo interno contra decisão individual que extinguir o habeas corpus ou negar seu seguimento. Aplicam-se as regras do art. 937 do CPC. Foi revogada a regra específica do art. 664 sobre votação e desempate.",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15605.htm",
+   "termos": [
+    "habeas corpus",
+    "sustentação oral",
+    "agravo interno",
+    "decisão monocrática",
+    "voto de desempate",
+    "impetrante"
+   ],
+   "caps": {
+    "art-664": "liii-tii-cx"
+   },
+   "questoes": 0
+  },
   {
    "id": "2026-12-15-especial-lei-15-587-2026",
    "lei": "especial",
