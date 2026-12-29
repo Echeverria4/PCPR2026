@@ -1431,6 +1431,38 @@ button {
   margin-bottom: 0;
 }
 
+/* Estrela de favoritar a questão (29/12/26): no quiz, no modo prova e no Histórico */
+.questao-favorita {
+  margin-left: auto;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--texto-fraco);
+  background: transparent;
+  border: 1px solid var(--borda-forte);
+  border-radius: 999px;
+  padding: 4px 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.questao-favorita:hover {
+  color: var(--ouro);
+  border-color: var(--ouro);
+}
+
+.questao-favorita:focus-visible {
+  outline: 2px solid var(--ouro);
+  outline-offset: 2px;
+}
+
+.questao-favorita.questao-favorita-ativa {
+  color: #1a1204;
+  background: var(--ouro);
+  border-color: var(--ouro);
+}
+
 /* Selo das questões de prova real no curso da PRF (último concurso e originais da FGV) */
 .questao-selo {
   display: flex;

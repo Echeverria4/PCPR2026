@@ -13,6 +13,7 @@ import { avisoSemDestino, type Destino } from "../cronograma/plano";
 import LayoutCurso, { type AbaCurso } from "../LayoutCurso";
 import SubAbasCurso from "../SubAbasCurso";
 import { progressoDoCurso } from "./armazenamento";
+import { favoritasDoCurso } from "./favoritas";
 import InicioCurso from "./InicioCurso";
 import {
   FILTROS_PADRAO,
@@ -118,6 +119,7 @@ export default function CursoCompleto({
   // Curso com aulas próprias e conteúdo de outro (PRF Policial 2): as respostas ficam no curso de origem.
   const cursoConteudo = conteudo?.curso ?? curso;
   const progresso = useMemo(() => progressoDoCurso(cursoConteudo), [cursoConteudo]);
+  const favoritas = useMemo(() => favoritasDoCurso(cursoConteudo), [cursoConteudo]);
   // PRF Policial (e a PRF 2, que usa o conteúdo dela): questões no formato da prova Cebraspe, com nota líquida.
   const cebraspe = cursoConteudo === "prf-policial";
   const [view, setView] = useState<View>(() =>
@@ -713,6 +715,7 @@ export default function CursoCompleto({
             envolverQuestao={comCaneta}
             jaRespondidas={sessao.jaRespondidas}
             cebraspe={cebraspe}
+            favorita={favoritas}
           />
           {/* Espaço no fim para a barra da caneta não cobrir os últimos botões. */}
           <div className="prf-caneta-espaco" aria-hidden="true" />

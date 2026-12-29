@@ -9,6 +9,7 @@ import CanetaPrf from "../prf/caneta/CanetaPrf";
 import PainelConfianca, { ConfiancaDaRodada } from "./PainelConfianca";
 import HistoricoQuestoes from "./HistoricoQuestoes";
 import { progressoDoCurso } from "../prf/cursos/completo/armazenamento";
+import { favoritasDoCurso } from "../prf/cursos/completo/favoritas";
 import { DADOS } from "../prf/cursos/completo/prf-policial/index";
 import { TEMAS_REFORCADOS } from "../prf/cursos/completo/prf-policial/temas";
 import { comTemasGarantidos, ultimaResposta } from "../prf/cursos/completo/sessoes";
@@ -33,6 +34,7 @@ import ProvaCentral, {
  */
 const CURSO = "prf-policial";
 const progresso = progressoDoCurso(CURSO);
+const favoritas = favoritasDoCurso(CURSO);
 
 interface Conteudo {
   aula: string;
@@ -176,7 +178,7 @@ const BLOCOS: BlocoProva[] = PROVA_2021.map((b) => ({ nome: b.bloco, total: b.it
 
 // ---------- Tela ----------
 
-type Modo = "materia" | "simulado" | "aleatorio" | "montar" | "historico";
+type Modo = "materia" | "simulado" | "aleatorio" | "montar" | "historico" | "favoritas";
 
 const MODOS: { id: Modo; rotulo: string; dica: string }[] = [
   { id: "materia", rotulo: "📘 Por matéria", dica: "Escolha a matéria, o conteúdo e quantas questões quer fazer." },
@@ -191,6 +193,11 @@ const MODOS: { id: Modo; rotulo: string; dica: string }[] = [
     id: "historico",
     rotulo: "🕘 Histórico",
     dica: "Todas as questões que você já respondeu, da mais recente para a mais antiga: certas, erradas e em branco. Toque numa para ver o gabarito e o comentário.",
+  },
+  {
+    id: "favoritas",
+    rotulo: "⭐ Favoritas",
+    dica: "As questões que você marcou com ☆ Favoritar. Reveja o comentário ou treine só elas de novo.",
   },
 ];
 
@@ -466,6 +473,7 @@ export default function TreinoUnido() {
           registrar={progresso.gravacao.registrar}
           emBranco={progresso.gravacao.emBranco}
           envolver={comCaneta}
+          favorita={favoritas}
           onPausar={sairDaProva}
           onVoltar={sairDaProva}
           onRefazer={refazerDaProva}
@@ -488,6 +496,7 @@ export default function TreinoUnido() {
           envolverQuestao={comCaneta}
           jaRespondidas={sessao.jaRespondidas}
           cebraspe
+          favorita={favoritas}
         />
         {/* Espaço no fim para a barra da caneta não cobrir os últimos botões. */}
         <div className="prf-caneta-espaco" aria-hidden="true" />
@@ -727,9 +736,18 @@ export default function TreinoUnido() {
           </>
         )}
 
-        {modo === "historico" && <HistoricoQuestoes progresso={progresso} nomes={NOMES} rodada={rodada} />}
+        {(modo === "historico" || modo === "favoritas") && (
+          <HistoricoQuestoes
+            progresso={progresso}
+            favoritas={favoritas}
+            nomes={NOMES}
+            rodada={rodada}
+            soFavoritas={modo === "favoritas"}
+            onTreinar={treinarLista}
+          />
+        )}
 
-        {modo !== "historico" && (
+        {modo !== "historico" && modo !== "favoritas" && (
           <p className="cx-card-nota">
             {modo === "simulado"
               ? "Itens de Certo/Errado, na mesma quantidade por matéria da prova. Primeiro as que você nunca respondeu. Dá para sair e continuar depois."

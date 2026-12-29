@@ -2841,3 +2841,17 @@
 .cx-hist-mais {
   justify-self: start;
 }
+
+/* Favoritas (29/12/26): estrela no Histórico e aba Favoritas */
+.cx-hist-fav-linha {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.cx-hist-estrela {
+  color: var(--ouro);
+}
+
+.cx-hist .cx-treino-iniciar {
+  justify-self: start;
+}

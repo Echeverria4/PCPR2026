@@ -1,7 +1,8 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { Confianca, QuizMode } from "../lib/types";
 import { ROTULO_CONFIANCA } from "../data/retaFinal";
 import type { ProgressoCurso } from "../prf/cursos/completo/armazenamento";
+import { EVENTO_FAVORITAS, type FavoritasCurso } from "../prf/cursos/completo/favoritas";
 import { DADOS } from "../prf/cursos/completo/prf-policial/index";
 import type { QuestaoCurso } from "../prf/cursos/completo/tipos";
 import LeiNoTexto from "../prf/cursos/completo/prf-policial/livro/LeiNoTexto";
@@ -12,6 +13,8 @@ import AvisoLei from "../prf/cursos/completo/prf-policial/livro/AvisoLei";
  * resposta (certa, errada ou em branco). Ao abrir, mostra o enunciado, o gabarito, o que foi marcado e o comentário.
  * Lê o progresso da PRF Policial (fim da aula, Treino e simulado gravam ali). Em Certo/Errado, o que foi marcado sai
  * do acerto: acertou = o gabarito; errou = o outro.
+ * Com soFavoritas (29/12/26, aba Favoritas): só as questões com estrela, na ordem em que foram favoritadas, inclusive as
+ * ainda não respondidas, e o botão de treinar só elas.
  */
 
 type Resultado = "certa" | "errada" | "branco";
@@ -28,7 +31,8 @@ interface ItemHistorico {
   q: QuestaoCurso;
   /** Do mais antigo para o mais novo. */
   eventos: Evento[];
-  ultimo: Evento;
+  /** null: favorita ainda não respondida. */
+  ultimo: Evento | null;
 }
 
 const POR_VEZ = 30;
@@ -70,7 +74,8 @@ function montar(progresso: ProgressoCurso): { itens: ItemHistorico[]; foraDoBanc
     lista.sort((a, b) => Date.parse(a.em) - Date.parse(b.em));
     itens.push({ q, eventos: lista, ultimo: lista[lista.length - 1] });
   }
-  itens.sort((a, b) => Date.parse(b.ultimo.em) - Date.parse(a.ultimo.em));
+  const quando = (it: ItemHistorico) => (it.ultimo ? Date.parse(it.ultimo.em) : 0);
+  itens.sort((a, b) => quando(b) - quando(a));
   return { itens, foraDoBanco };
 }
 
@@ -79,13 +84,30 @@ function marcada(q: QuestaoCurso, r: Resultado): string | null {
   return q.alternativas[r === "certa" ? q.correta : 1 - q.correta];
 }
 
-function Detalhe({ item }: { item: ItemHistorico }) {
+function Estrela({ id, favoritas }: { id: string; favoritas: FavoritasCurso }) {
+  const ativa = favoritas.tem(id);
+  return (
+    <div className="cx-hist-fav-linha">
+      <button
+        type="button"
+        className={`questao-favorita ${ativa ? "questao-favorita-ativa" : ""}`}
+        aria-pressed={ativa}
+        onClick={() => favoritas.alternar(id)}
+      >
+        {ativa ? "★ Favorita (toque para tirar)" : "☆ Favoritar"}
+      </button>
+    </div>
+  );
+}
+
+function Detalhe({ item, favoritas }: { item: ItemHistorico; favoritas: FavoritasCurso }) {
   const { q, ultimo, eventos } = item;
   const certoErrado = q.alternativas.length === 2;
   const gabarito = certoErrado ? q.alternativas[q.correta] : `${"ABCDE"[q.correta]}) ${q.alternativas[q.correta]}`;
-  const voce = marcada(q, ultimo.resultado);
+  const voce = ultimo ? marcada(q, ultimo.resultado) : null;
   return (
     <div className="cx-hist-detalhe">
+      <Estrela id={q.id} favoritas={favoritas} />
       <p className="questao-enunciado">{q.enunciado}</p>
       {!certoErrado && (
         <ol className="cx-hist-alts" type="A">
@@ -96,14 +118,16 @@ function Detalhe({ item }: { item: ItemHistorico }) {
           ))}
         </ol>
       )}
-      <p className={`cx-hist-resposta cx-hist-${ultimo.resultado}`}>
+      <p className={`cx-hist-resposta cx-hist-${ultimo?.resultado ?? "nunca"}`}>
         <strong>Gabarito: {gabarito}.</strong>{" "}
-        {ultimo.resultado === "branco"
+        {!ultimo
+          ? "Você ainda não respondeu esta questão."
+          : ultimo.resultado === "branco"
           ? "Você deixou em branco."
           : voce
             ? `Você marcou ${voce} (${ultimo.resultado === "certa" ? "acertou" : "errou"}).`
             : `Você ${ultimo.resultado === "certa" ? "acertou" : "errou"}.`}
-        {ultimo.confianca && ` Confiança: ${ROTULO_CONFIANCA[ultimo.confianca]}.`}
+        {ultimo?.confianca && ` Confiança: ${ROTULO_CONFIANCA[ultimo.confianca]}.`}
       </p>
       {eventos.length > 1 && (
         <p className="cx-hist-vezes">
@@ -159,26 +183,44 @@ function Detalhe({ item }: { item: ItemHistorico }) {
   );
 }
 
-function Linha({ item, nomes }: { item: ItemHistorico; nomes: Record<string, string> }) {
+function Linha({
+  item,
+  nomes,
+  favoritas,
+  favorita,
+  comDia,
+}: {
+  item: ItemHistorico;
+  nomes: Record<string, string>;
+  favoritas: FavoritasCurso;
+  favorita: boolean;
+  /** Lista sem os grupos por dia (aba Favoritas): mostra o dia da última resposta no lugar da hora. */
+  comDia?: boolean;
+}) {
   const [aberta, setAberta] = useState(false);
   const { q, ultimo } = item;
   return (
-    <li className={`cx-hist-item cx-hist-${ultimo.resultado}`}>
+    <li className={`cx-hist-item cx-hist-${ultimo?.resultado ?? "nunca"}`}>
       <details onToggle={(e) => setAberta(e.currentTarget.open)}>
         <summary>
-          <span className="cx-hist-icone" aria-label={ROTULO[ultimo.resultado]}>
-            {ICONE[ultimo.resultado]}
+          <span className="cx-hist-icone" aria-label={ultimo ? ROTULO[ultimo.resultado] : "Ainda não respondida"}>
+            {ultimo ? ICONE[ultimo.resultado] : "•"}
           </span>
           <span className="cx-hist-texto">
             <span className="cx-hist-onde">
+              {favorita && (
+                <span className="cx-hist-estrela" aria-label="Favorita">
+                  ★{" "}
+                </span>
+              )}
               {nomes[q.materia] ?? q.materia} · {q.topico}
-              {ultimo.modo === "simulado" && " · no simulado"}
+              {ultimo?.modo === "simulado" && " · no simulado"}
             </span>
             <span className="cx-hist-enunciado">{q.enunciado}</span>
           </span>
-          <span className="cx-hist-hora">{hora(ultimo.em)}</span>
+          <span className="cx-hist-hora">{!ultimo ? "nova" : comDia ? diaCurto(ultimo.em) : hora(ultimo.em)}</span>
         </summary>
-        {aberta && <Detalhe item={item} />}
+        {aberta && <Detalhe item={item} favoritas={favoritas} />}
       </details>
     </li>
   );
@@ -186,16 +228,46 @@ function Linha({ item, nomes }: { item: ItemHistorico; nomes: Record<string, str
 
 export default function HistoricoQuestoes({
   progresso,
+  favoritas,
   nomes,
   rodada,
+  soFavoritas = false,
+  onTreinar,
 }: {
   progresso: ProgressoCurso;
+  favoritas: FavoritasCurso;
   nomes: Record<string, string>;
   /** Muda a cada treino que termina, para reler o progresso. */
   rodada: number;
+  soFavoritas?: boolean;
+  /** Treina uma lista de questões (aba Favoritas). */
+  onTreinar?: (ids: string[]) => void;
 }) {
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  const { itens, foraDoBanco } = useMemo(() => montar(progresso), [progresso, rodada]);
+  const historico = useMemo(() => montar(progresso), [progresso, rodada]);
+  const [trocas, setTrocas] = useState(0);
+  useEffect(() => {
+    const reler = () => setTrocas((n) => n + 1);
+    window.addEventListener(EVENTO_FAVORITAS, reler);
+    return () => window.removeEventListener(EVENTO_FAVORITAS, reler);
+  }, []);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const listaFav = useMemo(() => favoritas.lista(), [favoritas, trocas, rodada]);
+  const idsFav = useMemo(() => new Set(listaFav.map((f) => f.id)), [listaFav]);
+  const { itens, foraDoBanco } = useMemo(() => {
+    if (!soFavoritas) return historico;
+    const doHistorico = new Map(historico.itens.map((it) => [it.q.id, it]));
+    const porId = new Map(DADOS.banco.questoes.map((q) => [q.id, q]));
+    const lista: ItemHistorico[] = [];
+    let fora = 0;
+    for (const f of listaFav) {
+      const it = doHistorico.get(f.id);
+      const q = it?.q ?? porId.get(f.id);
+      if (!q) fora++;
+      else lista.push(it ?? { q, eventos: [], ultimo: null });
+    }
+    return { itens: lista, foraDoBanco: fora };
+  }, [soFavoritas, historico, listaFav]);
   const [filtro, setFiltro] = useState<Filtro>("todas");
   const [materia, setMateria] = useState("");
   const [busca, setBusca] = useState("");
@@ -206,7 +278,7 @@ export default function HistoricoQuestoes({
     for (const it of itens) {
       if (materia && (nomes[it.q.materia] ?? it.q.materia) !== materia) continue;
       c.todas++;
-      c[it.ultimo.resultado]++;
+      if (it.ultimo) c[it.ultimo.resultado]++;
     }
     return c;
   }, [itens, materia, nomes]);
@@ -220,20 +292,26 @@ export default function HistoricoQuestoes({
     const termo = semAcento(busca.trim());
     return itens.filter(
       (it) =>
-        (filtro === "todas" || it.ultimo.resultado === filtro) &&
+        (soFavoritas || filtro === "todas" || it.ultimo?.resultado === filtro) &&
         (!materia || (nomes[it.q.materia] ?? it.q.materia) === materia) &&
         (!termo || semAcento(`${it.q.enunciado} ${it.q.topico}`).includes(termo)),
     );
   }, [itens, filtro, materia, busca, nomes]);
 
   if (itens.length === 0) {
-    return <p className="cx-vazio">Você ainda não respondeu nenhuma questão. Elas aparecem aqui assim que você responder.</p>;
+    return (
+      <p className="cx-vazio">
+        {soFavoritas
+          ? "Você ainda não tem favoritas. Toque em ☆ Favoritar numa questão (no fim da aula, no Treino, no simulado ou no Histórico) e ela fica guardada aqui."
+          : "Você ainda não respondeu nenhuma questão. Elas aparecem aqui assim que você responder."}
+      </p>
+    );
   }
 
   const visiveis = filtrados.slice(0, mostrar);
   const grupos: { dia: string; itens: ItemHistorico[] }[] = [];
   for (const it of visiveis) {
-    const dia = diaDe(it.ultimo.em);
+    const dia = soFavoritas || !it.ultimo ? "" : diaDe(it.ultimo.em);
     const ultimoGrupo = grupos[grupos.length - 1];
     if (ultimoGrupo?.dia === dia) ultimoGrupo.itens.push(it);
     else grupos.push({ dia, itens: [it] });
@@ -248,6 +326,7 @@ export default function HistoricoQuestoes({
 
   return (
     <div className="cx-hist">
+      {!soFavoritas && (
       <ul className="cx-chips" aria-label="Mostrar">
         {FILTROS.map((f) => (
           <li key={f.id}>
@@ -264,6 +343,7 @@ export default function HistoricoQuestoes({
           </li>
         ))}
       </ul>
+      )}
 
       <div className="cx-hist-campos">
         <label className="cx-campo">
@@ -297,18 +377,43 @@ export default function HistoricoQuestoes({
         </label>
       </div>
 
-      <p className="cx-hist-nota">
-        Vale a última resposta de cada questão. Toque numa questão para ver o gabarito e o comentário.
-      </p>
+      {soFavoritas ? (
+        <>
+          <p className="cx-hist-nota">
+            {filtrados.length === 1 ? "1 favorita" : `${filtrados.length} favoritas`}, da mais nova para a mais antiga.
+            Toque numa questão para ver o gabarito e o comentário.
+          </p>
+          {onTreinar && filtrados.length > 0 && (
+            <button
+              type="button"
+              className="botao botao-ouro cx-treino-iniciar"
+              onClick={() => onTreinar(filtrados.map((it) => it.q.id))}
+            >
+              Treinar {filtrados.length === 1 ? "esta favorita" : `as ${filtrados.length} favoritas`} →
+            </button>
+          )}
+        </>
+      ) : (
+        <p className="cx-hist-nota">
+          Vale a última resposta de cada questão. Toque numa questão para ver o gabarito e o comentário.
+        </p>
+      )}
 
       {filtrados.length === 0 && <p className="cx-vazio">Nenhuma questão com esses filtros.</p>}
 
       {grupos.map((g) => (
-        <section key={g.dia} className="cx-hist-dia">
-          <h3 className="cx-hist-dia-titulo">{g.dia}</h3>
+        <section key={g.dia || "lista"} className="cx-hist-dia">
+          {g.dia && <h3 className="cx-hist-dia-titulo">{g.dia}</h3>}
           <ul className="cx-hist-lista">
             {g.itens.map((it) => (
-              <Linha key={it.q.id} item={it} nomes={nomes} />
+              <Linha
+                key={it.q.id}
+                item={it}
+                nomes={nomes}
+                favoritas={favoritas}
+                favorita={idsFav.has(it.q.id)}
+                comDia={soFavoritas}
+              />
             ))}
           </ul>
         </section>
@@ -322,9 +427,13 @@ export default function HistoricoQuestoes({
 
       {foraDoBanco > 0 && (
         <p className="cx-hist-nota">
-          {foraDoBanco === 1
-            ? "1 questão respondida antes saiu do banco e não aparece aqui."
-            : `${foraDoBanco} questões respondidas antes saíram do banco e não aparecem aqui.`}
+          {soFavoritas
+            ? foraDoBanco === 1
+              ? "1 favorita saiu do banco e não aparece aqui."
+              : `${foraDoBanco} favoritas saíram do banco e não aparecem aqui.`
+            : foraDoBanco === 1
+              ? "1 questão respondida antes saiu do banco e não aparece aqui."
+              : `${foraDoBanco} questões respondidas antes saíram do banco e não aparecem aqui.`}
         </p>
       )}
     </div>

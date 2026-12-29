@@ -106,6 +106,8 @@ interface QuizProps<M extends string> {
    * (vale zero e não grava tentativa). Sem isso, a tela fica como sempre.
    */
   cebraspe?: boolean;
+  /** Estrela de favoritar a questão (29/12/26). Sem isso, a tela fica como sempre. */
+  favorita?: { tem: (id: string) => boolean; alternar: (id: string) => void };
 }
 
 export default function Quiz<M extends string = SubjectId>({
@@ -120,6 +122,7 @@ export default function Quiz<M extends string = SubjectId>({
   envolverQuestao,
   jaRespondidas,
   cebraspe = false,
+  favorita,
 }: QuizProps<M>) {
   const grava = gravacao ?? (GRAVACAO_PCPR as unknown as GravacaoQuiz<M>);
   const envolver = envolverQuestao ?? ((_id: string, conteudo: ReactNode) => conteudo);
@@ -136,6 +139,8 @@ export default function Quiz<M extends string = SubjectId>({
   const registroRef = useRef<AttemptRecord<M> | null>(null);
   /** Questões deixadas em branco nesta sessão (formato Cebraspe). */
   const [emBranco, setEmBranco] = useState<string[]>([]);
+  /** Só para redesenhar a estrela depois de trocar (a lista de favoritas mora fora do quiz). */
+  const [, setTrocasFavorita] = useState(0);
   const onProgressoRef = useRef(onProgresso);
 
   useEffect(() => {
@@ -305,6 +310,20 @@ export default function Quiz<M extends string = SubjectId>({
             <span className="questao-tag questao-tag-nivel">
               Nível {questao.dificuldade} · {ROTULO_NIVEL[questao.dificuldade]}
             </span>
+          )}
+          {favorita && (
+            <button
+              type="button"
+              className={`questao-favorita ${favorita.tem(questao.id) ? "questao-favorita-ativa" : ""}`}
+              aria-pressed={favorita.tem(questao.id)}
+              title="As favoritas ficam em Questões › Favoritas, para rever e treinar de novo"
+              onClick={() => {
+                favorita.alternar(questao.id);
+                setTrocasFavorita((n) => n + 1);
+              }}
+            >
+              {favorita.tem(questao.id) ? "★ Favorita" : "☆ Favoritar"}
+            </button>
           )}
         </div>
         {envolver(

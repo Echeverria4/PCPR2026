@@ -172,10 +172,14 @@ interface Props {
   /** Prova real de múltipla escolha: questão pelo número do caderno (a nota segue a comum). */
   numeroOriginal?: boolean;
   onEntregue?: (r: ResultadoEntrega) => void;
+  /** Estrela de favoritar o item (29/12/26). Sem isso, a tela fica como sempre. */
+  favorita?: { tem: (id: string) => boolean; alternar: (id: string) => void };
 }
 
 export default function ProvaCentral(props: Props) {
   const [prova, setProva] = useState<ProvaSalva>(props.salva);
+  /** Só para redesenhar a estrela depois de trocar. */
+  const [, setTrocasFavorita] = useState(0);
   const [entregue, setEntregue] = useState<{ fimMs: number } | null>(null);
   const [confirmando, setConfirmando] = useState(false);
   const [cartaoAberto, setCartaoAberto] = useState(false);
@@ -363,6 +367,20 @@ export default function ProvaCentral(props: Props) {
         <div className="questao-tags">
           <span className="questao-tag">{bloco?.nome}</span>
           <span className="questao-tag">{nomes[q.materia] ?? q.materia}</span>
+          {props.favorita && (
+            <button
+              type="button"
+              className={`questao-favorita ${props.favorita.tem(q.id) ? "questao-favorita-ativa" : ""}`}
+              aria-pressed={props.favorita.tem(q.id)}
+              title="As favoritas ficam em Questões › Favoritas, para rever e treinar de novo"
+              onClick={() => {
+                props.favorita?.alternar(q.id);
+                setTrocasFavorita((n) => n + 1);
+              }}
+            >
+              {props.favorita.tem(q.id) ? "★ Favorita" : "☆ Favoritar"}
+            </button>
+          )}
         </div>
         {envolver(
           q.id,
