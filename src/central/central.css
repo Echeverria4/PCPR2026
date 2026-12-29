@@ -2620,3 +2620,224 @@
   color: var(--texto-fraco);
   white-space: nowrap;
 }
+
+/* ---------- Histórico de questões (28/12/26) ---------- */
+.cx-hist {
+  display: grid;
+  gap: 12px;
+}
+
+.cx-hist .cx-chips {
+  margin-top: 0;
+}
+
+.cx-hist-campos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.cx-campo input[type="search"] {
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid var(--borda-forte);
+  border-radius: var(--cx-raio);
+  background: var(--bg-elevado);
+  color: var(--texto);
+  color-scheme: dark;
+  font-size: 16px;
+}
+
+.cx-campo input[type="search"]:focus-visible {
+  outline: 2px solid var(--ouro);
+  outline-offset: 2px;
+}
+
+.cx-hist-nota {
+  margin: 0;
+  color: var(--texto-fraco);
+  font-size: 0.85rem;
+}
+
+.cx-hist-dia {
+  display: grid;
+  gap: 6px;
+}
+
+.cx-hist-dia-titulo {
+  margin: 6px 0 0;
+  font-family: var(--fonte-cond);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--texto-fraco);
+}
+
+.cx-hist-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.cx-hist-item {
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--borda-forte);
+  border-radius: var(--cx-raio);
+  background: var(--bg-elevado);
+}
+
+.cx-hist-item.cx-hist-certa {
+  border-left-color: var(--verde);
+}
+
+.cx-hist-item.cx-hist-errada {
+  border-left-color: var(--vermelho);
+}
+
+.cx-hist-item summary {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: start;
+  gap: 10px;
+  padding: 10px 12px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.cx-hist-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.cx-hist-item summary:focus-visible {
+  outline: 2px solid var(--ouro);
+  outline-offset: 2px;
+}
+
+.cx-hist-icone {
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px solid var(--borda-forte);
+  color: var(--texto-fraco);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.cx-hist-certa .cx-hist-icone {
+  border-color: var(--verde);
+  color: var(--verde);
+}
+
+.cx-hist-errada .cx-hist-icone {
+  border-color: var(--vermelho);
+  color: var(--vermelho);
+}
+
+.cx-hist-texto {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.cx-hist-onde {
+  color: var(--texto-fraco);
+  font-size: 0.78rem;
+}
+
+.cx-hist-enunciado {
+  color: var(--texto);
+  font-size: 0.92rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.cx-hist-item details[open] .cx-hist-enunciado {
+  display: none;
+}
+
+.cx-hist-hora {
+  color: var(--texto-fraco);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.cx-hist-detalhe {
+  display: grid;
+  gap: 10px;
+  padding: 0 12px 12px;
+}
+
+.cx-hist-detalhe .questao-enunciado {
+  margin: 0;
+}
+
+.cx-hist-alts {
+  margin: 0;
+  padding-left: 22px;
+  display: grid;
+  gap: 4px;
+  color: var(--texto-fraco);
+}
+
+.cx-hist-alt-certa {
+  color: var(--verde);
+}
+
+.cx-hist-resposta {
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: var(--cx-raio);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.cx-hist-resposta.cx-hist-certa strong {
+  color: var(--verde);
+}
+
+.cx-hist-resposta.cx-hist-errada strong {
+  color: var(--vermelho);
+}
+
+.cx-hist-vezes {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  color: var(--texto-fraco);
+  font-size: 0.82rem;
+}
+
+.cx-hist-marca {
+  padding: 1px 8px;
+  border: 1px solid var(--borda-forte);
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
+}
+
+.cx-hist-marca.cx-hist-certa {
+  border-color: var(--verde);
+  color: var(--verde);
+}
+
+.cx-hist-marca.cx-hist-errada {
+  border-color: var(--vermelho);
+  color: var(--vermelho);
+}
+
+.cx-hist-detalhe .explicacao {
+  margin: 0;
+}
+
+.cx-hist-mais {
+  justify-self: start;
+}

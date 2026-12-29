@@ -7,6 +7,8 @@ import type { TentativaCurso } from "./tipos";
  * banco, porque o cartão da central lê daqui sem baixar as questões.
  */
 const MAX_TENTATIVAS = 2000;
+/** Primeiras respostas guardadas (28/12/26: era 2000; o Histórico de questões lê daqui). ~170 caracteres cada. */
+const MAX_PRIMEIRAS = 5000;
 const MAX_ERRADAS = 60;
 
 /** Respondidas e acertos de cada dia (aaaa-mm-dd): não perde as antigas quando a lista de tentativas passa do limite. */
@@ -172,12 +174,20 @@ export function separarRepetidas(curso: string): void {
   }
 }
 
+/** Questão deixada em branco (formato Cebraspe): fica para o Histórico, fora da quantidade e do percentual. */
+export interface RespostaEmBranco {
+  questionId: string;
+  respondidaEm: string;
+}
+
 export interface ProgressoCurso {
   /** A primeira resposta de cada questão: é o que entra na quantidade e no percentual. */
   tentativas: () => TentativaCurso[];
   /** Primeiras e repetidas juntas, em ordem de tempo: serve para saber a última resposta ao sortear e filtrar. */
   todasAsRespostas: () => TentativaCurso[];
   erradas: () => string[];
+  /** As deixadas em branco, em ordem de tempo (28/12/26, para o Histórico de questões). */
+  emBrancoHistorico: () => RespostaEmBranco[];
   /** Questões respondidas e acertos desde a primeira resposta. */
   total: () => { respondidas: number; acertos: number };
   /** Apaga as respostas da matéria e tira as questões dela da fila dos errados. */
@@ -190,11 +200,13 @@ export function progressoDoCurso(curso: string): ProgressoCurso {
   const lsErradas = `curso:${curso}:wrong:v1`;
   const lsPorDia = `curso:${curso}:questoesPorDia:v1`;
   const lsRepetidas = `curso:${curso}:repetidas:v1`;
+  const lsBranco = `curso:${curso}:emBranco:v1`;
 
   const tentativas = () => ler<TentativaCurso[]>(lsTentativas, []);
   const repetidas = () => ler<TentativaCurso[]>(lsRepetidas, []);
   const erradas = () => ler<string[]>(lsErradas, []);
   const porDia = () => ler<QuestoesPorDia>(lsPorDia, {});
+  const brancos = () => ler<RespostaEmBranco[]>(lsBranco, []);
 
   function registrar(tentativa: TentativaCurso) {
     const lista = tentativas();
@@ -208,7 +220,7 @@ export function progressoDoCurso(curso: string): ProgressoCurso {
       somaNoDia(contagem, tentativa);
       gravar(lsPorDia, contagem);
       lista.push(tentativa);
-      gravar(lsTentativas, lista.slice(-MAX_TENTATIVAS));
+      gravar(lsTentativas, lista.slice(-MAX_PRIMEIRAS));
     }
 
     // A fila dos errados segue a última resposta: acertar de novo tira a questão dela.
@@ -220,6 +232,9 @@ export function progressoDoCurso(curso: string): ProgressoCurso {
   // Em branco (formato Cebraspe): não é tentativa (fica fora da quantidade e do percentual), mas vai para a fila de revisão.
   // Responder a questão depois tira ou mantém ela na fila, como qualquer resposta.
   function emBranco(questionId: string) {
+    const lista = brancos();
+    lista.push({ questionId, respondidaEm: new Date().toISOString() });
+    gravar(lsBranco, lista.slice(-MAX_TENTATIVAS));
     const fila = erradas().filter((id) => id !== questionId);
     fila.unshift(questionId);
     gravar(lsErradas, fila.slice(0, MAX_ERRADAS));
@@ -247,6 +262,7 @@ export function progressoDoCurso(curso: string): ProgressoCurso {
       return [...tentativas(), ...repetidas()].sort((x, y) => Date.parse(x.respondidaEm) - Date.parse(y.respondidaEm));
     },
     erradas,
+    emBrancoHistorico: brancos,
     total() {
       let respondidas = 0;
       let acertos = 0;
@@ -272,6 +288,10 @@ export function progressoDoCurso(curso: string): ProgressoCurso {
       gravar(
         lsErradas,
         erradas().filter((id) => !idsDaMateria.has(id)),
+      );
+      gravar(
+        lsBranco,
+        brancos().filter((b) => !idsDaMateria.has(b.questionId)),
       );
       return restantes;
     },

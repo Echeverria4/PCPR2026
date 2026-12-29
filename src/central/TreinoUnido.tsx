@@ -7,6 +7,7 @@ import { embaralharAlternativas, shuffle } from "../lib/quizEngine";
 import type { Question, QuizMode, QuizSessionResult } from "../lib/types";
 import CanetaPrf from "../prf/caneta/CanetaPrf";
 import PainelConfianca, { ConfiancaDaRodada } from "./PainelConfianca";
+import HistoricoQuestoes from "./HistoricoQuestoes";
 import { progressoDoCurso } from "../prf/cursos/completo/armazenamento";
 import { DADOS } from "../prf/cursos/completo/prf-policial/index";
 import { TEMAS_REFORCADOS } from "../prf/cursos/completo/prf-policial/temas";
@@ -175,17 +176,22 @@ const BLOCOS: BlocoProva[] = PROVA_2021.map((b) => ({ nome: b.bloco, total: b.it
 
 // ---------- Tela ----------
 
-type Modo = "materia" | "simulado" | "aleatorio" | "montar";
+type Modo = "materia" | "simulado" | "aleatorio" | "montar" | "historico";
 
 const MODOS: { id: Modo; rotulo: string; dica: string }[] = [
   { id: "materia", rotulo: "📘 Por matéria", dica: "Escolha a matéria, o conteúdo e quantas questões quer fazer." },
   {
     id: "simulado",
     rotulo: "🎯 Simulado PRF",
-    dica: `${TOTAL_2021} questões, na divisão da última prova (2021, Cebraspe), com lugar garantido para o combate ao racismo (mínimo de 8%) e para a violência contra a mulher. Itens de Certo/Errado como na banca (múltipla escolha só completa o que faltar) e nota líquida: cada errada anula uma certa. Modo prova: o gabarito só aparece quando você entregar.`,
+    dica: `${TOTAL_2021} questões, na divisão da última prova (2021, Cebraspe), com lugar garantido para o combate ao racismo (mínimo de 8%) e para a violência contra a mulher. Todos os itens de Certo/Errado, como na banca, e nota líquida: cada errada anula uma certa. Modo prova: o gabarito só aparece quando você entregar.`,
   },
   { id: "aleatorio", rotulo: "🎲 Aleatório", dica: "Questões sorteadas de todas as matérias, misturadas." },
   { id: "montar", rotulo: "🧩 Monte o seu", dica: "Você escolhe quantas questões quer de cada matéria." },
+  {
+    id: "historico",
+    rotulo: "🕘 Histórico",
+    dica: "Todas as questões que você já respondeu, da mais recente para a mais antiga: certas, erradas e em branco. Toque numa para ver o gabarito e o comentário.",
+  },
 ];
 
 const CHAVE_MODO = "cx:questoes:modo:v1";
@@ -721,11 +727,15 @@ export default function TreinoUnido() {
           </>
         )}
 
-        <p className="cx-card-nota">
-          {modo === "simulado"
-            ? "Na prova de verdade os itens são de Certo ou Errado; aqui vêm as questões do banco, na mesma quantidade por matéria. Primeiro as que você nunca respondeu. Dá para sair e continuar depois."
-            : "Primeiro vêm as que você nunca respondeu, depois as que errou. Pode sair quando quiser."}
-        </p>
+        {modo === "historico" && <HistoricoQuestoes progresso={progresso} nomes={NOMES} rodada={rodada} />}
+
+        {modo !== "historico" && (
+          <p className="cx-card-nota">
+            {modo === "simulado"
+              ? "Itens de Certo/Errado, na mesma quantidade por matéria da prova. Primeiro as que você nunca respondeu. Dá para sair e continuar depois."
+              : "Primeiro vêm as que você nunca respondeu, depois as que errou. Pode sair quando quiser."}
+          </p>
+        )}
       </section>
 
       <PainelConfianca tentativas={tentativas} nomes={NOMES} acasoDe={acasoDe} onTreinar={treinarLista} />
