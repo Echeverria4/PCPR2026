@@ -10045,6 +10045,526 @@ export const CE_PT: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "ce-pol-pt-15-01-1",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Impessoalidade",
+  "subassunto": "Pedido em primeira pessoa",
+  "dificuldade": 5,
+  "raciocinio": "Identifique a finalidade do pedido e quem se beneficia dele.",
+  "enunciado": "Considerando o trecho “Solicito os registros para que eu possa instruir o processo sob minha responsabilidade”, julgue o item. A referência expressa ao signatário é compatível com a impessoalidade do ofício.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O signatário descreve uma tarefa do cargo. A menção a quem instrui o processo esclarece a finalidade do pedido. O Manual recomenda a abertura direta com “Solicito”.",
+  "pegadinha": "O possessivo pode indicar responsabilidade funcional sem revelar interesse privado.",
+  "conhecimento": "A impessoalidade admite a primeira pessoa em pedido de serviço.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-15-02-1",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Endereçamento",
+  "subassunto": "Correspondência pessoalmente dirigida",
+  "dificuldade": 5,
+  "raciocinio": "Veja se as hipóteses de identificação nominal são alternativas.",
+  "enunciado": "Em ofício dirigido à pessoa de determinada diretora de autarquia federal, o endereçamento pode incluir “Senhora” e o nome da destinatária, ainda que o cargo e o setor bastem para identificá-la.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 4º do Decreto nº 9.758/2019, em regra se omitem nome e tratamento no endereço. O parágrafo único, inciso II, permite ambos quando a correspondência se dirige à pessoa específica. A dificuldade de identificação é outra hipótese.",
+  "pegadinha": "As duas ressalvas parecem cumulativas.",
+  "conhecimento": "Basta uma das hipóteses do parágrafo único para permitir a inclusão.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-15-02-2",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Tratamento",
+  "subassunto": "Cerimônia e administração indireta",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a solenidade altera o tratamento oral.",
+  "enunciado": "Na abertura de uma solenidade interna de autarquia federal, admite-se que o apresentador trate as diretoras por “Vossas Senhorias”, desde que empregue “senhoras” na comunicação escrita.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Decreto nº 9.758/2019 alcança a fala, a escrita e as cerimônias, inclusive na administração indireta. Os artigos 1º a 3º exigem “senhoras” nesse caso e vedam “Vossas Senhorias”.",
+  "pegadinha": "A solenidade parece autorizar a fórmula mais cerimoniosa.",
+  "conhecimento": "O tratamento varia em gênero e número, independentemente da ocasião.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-15-03-1",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Tratamento",
+  "subassunto": "Repreensão nos autos",
+  "dificuldade": 5,
+  "raciocinio": "Separe a prática do ato da advertência registrada no processo.",
+  "enunciado": "Se o requerente tratar um diretor federal por “Ilustríssimo”, a autoridade poderá deferir o pedido e, no mesmo despacho, repreendê-lo pelo tratamento empregado, sem lhe impor sanção.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, § 2º, do Decreto nº 9.758/2019 proíbe tanto negar o ato por esse motivo quanto repreender o interlocutor nos autos. A proibição da reprimenda vale mesmo com decisão favorável.",
+  "pegadinha": "O deferimento parece afastar a segunda proibição.",
+  "conhecimento": "A advertência nos autos é vedada mesmo sem penalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-15-03-2",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Tratamento",
+  "subassunto": "Reciprocidade",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem invocou a norma especial e a quem deve estender o tratamento.",
+  "enunciado": "O agente público federal que, invocando norma especial de sua carreira, exigir do interlocutor o tratamento de “Vossa Excelência” deverá dispensar-lhe igual tratamento, ainda que este não integre a carreira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 3º, § 1º, do Decreto nº 9.758/2019 impõe reciprocidade a quem faz essa exigência. O dispositivo não condiciona o tratamento recíproco à carreira do interlocutor.",
+  "pegadinha": "A norma da carreira parece beneficiar apenas seus integrantes.",
+  "conhecimento": "A exigência fundada em norma especial obriga quem a faz a tratar o outro do mesmo modo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-15-04-1",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Endereçamento",
+  "subassunto": "Referência e interlocução",
+  "dificuldade": 5,
+  "raciocinio": "Distinga a fórmula que identifica o destinatário daquela usada para falar com ele.",
+  "enunciado": "Um senador exige, com base em norma aplicável ao cargo, o tratamento de “Vossa Excelência”. Nessa hipótese, o ofício a ele dirigido deve trazer “A Vossa Excelência o Senhor” no endereçamento e “Senhor Senador,” no vocativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O quadro do Manual indica “A Sua Excelência o Senhor” no endereçamento. O vocativo está adequado. O art. 1º, § 3º, II, do Decreto nº 9.758/2019 ressalva a exigência de tratamento especial fundada em norma aplicável.",
+  "pegadinha": "A forma de interlocução direta foi antecipada para o endereço.",
+  "conhecimento": "No endereçamento usa-se “Sua” e, ao falar diretamente com a autoridade, “Vossa”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-15-05-1",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Fechos",
+  "subassunto": "Resposta a superior",
+  "dificuldade": 5,
+  "raciocinio": "Reavalie a hierarquia ao inverter o sentido da comunicação.",
+  "enunciado": "Um diretor encerrou com “Atenciosamente,” o ofício em que solicitou dados a um subordinado. Para manter a uniformidade no mesmo processo, o subordinado deverá reproduzir esse fecho na resposta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O diretor se dirigiu a um subordinado e usou o fecho adequado. Na resposta, o destinatário é superior a quem assina. Cabe “Respeitosamente,”, conforme o Manual, seção 5.1.7.",
+  "pegadinha": "Manter o padrão parece exigir a repetição do fecho recebido.",
+  "conhecimento": "A posição do destinatário em relação ao signatário define o fecho de cada ofício.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-15-05-2",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Fechos",
+  "subassunto": "Autoridade estrangeira",
+  "dificuldade": 5,
+  "raciocinio": "Delimite o alcance dos demais casos previstos pelo Manual.",
+  "enunciado": "O fecho “Atenciosamente,” cabe tanto em ofício a autoridade nacional de igual hierarquia quanto em ofício a particular, mas a equivalência hierárquica não basta para impô-lo em comunicação a autoridade estrangeira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Manual inclui os dois primeiros casos na mesma regra. A seção 5.1.7 ressalva as comunicações a autoridades estrangeiras, que seguem rito e tradição próprios.",
+  "pegadinha": "A expressão “demais casos” parece alcançar as autoridades estrangeiras.",
+  "conhecimento": "A ressalva relativa a autoridades estrangeiras limita a padronização dos fechos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-15-06-1",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Padrão ofício",
+  "subassunto": "Local de expedição",
+  "dificuldade": 5,
+  "raciocinio": "Compare os dados geográficos da data com os do endereço.",
+  "enunciado": "Em ofício expedido no primeiro dia de abril, o dia deve ser grafado como “1º” e o nome da localidade de expedição deve vir acompanhado da sigla da unidade da Federação se houver localidade homônima em outra unidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A seção 5.1.3 do Manual manda colocar a vírgula logo após a localidade de expedição. A sigla fica fora dessa linha mesmo em caso de homonímia. O primeiro dia está em ordinal, como previsto.",
+  "pegadinha": "Uma precaução útil no endereço foi transferida para a data.",
+  "conhecimento": "A linha de local e data dispensa a sigla da unidade da Federação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-15-07-1",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Padrão ofício",
+  "subassunto": "Contagem dos parágrafos",
+  "dificuldade": 5,
+  "raciocinio": "Conte os parágrafos de texto antes de decidir se o primeiro recebe número.",
+  "enunciado": "Em ofício com um parágrafo de introdução, um de desenvolvimento e um de conclusão, a numeração dos parágrafos é facultativa, desde que se mantenham sem número o vocativo e o fecho.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O texto já tem três parágrafos. A seção 5.1.6 do Manual exige numerá-los desde a introdução. O vocativo e o fecho ficam fora da sequência.",
+  "pegadinha": "A regra para três ou mais parágrafos foi lida como se exigisse mais de três.",
+  "conhecimento": "A numeração é obrigatória a partir de três parágrafos e começa no primeiro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-15-07-2",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Padrão ofício",
+  "subassunto": "Comunicação interna e páginas",
+  "dificuldade": 5,
+  "raciocinio": "Confira a denominação do expediente e o início da paginação.",
+  "enunciado": "Na comunicação de uma seção a outra do mesmo órgão, atende à terceira edição do Manual o uso de ofício de duas páginas com cabeçalho apenas na primeira e indicação do número da página apenas na segunda.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O ofício passou a abranger a comunicação antes feita por memorando. O cabeçalho aparece somente na primeira página. A numeração das páginas começa na segunda.",
+  "pegadinha": "O caráter interno sugere a manutenção do memorando.",
+  "conhecimento": "A unificação dos expedientes alcançou as comunicações internas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-15-08-1",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Correio eletrônico",
+  "subassunto": "Validade e original",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o reconhecimento pelo destinatário da aceitação como original.",
+  "enunciado": "Segundo a seção 6.4.2 do Manual, o destinatário pode reconhecer como válido um e-mail sem certificação digital, embora a mera remessa por conta institucional não baste para que a mensagem seja aceita como documento original.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Manual admite que o destinatário reconheça a validade da mensagem. Para recebê-la como original, a mesma seção exige certificação que identifique o remetente. A conta institucional por si só não cumpre essa exigência.",
+  "pegadinha": "O reconhecimento de validade parece conferir automaticamente a condição de original.",
+  "conhecimento": "O Manual distingue a aceitação da mensagem da comprovação de autoria do original.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-15-08-2",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Expedientes",
+  "subassunto": "Exposição de motivos interministerial",
+  "dificuldade": 5,
+  "raciocinio": "Compare o efeito da autoria conjunta sobre assinaturas e numeração.",
+  "enunciado": "Segundo o Manual, a exposição de motivos relativa a assunto de duas pastas deve ser assinada pelos dois ministros e numerada em série anual exclusiva das exposições interministeriais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os dois ministros envolvidos assinam a exposição. Segundo a seção 6.2.1 do Manual, há uma única sequência por ano civil, compartilhada com as exposições de um só autor.",
+  "pegadinha": "A denominação especial sugere uma série numérica separada.",
+  "conhecimento": "A autoria conjunta altera as assinaturas e preserva a sequência comum.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-pol-pt-15-09-1",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Concordância",
+  "subassunto": "Gênero e pessoa verbal",
+  "dificuldade": 5,
+  "raciocinio": "Confira separadamente o verbo, o possessivo e o adjetivo.",
+  "enunciado": "Considerando o trecho “Vossa Excelência será ouvida após a manifestação de seus assessores”, julgue o item. Se o destinatário passar de uma senadora a um senador, a única alteração de concordância necessária será a troca de “ouvida” por “ouvido”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A forma “será” permanece na terceira pessoa. O possessivo “seus” acompanha “assessores”. O particípio varia conforme a pessoa a quem se dirige a comunicação.",
+  "pegadinha": "O substantivo feminino “Excelência” parece determinar o gênero do particípio.",
+  "conhecimento": "Na concordância com o tratamento, o gênero acompanha a pessoa designada.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-041-1",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Padrão ofício",
+  "subassunto": "Data e identificação",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o alinhamento das duas linhas e confira a pontuação.",
+  "enunciado": "No padrão ofício, a identificação do expediente alinha-se à esquerda, e a linha de local e data, à direita. Nesta última, a grafia “9 de março de 2026.” atende ao modelo quanto ao dia, ao mês e à pontuação final.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "As seções 5.1.2 e 5.1.3 do Manual prescrevem alinhamentos distintos. O dia é cardinal, sem zero à esquerda. O mês começa com minúscula e a data termina com ponto.",
+  "pegadinha": "A posição de uma linha pode ser indevidamente estendida à outra.",
+  "conhecimento": "Identificação e data ocupam margens opostas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-041-2",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Padrão ofício",
+  "subassunto": "Ordem das unidades",
+  "dificuldade": 5,
+  "raciocinio": "Compare a ordem dos nomes no cabeçalho com a ordem das siglas na identificação.",
+  "enunciado": "Se o cabeçalho de um ofício discriminar duas unidades subordinadas ao órgão principal, da maior para a menor hierarquia, essa mesma ordem deverá ser observada nas siglas que se seguem ao ano na identificação do expediente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No cabeçalho, os nomes seguem da maior para a menor hierarquia. Na identificação, as siglas seguem da menor para a maior. A inversão consta das seções 5.1.1 e 5.1.2 do Manual.",
+  "pegadinha": "A uniformidade visual sugere uma sequência hierárquica única.",
+  "conhecimento": "A ordem das unidades se inverte entre cabeçalho e identificação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-042-1",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Vocativo",
+  "subassunto": "Presidência de comissão",
+  "dificuldade": 5,
+  "raciocinio": "Verifique qual função justifica o superlativo no vocativo.",
+  "enunciado": "Segundo o Manual, ao responder a requerimento de deputado que presida comissão parlamentar temporária, cabe empregar “Excelentíssimo Senhor Presidente,” se o pedido tiver sido assinado nessa qualidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A presidência de comissão não equivale à chefia de Poder. O Manual reserva o superlativo aos chefes de Poder. Para as demais autoridades, usa-se “Senhor” ou “Senhora” seguido do cargo e de vírgula.",
+  "pegadinha": "A palavra “Presidente” sugere uma prerrogativa ligada à chefia de Poder.",
+  "conhecimento": "A função exercida determina o vocativo, mesmo quando o título do cargo coincide.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-043-1",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Concordância",
+  "subassunto": "Possessivo e verbo subordinado",
+  "dificuldade": 5,
+  "raciocinio": "Examine a pessoa do verbo que tem a destinatária como sujeito.",
+  "enunciado": "Considerando o trecho “Solicito a Vossa Excelência que indique sua representante”, julgue o item. Preserva-se a concordância recomendada pelo Manual ao substituir “indique sua” por “indique vossa”, mantendo-se a referência à destinatária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O verbo “indique” está na terceira pessoa. O possessivo referente à destinatária segue a mesma pessoa gramatical. A forma adequada é “sua”, como no trecho inicial.",
+  "pegadinha": "A presença de “Vossa” na fórmula de tratamento induz à repetição no possessivo.",
+  "conhecimento": "Os possessivos relativos ao pronome de tratamento ficam na terceira pessoa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-043-2",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Tratamento",
+  "subassunto": "Mudança de interlocutor",
+  "dificuldade": 5,
+  "raciocinio": "Descubra a quem se fala e de quem se fala em cada versão.",
+  "enunciado": "Considerando o trecho “Informo a Vossa Excelência que seu pedido foi deferido”, dirigido a uma senadora, julgue o item. Para comunicar a mesma decisão a um assessor dela, seria adequado escrever “Informo ao senhor que o pedido de Sua Excelência foi deferido”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na primeira versão, o redator fala com a senadora. Na segunda, fala dela ao assessor. A forma de referência é “Sua Excelência”.",
+  "pegadinha": "A titular do pedido permanece a mesma, mas muda o interlocutor.",
+  "conhecimento": "O uso de “Vossa” ou “Sua” depende do papel da autoridade na comunicação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-044-1",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Fechos",
+  "subassunto": "Presidente como destinatário",
+  "dificuldade": 5,
+  "raciocinio": "Localize o presidente entre quem envia e quem recebe.",
+  "enunciado": "Em ofício de um diretor ao presidente da República, emprega-se “Respeitosamente,” e identifica-se o diretor pelo nome e pelo cargo, ainda que o Manual ressalve as comunicações assinadas pelo presidente.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O destinatário é superior ao diretor, o que determina o fecho. A exceção à identificação depende de quem assina. Neste caso, quem assina é o diretor.",
+  "pegadinha": "A exceção do signatário foi associada a um expediente presidencial recebido.",
+  "conhecimento": "A exceção à identificação do signatário alcança as comunicações assinadas pelo presidente.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-044-2",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Assinatura",
+  "subassunto": "Identificação de substituta",
+  "dificuldade": 5,
+  "raciocinio": "Confira a flexão do cargo e a separação do termo que indica substituição.",
+  "enunciado": "Uma servidora designada para substituir o diretor durante o afastamento legal do titular atende ao Manual ao registrar, sob seu nome em maiúsculas e sem negrito, a expressão “Diretora, substituta”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O cargo deve estar no feminino e o nome está formatado adequadamente. A palavra “substituta” vem em minúscula, sem vírgula nem hífen. A forma indicada é “Diretora substituta”.",
+  "pegadinha": "A pausa que parece natural introduz uma vírgula indevida.",
+  "conhecimento": "A indicação de substituição segue diretamente o nome do cargo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-adm-prf-pt-045-1",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Impessoalidade",
+  "subassunto": "Avaliação e dado verificável",
+  "dificuldade": 5,
+  "raciocinio": "Separe a apreciação do redator da comparação com a meta.",
+  "enunciado": "Considerando o trecho “Informo, com satisfação, que a equipe vistoriou 18 veículos, três além da meta”, julgue o item. A retirada de “com satisfação”, e das vírgulas que isolam a expressão, basta para eliminar a impressão pessoal sem suprimir a avaliação quantitativa do resultado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A satisfação é uma reação de quem escreve. A diferença em relação à meta é verificável e pode permanecer. O Manual recomenda “Informo” como abertura direta.",
+  "pegadinha": "A comparação favorável à equipe pode parecer elogio do signatário.",
+  "conhecimento": "Um resultado comparado com uma meta objetiva é compatível com a impessoalidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-035-1",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Clareza e precisão",
+  "subassunto": "Repetição de termo técnico",
+  "dificuldade": 5,
+  "raciocinio": "Determine se a mudança de vocabulário esclarece o referente.",
+  "enunciado": "Em relatório que distingue a apreensão de um bem de sua posterior guarda, a precisão recomenda alternar “apreensão” e “recolhimento” para designar a primeira medida, ainda que a substituição tenha finalidade exclusivamente estilística.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A seção 3.1 do Manual orienta a manter a mesma palavra para a mesma ideia. A variação por estilo pode levar o leitor a supor que houve outra medida.",
+  "pegadinha": "A variedade vocabular pode sugerir distinção entre atos idênticos.",
+  "conhecimento": "A precisão desaconselha sinônimos usados apenas para evitar repetição.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-035-2",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Concisão e formalidade",
+  "subassunto": "Explicitação de sigla",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o que se perde ao cortar a expressão por extenso.",
+  "enunciado": "Em ofício destinado a leitores externos, escrever por extenso a denominação de um procedimento na primeira ocorrência de sua sigla atende à clareza e preserva a concisão, ainda que a explicação torne o período mais longo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Manual orienta a esclarecer a sigla na primeira referência. A explicação ajuda o leitor a compreender o procedimento. A concisão elimina palavras inúteis e preserva informações necessárias.",
+  "pegadinha": "O aumento do número de palavras parece indicar prolixidade.",
+  "conhecimento": "Uma explicação necessária é compatível com a linguagem formal e concisa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-036-1",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Relatório e ofício",
+  "subassunto": "Remessa espontânea",
+  "dificuldade": 5,
+  "raciocinio": "Confira o que deve constar da introdução quando não houve pedido anterior.",
+  "enunciado": "Ao encaminhar por iniciativa própria um relatório de diligência, o signatário poderá omitir da introdução do ofício a razão da remessa se já tiver indicado o tipo, a data, a origem e o assunto do documento anexo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os dados indicados identificam o relatório. A seção 5.1.6 do Manual também exige que a introdução esclareça por que o documento está sendo enviado. O assunto do anexo não substitui essa informação.",
+  "pegadinha": "A identificação completa do anexo parece esgotar a introdução.",
+  "conhecimento": "Na remessa espontânea, é preciso identificar o documento e explicar a razão do envio.",
+  "origem": "inedita"
+ },
+ {
+  "id": "ce-cmp-pcpr-pt-036-2",
+  "materia": "pt",
+  "aula": "pt-15",
+  "topico": "Relatório e ofício",
+  "subassunto": "Remessa solicitada",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o relato da diligência do expediente que o encaminha.",
+  "enunciado": "Se a chefia tiver solicitado por ofício o relatório de uma diligência, o ofício de remessa poderá limitar-se, no corpo do texto, à introdução com referência ao pedido e identificação completa do relatório, caso não haja comentários a acrescentar.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Os fatos apurados já constam do relatório. O ofício que o encaminha começa pela referência à solicitação. A seção 5.1.6 do Manual dispensa parágrafos de desenvolvimento quando não há comentários.",
+  "pegadinha": "A necessidade de detalhar os fatos parece estender-se ao ofício de remessa.",
+  "conhecimento": "O relatório pode concentrar a descrição dos fatos sem que o ofício precise repeti-la.",
+  "origem": "inedita"
+ },
+ {
   "id": "ce-pol-pt-16-01-1",
   "materia": "pt",
   "aula": "pt-16",

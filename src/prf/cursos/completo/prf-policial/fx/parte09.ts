@@ -3,6 +3,86 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_09: QuestaoCurso[] = [
  {
+  "id": "mn-con-02-1-19",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Propriedade, herança e propriedade intelectual",
+  "subassunto": "direito autoral",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar dos herdeiros no inciso XXVII.",
+  "enunciado": "O direito exclusivo do autor de utilizar, publicar ou reproduzir sua obra extingue-se com a morte, momento em que a obra passa ao domínio público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O direito autoral é transmissível aos herdeiros pelo tempo que a lei fixar. Enquanto vive, o autor tem controle total. Só depois do prazo legal a obra cai em domínio público.",
+  "pegadinha": "A morte parece encerrar direitos pessoais.",
+  "conhecimento": "Direito autoral transmissível aos herdeiros pelo tempo da lei (CF, art. 5º, XXVII).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-1-20",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Propriedade, herança e propriedade intelectual",
+  "subassunto": "propriedade industrial",
+  "dificuldade": 5,
+  "raciocinio": "Ver o prazo do privilégio.",
+  "enunciado": "A Constituição assegura aos autores de inventos industriais privilégio temporário para sua utilização e protege as marcas e os nomes de empresas, tendo em vista o interesse social e o desenvolvimento tecnológico e econômico do País.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O inventor tem privilégio temporário, e não permanente. As marcas e os nomes de empresas também são protegidos. A finalidade é o interesse social e o desenvolvimento do País.",
+  "pegadinha": "O privilégio temporário parece pouco para o inventor.",
+  "conhecimento": "Inventos: privilégio temporário; marcas e nomes de empresas: proteção (CF, art. 5º, XXIX).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-1-21",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Propriedade, herança e propriedade intelectual",
+  "subassunto": "isenção por lei estadual",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que o direito autoral é garantia constitucional.",
+  "enunciado": "É válida lei estadual que isenta do pagamento de direitos autorais a execução de músicas em eventos sem fins lucrativos promovidos por entidades beneficentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O STF julgou inconstitucional esse tipo de lei estadual. O direito autoral é protegido pela Constituição. A finalidade beneficente do evento não basta para afastar o pagamento.",
+  "pegadinha": "A finalidade beneficente parece justificar a isenção.",
+  "conhecimento": "Lei estadual não pode isentar de direitos autorais eventos sem fins lucrativos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-02-1-22",
+  "materia": "con",
+  "aula": "con-03",
+  "topico": "Propriedade, herança e propriedade intelectual",
+  "subassunto": "imagem e voz",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar o texto do inciso XXVIII.",
+  "enunciado": "A Constituição assegura, nos termos da lei, a proteção às participações individuais em obras coletivas e à reprodução da imagem e da voz humanas, inclusive nas atividades desportivas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O inciso XXVIII protege quem participa de obras coletivas. Protege também a imagem e a voz, até nas atividades esportivas. A forma dessa proteção fica para a lei.",
+  "pegadinha": "A menção ao esporte parece detalhe inventado.",
+  "conhecimento": "Imagem e voz protegidas, inclusive nas atividades desportivas (CF, art. 5º, XXVIII, a).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-con-02-1-23",
   "materia": "con",
   "aula": "con-03",
@@ -1820,6 +1900,66 @@ export const FX_09: QuestaoCurso[] = [
   "explicacao": "As liberdades negativas são de primeira geração. Os direitos sociais nasceram da crise do Estado liberal, com a industrialização e as condições precárias de trabalho. Surgiu então o Estado Social.",
   "pegadinha": "O item descreve a origem dos direitos de 1ª geração.",
   "conhecimento": "Direitos sociais: crise do Estado liberal e nascimento do Estado Social.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-2-01",
+  "materia": "con",
+  "aula": "con-04",
+  "topico": "Habeas corpus e mandado de segurança",
+  "subassunto": "Mandado de segurança, recurso administrativo com efeito suspensivo e omissão",
+  "dificuldade": 5,
+  "raciocinio": "Separar o ato comissivo com recurso administrativo suspensivo sem caução (não cabe MS) da omissão da autoridade (cabe MS).",
+  "enunciado": "Embora seja incabível mandado de segurança contra ato do qual caiba recurso administrativo com efeito suspensivo, independentemente de caução, a existência desse recurso não impede a impetração do remédio contra omissão da autoridade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 12.016/2009 (art. 5º, I) proíbe o mandado de segurança contra ato administrativo que ainda possa ser suspenso por recurso administrativo sem exigência de caução. Essa barreira, porém, não vale quando a autoridade se omite e deixa de agir, porque o recurso com efeito suspensivo não resolve a inércia. Nesse caso de omissão, o mandado de segurança continua cabível, conforme a Súmula 429 do STF.",
+  "pegadinha": "Confundir a regra que veda o mandado de segurança contra ato sujeito a recurso administrativo suspensivo com a omissão da autoridade, que admite o remédio.",
+  "conhecimento": "Não cabe mandado de segurança contra ato sujeito a recurso administrativo com efeito suspensivo sem caução (Lei 12.016/2009, art. 5º, I), mas esse recurso não impede o remédio contra omissão da autoridade (Súmula 429 do STF).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-2-02",
+  "materia": "con",
+  "aula": "con-05",
+  "topico": "Direitos sociais (art. 6º)",
+  "subassunto": "Fornecimento judicial de medicamento sem registro e medicamentos órfãos",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a exceção do STF para medicamentos órfãos de doenças raras e ultrarraras quanto ao pedido prévio de registro no País.",
+  "enunciado": "O fornecimento judicial excepcional de medicamento sem registro na agência de vigilância sanitária, ante a ausência de substituto terapêutico no País, exige o prévio pedido de registro nacional, inclusive para medicamentos órfãos de doenças raras e ultrarraras.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Em regra, o Estado não precisa fornecer remédio sem registro na agência de vigilância sanitária. O STF admite a concessão excepcional quando há demora exagerada da agência e se cumprem três requisitos: pedido de registro no País, registro em agências renomadas no exterior e falta de substituto nacional (RE 657.718, art. 6º e art. 196 da CF). O erro está no final: para medicamentos órfãos de doenças raras e ultrarraras, o tribunal dispensa o prévio pedido de registro no País.",
+  "pegadinha": "Estender a exigência de prévio pedido de registro nacional aos medicamentos órfãos de doenças raras e ultrarraras, que são justamente a exceção fixada pelo STF.",
+  "conhecimento": "No fornecimento judicial excepcional de medicamento sem registro sanitário (STF, RE 657.718), o prévio pedido de registro no País é dispensado para medicamentos órfãos destinados a doenças raras e ultrarraras.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-con-06-2-03",
+  "materia": "con",
+  "aula": "con-07",
+  "topico": "Inelegibilidades",
+  "subassunto": "Inelegibilidade reflexa, parentesco por afinidade e território de jurisdição",
+  "dificuldade": 5,
+  "raciocinio": "Verificar que cunhado é parente afim de 2º grau (alcançado pela reflexa) e que o território de jurisdição do prefeito limita-se ao município.",
+  "enunciado": "O cunhado de prefeito em exercício, sem mandato eletivo, é atingido pela inelegibilidade reflexa para o cargo de vereador no mesmo município, mas não sofre tal impedimento para concorrer a deputado estadual na mesma unidade da federação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 14, § 7º, da Constituição proíbe a candidatura do cônjuge e dos parentes consanguíneos ou afins até o segundo grau do prefeito no território de jurisdição dele, salvo para reeleição de quem já tem mandato. O cunhado é parente por afinidade de segundo grau e, por não ter mandato, não pode disputar vereador naquele município. Contudo, como o território de jurisdição do prefeito se limita ao município, esse impedimento não alcança o cargo de deputado estadual, cuja disputa abrange todo o estado.",
+  "pegadinha": "Achar que cunhado fica fora da inelegibilidade reflexa ou supor que o parente do prefeito também fica impedido de disputar cargo estadual na mesma unidade da federação.",
+  "conhecimento": "A inelegibilidade reflexa do art. 14, § 7º, da CF alcança parentes afins até o 2º grau (como o cunhado), mas restringe-se ao território de jurisdição do titular, permitindo a parente de prefeito disputar cargo estadual.",
   "origem": "inedita"
  },
  {
@@ -5253,6 +5393,206 @@ export const FX_09: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-especial-08-4-01",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Disposições preliminares e vias terrestres",
+  "subassunto": "Passeio em trecho sem calçada",
+  "dificuldade": 5,
+  "raciocinio": "Verifique onde o passeio pode ser implantado e como deve ser separado.",
+  "enunciado": "Em trecho de via sem calçada, uma faixa livre de obstáculos reservada à circulação exclusiva de pedestres na própria pista de rolamento pode constituir passeio, ainda que separada do restante da pista apenas por pintura.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O Anexo I do CTB admite que o passeio ocupe parte da calçada ou da pista. Na pista, a separação pode ser feita por pintura ou por uma barreira física. A faixa descrita atende a essa exigência.",
+  "pegadinha": "Supor que a existência de passeio depende de calçada ou de separação física.",
+  "conhecimento": "O passeio pode ocupar parte da pista de rolamento separada por pintura.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-4-02",
+  "materia": "transito",
+  "aula": "transito-01",
+  "topico": "Velocidades máximas e mínimas",
+  "subassunto": "Velocidade mínima por categoria em pista simples",
+  "dificuldade": 5,
+  "raciocinio": "Calcule a metade do limite aplicável a cada veículo.",
+  "enunciado": "Em rodovia de pista simples sem sinalização regulamentadora de velocidade, com pista e trânsito em condições normais, uma camioneta e um micro-ônibus que trafeguem a 48 km/h estarão ambos abaixo da velocidade mínima.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 61, § 1º, II, b, do CTB, a máxima é de 100 km/h para a camioneta e de 90 km/h para o micro-ônibus. A metade desses limites corresponde a 50 km/h e 45 km/h, respectivamente, conforme o art. 62. A 48 km/h, só a camioneta fica abaixo da mínima.",
+  "pegadinha": "Usar a máxima da camioneta para calcular também a mínima do micro-ônibus.",
+  "conhecimento": "Em rodovia de pista simples sem placa de velocidade e em condições normais, a mínima para o micro-ônibus é de 45 km/h.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-4-03",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Veículos de emergência e prioridade",
+  "subassunto": "Cor da luz de emergência e regulamentação",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o que o texto do art. 29 especifica do que cabe ao órgão regulamentador.",
+  "enunciado": "Ao disciplinar a livre circulação de ambulância em serviço de urgência, o art. 29 do CTB exige iluminação intermitente e alarme sonoro, mas deixa de especificar a cor da luz e atribui ao Contran a regulamentação dos dispositivos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 29, VII, alínea e, do CTB exige os dois dispositivos para a livre circulação. O inciso não especifica a cor da luz. O § 3º atribui ao Contran a tarefa de regulamentar os equipamentos.",
+  "pegadinha": "Atribuir ao próprio art. 29 uma especificação de cor que ele não traz.",
+  "conhecimento": "Os dispositivos de identificação previstos no art. 29, VII, são regulamentados pelo Contran.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-4-04",
+  "materia": "transito",
+  "aula": "transito-02",
+  "topico": "Conceitos do Anexo I",
+  "subassunto": "Passagem em faixas distintas",
+  "dificuldade": 5,
+  "raciocinio": "Observe em que faixa cada veículo estava antes e depois da manobra.",
+  "enunciado": "Se dois veículos seguem no mesmo sentido em faixas distintas e o da esquerda, mantendo-se na própria faixa, passa à frente do outro, que também conserva a sua, ocorre ultrapassagem na acepção do Anexo I do CTB.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Anexo I do CTB chama esse movimento de passagem por outro veículo. Na ultrapassagem, os dois veículos seguem inicialmente na mesma faixa. Quem ultrapassa sai dessa faixa e depois retorna a ela.",
+  "pegadinha": "Classificar o movimento pela posição final dos veículos.",
+  "conhecimento": "A passagem por outro veículo ocorre em faixas distintas, no mesmo sentido.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-4-05",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Contran: composição e competências",
+  "subassunto": "Alcance da competência regimental",
+  "dificuldade": 5,
+  "raciocinio": "Separe a elaboração do regimento da fixação de diretrizes.",
+  "enunciado": "Entre as atribuições do Contran figuram a elaboração de seu próprio regimento interno, a definição de diretrizes para o funcionamento dos conselhos estaduais de trânsito e a elaboração do regimento de cada Jari.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 12, V e VI, do CTB atribui ao Contran as duas primeiras tarefas. Para as juntas, ele estabelece as diretrizes a seguir. Cada Jari tem regimento próprio, conforme o art. 16, parágrafo único.",
+  "pegadinha": "Estender às juntas o poder do Contran de elaborar o próprio regimento.",
+  "conhecimento": "O Contran fixa as diretrizes para o regimento das juntas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-4-06",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Jari e Cetran: recursos e competências",
+  "subassunto": "Instrução de recurso pela Jari",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a quem a junta pode pedir dados para esclarecer o recurso.",
+  "enunciado": "Ao examinar recurso contra penalidade de trânsito, a Jari pode solicitar diretamente a uma entidade executiva rodoviária informações complementares sobre o caso, independentemente de intermediação do Cetran.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 17, II, do CTB permite à Jari pedir dados para analisar o recurso. O pedido pode ser dirigido aos órgãos e entidades executivos de trânsito ou rodoviários. A junta dispensa a intermediação do conselho estadual.",
+  "pegadinha": "Confundir a atuação do conselho em grau de recurso com a instrução do processo pela junta.",
+  "conhecimento": "A própria Jari pode pedir informações complementares à entidade executiva rodoviária.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-4-07",
+  "materia": "transito",
+  "aula": "transito-04",
+  "topico": "Pedestres e ciclistas",
+  "subassunto": "Travessia nas proximidades de interseção",
+  "dificuldade": 5,
+  "raciocinio": "Confira até onde se aplica a regra de seguir o prolongamento da calçada.",
+  "enunciado": "Na ausência de faixas ou passagens para pedestres, o dever de atravessar a via no prolongamento da calçada alcança também as proximidades da interseção, e o ingresso na pista pressupõe que se possa fazê-lo sem obstruir o trânsito de veículos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 69, III, alínea a, do CTB abrange a interseção e suas proximidades. Nesses locais, o pedestre deve seguir a linha da calçada e verificar antes de entrar na pista se a travessia não vai bloquear o trânsito.",
+  "pegadinha": "Restringir a regra ao ponto exato em que as vias se cruzam.",
+  "conhecimento": "Sem faixa de travessia, o pedestre deve seguir a continuação da calçada na interseção e nas suas proximidades.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-4-08",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "Cor da cruz de serviços de saúde",
+  "dificuldade": 5,
+  "raciocinio": "Diferencie a cor do símbolo de saúde da usada na sinalização de vagas acessíveis.",
+  "enunciado": "Na sinalização horizontal de uma vaga reservada a veículos em serviço de saúde, a cruz pintada no pavimento constitui uma inscrição cuja cor deve ser azul.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O Manual de Sinalização de Trânsito, volume IV, seção 8.2.6, prevê uma cruz vermelha para os serviços de saúde. O azul serve de fundo ao símbolo de acesso para pessoas com deficiência. A reserva da vaga não determina uma cor única para os símbolos.",
+  "pegadinha": "Transferir para a cruz a cor de fundo de outro símbolo de vaga especial.",
+  "conhecimento": "A cruz que identifica serviços de saúde na sinalização horizontal é vermelha.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-4-09",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "Linha de preferência e legenda de parada",
+  "dificuldade": 5,
+  "raciocinio": "Classifique a marca pelo tipo de elemento aplicado ao pavimento.",
+  "enunciado": "Ainda que ambas sejam empregadas na aproximação de cruzamentos, a linha de “Dê a preferência” e a legenda “PARE” pertencem a grupos distintos da sinalização horizontal, sendo apenas a primeira uma marca transversal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O volume IV do Manual de Sinalização de Trânsito classifica a linha de “Dê a preferência” entre as marcas transversais. A palavra “PARE” é uma legenda. As legendas pertencem ao grupo das inscrições no pavimento.",
+  "pegadinha": "Confundir a palavra pintada na pista com uma linha transversal.",
+  "conhecimento": "A linha de “Dê a preferência” é marca transversal, e a legenda “PARE” é inscrição no pavimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-08-4-10",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "Início da travessia durante o vermelho intermitente",
+  "dificuldade": 5,
+  "raciocinio": "Considere se o pedestre já estava na pista quando a indicação mudou.",
+  "enunciado": "O pedestre que chega à calçada quando o foco a ele destinado já exibe vermelho intermitente pode iniciar a travessia se dispuser de tempo para concluí-la antes do vermelho fixo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Segundo o volume V do Manual de Sinalização de Trânsito, o vermelho intermitente já impede o início da travessia. Esse intervalo permite que quem começou a atravessar no verde termine o percurso. A estimativa de tempo de quem ainda está na calçada não altera a indicação.",
+  "pegadinha": "Tratar o intervalo de conclusão como uma extensão do tempo para começar a atravessar.",
+  "conhecimento": "O vermelho intermitente veda ao pedestre iniciar a travessia.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-especial-09-1-01",
   "materia": "transito",
   "aula": "transito-04",
@@ -5610,346 +5950,6 @@ export const FX_09: QuestaoCurso[] = [
   "explicacao": "A sinalização horizontal é formada por marcas, símbolos e legendas pintados ou aplicados no chão. Tachas e tachões são peças em relevo que reforçam esses sinais. Por isso ficam no grupo dos dispositivos auxiliares, como delimitadores.",
   "pegadinha": "Classificar o sinal só pelo lugar em que está, o pavimento.",
   "conhecimento": "Tacha, tachão e balizador são dispositivos auxiliares delimitadores.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-19",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização horizontal e semafórica",
-  "subassunto": "linha de retenção",
-  "dificuldade": 5,
-  "raciocinio": "Ver qual marca fixa o ponto de parada.",
-  "enunciado": "Havendo linha de retenção antes da faixa de pedestres, o condutor que para o veículo já além dessa linha, mas sem invadir a faixa, cumpre a indicação da marca, cuja finalidade é proteger a área de travessia.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A linha de retenção mostra o limite em que o veículo deve parar. A parada correta acontece antes dela. Parar entre a linha e a faixa já descumpre a marca, mesmo que a faixa fique livre.",
-  "pegadinha": "Achar que basta não pisar na faixa de pedestres.",
-  "conhecimento": "Linha de retenção: limite para a parada do veículo, que deve ficar antes dela.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-1-20",
-  "materia": "transito",
-  "aula": "transito-05",
-  "topico": "Sinalização horizontal e semafórica",
-  "subassunto": "linha amarela simples contínua",
-  "dificuldade": 5,
-  "raciocinio": "Ver se há algum traço seccionado que libere um dos lados.",
-  "enunciado": "Em pista simples com dois sentidos, a linha dupla contínua amarela proíbe a ultrapassagem nos dois sentidos, enquanto a linha simples contínua amarela a proíbe só para o sentido em que houver placa de proibição.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A linha simples contínua amarela também vale para os dois sentidos. O traço contínuo já proíbe cruzar a marca, e não depende de placa. Para liberar um dos lados, seria preciso um traço seccionado junto dele.",
-  "pegadinha": "Achar que a linha simples é mais fraca que a dupla.",
-  "conhecimento": "Linha amarela contínua, simples ou dupla, proíbe ultrapassar nos dois sentidos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-01",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Sistema de livre passagem (free flow)",
-  "subassunto": "sistema sem homologação",
-  "dificuldade": 5,
-  "raciocinio": "Verificar se o sistema cumpriu o requisito prévio.",
-  "enunciado": "Ainda que a concessionária já opere o trecho e tenha registrado a passagem do veículo, a falta de homologação do sistema de livre passagem pela Senatran impede a autuação pelo não pagamento da tarifa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Resolução 1.013/2024 exige que o sistema seja homologado pela Senatran antes de operar. Sem essa homologação, o registro da passagem não serve para gerar a multa do art. 209-A. A tarifa é um assunto, e a multa de trânsito é outro.",
-  "pegadinha": "Achar que basta o contrato de concessão para a multa ser válida.",
-  "conhecimento": "Sem homologação da Senatran, não há autuação do art. 209-A (Res. 1.013/2024, arts. 3º e 9º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-02",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Sistema de livre passagem (free flow)",
-  "subassunto": "guarda das imagens",
-  "dificuldade": 5,
-  "raciocinio": "Procurar a exceção do prazo de guarda.",
-  "enunciado": "As imagens da passagem no sistema de livre passagem devem ser guardadas por no mínimo noventa dias, prazo que se mantém inalterado quando a falta de pagamento da tarifa dá origem à infração de trânsito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O prazo mínimo comum é mesmo de 90 dias, contados da passagem. Havendo a infração do art. 209-A, as imagens viram prova e ficam guardadas por 5 anos. O item acertou a regra e apagou a exceção.",
-  "pegadinha": "O número de 90 dias está certo, e por isso o resto da frase passa despercebido.",
-  "conhecimento": "Imagens do free flow: 90 dias; com infração, 5 anos (Res. 1.013/2024, art. 5º, § 7º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-03",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Sistema de livre passagem (free flow)",
-  "subassunto": "contestação da cobrança",
-  "dificuldade": 5,
-  "raciocinio": "Ver se a contestação tem ou não efeito sobre o prazo.",
-  "enunciado": "A contestação da tarifa, apresentada pelo usuário dentro dos trinta dias previstos para o pagamento, interrompe esse prazo, que volta a correr por inteiro após a resposta da concessionária.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Os 30 dias para pagar estão certos. Mas contestar a cobrança não interrompe o prazo. Quem contesta e deixa passar a data sem pagar fica sujeito à autuação.",
-  "pegadinha": "Aplicar ao pedágio a lógica dos recursos que suspendem prazo.",
-  "conhecimento": "Contestar a tarifa do free flow não interrompe o prazo de 30 dias.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-04",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Sistema de livre passagem (free flow)",
-  "subassunto": "constatação da infração",
-  "dificuldade": 5,
-  "raciocinio": "Entender o termo “não metrológico”: registra, mas não mede.",
-  "enunciado": "A falta de pagamento da tarifa no prazo pode ser constatada por sistema automático não metrológico, o que torna prescindível a presença de agente da autoridade de trânsito no ponto da passagem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A infração do art. 209-A pode ser registrada pelo próprio sistema automático. Ele é chamado de não metrológico porque não mede nada, como velocidade ou peso. Prescindível quer dizer dispensável: o agente não precisa estar no local.",
-  "pegadinha": "Confundir com o radar, que é equipamento metrológico.",
-  "conhecimento": "Infração do free flow: constatada por sistema automático não metrológico (Res. 1.013/2024, art. 9º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-05",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Sistema de livre passagem (free flow)",
-  "subassunto": "falta de consulta digital",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a multa depende de deveres cumpridos pelo operador.",
-  "enunciado": "Se o usuário não dispuser de meio digital para consultar as passagens registradas e a situação do pagamento, não caberá a autuação por falta de quitação da tarifa do sistema de livre passagem.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Como não há cabine, o motorista depende da consulta digital para saber quanto deve. Por isso o art. 8º da Resolução 1.013/2024 garante esse acesso. Sem ele, a pessoa não pode ser multada por não ter pago.",
-  "pegadinha": "Achar que a obrigação de pagar dispensa qualquer dever do operador.",
-  "conhecimento": "Sem os meios digitais de consulta, não há autuação por falta de pagamento.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-06",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Sistema de livre passagem (free flow)",
-  "subassunto": "natureza da infração",
-  "dificuldade": 5,
-  "raciocinio": "Ver se o art. 209-A separa as duas condutas.",
-  "enunciado": "Evadir-se da cobrança em praça de pedágio constitui infração grave, ao passo que deixar de pagar a tarifa do sistema de livre passagem na forma estabelecida, por não envolver manobra de fuga, constitui infração média.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 209-A do CTB reúne as duas condutas na mesma regra. Fugir da cobrança e deixar de pagar na forma estabelecida são infrações graves, com multa. A lei não criou punição menor para quem só deixou de pagar.",
-  "pegadinha": "A justificativa da falta de manobra parece lógica, mas não está na lei.",
-  "conhecimento": "Evadir-se ou deixar de pagar o pedágio: infração grave, com multa (art. 209-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-07",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Segurança e classificação dos veículos",
-  "subassunto": "certificado de segurança",
-  "dificuldade": 5,
-  "raciocinio": "Separar quem certifica de quem registra.",
-  "enunciado": "Para registrar e licenciar veículo de fabricação artesanal, exige-se certificado de segurança expedido por instituição técnica credenciada por entidade de metrologia legal, e não pelo órgão executivo de trânsito do Estado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 106 cuida da fabricação artesanal, da modificação e da troca de equipamento de segurança. Nesses casos, quem atesta a segurança é uma instituição técnica credenciada por órgão de metrologia legal. O órgão de trânsito recebe o certificado e faz o registro.",
-  "pegadinha": "Achar que o órgão que registra é também quem atesta a segurança.",
-  "conhecimento": "Veículo artesanal ou modificado: certificado de instituição técnica credenciada pela metrologia legal (art. 106).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-08",
-  "materia": "transito",
-  "aula": "transito-06",
-  "topico": "Segurança e classificação dos veículos",
-  "subassunto": "isenção de inspeção",
-  "dificuldade": 5,
-  "raciocinio": "Conferir as condições que mantêm a isenção.",
-  "enunciado": "O automóvel particular novo, com capacidade para até sete passageiros, fica isento da inspeção de segurança por três anos contados do primeiro licenciamento, isenção que se mantém ainda que o veículo tenha suas características originais de fábrica alteradas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 104, § 6º, dá mesmo três anos de isenção a esse automóvel. Mas a lei impõe duas condições: manter as características originais e não se envolver em sinistro com danos de média ou grande monta. Alterado o veículo, a isenção se perde.",
-  "pegadinha": "O prazo e a capacidade estão certos, e o erro vem na condição final.",
-  "conhecimento": "Isenção de 3 anos depende de manter as características de fábrica e não ter dano médio ou grande (art. 104, § 6º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-09",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "autorização do escolar",
-  "dificuldade": 5,
-  "raciocinio": "Separar o contrato do serviço da autorização de trânsito.",
-  "enunciado": "A van contratada por um Município para levar alunos da rede pública depende, para circular, de autorização do órgão executivo de trânsito do Estado, não a suprindo o contrato firmado com o ente municipal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 136 exige autorização do órgão executivo de trânsito do Estado ou do ente distrital. O contrato com o Município trata da prestação do serviço. Ele não substitui a autorização para circular com escolares.",
-  "pegadinha": "Achar que quem contrata é quem autoriza a circulação.",
-  "conhecimento": "Transporte escolar: autorização do órgão executivo de trânsito estadual ou distrital (art. 136).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-10",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "carroçaria amarela",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que a lei manda inverter, e não dispensar.",
-  "enunciado": "No veículo escolar de carroçaria pintada de amarelo, fica dispensada a faixa horizontal de quarenta centímetros nas laterais e na traseira, bastando o dístico “ESCOLAR” em preto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A carroçaria amarela não dispensa a faixa. Nesse caso, o art. 136, III, manda inverter as cores: a faixa fica preta e a palavra ESCOLAR fica amarela. A medida de 40 cm e a posição continuam iguais.",
-  "pegadinha": "Pensar que, sendo o veículo todo amarelo, a faixa perde o sentido.",
-  "conhecimento": "Carroçaria amarela: faixa preta com o dístico em amarelo (cores invertidas).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-11",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "quem autoriza cada serviço",
-  "dificuldade": 5,
-  "raciocinio": "Comparar o órgão indicado nos arts. 136 e 139-A.",
-  "enunciado": "O transporte coletivo de escolares e o motofrete dependem de autorização para circular, cabendo a primeira ao órgão executivo de trânsito do Estado e a segunda ao órgão executivo de trânsito do Município.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "As duas atividades precisam mesmo de autorização. Só que, nos dois casos, o CTB aponta o órgão executivo de trânsito do Estado ou do ente distrital. O Município pode criar exigências próprias, mas não é dele a autorização do art. 139-A.",
-  "pegadinha": "O motofrete parece assunto só da cidade, e isso leva ao erro.",
-  "conhecimento": "Escolar e motofrete: autorização do órgão executivo de trânsito estadual ou distrital (arts. 136 e 139-A).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-12",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "lanternas do veículo escolar",
-  "dificuldade": 5,
-  "raciocinio": "Conferir a cor permitida em cada ponta do veículo.",
-  "enunciado": "Atende ao CTB, quanto às lanternas, o micro-ônibus escolar que as tem de luz amarela nas extremidades da parte superior dianteira e de luz vermelha na extremidade superior da parte traseira.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na frente, o art. 136, V, aceita luz branca, fosca ou amarela, no alto e nas pontas. Atrás, no alto, a luz tem de ser vermelha. O veículo do item cumpre as duas partes.",
-  "pegadinha": "Achar que na frente só vale a luz branca.",
-  "conhecimento": "Lanternas do escolar: branca, fosca ou amarela na frente; vermelha atrás (art. 136, V).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-13",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "local da autorização",
-  "dificuldade": 5,
-  "raciocinio": "Conferir onde a lei manda afixar.",
-  "enunciado": "A autorização do veículo escolar deve conter a lotação permitida e ser afixada na parte externa da carroçaria, em local visível, de modo a permitir a conferência pelos pais e pela fiscalização.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 137 manda afixar a autorização na parte interna do veículo, em local visível, com a lotação permitida. A exigência de visibilidade e a lotação estão certas. O erro está em colocar o documento do lado de fora.",
-  "pegadinha": "A justificativa da conferência pelos pais faz o lado externo parecer lógico.",
-  "conhecimento": "Autorização do escolar: parte interna, local visível, com a lotação (art. 137).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-14",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "tacógrafo e cintos",
-  "dificuldade": 5,
-  "raciocinio": "Verificar cada requisito separadamente.",
-  "enunciado": "Está irregular o veículo escolar que, embora tenha cintos em número igual à lotação, possua registrador de velocidade e tempo cujos dados possam ser modificados pelo condutor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 136 exige os cintos em número igual à lotação e também o registrador instantâneo inalterável. Inalterável quer dizer que ninguém pode mudar os dados gravados. Cumprir um requisito não compensa a falta do outro.",
-  "pegadinha": "Parar a leitura nos cintos, que estão corretos.",
-  "conhecimento": "Registrador do escolar: instantâneo e inalterável, de velocidade e tempo (art. 136, IV).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-especial-09-2-15",
-  "materia": "transito",
-  "aula": "transito-07",
-  "topico": "Escolares, motofrete e mototáxi",
-  "subassunto": "gravíssimas em datas diferentes",
-  "dificuldade": 5,
-  "raciocinio": "Contar só as infrações dos últimos 12 meses.",
-  "enunciado": "Um condutor de escolares que cometeu uma infração gravíssima há quatorze meses e outra há três meses não está impedido, só por essas infrações, de continuar na atividade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 138, IV, proíbe mais de uma gravíssima nos últimos 12 meses. A infração de 14 meses atrás ficou fora dessa conta. Sobra apenas uma dentro do período, e uma só não impede.",
-  "pegadinha": "Somar as duas gravíssimas sem olhar as datas.",
-  "conhecimento": "Escolar: impedimento só com mais de uma gravíssima nos últimos 12 meses (art. 138, IV).",
   "origem": "inedita"
  }
 ];

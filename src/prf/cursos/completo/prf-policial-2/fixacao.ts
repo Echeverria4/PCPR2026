@@ -87,7 +87,11 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-adm-01-2-13",
   "mn-adm-01-2-14",
   "mn-adm-01-2-15",
-  "mn-adm-01-2-16"
+  "mn-adm-01-2-16",
+  "mn-adm-01-3-01",
+  "mn-adm-01-3-02",
+  "mn-adm-01-3-03",
+  "mn-adm-01-3-04"
  ],
  "adm-02": [
   "pol-adm-a-06-07",
@@ -969,7 +973,10 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-con-06-1-22",
   "mn-con-06-1-23",
   "mn-con-06-1-24",
-  "mn-con-06-1-25"
+  "mn-con-06-1-25",
+  "mn-con-06-2-01",
+  "mn-con-06-2-02",
+  "mn-con-06-2-03"
  ],
  "con-07": [
   "pol-con-10-06",
@@ -2186,7 +2193,17 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-especial-08-3-03",
   "mn-especial-08-3-04",
   "mn-especial-08-3-05",
-  "mn-especial-08-3-06"
+  "mn-especial-08-3-06",
+  "mn-especial-08-4-01",
+  "mn-especial-08-4-02",
+  "mn-especial-08-4-03",
+  "mn-especial-08-4-04",
+  "mn-especial-08-4-05",
+  "mn-especial-08-4-06",
+  "mn-especial-08-4-07",
+  "mn-especial-08-4-08",
+  "mn-especial-08-4-09",
+  "mn-especial-08-4-10"
  ],
  "especial-09": [
   "pol-transito-04-07",
@@ -2335,7 +2352,8 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-especial-10-1-21",
   "mn-especial-10-1-22",
   "mn-especial-10-1-23",
-  "mn-especial-10-1-24"
+  "mn-especial-10-1-24",
+  "mn-especial-10-2-01"
  ],
  "especial-11": [
   "pol-especial-10-01",
@@ -3016,7 +3034,8 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-etica-x02-2-01",
   "mn-etica-x02-2-02",
   "mn-etica-x02-3-01",
-  "mn-etica-x02-3-02"
+  "mn-etica-x02-3-02",
+  "mn-etica-x02-4-01"
  ],
  "etica-x03": [
   "cmp-adm-prf-etica-011",
@@ -3656,7 +3675,8 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-info-03-1-22",
   "mn-info-03-1-23",
   "mn-info-03-1-24",
-  "mn-info-03-1-25"
+  "mn-info-03-1-25",
+  "mn-info-03-2-01"
  ],
  "info-04": [
   "pol-info-14-02",
@@ -5644,6 +5664,9 @@ export const FIXACAO: Record<string, string[]> = {
   "mn-pt-04-1-15",
   "mn-pt-04-1-16",
   "mn-pt-04-1-17",
+  "mn-pt-04-2-01",
+  "mn-pt-04-2-02",
+  "mn-pt-04-2-03",
   "-ce-cmp-adm-prf-pt-015-1",
   "-ce-pol-marica23-q7-1",
   "-ce-cmp-pcpr-pt-007-1",

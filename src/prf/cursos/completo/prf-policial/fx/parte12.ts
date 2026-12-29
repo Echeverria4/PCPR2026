@@ -3,6 +3,466 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_12: QuestaoCurso[] = [
  {
+  "id": "mn-pt-08-1-20",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Contraste sem conjunção",
+  "dificuldade": 5,
+  "raciocinio": "Procure a palavra que liga as declarações sobre o parque.",
+  "enunciado": "“Uns defendiam a abertura do parque ao público, outros exigiam o fechamento definitivo.” A oposição de sentido entre as orações permite classificar a segunda como sindética adversativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “defendiam” e “exigiam”. Alguma palavra liga uma oração à outra? “Outros” indica quem exigia o fechamento. Há contraste, mas a segunda oração é assindética, ou seja, vem sem conjunção.",
+  "pegadinha": "É possível perceber oposição mesmo sem a palavra “mas”.",
+  "conhecimento": "A relação de sentido entre duas orações não basta para classificar a segunda como sindética.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-21",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Conclusão com “logo”",
+  "dificuldade": 5,
+  "raciocinio": "Confira se “logo” situa um fato no tempo ou liga uma dedução ao seu fundamento.",
+  "enunciado": "“Só a entrada lateral dá acesso ao depósito e essa entrada esteve trancada a noite inteira, logo ninguém entrou no depósito durante a madrugada.” A última oração é coordenada sindética conclusiva.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Separe “dá”, “esteve” e “entrou”. O que se deduz das duas informações sobre a única entrada? Ninguém passou por ela de madrugada. “Logo” liga essa conclusão às informações anteriores.",
+  "pegadinha": "A referência à madrugada favorece a leitura de “logo” como indicação de tempo.",
+  "conhecimento": "Uma oração conclusiva pode reunir o resultado de um raciocínio baseado em várias declarações.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-22",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Alcance da coordenação alternativa",
+  "dificuldade": 5,
+  "raciocinio": "Delimite a unidade ligada por cada ocorrência de “ou”.",
+  "enunciado": "Em “O candidato envia o comprovante por carta ou por mensagem eletrônica ou comparece pessoalmente ao balcão”, apenas a segunda ocorrência de “ou” introduz oração coordenada alternativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Identifique “envia” e “comparece”. Que escolhas o primeiro “ou” oferece? Duas formas de envio ligadas ao mesmo verbo. O segundo opõe o envio ao comparecimento e liga duas orações alternativas, que apresentam opções.",
+  "pegadinha": "A primeira escolha ocorre dentro de uma única oração.",
+  "conhecimento": "A conjunção alternativa pode unir termos de uma oração ou unir orações distintas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-1-23",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Conjunção adversativa deslocada",
+  "dificuldade": 5,
+  "raciocinio": "Procure uma conjunção também entre o sujeito e o verbo da segunda oração.",
+  "enunciado": "“Duplicou a oferta de ônibus no horário de pico, a espera nos pontos, porém, ficou ainda maior.” Em relação à primeira oração, a de verbo “ficou” é coordenada assindética.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Ache “duplicou” e “ficou”. Que palavra marca a oposição entre mais ônibus e maior espera? “Porém” liga as orações mesmo no meio da segunda. Ela é sindética, pois tem conjunção, e adversativa, pois expressa contraste.",
+  "pegadinha": "A conjunção aparece depois do sujeito.",
+  "conhecimento": "A conjunção “porém” pode ligar orações mesmo fora da posição inicial.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-01",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Predicado e predicativo",
+  "subassunto": "Núcleo do predicado nominal",
+  "dificuldade": 5,
+  "raciocinio": "Reponha o sujeito antes do verbo e localize a qualidade atribuída a ele.",
+  "enunciado": "“Ainda parecia remota, mesmo entre os mais otimistas, a possibilidade de resgate.” O núcleo do predicado nominal antecede o sujeito e corresponde ao vocábulo “remota”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “parecia”. Como parecia a possibilidade de resgate? Parecia remota. O verbo liga o sujeito a essa qualidade, por isso “remota” é a palavra central do predicado nominal.",
+  "pegadinha": "A proximidade de “remota” com o verbo esconde a distância até o sujeito.",
+  "conhecimento": "No predicado nominal, o nome que caracteriza o sujeito pode vir antes dele.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-02",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Predicado e predicativo",
+  "subassunto": "Dois empregos de continuar",
+  "dificuldade": 5,
+  "raciocinio": "Verifique o que se prolonga em cada trecho.",
+  "enunciado": "“O debate continuou acalorado até o intervalo e continuou por mais uma hora depois do jantar.” Nas duas ocorrências, “continuou” exerce a função de verbo de ligação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Compare os dois usos de “continuou”. Como estava o debate no primeiro trecho? “Acalorado” indica seu estado, ligado a ele pelo verbo. No segundo, “continuou” significa “prosseguiu” e tem sentido próprio. A hora adicional indica duração.",
+  "pegadinha": "A repetição da forma verbal sugere que a função também se repete.",
+  "conhecimento": "O verbo continuar pode ligar o sujeito a um estado ou expressar por si só a ideia de prosseguimento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-03",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Predicado e predicativo",
+  "subassunto": "Adjetivo dentro do objeto",
+  "dificuldade": 5,
+  "raciocinio": "Separe o nome do fenômeno registrado de uma possível avaliação feita pelo aparelho.",
+  "enunciado": "“Durante a madrugada, o sismógrafo registrou uma leve oscilação do solo.” O predicado é verbo-nominal, com núcleos em “registrou” e “leve”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Parta de “registrou”. O aparelho registrou o quê? Uma leve oscilação do solo. “Leve” acompanha o nome “oscilação” dentro da resposta e funciona como adjunto adnominal. O predicado é verbal e sua palavra central é “registrou”.",
+  "pegadinha": "Um adjetivo dentro do predicado pode fazer parte do próprio objeto.",
+  "conhecimento": "O adjetivo que integra o grupo do substantivo como adjunto adnominal não constitui núcleo do predicado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-04",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Predicado e predicativo",
+  "subassunto": "Predicativo anterior ao objeto",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o alvo da avaliação mesmo que ele apareça no fim.",
+  "enunciado": "“Por unanimidade, os revisores julgaram prematura a divulgação dos resultados preliminares.” A função de predicativo do objeto é exercida por “prematura”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “julgaram”. O que os revisores julgaram? A divulgação dos resultados preliminares. Que avaliação fizeram dela? “Prematura” expressa essa avaliação do objeto e por isso é seu predicativo.",
+  "pegadinha": "A avaliação aparece antes daquilo que se avalia.",
+  "conhecimento": "O predicativo do objeto pode preceder o termo ao qual atribui uma qualidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-05",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Predicado e predicativo",
+  "subassunto": "Substantivo no predicado nominal",
+  "dificuldade": 5,
+  "raciocinio": "Distingua a função atribuída ao sujeito da palavra que a especifica.",
+  "enunciado": "“A antiga estação de trens é hoje um importante centro cultural.” O adjetivo “importante” constitui o núcleo do predicativo do sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Observe “é”. O que a estação é hoje? Um importante centro cultural. A palavra central desse predicativo, que identifica a estação, é “centro”. “Importante” apenas caracteriza esse centro.",
+  "pegadinha": "O adjetivo chama mais atenção que o substantivo que ele modifica.",
+  "conhecimento": "Um substantivo pode ser o núcleo da expressão que funciona como predicativo do sujeito.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-06",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Predicado e predicativo",
+  "subassunto": "Predicativo do sujeito com objeto expresso",
+  "dificuldade": 5,
+  "raciocinio": "Compare os núcleos do predicado antes e depois da retirada do adjetivo.",
+  "enunciado": "“Os bolsistas receberam, incrédulos, a notícia da prorrogação do prazo.” A supressão de “incrédulos” alteraria a classificação do predicado de verbo-nominal para verbal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “receberam”. Quem estava incrédulo ao receber a notícia? Os bolsistas, sujeito da oração. A ação e esse estado do sujeito formam o predicado verbo-nominal. Sem “incrédulos”, resta a ação e o predicado passa a ser verbal.",
+  "pegadinha": "A frase continua completa sem o adjetivo, mas o tipo de predicado muda.",
+  "conhecimento": "O predicado verbo-nominal pode indicar uma ação sobre um objeto e um estado de quem age.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-07",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Predicado e predicativo",
+  "subassunto": "Mudança de predicação de virar",
+  "dificuldade": 5,
+  "raciocinio": "Compare o sentido de movimento com o de transformação.",
+  "enunciado": "“Na curva, o caminhão virou e a carga virou sucata.” Apenas na segunda oração a forma verbal “virou” liga o sujeito a um predicativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Examine “virou” em cada trecho. O que aconteceu com o caminhão? Ele tombou. E a carga se tornou o quê? “Sucata” indica o que ela passou a ser e funciona como predicativo do sujeito.",
+  "pegadinha": "O mesmo verbo descreve o acidente e a transformação da carga.",
+  "conhecimento": "Com sentido de tornar-se, virar funciona como verbo de ligação.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-08",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Predicado e predicativo",
+  "subassunto": "Predicativo do objeto e resultado da ação",
+  "dificuldade": 5,
+  "raciocinio": "Verifique a que termo se atribui o estado resultante.",
+  "enunciado": "“O calor que vinha do motor deixou insuportável o ambiente da cabine.” No predicado de “deixou”, o termo “insuportável” exerce a função de predicativo do sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Isole “deixou”. Que ambiente o calor deixou insuportável? O ambiente da cabine. Esse ambiente é o objeto, aquilo que sofreu o efeito do calor. “Insuportável” indica o estado do ambiente e é predicativo do objeto.",
+  "pegadinha": "O calor também poderia ser descrito como insuportável em outra frase.",
+  "conhecimento": "O estado atribuído ao objeto como resultado de uma ação é predicativo desse objeto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-09",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Objeto direto e indireto",
+  "subassunto": "Sujeito posposto com faltar",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o que falta e a quem faz falta.",
+  "enunciado": "“Aos mapas da primeira edição faltavam, segundo a equipe de campo, as indicações de altitude.” O segmento “as indicações de altitude” exerce a função de objeto direto de “faltavam”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Localize “faltavam” e deixe de lado o comentário da equipe. Que informações faltavam aos mapas? As indicações de altitude. São elas que faltavam, por isso formam o sujeito posposto, isto é, colocado depois do verbo.",
+  "pegadinha": "A presença de um termo com “aos” sugere que o verbo também tenha um objeto direto.",
+  "conhecimento": "O que falta exerce a função de sujeito de faltar nesse uso.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-10",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Objeto direto e indireto",
+  "subassunto": "Objeto direto antes do sujeito",
+  "dificuldade": 5,
+  "raciocinio": "Reordene a frase começando por quem pratica a ação.",
+  "enunciado": "“Esse trecho da serra nem os condutores mais experientes percorrem sem receio.” O objeto direto de “percorrem” antecede tanto o verbo quanto o sujeito da oração.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Comece por “percorrem”. Quem percorre? Os condutores mais experientes. Eles percorrem o quê? “Esse trecho da serra” completa o verbo sem preposição e é o objeto direto que abre a frase.",
+  "pegadinha": "O primeiro grupo de palavras pode parecer o sujeito por ocupar a posição inicial.",
+  "conhecimento": "O objeto direto pode aparecer antes do conjunto formado pelo sujeito e pelo verbo.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-11",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Objeto direto e indireto",
+  "subassunto": "Pronome o e destinatário expresso",
+  "dificuldade": 5,
+  "raciocinio": "Recupere o termo representado pelo pronome e localize o destinatário.",
+  "enunciado": "“O arquivo guardava um mapa inédito. Quando o pesquisador o mostrou aos visitantes, ninguém reconheceu o litoral.” O pronome “o” e “aos visitantes” são, respectivamente, objetos direto e indireto de “mostrou”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Procure “mostrou”. O pesquisador mostrou o quê? O mapa, retomado pelo objeto direto “o”. Mostrou a quem? “Aos visitantes” indica o destinatário e completa o verbo como objeto indireto.",
+  "pegadinha": "Há dois usos de “o” muito próximos antes de “mostrou”.",
+  "conhecimento": "Mostrar algo a alguém reúne um objeto direto e um indireto, mesmo com um deles representado por pronome.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-12",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Objeto direto e indireto",
+  "subassunto": "Mesma pessoa em funções diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Compare o papel da passageira em cada ação.",
+  "enunciado": "“Assim que a passageira entrou no posto, a atendente a reconheceu e lhe ofereceu água.” Os pronomes “a” e “lhe”, referentes à passageira, desempenham a mesma função sintática.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Compare “reconheceu” e “ofereceu”. Reconheceu quem? A passageira, representada pelo objeto direto “a”. Ofereceu água a quem? O destinatário é a passageira, agora representada pelo objeto indireto “lhe”.",
+  "pegadinha": "A identidade da pessoa retomada pode sugerir identidade de função.",
+  "conhecimento": "Uma mesma pessoa pode ser objeto direto de um verbo e indireto de outro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-13",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Objeto direto e indireto",
+  "subassunto": "Intransitivo com sujeito entre o verbo e a expressão de lugar",
+  "dificuldade": 5,
+  "raciocinio": "Separe o fenômeno observado do lugar em que ocorre.",
+  "enunciado": "“Mal cessou a chuva, brotaram pequenos cogumelos entre as tábuas da passarela.” Na segunda oração, “brotaram” é intransitivo e tem como sujeito “pequenos cogumelos”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Observe “brotaram”. O que brotou? Pequenos cogumelos, o sujeito. “Entre as tábuas da passarela” indica onde isso ocorreu. O verbo é intransitivo, pois tem sentido completo sem objeto.",
+  "pegadinha": "O nome logo após o verbo pode ser confundido com um complemento.",
+  "conhecimento": "Um verbo intransitivo pode vir antes do sujeito e ter ao lado uma indicação de lugar.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-14",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Objeto direto e indireto",
+  "subassunto": "Objeto indireto deslocado e expressão de tempo",
+  "dificuldade": 5,
+  "raciocinio": "Relacione cada grupo iniciado por preposição ao sentido do verbo.",
+  "enunciado": "“De novas medições dependia, desde o início, a liberação da ponte.” A expressão “De novas medições” é objeto indireto de “dependia”, verbo empregado como transitivo direto e indireto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Encontre “dependia”. O que dependia de novas medições? A liberação da ponte é o sujeito. Dependia de quê? “De novas medições” é o único objeto, ligado por preposição, e o verbo é transitivo indireto.",
+  "pegadinha": "A posição final do sujeito sugere a presença de um segundo objeto.",
+  "conhecimento": "O verbo transitivo indireto tem objeto indireto e dispensa objeto direto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-15",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Objeto direto e indireto",
+  "subassunto": "Pronome lo e objeto indireto nominal",
+  "dificuldade": 5,
+  "raciocinio": "Reconstrua o complemento de cada verbo com o nome do documento.",
+  "enunciado": "“Embora discordasse do parecer, a relatora decidiu anexá-lo ao processo.” O pronome “lo” exerce, em relação a “anexar”, a mesma função que “do parecer” exerce em relação a “discordasse”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Compare “discordasse” e “anexar”. Discordava de quê? “Do parecer” completa o verbo com preposição e é objeto indireto. Ia anexar o quê? “Lo” representa o parecer sem preposição e é objeto direto.",
+  "pegadinha": "O mesmo documento aparece nas duas ações sob formas diferentes.",
+  "conhecimento": "A função do pronome depende da relação com o verbo que ele completa.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-16",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Objeto direto e indireto",
+  "subassunto": "Pronome la e objeto direto de outro verbo",
+  "dificuldade": 5,
+  "raciocinio": "Compare o que se pretende preservar com o que se digitaliza.",
+  "enunciado": "“Para preservá-la do desgaste, os técnicos digitalizaram a única cópia do filme.” O pronome “la” exerce, em relação a “preservar”, a função que “a única cópia do filme” exerce em relação a “digitalizaram”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Localize “preservar” e “digitalizaram”. Preservar o quê? A cópia, representada por “la”. Os técnicos digitalizaram o quê? A mesma cópia completa os dois verbos sem preposição, como objeto direto.",
+  "pegadinha": "O pronome aparece antes da expressão que identifica o material.",
+  "conhecimento": "Um pronome e um grupo de palavras podem exercer a função de objeto direto de verbos distintos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-17",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Objeto direto e indireto",
+  "subassunto": "Pronome no com verbo bitransitivo",
+  "dificuldade": 5,
+  "raciocinio": "Distinga o bem cedido de quem o recebeu.",
+  "enunciado": "“Os agricultores dispunham de um galpão e cederam-no aos desabrigados durante a enchente.” Em “cederam-no”, o pronome que retoma “um galpão” funciona como objeto indireto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Examine “cederam”. Cederam o quê? O galpão, representado pelo objeto direto “no”. Cederam a quem? “Aos desabrigados” é o objeto indireto, que indica quem recebeu o galpão.",
+  "pegadinha": "O galpão aparece primeiro em um complemento iniciado por “de”.",
+  "conhecimento": "Em ceder algo a alguém, o pronome que representa a coisa cedida funciona como objeto direto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-18",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Objeto direto e indireto",
+  "subassunto": "Pronome na e sujeito posposto",
+  "dificuldade": 5,
+  "raciocinio": "Identifique quem executa a ação e o que ela atinge.",
+  "enunciado": "“A trilha desaparecia sob a vegetação. Conheciam-na bem os guias mais antigos da região.” Na segunda oração, o objeto direto de “conheciam” está expresso antes do sujeito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Parta de “conheciam”. Quem conhecia? Os guias mais antigos da região. Conheciam o quê? O pronome “na” representa a trilha e é o objeto direto, colocado antes dos guias.",
+  "pegadinha": "O nome depois de “bem” pode parecer o objeto de conhecer.",
+  "conhecimento": "O pronome “na” pode representar o objeto direto mesmo quando o sujeito vem no fim.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-08-2-19",
+  "materia": "pt",
+  "aula": "pt-07",
+  "topico": "Objeto direto e indireto",
+  "subassunto": "Dois termos com de e verbos distintos",
+  "dificuldade": 5,
+  "raciocinio": "Identifique o que pertence ao grupo do objeto e o que completa diretamente outro verbo.",
+  "enunciado": "“O laboratório descartou os frascos de vidro, mas ainda precisa de recipientes de metal.” Os segmentos “de vidro” e “de recipientes de metal” são objetos indiretos dos respectivos verbos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Separe “descartou” de “precisa”. Descartou o quê? “Os frascos de vidro” é o objeto direto inteiro, e “de vidro” indica o material dos frascos. Precisa de quê? Só “de recipientes de metal” completa um verbo com preposição e é objeto indireto.",
+  "pegadinha": "A repetição de “de” oculta a diferença entre parte de um objeto e um objeto inteiro.",
+  "conhecimento": "Para ser objeto indireto, a expressão com preposição precisa completar o verbo.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-08-2-20",
   "materia": "pt",
   "aula": "pt-07",
@@ -5529,443 +5989,6 @@ export const FX_12: QuestaoCurso[] = [
   "explicacao": "Cruzamento em nível sem semáforo e uso apenas para acesso local são as marcas da via local. A coletora recolhe e distribui o trânsito que entra ou sai das vias de trânsito rápido e arteriais.",
   "pegadinha": "O caso descreve uma via e dá o nome de outra.",
   "conhecimento": "Só acesso local, com interseções não semaforizadas: via local.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-12",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "avenida com canteiro central",
-  "dificuldade": 5,
-  "enunciado": "A existência de canteiro central e de três faixas de rolamento por sentido não é suficiente para enquadrar como via de trânsito rápido uma avenida que possua cruzamentos em nível.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Número de faixas e canteiro central não fazem parte da definição. O que decide é não ter interseção em nível, acesso direto aos lotes nem travessia de pedestres em nível. Com cruzamento em nível, não é de trânsito rápido.",
-  "pegadinha": "Aparência de via expressa não é critério legal.",
-  "conhecimento": "Largura, faixas e canteiro não definem a via de trânsito rápido.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-13",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "passarela de pedestres",
-  "dificuldade": 5,
-  "enunciado": "A existência de passarela elevada para a travessia de pedestres é compatível com a classificação de uma via urbana como via de trânsito rápido.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A lei afasta apenas a travessia de pedestres em nível, no mesmo plano da pista. Passarela fica acima da via, em desnível, e não impede a classificação.",
-  "pegadinha": "Entender que pedestre não pode cruzar a via de nenhum modo.",
-  "conhecimento": "Na via de trânsito rápido é vedada a travessia em nível, não a travessia em desnível.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-14",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "espécies de via urbana",
-  "dificuldade": 5,
-  "enunciado": "O caminho sem pavimentação, aberto à circulação pública, situado na área urbana e com imóveis edificados ao longo de sua extensão, enquadra-se no conceito de estrada.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Estrada é a via rural não pavimentada. O caminho descrito está na área urbana e tem imóveis edificados ao longo da extensão, o que corresponde ao conceito de via urbana. A falta de pavimento não muda isso.",
-  "pegadinha": "Ver “sem pavimentação” e concluir logo que é estrada.",
-  "conhecimento": "Pavimentação separa rodovia de estrada, que são vias rurais. Não define a via urbana.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-15",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Classificação das vias",
-  "subassunto": "via urbana pavimentada",
-  "dificuldade": 5,
-  "enunciado": "Uma avenida de pista dupla e pavimentada, situada em área urbana e margeada por imóveis edificados, não se enquadra no conceito de rodovia, ainda que ligue dois bairros distantes entre si.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Rodovia é via rural pavimentada. A avenida descrita tem as marcas da via urbana: área urbana e imóveis ao longo dela. Pavimento e pista dupla, sozinhos, não a transformam em rodovia.",
-  "pegadinha": "Lembrar só do pavimento e esquecer que a via precisa ser rural.",
-  "conhecimento": "Rodovia é sempre via rural; pavimento sozinho não basta.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-16",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "mínima da via de trânsito rápido",
-  "dificuldade": 5,
-  "enunciado": "Na ausência de sinalização e em condições normais de trânsito, a velocidade mínima em uma via de trânsito rápido coincide com a velocidade máxima de uma via coletora.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Sem placa, a via de trânsito rápido tem máxima de 80 km/h. A mínima é a metade: 40 km/h. Esse é o limite máximo da via coletora sem placa.",
-  "pegadinha": "É preciso lembrar os dois limites e ainda fazer a metade.",
-  "conhecimento": "Mínima = metade da máxima; trânsito rápido 80 km/h, coletora 40 km/h.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-17",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "base de cálculo da mínima",
-  "dificuldade": 5,
-  "enunciado": "Em trecho de rodovia de pista simples com placa de máxima de 80 km/h, tempo bom e pista livre, o automóvel que segue a 45 km/h transita abaixo da velocidade mínima, calculada sobre o limite legal de 100 km/h.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A metade é calculada sobre a máxima estabelecida para a via. Havendo placa de 80 km/h, a mínima é 40 km/h. A 45 km/h, o automóvel está acima da mínima.",
-  "pegadinha": "Calcular a metade sobre a tabela do Código, e não sobre a placa.",
-  "conhecimento": "A mínima é a metade da máxima que vale no local, inclusive a da placa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-18",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "limite nas estradas",
-  "dificuldade": 5,
-  "enunciado": "Nas estradas sem sinalização regulamentadora, o limite máximo de velocidade é o mesmo para uma motocicleta, um automóvel e um caminhão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Na estrada, que é via rural sem pavimento, o limite é de 60 km/h para todos. A diferença por tipo de veículo só existe nas rodovias.",
-  "pegadinha": "Levar para a estrada a divisão por veículos das rodovias.",
-  "conhecimento": "Estrada sem placa: 60 km/h para qualquer veículo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-19",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "limite de ônibus nas rodovias",
-  "dificuldade": 5,
-  "enunciado": "Sem sinalização regulamentadora, a velocidade máxima de um ônibus é de 100 km/h nas rodovias de pista dupla e de 90 km/h nas rodovias de pista simples.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O ônibus está entre os “demais veículos”, com limite de 90 km/h nas rodovias, tanto de pista dupla quanto de pista simples. O limite de 100 km/h é o dos veículos leves na pista simples.",
-  "pegadinha": "A mudança de pista só altera o limite dos veículos leves.",
-  "conhecimento": "Demais veículos: 90 km/h nas rodovias, com pista dupla ou simples.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-20",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "limite maior por sinalização",
-  "dificuldade": 5,
-  "enunciado": "É lícito ao órgão com circunscrição sobre uma rodovia de pista dupla regulamentar, por meio de sinalização, velocidade máxima de 120 km/h para automóveis.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 61, § 2º, permite ao órgão fixar, por sinalização, velocidades superiores ou inferiores às do Código. Os 110 km/h valem só onde não há placa.",
-  "pegadinha": "Achar que o órgão só pode reduzir a velocidade.",
-  "conhecimento": "A sinalização pode fixar limite maior ou menor que o da tabela (art. 61, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-21",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "quem regulamenta a velocidade",
-  "dificuldade": 5,
-  "enunciado": "A fixação, por sinalização, de velocidade máxima superior à prevista no CTB para a ausência de placas depende de autorização do Contran, enquanto a fixação de velocidade inferior cabe ao órgão com circunscrição sobre a via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O mesmo órgão, aquele com circunscrição sobre a via, pode fixar limites superiores ou inferiores. O CTB não exige autorização do Contran em nenhum dos casos.",
-  "pegadinha": "A segunda parte é verdadeira e dá confiança à primeira.",
-  "conhecimento": "O órgão com circunscrição sobre a via regulamenta velocidades superiores ou inferiores.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-22",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "mudança de pista dupla para simples",
-  "dificuldade": 5,
-  "enunciado": "Em rodovia sem placas de velocidade, a passagem de um trecho de pista dupla para um de pista simples reduz o limite máximo do automóvel em 10 km/h, mas não altera o do caminhão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O automóvel passa de 110 para 100 km/h. O caminhão continua com 90 km/h, porque esse limite é igual nos dois tipos de pista.",
-  "pegadinha": "Pensar que todos os veículos têm o limite reduzido.",
-  "conhecimento": "Leves: 110 (dupla) e 100 (simples). Demais: 90 nas duas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-1-23",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Velocidades máximas e mínimas",
-  "subassunto": "mínima do caminhão",
-  "dificuldade": 5,
-  "enunciado": "Em rodovia de pista dupla sem sinalização, com tempo bom e trânsito livre, a velocidade mínima para um caminhão é de 55 km/h, metade do limite previsto para a via.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Para o caminhão, a máxima nessa rodovia é de 90 km/h. A metade é 45 km/h. O valor de 55 km/h é a mínima do automóvel, cujo limite é de 110 km/h.",
-  "pegadinha": "Usar a máxima do automóvel para calcular a mínima do caminhão.",
-  "conhecimento": "Mínima do caminhão em rodovia sem placa: 45 km/h.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-01",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "prioridade das ações dos órgãos",
-  "dificuldade": 5,
-  "enunciado": "Os órgãos e entidades do Sistema Nacional de Trânsito darão prioridade, em suas ações, à preservação da saúde e do meio ambiente, nela incluída a defesa da vida.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A ordem está invertida. O art. 1º, § 5º, dá prioridade à defesa da vida, e é dentro dela que entram a preservação da saúde e a do meio ambiente.",
-  "pegadinha": "As palavras são as da lei, mas trocadas de lugar.",
-  "conhecimento": "Prioridade à defesa da vida, nela incluídas a saúde e o meio ambiente (art. 1º, § 5º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-02",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "a quem o Código se aplica",
-  "dificuldade": 5,
-  "enunciado": "As disposições do CTB aplicam-se aos condutores de veículos estrangeiros em circulação no País e alcançam também veículos sem motor, como as bicicletas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 3º manda aplicar o Código a qualquer veículo e aos proprietários e condutores de veículos nacionais ou estrangeiros. “Qualquer veículo” inclui os que não têm motor.",
-  "pegadinha": "Pensar que só veículo automotor segue o Código.",
-  "conhecimento": "O CTB vale para qualquer veículo e para veículos nacionais ou estrangeiros (art. 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-03",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "regulamentação do uso das vias",
-  "dificuldade": 5,
-  "enunciado": "Compete ao órgão ou entidade com circunscrição sobre a via regulamentar o seu uso, podendo considerar as peculiaridades locais e as circunstâncias especiais.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "É o que diz o art. 2º. Circunscrição é a área em que o órgão tem poder. Por isso uma rua pode ter regra de uso diferente da de outra cidade, sempre dentro do CTB.",
-  "pegadinha": "Atribuir essa tarefa sempre ao Detran.",
-  "conhecimento": "O uso da via é regulamentado por quem tem circunscrição sobre ela (art. 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-04",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "dever de garantir o trânsito seguro",
-  "dificuldade": 5,
-  "enunciado": "O trânsito em condições seguras é direito de todos e dever dos condutores e dos pedestres, cabendo aos órgãos do Sistema Nacional de Trânsito atuação apenas subsidiária.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º, § 2º, diz que o trânsito seguro é direito de todos e dever dos órgãos e entidades do Sistema Nacional de Trânsito. O dever é direto, e não subsidiário, ou seja, não fica só para quando os outros falham.",
-  "pegadinha": "Condutores também têm deveres, mas não é isso que diz o § 2º.",
-  "conhecimento": "Trânsito seguro: direito de todos e dever dos órgãos do SNT (art. 1º, § 2º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-05",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "competência para legislar",
-  "dificuldade": 5,
-  "enunciado": "Nas rodovias mantidas pelo estado, a criação de infrações de trânsito diversas das previstas no CTB cabe à lei estadual, independentemente de autorização em lei complementar federal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Legislar sobre trânsito é competência privativa da União (Constituição, art. 22, XI). O estado só pode tratar de questões específicas se uma lei complementar federal autorizar. Cuidar da rodovia não dá poder de criar infração.",
-  "pegadinha": "Confundir administrar a via com legislar sobre trânsito.",
-  "conhecimento": "Só a União legisla sobre trânsito; o estado depende de lei complementar (art. 22, XI e parágrafo único).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-06",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "prova do nexo",
-  "dificuldade": 5,
-  "enunciado": "Embora respondam objetivamente pelos danos, os órgãos do Sistema Nacional de Trânsito não são obrigados a indenizar quando ausente o nexo entre o serviço prestado e o dano sofrido pelo cidadão.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Responsabilidade objetiva dispensa a prova de culpa, mas não dispensa a ligação entre a conduta do órgão e o dano. Essa ligação se chama nexo. Sem nexo, não há indenização.",
-  "pegadinha": "Achar que “objetiva” significa pagar em qualquer caso.",
-  "conhecimento": "Responsabilidade objetiva: dispensa culpa, exige conduta, dano e nexo (art. 1º, § 3º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-07",
-  "materia": "transito",
-  "aula": "transito-01",
-  "topico": "Disposições preliminares e vias terrestres",
-  "subassunto": "área particular fechada",
-  "dificuldade": 5,
-  "enunciado": "As normas administrativas do CTB não regem o deslocamento de um trator dentro de uma fazenda fechada à circulação pública, ainda que o condutor não possua habilitação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 1º alcança as vias terrestres abertas à circulação. Uma área particular fechada ao público não é via aberta. Se o trator sair para a via pública, o Código passa a valer.",
-  "pegadinha": "A falta de habilitação desvia a atenção do ponto principal: o lugar.",
-  "conhecimento": "O CTB rege o trânsito nas vias terrestres abertas à circulação (art. 1º).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-08",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "cruzamento de duas rodovias",
-  "dificuldade": 5,
-  "enunciado": "Em local não sinalizado em que se cruzam duas rodovias, a preferência de passagem é do veículo que vier pela direita do condutor.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A preferência da rodovia só vale quando apenas um dos fluxos vem de rodovia. Se os dois vêm de rodovia, sobra a regra geral: passa quem vem pela direita (art. 29, III, c).",
-  "pegadinha": "Parar na ideia de que rodovia sempre tem preferência.",
-  "conhecimento": "Dois fluxos de rodovia: vale a regra da direita.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-09",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "serviço de utilidade pública",
-  "dificuldade": 5,
-  "enunciado": "Os veículos prestadores de serviços de utilidade pública, quando em atendimento na via e devidamente sinalizados, gozam de livre parada e estacionamento e de prioridade de passagem nos cruzamentos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 29, VIII, dá a esses veículos só a livre parada e o livre estacionamento no local do serviço. A prioridade de passagem é dos veículos de emergência, como ambulância e viatura em urgência.",
-  "pegadinha": "Um benefício verdadeiro é somado a outro, que é de veículos diferentes.",
-  "conhecimento": "Utilidade pública: livre parada e estacionamento. Emergência: também prioridade de passagem.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-10",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "prudência especial",
-  "dificuldade": 5,
-  "enunciado": "Ao aproximar-se de qualquer tipo de cruzamento, inclusive o sinalizado a seu favor, o condutor deve transitar em velocidade moderada, de forma que possa deter o veículo com segurança.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 44 fala em qualquer tipo de cruzamento. O dever de prudência especial vale também para quem tem a preferência, pois pode ser preciso parar para pedestre ou veículo.",
-  "pegadinha": "A palavra “qualquer” leva a marcar Errado, mas está na lei.",
-  "conhecimento": "Prudência especial e velocidade moderada em qualquer tipo de cruzamento (art. 44).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-transito-01-2-11",
-  "materia": "transito",
-  "aula": "transito-02",
-  "topico": "Preferência de passagem e cruzamentos",
-  "subassunto": "saída de lote lindeiro",
-  "dificuldade": 5,
-  "enunciado": "João sai da garagem de casa e ingressa na rua no momento em que um automóvel se aproxima pela esquerda dele. Como João vem pela direita do outro condutor, a preferência de passagem é de João.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Quem entra na via vindo de um lote lindeiro deve dar preferência aos veículos e pedestres que já transitam por ela (art. 36). A regra da direita vale para o cruzamento de vias, e não para a saída de garagem.",
-  "pegadinha": "Aplicar a regra da direita a quem nem estava na via.",
-  "conhecimento": "Quem sai de lote lindeiro dá preferência a quem já está na via (art. 36).",
   "origem": "inedita"
  }
 ];

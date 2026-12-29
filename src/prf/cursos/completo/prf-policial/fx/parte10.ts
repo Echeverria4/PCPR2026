@@ -3,6 +3,346 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_10: QuestaoCurso[] = [
  {
+  "id": "mn-especial-09-1-19",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "linha de retenção",
+  "dificuldade": 5,
+  "raciocinio": "Ver qual marca fixa o ponto de parada.",
+  "enunciado": "Havendo linha de retenção antes da faixa de pedestres, o condutor que para o veículo já além dessa linha, mas sem invadir a faixa, cumpre a indicação da marca, cuja finalidade é proteger a área de travessia.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A linha de retenção mostra o limite em que o veículo deve parar. A parada correta acontece antes dela. Parar entre a linha e a faixa já descumpre a marca, mesmo que a faixa fique livre.",
+  "pegadinha": "Achar que basta não pisar na faixa de pedestres.",
+  "conhecimento": "Linha de retenção: limite para a parada do veículo, que deve ficar antes dela.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-1-20",
+  "materia": "transito",
+  "aula": "transito-05",
+  "topico": "Sinalização horizontal e semafórica",
+  "subassunto": "linha amarela simples contínua",
+  "dificuldade": 5,
+  "raciocinio": "Ver se há algum traço seccionado que libere um dos lados.",
+  "enunciado": "Em pista simples com dois sentidos, a linha dupla contínua amarela proíbe a ultrapassagem nos dois sentidos, enquanto a linha simples contínua amarela a proíbe só para o sentido em que houver placa de proibição.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A linha simples contínua amarela também vale para os dois sentidos. O traço contínuo já proíbe cruzar a marca, e não depende de placa. Para liberar um dos lados, seria preciso um traço seccionado junto dele.",
+  "pegadinha": "Achar que a linha simples é mais fraca que a dupla.",
+  "conhecimento": "Linha amarela contínua, simples ou dupla, proíbe ultrapassar nos dois sentidos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-01",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Sistema de livre passagem (free flow)",
+  "subassunto": "sistema sem homologação",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se o sistema cumpriu o requisito prévio.",
+  "enunciado": "Ainda que a concessionária já opere o trecho e tenha registrado a passagem do veículo, a falta de homologação do sistema de livre passagem pela Senatran impede a autuação pelo não pagamento da tarifa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Resolução 1.013/2024 exige que o sistema seja homologado pela Senatran antes de operar. Sem essa homologação, o registro da passagem não serve para gerar a multa do art. 209-A. A tarifa é um assunto, e a multa de trânsito é outro.",
+  "pegadinha": "Achar que basta o contrato de concessão para a multa ser válida.",
+  "conhecimento": "Sem homologação da Senatran, não há autuação do art. 209-A (Res. 1.013/2024, arts. 3º e 9º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-02",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Sistema de livre passagem (free flow)",
+  "subassunto": "guarda das imagens",
+  "dificuldade": 5,
+  "raciocinio": "Procurar a exceção do prazo de guarda.",
+  "enunciado": "As imagens da passagem no sistema de livre passagem devem ser guardadas por no mínimo noventa dias, prazo que se mantém inalterado quando a falta de pagamento da tarifa dá origem à infração de trânsito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O prazo mínimo comum é mesmo de 90 dias, contados da passagem. Havendo a infração do art. 209-A, as imagens viram prova e ficam guardadas por 5 anos. O item acertou a regra e apagou a exceção.",
+  "pegadinha": "O número de 90 dias está certo, e por isso o resto da frase passa despercebido.",
+  "conhecimento": "Imagens do free flow: 90 dias; com infração, 5 anos (Res. 1.013/2024, art. 5º, § 7º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-03",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Sistema de livre passagem (free flow)",
+  "subassunto": "contestação da cobrança",
+  "dificuldade": 5,
+  "raciocinio": "Ver se a contestação tem ou não efeito sobre o prazo.",
+  "enunciado": "A contestação da tarifa, apresentada pelo usuário dentro dos trinta dias previstos para o pagamento, interrompe esse prazo, que volta a correr por inteiro após a resposta da concessionária.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Os 30 dias para pagar estão certos. Mas contestar a cobrança não interrompe o prazo. Quem contesta e deixa passar a data sem pagar fica sujeito à autuação.",
+  "pegadinha": "Aplicar ao pedágio a lógica dos recursos que suspendem prazo.",
+  "conhecimento": "Contestar a tarifa do free flow não interrompe o prazo de 30 dias.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-04",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Sistema de livre passagem (free flow)",
+  "subassunto": "constatação da infração",
+  "dificuldade": 5,
+  "raciocinio": "Entender o termo “não metrológico”: registra, mas não mede.",
+  "enunciado": "A falta de pagamento da tarifa no prazo pode ser constatada por sistema automático não metrológico, o que torna prescindível a presença de agente da autoridade de trânsito no ponto da passagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A infração do art. 209-A pode ser registrada pelo próprio sistema automático. Ele é chamado de não metrológico porque não mede nada, como velocidade ou peso. Prescindível quer dizer dispensável: o agente não precisa estar no local.",
+  "pegadinha": "Confundir com o radar, que é equipamento metrológico.",
+  "conhecimento": "Infração do free flow: constatada por sistema automático não metrológico (Res. 1.013/2024, art. 9º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-05",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Sistema de livre passagem (free flow)",
+  "subassunto": "falta de consulta digital",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a multa depende de deveres cumpridos pelo operador.",
+  "enunciado": "Se o usuário não dispuser de meio digital para consultar as passagens registradas e a situação do pagamento, não caberá a autuação por falta de quitação da tarifa do sistema de livre passagem.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Como não há cabine, o motorista depende da consulta digital para saber quanto deve. Por isso o art. 8º da Resolução 1.013/2024 garante esse acesso. Sem ele, a pessoa não pode ser multada por não ter pago.",
+  "pegadinha": "Achar que a obrigação de pagar dispensa qualquer dever do operador.",
+  "conhecimento": "Sem os meios digitais de consulta, não há autuação por falta de pagamento.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-06",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Sistema de livre passagem (free flow)",
+  "subassunto": "natureza da infração",
+  "dificuldade": 5,
+  "raciocinio": "Ver se o art. 209-A separa as duas condutas.",
+  "enunciado": "Evadir-se da cobrança em praça de pedágio constitui infração grave, ao passo que deixar de pagar a tarifa do sistema de livre passagem na forma estabelecida, por não envolver manobra de fuga, constitui infração média.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 209-A do CTB reúne as duas condutas na mesma regra. Fugir da cobrança e deixar de pagar na forma estabelecida são infrações graves, com multa. A lei não criou punição menor para quem só deixou de pagar.",
+  "pegadinha": "A justificativa da falta de manobra parece lógica, mas não está na lei.",
+  "conhecimento": "Evadir-se ou deixar de pagar o pedágio: infração grave, com multa (art. 209-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-07",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Segurança e classificação dos veículos",
+  "subassunto": "certificado de segurança",
+  "dificuldade": 5,
+  "raciocinio": "Separar quem certifica de quem registra.",
+  "enunciado": "Para registrar e licenciar veículo de fabricação artesanal, exige-se certificado de segurança expedido por instituição técnica credenciada por entidade de metrologia legal, e não pelo órgão executivo de trânsito do Estado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 106 cuida da fabricação artesanal, da modificação e da troca de equipamento de segurança. Nesses casos, quem atesta a segurança é uma instituição técnica credenciada por órgão de metrologia legal. O órgão de trânsito recebe o certificado e faz o registro.",
+  "pegadinha": "Achar que o órgão que registra é também quem atesta a segurança.",
+  "conhecimento": "Veículo artesanal ou modificado: certificado de instituição técnica credenciada pela metrologia legal (art. 106).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-08",
+  "materia": "transito",
+  "aula": "transito-06",
+  "topico": "Segurança e classificação dos veículos",
+  "subassunto": "isenção de inspeção",
+  "dificuldade": 5,
+  "raciocinio": "Conferir as condições que mantêm a isenção.",
+  "enunciado": "O automóvel particular novo, com capacidade para até sete passageiros, fica isento da inspeção de segurança por três anos contados do primeiro licenciamento, isenção que se mantém ainda que o veículo tenha suas características originais de fábrica alteradas.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 104, § 6º, dá mesmo três anos de isenção a esse automóvel. Mas a lei impõe duas condições: manter as características originais e não se envolver em sinistro com danos de média ou grande monta. Alterado o veículo, a isenção se perde.",
+  "pegadinha": "O prazo e a capacidade estão certos, e o erro vem na condição final.",
+  "conhecimento": "Isenção de 3 anos depende de manter as características de fábrica e não ter dano médio ou grande (art. 104, § 6º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-09",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "autorização do escolar",
+  "dificuldade": 5,
+  "raciocinio": "Separar o contrato do serviço da autorização de trânsito.",
+  "enunciado": "A van contratada por um Município para levar alunos da rede pública depende, para circular, de autorização do órgão executivo de trânsito do Estado, não a suprindo o contrato firmado com o ente municipal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 136 exige autorização do órgão executivo de trânsito do Estado ou do ente distrital. O contrato com o Município trata da prestação do serviço. Ele não substitui a autorização para circular com escolares.",
+  "pegadinha": "Achar que quem contrata é quem autoriza a circulação.",
+  "conhecimento": "Transporte escolar: autorização do órgão executivo de trânsito estadual ou distrital (art. 136).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-10",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "carroçaria amarela",
+  "dificuldade": 5,
+  "raciocinio": "Lembrar que a lei manda inverter, e não dispensar.",
+  "enunciado": "No veículo escolar de carroçaria pintada de amarelo, fica dispensada a faixa horizontal de quarenta centímetros nas laterais e na traseira, bastando o dístico “ESCOLAR” em preto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A carroçaria amarela não dispensa a faixa. Nesse caso, o art. 136, III, manda inverter as cores: a faixa fica preta e a palavra ESCOLAR fica amarela. A medida de 40 cm e a posição continuam iguais.",
+  "pegadinha": "Pensar que, sendo o veículo todo amarelo, a faixa perde o sentido.",
+  "conhecimento": "Carroçaria amarela: faixa preta com o dístico em amarelo (cores invertidas).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-11",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "quem autoriza cada serviço",
+  "dificuldade": 5,
+  "raciocinio": "Comparar o órgão indicado nos arts. 136 e 139-A.",
+  "enunciado": "O transporte coletivo de escolares e o motofrete dependem de autorização para circular, cabendo a primeira ao órgão executivo de trânsito do Estado e a segunda ao órgão executivo de trânsito do Município.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "As duas atividades precisam mesmo de autorização. Só que, nos dois casos, o CTB aponta o órgão executivo de trânsito do Estado ou do ente distrital. O Município pode criar exigências próprias, mas não é dele a autorização do art. 139-A.",
+  "pegadinha": "O motofrete parece assunto só da cidade, e isso leva ao erro.",
+  "conhecimento": "Escolar e motofrete: autorização do órgão executivo de trânsito estadual ou distrital (arts. 136 e 139-A).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-12",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "lanternas do veículo escolar",
+  "dificuldade": 5,
+  "raciocinio": "Conferir a cor permitida em cada ponta do veículo.",
+  "enunciado": "Atende ao CTB, quanto às lanternas, o micro-ônibus escolar que as tem de luz amarela nas extremidades da parte superior dianteira e de luz vermelha na extremidade superior da parte traseira.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na frente, o art. 136, V, aceita luz branca, fosca ou amarela, no alto e nas pontas. Atrás, no alto, a luz tem de ser vermelha. O veículo do item cumpre as duas partes.",
+  "pegadinha": "Achar que na frente só vale a luz branca.",
+  "conhecimento": "Lanternas do escolar: branca, fosca ou amarela na frente; vermelha atrás (art. 136, V).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-13",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "local da autorização",
+  "dificuldade": 5,
+  "raciocinio": "Conferir onde a lei manda afixar.",
+  "enunciado": "A autorização do veículo escolar deve conter a lotação permitida e ser afixada na parte externa da carroçaria, em local visível, de modo a permitir a conferência pelos pais e pela fiscalização.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 137 manda afixar a autorização na parte interna do veículo, em local visível, com a lotação permitida. A exigência de visibilidade e a lotação estão certas. O erro está em colocar o documento do lado de fora.",
+  "pegadinha": "A justificativa da conferência pelos pais faz o lado externo parecer lógico.",
+  "conhecimento": "Autorização do escolar: parte interna, local visível, com a lotação (art. 137).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-14",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "tacógrafo e cintos",
+  "dificuldade": 5,
+  "raciocinio": "Verificar cada requisito separadamente.",
+  "enunciado": "Está irregular o veículo escolar que, embora tenha cintos em número igual à lotação, possua registrador de velocidade e tempo cujos dados possam ser modificados pelo condutor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 136 exige os cintos em número igual à lotação e também o registrador instantâneo inalterável. Inalterável quer dizer que ninguém pode mudar os dados gravados. Cumprir um requisito não compensa a falta do outro.",
+  "pegadinha": "Parar a leitura nos cintos, que estão corretos.",
+  "conhecimento": "Registrador do escolar: instantâneo e inalterável, de velocidade e tempo (art. 136, IV).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-09-2-15",
+  "materia": "transito",
+  "aula": "transito-07",
+  "topico": "Escolares, motofrete e mototáxi",
+  "subassunto": "gravíssimas em datas diferentes",
+  "dificuldade": 5,
+  "raciocinio": "Contar só as infrações dos últimos 12 meses.",
+  "enunciado": "Um condutor de escolares que cometeu uma infração gravíssima há quatorze meses e outra há três meses não está impedido, só por essas infrações, de continuar na atividade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 138, IV, proíbe mais de uma gravíssima nos últimos 12 meses. A infração de 14 meses atrás ficou fora dessa conta. Sobra apenas uma dentro do período, e uma só não impede.",
+  "pegadinha": "Somar as duas gravíssimas sem olhar as datas.",
+  "conhecimento": "Escolar: impedimento só com mais de uma gravíssima nos últimos 12 meses (art. 138, IV).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-especial-09-2-16",
   "materia": "transito",
   "aula": "transito-07",
@@ -700,6 +1040,26 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "O art. 32 manda o delegado destruir na hora as plantações, guardar amostra para exame e lavrar auto do local. Com queimada, seguem-se as cautelas ambientais, mas sem autorização prévia do órgão ambiental.",
   "pegadinha": "Exigir ordem judicial ou licença ambiental antes da destruição.",
   "conhecimento": "Plantação ilícita: destruição imediata pelo delegado, com amostra; queimada sem autorização prévia.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-especial-10-2-01",
+  "materia": "especial",
+  "aula": "especial-02",
+  "topico": "Lei de Drogas: procedimento e perícia",
+  "subassunto": "Prazo para encaminhar o resultado de diligências complementares",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se a remessa do inquérito impede novas diligências e conte a antecedência exigida em relação à audiência.",
+  "enunciado": "Após remeter ao juízo o inquérito por tráfico de drogas, a autoridade policial pode prosseguir em diligências complementares para esclarecer o fato e encaminhar o resultado ao juízo até três dias antes da audiência de instrução e julgamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O envio do inquérito ao juiz não impede a polícia de continuar a esclarecer o fato. O resultado deve ser enviado ao juízo com pelo menos três dias de antecedência em relação à audiência, conforme o art. 52, parágrafo único, I, da Lei de Drogas.",
+  "pegadinha": "Os três dias são contados para trás a partir da audiência, e não a partir do envio do inquérito.",
+  "conhecimento": "A polícia pode prosseguir nas diligências complementares após remeter o inquérito e deve enviar o resultado ao juízo até três dias antes da audiência de instrução e julgamento.",
   "origem": "inedita"
  },
  {
@@ -3043,6 +3403,26 @@ export const FX_10: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-etica-x02-4-01",
+  "materia": "etica",
+  "aula": "etica-02",
+  "topico": "Comissões de Ética (Decreto 1.171)",
+  "subassunto": "Ciência do servidor em documento separado",
+  "dificuldade": 5,
+  "raciocinio": "Distinga quem deve assinar o parecer de quem deve tomar ciência dele.",
+  "enunciado": "Se o servidor confirmar em documento separado que tomou ciência do parecer que fundamentou a censura, a Comissão de Ética poderá dispensar a assinatura do servidor no próprio parecer.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O item XXII do anexo ao Decreto nº 1.171/1994 exige que todos os integrantes da Comissão de Ética assinem o parecer. Já o servidor punido precisa tomar ciência do parecer, sem obrigação de assiná-lo. A confirmação em documento separado comprova essa ciência.",
+  "pegadinha": "É fácil confundir a assinatura de quem integra a comissão com a ciência de quem recebeu a censura.",
+  "conhecimento": "Todos os integrantes da comissão devem assinar o parecer, e o servidor punido deve tomar ciência dele.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-fisica-01-1-01",
   "materia": "fisica",
   "aula": "fisica-01",
@@ -5043,6 +5423,26 @@ export const FX_10: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-info-03-2-01",
+  "materia": "info",
+  "aula": "info-03",
+  "topico": "Intranet, extranet e VPN",
+  "subassunto": "Restrição de acesso à extranet em VPN site-to-site",
+  "dificuldade": 5,
+  "raciocinio": "Identifique onde o túnel começa e termina e distinga isso da permissão para usar o sistema.",
+  "enunciado": "Se os roteadores de um órgão e de um parceiro interligarem as respectivas redes por VPN, a conexão continuará sendo do tipo site-to-site mesmo que o órgão autorize apenas uma estação do parceiro a consultar sua extranet.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O túnel liga os roteadores das duas redes. Limitar a consulta a uma estação muda a permissão de acesso à extranet. Para que a VPN fosse do tipo client-to-site, a própria estação teria de estabelecer o túnel com a rede do órgão.",
+  "pegadinha": "Confundir a única estação autorizada a consultar o sistema com a origem do túnel.",
+  "conhecimento": "O tipo de VPN depende das extremidades do túnel, e não da quantidade de estações autorizadas a usar um serviço.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-info-07-1-01",
   "materia": "info",
   "aula": "info-01",
@@ -5600,406 +6000,6 @@ export const FX_10: QuestaoCurso[] = [
   "explicacao": "O condutor envolvido no sinistro sem culpa não responde pelo art. 135 do CP, mas pelo art. 304 do CTB, norma especial. O parágrafo único desse artigo diz que o crime existe ainda que a omissão seja suprida por terceiros, ou que a vítima tenha morte instantânea ou ferimentos leves. O socorro alheio, portanto, não apaga o dever do envolvido.",
   "pegadinha": "O socorro prestado por outra pessoa parece tornar a omissão irrelevante.",
   "conhecimento": "Envolvido sem culpa que não socorre: art. 304 do CTB, mesmo com socorro prestado por terceiros.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-02",
-  "materia": "penal",
-  "aula": "penal-08",
-  "topico": "Crimes de perigo comum e contra a saúde pública",
-  "subassunto": "Incêndio em coisa própria",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte quem ficou em risco; se ninguém além do próprio dono, procure outro crime.",
-  "enunciado": "O comerciante que ateia fogo à própria loja, isolada em área rural e sem expor pessoas ou bens alheios a risco, para receber o seguro, não pratica incêndio, mas pode responder por fraude para recebimento de seguro.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O incêndio do art. 250 é crime de perigo concreto: exige que o fogo exponha a perigo a vida, a integridade física ou o patrimônio de outrem. Sem esse perigo comum, queimar coisa própria não é incêndio. Resta o art. 171, § 2º, V, que pune quem destrói coisa própria para obter indenização ou valor de seguro.",
-  "pegadinha": "Ver fogo e pensar logo no art. 250, sem checar o perigo a terceiros.",
-  "conhecimento": "Fogo sem perigo comum não é incêndio. Destruir coisa própria pelo seguro é fraude do art. 171, § 2º, V.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-03",
-  "materia": "penal",
-  "aula": "penal-08",
-  "topico": "Crimes de perigo comum e contra a saúde pública",
-  "subassunto": "Explosivo e Estatuto do Desarmamento",
-  "dificuldade": 5,
-  "raciocinio": "Veja o objeto: artefato explosivo vai para a lei especial; gás tóxico fica no CP.",
-  "enunciado": "Possuir artefato explosivo sem autorização configura crime do Estatuto do Desarmamento, e não o art. 253 do CP, que continua aplicável, por exemplo, a quem transporta gás tóxico ou asfixiante sem licença.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A Lei 10.826/03 pune quem possui, detém, fabrica ou emprega artefato explosivo ou incendiário sem autorização. Por ser norma posterior e especial, ela afastou o art. 253 do CP nesse ponto. O art. 253 segue válido para o que a lei especial não alcança, como o gás tóxico ou asfixiante e o material destinado à sua fabricação.",
-  "pegadinha": "Achar que o art. 253 foi todo revogado ou que ainda cobre o artefato explosivo.",
-  "conhecimento": "Artefato explosivo sem autorização: Estatuto do Desarmamento. Gás tóxico ou asfixiante: art. 253 do CP.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-04",
-  "materia": "penal",
-  "aula": "penal-08",
-  "topico": "Crimes de perigo comum e contra a saúde pública",
-  "subassunto": "Epidemia e crimes hediondos",
-  "dificuldade": 5,
-  "raciocinio": "Localize o parágrafo citado pela lei: o § 1º é doloso; a culpa está no § 2º.",
-  "enunciado": "A epidemia culposa com resultado morte é crime hediondo, porque a Lei 8.072/90 inclui a epidemia com resultado morte no rol sem fazer distinção entre a forma dolosa e a forma culposa do delito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A lei de crimes hediondos menciona a epidemia com resultado morte do art. 267, § 1º, que é a forma dolosa com a pena em dobro. A forma culposa com morte está no § 2º, com detenção de 2 a 4 anos, e fica fora do rol. Não há crime hediondo culposo no sistema: o rol só traz figuras dolosas.",
-  "pegadinha": "A expressão com resultado morte parece abranger as duas formas.",
-  "conhecimento": "Hediondo: só a epidemia dolosa com morte (art. 267, § 1º). A culposa com morte não entra.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-05",
-  "materia": "penal",
-  "aula": "penal-08",
-  "topico": "Crimes de perigo comum e contra a saúde pública",
-  "subassunto": "Falsificação de alimento",
-  "dificuldade": 5,
-  "raciocinio": "Procure no tipo as duas saídas: nocividade ou perda de valor nutritivo.",
-  "enunciado": "O comerciante que acrescenta água ao leite que vende, reduzindo-lhe o valor nutritivo sem torná-lo nocivo à saúde, pratica falsificação de substância alimentícia, crime contra a saúde pública.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 272 pune quem corrompe, adultera, falsifica ou altera alimento destinado a consumo, tornando-o nocivo à saúde ou reduzindo-lhe o valor nutritivo. As duas hipóteses são alternativas: basta a perda de valor nutritivo, ainda que o produto não faça mal. A pena é de reclusão de 4 a 8 anos e multa.",
-  "pegadinha": "Pensar que só há crime contra a saúde quando o alimento faz mal.",
-  "conhecimento": "Art. 272: alimento nocivo OU com valor nutritivo reduzido. Um dos dois basta.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-06",
-  "materia": "penal",
-  "aula": "penal-08",
-  "topico": "Crimes de perigo comum e contra a saúde pública",
-  "subassunto": "Medicamento sem registro",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que o STF fez valer a pena antiga do próprio art. 273, sem buscar outra lei.",
-  "enunciado": "Para o STF, a quem importa medicamento sem registro no órgão sanitário aplica-se a pena do tráfico de drogas, afastada a reclusão de 10 a 15 anos do art. 273 por violar a proporcionalidade.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O STF declarou inconstitucional a pena de 10 a 15 anos para a importação de medicamento sem registro (art. 273, § 1º-B, I), por ser desproporcional. Em vez dela, mandou aplicar o preceito secundário original do art. 273, reclusão de 1 a 3 anos e multa. A pena do tráfico chegou a ser usada por alguns julgados, mas não foi a solução adotada.",
-  "pegadinha": "A pena do tráfico já foi usada por alguns julgados e parece solução razoável.",
-  "conhecimento": "Importar remédio sem registro: pena original do art. 273, de 1 a 3 anos, e não a do tráfico.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-07",
-  "materia": "penal",
-  "aula": "penal-08",
-  "topico": "Crimes de perigo comum e contra a saúde pública",
-  "subassunto": "Infração de medida sanitária",
-  "dificuldade": 5,
-  "raciocinio": "Veja se o tipo pede resultado; aqui basta descumprir a ordem sanitária.",
-  "enunciado": "A enfermeira que, durante surto de doença contagiosa, descumpre isolamento determinado pelo poder público responde pelo art. 268 com aumento de um terço, ainda que ninguém seja contaminado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "A infração de medida sanitária preventiva é crime de perigo abstrato: consuma com o descumprimento da determinação, sem prova de contágio. O parágrafo único aumenta a pena de um terço se o agente é funcionário da saúde pública ou exerce a profissão de médico, farmacêutico, dentista ou enfermeiro.",
-  "pegadinha": "A ausência de contaminação parece afastar o crime.",
-  "conhecimento": "Art. 268: perigo abstrato; aumento de 1/3 para funcionário da saúde, médico, farmacêutico, dentista ou enfermeiro.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-08",
-  "materia": "penal",
-  "aula": "penal-08",
-  "topico": "Crimes de perigo comum e contra a saúde pública",
-  "subassunto": "Desabamento culposo",
-  "dificuldade": 5,
-  "raciocinio": "Procure o parágrafo de culpa; no perigo comum, só os arts. 253, 255 e 257 não têm forma culposa.",
-  "enunciado": "O desabamento de prédio causado por imperícia do engenheiro responsável, expondo vizinhos a perigo concreto, é fato atípico, pois o crime de desabamento ou desmoronamento só é punido na forma dolosa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 256 pune quem causa desabamento ou desmoronamento, expondo a perigo a vida, a integridade física ou o patrimônio de outrem. O parágrafo único prevê a forma culposa, com detenção de 6 meses a 1 ano. A imperícia do profissional é modalidade de culpa e, havendo perigo concreto, o crime existe.",
-  "pegadinha": "Supor que todo crime de perigo comum exige dolo.",
-  "conhecimento": "Desabamento admite culpa (art. 256, parágrafo único), desde que haja perigo concreto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-09",
-  "materia": "penal",
-  "aula": "penal-08",
-  "topico": "Crimes de perigo comum e contra a saúde pública",
-  "subassunto": "Exercício ilegal da medicina",
-  "dificuldade": 5,
-  "raciocinio": "Leia a expressão ainda que a título gratuito no tipo.",
-  "enunciado": "Quem, sem habilitação legal, atende pacientes com habitualidade como se fosse médico só pratica exercício ilegal da medicina se cobrar pelos atendimentos, pois o fim de lucro integra o tipo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 282 pune quem exerce a profissão de médico, médico veterinário, dentista ou farmacêutico sem autorização legal, ainda que a título gratuito. O fim de lucro não é elementar: apenas acrescenta a pena de multa. Exige-se a habitualidade, porque exercer indica repetição; um atendimento isolado não basta.",
-  "pegadinha": "Associar exercício profissional à cobrança.",
-  "conhecimento": "Art. 282: crime mesmo gratuito; o lucro só soma multa. Exige habitualidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-10",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Incitação genérica",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte qual crime foi estimulado; se não há resposta, falta elementar.",
-  "enunciado": "O orador que, em ato público, conclama a plateia a desobedecer às leis de forma genérica, sem apontar fato criminoso determinado, não pratica incitação ao crime, que exige estímulo a crime certo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 286 pune incitar, publicamente, a prática de crime. A incitação deve apontar crime determinado, ou crimes determinados; estímulo vago a desrespeitar a ordem jurídica não basta. Também não há o delito se o estímulo é à prática de contravenção ou de mero ato imoral. A pena é de detenção de 3 a 6 meses, ou multa.",
-  "pegadinha": "O tom agressivo do discurso faz parecer que qualquer conclamação basta.",
-  "conhecimento": "Incitação exige publicidade e crime determinado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-11",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Incitação e instigação",
-  "dificuldade": 5,
-  "raciocinio": "Veja o público: pessoa certa em conversa reservada afasta o art. 286.",
-  "enunciado": "O agente que, em conversa reservada, instiga um amigo a furtar um veículo pratica o crime de incitação ao crime, ainda que o amigo desista da ideia e o furto não chegue a ser tentado.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A incitação do art. 286 exige publicidade: o estímulo deve chegar a número indeterminado de pessoas. A instigação dirigida a pessoa certa, em particular, é participação moral no crime visado e, pelo art. 31 do CP, não é punível se o crime não chega, ao menos, a ser tentado.",
-  "pegadinha": "Os verbos incitar e instigar parecem sinônimos.",
-  "conhecimento": "Incitação: pública. Instigação particular: participação, punível só se o crime for ao menos tentado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-12",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Animosidade nas Forças Armadas",
-  "dificuldade": 5,
-  "raciocinio": "Note a expressão na mesma pena incorre: é equiparação.",
-  "enunciado": "Incitar, publicamente, animosidade das Forças Armadas contra os poderes constitucionais sujeita o agente à mesma pena da incitação ao crime, por se tratar de forma equiparada prevista no próprio art. 286.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O parágrafo único do art. 286, incluído em 2021, diz que incorre na mesma pena quem incita, publicamente, animosidade entre as Forças Armadas, ou delas contra os poderes constitucionais, as instituições civis ou a sociedade. Não é qualificadora nem causa de aumento: a pena é a mesma do caput.",
-  "pegadinha": "Imaginar que o tema militar torna a pena maior.",
-  "conhecimento": "Art. 286, parágrafo único: animosidade nas Forças Armadas; mesma pena do caput.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-13",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Incitação ao genocídio",
-  "dificuldade": 5,
-  "raciocinio": "Antes do tipo geral, procure se há incitação prevista em lei especial.",
-  "enunciado": "Quem incita, direta e publicamente, a prática de genocídio contra grupo étnico responde pelo art. 286 do CP, pois a incitação de qualquer crime, inclusive o genocídio, se ajusta a esse tipo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A incitação direta e pública ao genocídio tem tipo próprio no art. 3º da Lei 2.889/56, punida com metade das penas do genocídio. Pela especialidade, essa lei prevalece sobre o art. 286. O mesmo raciocínio afasta o CP quando há tipo especial, como a incitação à discriminação na lei de racismo.",
-  "pegadinha": "A redação ampla do art. 286, que fala em crime sem restrição, sugere que tudo cabe nele.",
-  "conhecimento": "Incitar genocídio: Lei 2.889/56, art. 3º. A lei especial afasta o art. 286.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-14",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Apologia e incitação",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se o agente elogia o passado ou chama para o futuro.",
-  "enunciado": "Exaltar publicamente, em rede social, a coragem do autor de um roubo já praticado configura apologia de autor de crime, e não incitação, porque o estímulo à repetição da conduta é apenas indireto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 287 pune fazer, publicamente, apologia de fato criminoso ou de autor de crime, com detenção de 3 a 6 meses, ou multa. A apologia é o elogio de algo já ocorrido, que estimula a prática de forma indireta. A incitação do art. 286 é estímulo direto a crime futuro. O elogio precisa ligar-se ao crime; louvar outra qualidade do autor não basta.",
-  "pegadinha": "Os dois tipos são vizinhos e têm a mesma pena.",
-  "conhecimento": "Incitação: estímulo direto a crime futuro. Apologia: elogio de crime ou autor, estímulo indireto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-15",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Marcha pela legalização",
-  "dificuldade": 5,
-  "raciocinio": "Separe debate sobre a lei, que é livre, de exaltação de crime cometido.",
-  "enunciado": "Para o STF, a marcha pública em defesa da descriminalização do uso de determinada droga configura apologia de fato criminoso, porque exalta conduta que a lei ainda tipifica como crime.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "No julgamento da ADPF 187, o STF deu ao art. 287 interpretação conforme a Constituição para excluir as manifestações públicas em favor da legalização de drogas. Defender a mudança da lei é exercício das liberdades de reunião e de expressão, e não elogio ao crime. A decisão não autoriza o uso de drogas durante o evento.",
-  "pegadinha": "Confundir defesa de mudança da lei com elogio do crime.",
-  "conhecimento": "Defender a legalização de droga não é apologia (ADPF 187).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-16",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Associação e concurso de pessoas",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se o grupo duraria além do crime planejado.",
-  "enunciado": "Três pessoas que se reúnem uma única vez para planejar e executar um roubo específico não formam associação criminosa: há só concurso de pessoas no roubo, por faltar estabilidade e permanência.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 288 pune a associação de 3 ou mais pessoas para o fim específico de cometer crimes, com reclusão de 1 a 3 anos. Exige vínculo estável e permanente, voltado a crimes indeterminados. A união ocasional para um crime certo é apenas concurso de agentes no crime praticado, sem crime autônomo de associação.",
-  "pegadinha": "O número mínimo de três parece bastar.",
-  "conhecimento": "Associação: estável, permanente, para crimes. União para um só crime: concurso de pessoas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-17",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Consumação da associação",
-  "dificuldade": 5,
-  "raciocinio": "Lembre que a lei pode punir a preparação como crime próprio; o art. 288 é um desses casos.",
-  "enunciado": "A associação criminosa só se consuma quando o grupo pratica o primeiro dos crimes visados, pois antes disso há apenas ato preparatório, que o direito penal, em regra, não pune.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "A associação criminosa é crime formal e autônomo: consuma no momento em que se forma o vínculo estável entre os integrantes, ainda que nenhum crime visado seja praticado. É exceção legal à impunidade dos atos preparatórios. Se os crimes forem cometidos, há concurso material entre eles e o art. 288.",
-  "pegadinha": "A regra de que preparação não se pune parece valer aqui.",
-  "conhecimento": "Art. 288 consuma com a união estável, sem precisar de crime-fim. Crimes praticados somam-se em concurso material.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-18",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Morte de integrante",
-  "dificuldade": 5,
-  "raciocinio": "Pergunte se o fato da associação continua provado; a morte não o desfaz.",
-  "enunciado": "Se um dos três integrantes de associação criminosa morre antes da sentença, os outros dois podem ser condenados pelo art. 288, porque a extinção da punibilidade de um não desfaz o número mínimo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O número mínimo é exigido no momento da formação do grupo. A morte posterior de um integrante extingue só a punibilidade dele, mas não apaga o fato de que três pessoas se associaram. Situação diferente é a absolvição que nega a participação de um deles: aí o grupo deixa de ter três membros provados.",
-  "pegadinha": "A redução a dois réus parece derrubar o mínimo legal.",
-  "conhecimento": "Extinção da punibilidade de um integrante não afasta o crime dos demais.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-19",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Absolvição de integrante",
-  "dificuldade": 5,
-  "raciocinio": "Conte os associados que sobram depois da sentença.",
-  "enunciado": "Absolvido um dos três denunciados por associação criminosa por não integrar o grupo, sem notícia de outro membro, os dois restantes podem ser condenados pelo art. 288 se provada a estabilidade do vínculo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Se a absolvição reconhece que um dos três não integrava o grupo, e não há notícia de outro membro, restam só duas pessoas associadas, número inferior ao mínimo legal. O fato fica atípico para os demais. Diferente é a morte de um dos integrantes ou a falta de identificação de algum deles, que não afastam o crime.",
-  "pegadinha": "A estabilidade provada faz esquecer o número mínimo.",
-  "conhecimento": "Absolvição que deixa menos de três associados provados afasta o art. 288 para todos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-20",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Associação e organização criminosa",
-  "dificuldade": 5,
-  "raciocinio": "Compare os requisitos do art. 288 com os da Lei 12.850.",
-  "enunciado": "A associação criminosa dispensa que todos os integrantes se conheçam pessoalmente e que haja hierarquia ou divisão de tarefas, requisitos que a lei exige apenas da organização criminosa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O art. 288 exige só a união estável de 3 ou mais pessoas para cometer crimes. Os membros não precisam se conhecer nem se reunir no mesmo lugar, e a lei não pede hierarquia. A Lei 12.850/13, ao definir organização criminosa, exige associação de 4 ou mais pessoas estruturalmente ordenada e com divisão de tarefas.",
-  "pegadinha": "Imaginar que todo grupo criminoso precisa de chefe e de contato entre todos.",
-  "conhecimento": "Associação: 3 ou mais, estável, sem estrutura exigida. Organização criminosa: 4 ou mais, ordenada, com divisão de tarefas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-penal-especial-03-1-21",
-  "materia": "penal",
-  "aula": "penal-09",
-  "topico": "Crimes contra a paz pública",
-  "subassunto": "Grupo para contravenção",
-  "dificuldade": 5,
-  "raciocinio": "Leia o fim do grupo: crime ou contravenção?",
-  "enunciado": "Quatro pessoas que se unem de forma estável e permanente para explorar o jogo do bicho praticam associação criminosa, já que o art. 288 alcança grupos voltados a qualquer infração penal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O art. 288 fala em fim específico de cometer crimes. O jogo do bicho é contravenção penal, e a associação para contravenções não se ajusta ao tipo; usar o art. 288 seria analogia contra o réu. A organização criminosa da Lei 12.850, por sua vez, fala em infrações penais, mas exige pena máxima superior a 4 anos ou caráter transnacional.",
-  "pegadinha": "A expressão infração penal, usada na Lei 12.850, contamina a leitura do art. 288.",
-  "conhecimento": "Art. 288: só crimes. Grupo para contravenção não é associação criminosa.",
   "origem": "inedita"
  }
 ];

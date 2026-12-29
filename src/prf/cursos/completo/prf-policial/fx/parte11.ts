@@ -3,6 +3,406 @@ import type { QuestaoCurso } from "../../tipos";
 
 export const FX_11: QuestaoCurso[] = [
  {
+  "id": "mn-penal-especial-03-1-02",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Crimes de perigo comum e contra a saúde pública",
+  "subassunto": "Incêndio em coisa própria",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte quem ficou em risco; se ninguém além do próprio dono, procure outro crime.",
+  "enunciado": "O comerciante que ateia fogo à própria loja, isolada em área rural e sem expor pessoas ou bens alheios a risco, para receber o seguro, não pratica incêndio, mas pode responder por fraude para recebimento de seguro.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O incêndio do art. 250 é crime de perigo concreto: exige que o fogo exponha a perigo a vida, a integridade física ou o patrimônio de outrem. Sem esse perigo comum, queimar coisa própria não é incêndio. Resta o art. 171, § 2º, V, que pune quem destrói coisa própria para obter indenização ou valor de seguro.",
+  "pegadinha": "Ver fogo e pensar logo no art. 250, sem checar o perigo a terceiros.",
+  "conhecimento": "Fogo sem perigo comum não é incêndio. Destruir coisa própria pelo seguro é fraude do art. 171, § 2º, V.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-03",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Crimes de perigo comum e contra a saúde pública",
+  "subassunto": "Explosivo e Estatuto do Desarmamento",
+  "dificuldade": 5,
+  "raciocinio": "Veja o objeto: artefato explosivo vai para a lei especial; gás tóxico fica no CP.",
+  "enunciado": "Possuir artefato explosivo sem autorização configura crime do Estatuto do Desarmamento, e não o art. 253 do CP, que continua aplicável, por exemplo, a quem transporta gás tóxico ou asfixiante sem licença.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 10.826/03 pune quem possui, detém, fabrica ou emprega artefato explosivo ou incendiário sem autorização. Por ser norma posterior e especial, ela afastou o art. 253 do CP nesse ponto. O art. 253 segue válido para o que a lei especial não alcança, como o gás tóxico ou asfixiante e o material destinado à sua fabricação.",
+  "pegadinha": "Achar que o art. 253 foi todo revogado ou que ainda cobre o artefato explosivo.",
+  "conhecimento": "Artefato explosivo sem autorização: Estatuto do Desarmamento. Gás tóxico ou asfixiante: art. 253 do CP.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-04",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Crimes de perigo comum e contra a saúde pública",
+  "subassunto": "Epidemia e crimes hediondos",
+  "dificuldade": 5,
+  "raciocinio": "Localize o parágrafo citado pela lei: o § 1º é doloso; a culpa está no § 2º.",
+  "enunciado": "A epidemia culposa com resultado morte é crime hediondo, porque a Lei 8.072/90 inclui a epidemia com resultado morte no rol sem fazer distinção entre a forma dolosa e a forma culposa do delito.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A lei de crimes hediondos menciona a epidemia com resultado morte do art. 267, § 1º, que é a forma dolosa com a pena em dobro. A forma culposa com morte está no § 2º, com detenção de 2 a 4 anos, e fica fora do rol. Não há crime hediondo culposo no sistema: o rol só traz figuras dolosas.",
+  "pegadinha": "A expressão com resultado morte parece abranger as duas formas.",
+  "conhecimento": "Hediondo: só a epidemia dolosa com morte (art. 267, § 1º). A culposa com morte não entra.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-05",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Crimes de perigo comum e contra a saúde pública",
+  "subassunto": "Falsificação de alimento",
+  "dificuldade": 5,
+  "raciocinio": "Procure no tipo as duas saídas: nocividade ou perda de valor nutritivo.",
+  "enunciado": "O comerciante que acrescenta água ao leite que vende, reduzindo-lhe o valor nutritivo sem torná-lo nocivo à saúde, pratica falsificação de substância alimentícia, crime contra a saúde pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 272 pune quem corrompe, adultera, falsifica ou altera alimento destinado a consumo, tornando-o nocivo à saúde ou reduzindo-lhe o valor nutritivo. As duas hipóteses são alternativas: basta a perda de valor nutritivo, ainda que o produto não faça mal. A pena é de reclusão de 4 a 8 anos e multa.",
+  "pegadinha": "Pensar que só há crime contra a saúde quando o alimento faz mal.",
+  "conhecimento": "Art. 272: alimento nocivo OU com valor nutritivo reduzido. Um dos dois basta.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-06",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Crimes de perigo comum e contra a saúde pública",
+  "subassunto": "Medicamento sem registro",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que o STF fez valer a pena antiga do próprio art. 273, sem buscar outra lei.",
+  "enunciado": "Para o STF, a quem importa medicamento sem registro no órgão sanitário aplica-se a pena do tráfico de drogas, afastada a reclusão de 10 a 15 anos do art. 273 por violar a proporcionalidade.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O STF declarou inconstitucional a pena de 10 a 15 anos para a importação de medicamento sem registro (art. 273, § 1º-B, I), por ser desproporcional. Em vez dela, mandou aplicar o preceito secundário original do art. 273, reclusão de 1 a 3 anos e multa. A pena do tráfico chegou a ser usada por alguns julgados, mas não foi a solução adotada.",
+  "pegadinha": "A pena do tráfico já foi usada por alguns julgados e parece solução razoável.",
+  "conhecimento": "Importar remédio sem registro: pena original do art. 273, de 1 a 3 anos, e não a do tráfico.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-07",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Crimes de perigo comum e contra a saúde pública",
+  "subassunto": "Infração de medida sanitária",
+  "dificuldade": 5,
+  "raciocinio": "Veja se o tipo pede resultado; aqui basta descumprir a ordem sanitária.",
+  "enunciado": "A enfermeira que, durante surto de doença contagiosa, descumpre isolamento determinado pelo poder público responde pelo art. 268 com aumento de um terço, ainda que ninguém seja contaminado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A infração de medida sanitária preventiva é crime de perigo abstrato: consuma com o descumprimento da determinação, sem prova de contágio. O parágrafo único aumenta a pena de um terço se o agente é funcionário da saúde pública ou exerce a profissão de médico, farmacêutico, dentista ou enfermeiro.",
+  "pegadinha": "A ausência de contaminação parece afastar o crime.",
+  "conhecimento": "Art. 268: perigo abstrato; aumento de 1/3 para funcionário da saúde, médico, farmacêutico, dentista ou enfermeiro.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-08",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Crimes de perigo comum e contra a saúde pública",
+  "subassunto": "Desabamento culposo",
+  "dificuldade": 5,
+  "raciocinio": "Procure o parágrafo de culpa; no perigo comum, só os arts. 253, 255 e 257 não têm forma culposa.",
+  "enunciado": "O desabamento de prédio causado por imperícia do engenheiro responsável, expondo vizinhos a perigo concreto, é fato atípico, pois o crime de desabamento ou desmoronamento só é punido na forma dolosa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 256 pune quem causa desabamento ou desmoronamento, expondo a perigo a vida, a integridade física ou o patrimônio de outrem. O parágrafo único prevê a forma culposa, com detenção de 6 meses a 1 ano. A imperícia do profissional é modalidade de culpa e, havendo perigo concreto, o crime existe.",
+  "pegadinha": "Supor que todo crime de perigo comum exige dolo.",
+  "conhecimento": "Desabamento admite culpa (art. 256, parágrafo único), desde que haja perigo concreto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-09",
+  "materia": "penal",
+  "aula": "penal-08",
+  "topico": "Crimes de perigo comum e contra a saúde pública",
+  "subassunto": "Exercício ilegal da medicina",
+  "dificuldade": 5,
+  "raciocinio": "Leia a expressão ainda que a título gratuito no tipo.",
+  "enunciado": "Quem, sem habilitação legal, atende pacientes com habitualidade como se fosse médico só pratica exercício ilegal da medicina se cobrar pelos atendimentos, pois o fim de lucro integra o tipo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 282 pune quem exerce a profissão de médico, médico veterinário, dentista ou farmacêutico sem autorização legal, ainda que a título gratuito. O fim de lucro não é elementar: apenas acrescenta a pena de multa. Exige-se a habitualidade, porque exercer indica repetição; um atendimento isolado não basta.",
+  "pegadinha": "Associar exercício profissional à cobrança.",
+  "conhecimento": "Art. 282: crime mesmo gratuito; o lucro só soma multa. Exige habitualidade.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-10",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Incitação genérica",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte qual crime foi estimulado; se não há resposta, falta elementar.",
+  "enunciado": "O orador que, em ato público, conclama a plateia a desobedecer às leis de forma genérica, sem apontar fato criminoso determinado, não pratica incitação ao crime, que exige estímulo a crime certo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 286 pune incitar, publicamente, a prática de crime. A incitação deve apontar crime determinado, ou crimes determinados; estímulo vago a desrespeitar a ordem jurídica não basta. Também não há o delito se o estímulo é à prática de contravenção ou de mero ato imoral. A pena é de detenção de 3 a 6 meses, ou multa.",
+  "pegadinha": "O tom agressivo do discurso faz parecer que qualquer conclamação basta.",
+  "conhecimento": "Incitação exige publicidade e crime determinado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-11",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Incitação e instigação",
+  "dificuldade": 5,
+  "raciocinio": "Veja o público: pessoa certa em conversa reservada afasta o art. 286.",
+  "enunciado": "O agente que, em conversa reservada, instiga um amigo a furtar um veículo pratica o crime de incitação ao crime, ainda que o amigo desista da ideia e o furto não chegue a ser tentado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A incitação do art. 286 exige publicidade: o estímulo deve chegar a número indeterminado de pessoas. A instigação dirigida a pessoa certa, em particular, é participação moral no crime visado e, pelo art. 31 do CP, não é punível se o crime não chega, ao menos, a ser tentado.",
+  "pegadinha": "Os verbos incitar e instigar parecem sinônimos.",
+  "conhecimento": "Incitação: pública. Instigação particular: participação, punível só se o crime for ao menos tentado.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-12",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Animosidade nas Forças Armadas",
+  "dificuldade": 5,
+  "raciocinio": "Note a expressão na mesma pena incorre: é equiparação.",
+  "enunciado": "Incitar, publicamente, animosidade das Forças Armadas contra os poderes constitucionais sujeita o agente à mesma pena da incitação ao crime, por se tratar de forma equiparada prevista no próprio art. 286.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O parágrafo único do art. 286, incluído em 2021, diz que incorre na mesma pena quem incita, publicamente, animosidade entre as Forças Armadas, ou delas contra os poderes constitucionais, as instituições civis ou a sociedade. Não é qualificadora nem causa de aumento: a pena é a mesma do caput.",
+  "pegadinha": "Imaginar que o tema militar torna a pena maior.",
+  "conhecimento": "Art. 286, parágrafo único: animosidade nas Forças Armadas; mesma pena do caput.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-13",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Incitação ao genocídio",
+  "dificuldade": 5,
+  "raciocinio": "Antes do tipo geral, procure se há incitação prevista em lei especial.",
+  "enunciado": "Quem incita, direta e publicamente, a prática de genocídio contra grupo étnico responde pelo art. 286 do CP, pois a incitação de qualquer crime, inclusive o genocídio, se ajusta a esse tipo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A incitação direta e pública ao genocídio tem tipo próprio no art. 3º da Lei 2.889/56, punida com metade das penas do genocídio. Pela especialidade, essa lei prevalece sobre o art. 286. O mesmo raciocínio afasta o CP quando há tipo especial, como a incitação à discriminação na lei de racismo.",
+  "pegadinha": "A redação ampla do art. 286, que fala em crime sem restrição, sugere que tudo cabe nele.",
+  "conhecimento": "Incitar genocídio: Lei 2.889/56, art. 3º. A lei especial afasta o art. 286.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-14",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Apologia e incitação",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o agente elogia o passado ou chama para o futuro.",
+  "enunciado": "Exaltar publicamente, em rede social, a coragem do autor de um roubo já praticado configura apologia de autor de crime, e não incitação, porque o estímulo à repetição da conduta é apenas indireto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 287 pune fazer, publicamente, apologia de fato criminoso ou de autor de crime, com detenção de 3 a 6 meses, ou multa. A apologia é o elogio de algo já ocorrido, que estimula a prática de forma indireta. A incitação do art. 286 é estímulo direto a crime futuro. O elogio precisa ligar-se ao crime; louvar outra qualidade do autor não basta.",
+  "pegadinha": "Os dois tipos são vizinhos e têm a mesma pena.",
+  "conhecimento": "Incitação: estímulo direto a crime futuro. Apologia: elogio de crime ou autor, estímulo indireto.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-15",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Marcha pela legalização",
+  "dificuldade": 5,
+  "raciocinio": "Separe debate sobre a lei, que é livre, de exaltação de crime cometido.",
+  "enunciado": "Para o STF, a marcha pública em defesa da descriminalização do uso de determinada droga configura apologia de fato criminoso, porque exalta conduta que a lei ainda tipifica como crime.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "No julgamento da ADPF 187, o STF deu ao art. 287 interpretação conforme a Constituição para excluir as manifestações públicas em favor da legalização de drogas. Defender a mudança da lei é exercício das liberdades de reunião e de expressão, e não elogio ao crime. A decisão não autoriza o uso de drogas durante o evento.",
+  "pegadinha": "Confundir defesa de mudança da lei com elogio do crime.",
+  "conhecimento": "Defender a legalização de droga não é apologia (ADPF 187).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-16",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Associação e concurso de pessoas",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o grupo duraria além do crime planejado.",
+  "enunciado": "Três pessoas que se reúnem uma única vez para planejar e executar um roubo específico não formam associação criminosa: há só concurso de pessoas no roubo, por faltar estabilidade e permanência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 288 pune a associação de 3 ou mais pessoas para o fim específico de cometer crimes, com reclusão de 1 a 3 anos. Exige vínculo estável e permanente, voltado a crimes indeterminados. A união ocasional para um crime certo é apenas concurso de agentes no crime praticado, sem crime autônomo de associação.",
+  "pegadinha": "O número mínimo de três parece bastar.",
+  "conhecimento": "Associação: estável, permanente, para crimes. União para um só crime: concurso de pessoas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-17",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Consumação da associação",
+  "dificuldade": 5,
+  "raciocinio": "Lembre que a lei pode punir a preparação como crime próprio; o art. 288 é um desses casos.",
+  "enunciado": "A associação criminosa só se consuma quando o grupo pratica o primeiro dos crimes visados, pois antes disso há apenas ato preparatório, que o direito penal, em regra, não pune.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A associação criminosa é crime formal e autônomo: consuma no momento em que se forma o vínculo estável entre os integrantes, ainda que nenhum crime visado seja praticado. É exceção legal à impunidade dos atos preparatórios. Se os crimes forem cometidos, há concurso material entre eles e o art. 288.",
+  "pegadinha": "A regra de que preparação não se pune parece valer aqui.",
+  "conhecimento": "Art. 288 consuma com a união estável, sem precisar de crime-fim. Crimes praticados somam-se em concurso material.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-18",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Morte de integrante",
+  "dificuldade": 5,
+  "raciocinio": "Pergunte se o fato da associação continua provado; a morte não o desfaz.",
+  "enunciado": "Se um dos três integrantes de associação criminosa morre antes da sentença, os outros dois podem ser condenados pelo art. 288, porque a extinção da punibilidade de um não desfaz o número mínimo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O número mínimo é exigido no momento da formação do grupo. A morte posterior de um integrante extingue só a punibilidade dele, mas não apaga o fato de que três pessoas se associaram. Situação diferente é a absolvição que nega a participação de um deles: aí o grupo deixa de ter três membros provados.",
+  "pegadinha": "A redução a dois réus parece derrubar o mínimo legal.",
+  "conhecimento": "Extinção da punibilidade de um integrante não afasta o crime dos demais.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-19",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Absolvição de integrante",
+  "dificuldade": 5,
+  "raciocinio": "Conte os associados que sobram depois da sentença.",
+  "enunciado": "Absolvido um dos três denunciados por associação criminosa por não integrar o grupo, sem notícia de outro membro, os dois restantes podem ser condenados pelo art. 288 se provada a estabilidade do vínculo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Se a absolvição reconhece que um dos três não integrava o grupo, e não há notícia de outro membro, restam só duas pessoas associadas, número inferior ao mínimo legal. O fato fica atípico para os demais. Diferente é a morte de um dos integrantes ou a falta de identificação de algum deles, que não afastam o crime.",
+  "pegadinha": "A estabilidade provada faz esquecer o número mínimo.",
+  "conhecimento": "Absolvição que deixa menos de três associados provados afasta o art. 288 para todos.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-20",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Associação e organização criminosa",
+  "dificuldade": 5,
+  "raciocinio": "Compare os requisitos do art. 288 com os da Lei 12.850.",
+  "enunciado": "A associação criminosa dispensa que todos os integrantes se conheçam pessoalmente e que haja hierarquia ou divisão de tarefas, requisitos que a lei exige apenas da organização criminosa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "O art. 288 exige só a união estável de 3 ou mais pessoas para cometer crimes. Os membros não precisam se conhecer nem se reunir no mesmo lugar, e a lei não pede hierarquia. A Lei 12.850/13, ao definir organização criminosa, exige associação de 4 ou mais pessoas estruturalmente ordenada e com divisão de tarefas.",
+  "pegadinha": "Imaginar que todo grupo criminoso precisa de chefe e de contato entre todos.",
+  "conhecimento": "Associação: 3 ou mais, estável, sem estrutura exigida. Organização criminosa: 4 ou mais, ordenada, com divisão de tarefas.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-penal-especial-03-1-21",
+  "materia": "penal",
+  "aula": "penal-09",
+  "topico": "Crimes contra a paz pública",
+  "subassunto": "Grupo para contravenção",
+  "dificuldade": 5,
+  "raciocinio": "Leia o fim do grupo: crime ou contravenção?",
+  "enunciado": "Quatro pessoas que se unem de forma estável e permanente para explorar o jogo do bicho praticam associação criminosa, já que o art. 288 alcança grupos voltados a qualquer infração penal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "O art. 288 fala em fim específico de cometer crimes. O jogo do bicho é contravenção penal, e a associação para contravenções não se ajusta ao tipo; usar o art. 288 seria analogia contra o réu. A organização criminosa da Lei 12.850, por sua vez, fala em infrações penais, mas exige pena máxima superior a 4 anos ou caráter transnacional.",
+  "pegadinha": "A expressão infração penal, usada na Lei 12.850, contamina a leitura do art. 288.",
+  "conhecimento": "Art. 288: só crimes. Grupo para contravenção não é associação criminosa.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-penal-especial-03-1-22",
   "materia": "penal",
   "aula": "penal-09",
@@ -4123,6 +4523,66 @@ export const FX_11: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-pt-04-2-01",
+  "materia": "pt",
+  "aula": "pt-01",
+  "topico": "Hífen e maiúsculas",
+  "subassunto": "Prefixos pré- e pós- tônicos e átonos",
+  "dificuldade": 5,
+  "raciocinio": "Verifique se o prefixo tem acento e força própria na pronúncia (usa hífen) ou se é fraco e sem acento (junta tudo, mesmo com vogais iguais).",
+  "enunciado": "Conforme a ortografia oficial vigente, o hífen é obrigatório em “pré-estreia” e “pós-parto”, mas vedado em “preexistente” e “posfácio”, ainda que em “preexistente” haja encontro de vogais idênticas entre o prefixo e o segundo elemento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Na ortografia oficial (Acordo Ortográfico, Base XVI), os prefixos “pré-”, “pró-” e “pós-” exigem hífen quando são tônicos e levam acento gráfico, pois mantêm pronúncia forte e separada, como em “pré-estreia” e “pós-parto”. Quando aparecem sem acento e com pronúncia fraca, eles se juntam diretamente à palavra seguinte sem hífen, como em “preexistente” e “posfácio”. Essa união dos prefixos átonos vale mesmo quando duas vogais iguais se encontram, caso do duplo “e” em “preexistente”. Assim, a exigência e a proibição descritas na frase correspondem às regras vigentes.",
+  "pegadinha": "O encontro de duas vogais iguais em “preexistente” leva a pensar que o hífen seria obrigatório pela regra geral dos prefixos.",
+  "conhecimento": "Os prefixos “pré-”, “pró-” e “pós-” usam hífen quando tônicos e acentuados, mas aglutinam-se sem hífen nas formas átonas, mesmo diante de vogal igual.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-2-02",
+  "materia": "pt",
+  "aula": "pt-08",
+  "topico": "Orações coordenadas",
+  "subassunto": "Coordenada explicativa com porquanto versus conclusiva",
+  "dificuldade": 5,
+  "raciocinio": "Identifique se a segunda oração justifica a ordem anterior (explicativa) ou apresenta uma conclusão (conclusiva) antes de aceitar a troca do conectivo.",
+  "enunciado": "Em “Mantenha distância do veículo à frente, porquanto a neblina reduz a visibilidade na pista.”, o conectivo “porquanto” introduz oração coordenada sindética, podendo ser substituído, sem prejuízo gramatical nem de sentido, pela locução “por conseguinte”.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A primeira oração traz uma ordem no imperativo, e a segunda apresenta a justificativa dessa ordem, formando uma oração coordenada sindética explicativa. O conectivo “porquanto” tem sentido explicativo e equivale a “pois” ou “porque”. Já a locução “por conseguinte” tem valor conclusivo, equivalente a “portanto” ou “logo”. Trocar um conectivo explicativo por um conclusivo altera a relação lógica entre as orações e muda o sentido original do período.",
+  "pegadinha": "A semelhança sonora entre “porquanto” e “portanto” induz o candidato a classificar a oração como conclusiva e aceitar a troca por “por conseguinte”.",
+  "conhecimento": "“Porquanto” introduz oração coordenada explicativa (equivalente a “pois” e “porque”), não podendo substituir conectivos conclusivos como “por conseguinte” ou “portanto”.",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-pt-04-2-03",
+  "materia": "pt",
+  "aula": "pt-12",
+  "topico": "Coerência e textualidade",
+  "subassunto": "Alteração de sentido versus preservação da coerência",
+  "dificuldade": 5,
+  "raciocinio": "Separe mudança de sentido de quebra de coerência: se a nova relação lógica continua fazendo sentido no texto e no mundo real, o enunciado segue coerente.",
+  "enunciado": "Em “O sistema bloqueou o acesso quando identificou três senhas incorretas.”, a substituição de “quando” por “porque” preserva a correção gramatical, mas compromete a coerência textual ao converter uma relação temporal em uma relação causal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "Trocar “quando” por “porque” realmente muda o sentido original, pois a segunda oração deixa de indicar o momento do bloqueio e passa a indicar o motivo dele. Essa mudança, porém, não gera contradição nem contraria a realidade, já que errar a senha três vezes é uma causa lógica para o bloqueio de um sistema. Mudar o sentido de uma frase não equivale a torná-la incoerente. Portanto, a substituição mantém tanto a correção gramatical quanto a coerência textual.",
+  "pegadinha": "O item apresenta duas informações verdadeiras nas pontas para levar o candidato a confundir alteração de sentido com perda de coerência textual.",
+  "conhecimento": "Uma reescrita pode alterar o sentido original ao trocar a relação entre as orações e, ainda assim, preservar integralmente a correção gramatical e a coerência textual.",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-pt-05-1-01",
   "materia": "pt",
   "aula": "pt-03",
@@ -5540,466 +6000,6 @@ export const FX_11: QuestaoCurso[] = [
   "explicacao": "Identifique “houve” e “aumentou”. O que se acrescenta à informação sobre o trajeto? O tempo de viagem também não aumentou. “Nem” liga as orações e soma duas negativas, o que caracteriza a adição.",
   "pegadinha": "A presença de duas negativas pode sugerir exclusão entre possibilidades.",
   "conhecimento": "A conjunção “nem” pode somar uma negação a outra.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-20",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Contraste sem conjunção",
-  "dificuldade": 5,
-  "raciocinio": "Procure a palavra que liga as declarações sobre o parque.",
-  "enunciado": "“Uns defendiam a abertura do parque ao público, outros exigiam o fechamento definitivo.” A oposição de sentido entre as orações permite classificar a segunda como sindética adversativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “defendiam” e “exigiam”. Alguma palavra liga uma oração à outra? “Outros” indica quem exigia o fechamento. Há contraste, mas a segunda oração é assindética, ou seja, vem sem conjunção.",
-  "pegadinha": "É possível perceber oposição mesmo sem a palavra “mas”.",
-  "conhecimento": "A relação de sentido entre duas orações não basta para classificar a segunda como sindética.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-21",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Conclusão com “logo”",
-  "dificuldade": 5,
-  "raciocinio": "Confira se “logo” situa um fato no tempo ou liga uma dedução ao seu fundamento.",
-  "enunciado": "“Só a entrada lateral dá acesso ao depósito e essa entrada esteve trancada a noite inteira, logo ninguém entrou no depósito durante a madrugada.” A última oração é coordenada sindética conclusiva.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Separe “dá”, “esteve” e “entrou”. O que se deduz das duas informações sobre a única entrada? Ninguém passou por ela de madrugada. “Logo” liga essa conclusão às informações anteriores.",
-  "pegadinha": "A referência à madrugada favorece a leitura de “logo” como indicação de tempo.",
-  "conhecimento": "Uma oração conclusiva pode reunir o resultado de um raciocínio baseado em várias declarações.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-22",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Alcance da coordenação alternativa",
-  "dificuldade": 5,
-  "raciocinio": "Delimite a unidade ligada por cada ocorrência de “ou”.",
-  "enunciado": "Em “O candidato envia o comprovante por carta ou por mensagem eletrônica ou comparece pessoalmente ao balcão”, apenas a segunda ocorrência de “ou” introduz oração coordenada alternativa.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Identifique “envia” e “comparece”. Que escolhas o primeiro “ou” oferece? Duas formas de envio ligadas ao mesmo verbo. O segundo opõe o envio ao comparecimento e liga duas orações alternativas, que apresentam opções.",
-  "pegadinha": "A primeira escolha ocorre dentro de uma única oração.",
-  "conhecimento": "A conjunção alternativa pode unir termos de uma oração ou unir orações distintas.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-1-23",
-  "materia": "pt",
-  "aula": "pt-08",
-  "topico": "Orações coordenadas",
-  "subassunto": "Conjunção adversativa deslocada",
-  "dificuldade": 5,
-  "raciocinio": "Procure uma conjunção também entre o sujeito e o verbo da segunda oração.",
-  "enunciado": "“Duplicou a oferta de ônibus no horário de pico, a espera nos pontos, porém, ficou ainda maior.” Em relação à primeira oração, a de verbo “ficou” é coordenada assindética.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Ache “duplicou” e “ficou”. Que palavra marca a oposição entre mais ônibus e maior espera? “Porém” liga as orações mesmo no meio da segunda. Ela é sindética, pois tem conjunção, e adversativa, pois expressa contraste.",
-  "pegadinha": "A conjunção aparece depois do sujeito.",
-  "conhecimento": "A conjunção “porém” pode ligar orações mesmo fora da posição inicial.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-01",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicativo",
-  "subassunto": "Núcleo do predicado nominal",
-  "dificuldade": 5,
-  "raciocinio": "Reponha o sujeito antes do verbo e localize a qualidade atribuída a ele.",
-  "enunciado": "“Ainda parecia remota, mesmo entre os mais otimistas, a possibilidade de resgate.” O núcleo do predicado nominal antecede o sujeito e corresponde ao vocábulo “remota”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “parecia”. Como parecia a possibilidade de resgate? Parecia remota. O verbo liga o sujeito a essa qualidade, por isso “remota” é a palavra central do predicado nominal.",
-  "pegadinha": "A proximidade de “remota” com o verbo esconde a distância até o sujeito.",
-  "conhecimento": "No predicado nominal, o nome que caracteriza o sujeito pode vir antes dele.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-02",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicativo",
-  "subassunto": "Dois empregos de continuar",
-  "dificuldade": 5,
-  "raciocinio": "Verifique o que se prolonga em cada trecho.",
-  "enunciado": "“O debate continuou acalorado até o intervalo e continuou por mais uma hora depois do jantar.” Nas duas ocorrências, “continuou” exerce a função de verbo de ligação.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Compare os dois usos de “continuou”. Como estava o debate no primeiro trecho? “Acalorado” indica seu estado, ligado a ele pelo verbo. No segundo, “continuou” significa “prosseguiu” e tem sentido próprio. A hora adicional indica duração.",
-  "pegadinha": "A repetição da forma verbal sugere que a função também se repete.",
-  "conhecimento": "O verbo continuar pode ligar o sujeito a um estado ou expressar por si só a ideia de prosseguimento.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-03",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicativo",
-  "subassunto": "Adjetivo dentro do objeto",
-  "dificuldade": 5,
-  "raciocinio": "Separe o nome do fenômeno registrado de uma possível avaliação feita pelo aparelho.",
-  "enunciado": "“Durante a madrugada, o sismógrafo registrou uma leve oscilação do solo.” O predicado é verbo-nominal, com núcleos em “registrou” e “leve”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Parta de “registrou”. O aparelho registrou o quê? Uma leve oscilação do solo. “Leve” acompanha o nome “oscilação” dentro da resposta e funciona como adjunto adnominal. O predicado é verbal e sua palavra central é “registrou”.",
-  "pegadinha": "Um adjetivo dentro do predicado pode fazer parte do próprio objeto.",
-  "conhecimento": "O adjetivo que integra o grupo do substantivo como adjunto adnominal não constitui núcleo do predicado.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-04",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicativo",
-  "subassunto": "Predicativo anterior ao objeto",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o alvo da avaliação mesmo que ele apareça no fim.",
-  "enunciado": "“Por unanimidade, os revisores julgaram prematura a divulgação dos resultados preliminares.” A função de predicativo do objeto é exercida por “prematura”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “julgaram”. O que os revisores julgaram? A divulgação dos resultados preliminares. Que avaliação fizeram dela? “Prematura” expressa essa avaliação do objeto e por isso é seu predicativo.",
-  "pegadinha": "A avaliação aparece antes daquilo que se avalia.",
-  "conhecimento": "O predicativo do objeto pode preceder o termo ao qual atribui uma qualidade.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-05",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicativo",
-  "subassunto": "Substantivo no predicado nominal",
-  "dificuldade": 5,
-  "raciocinio": "Distingua a função atribuída ao sujeito da palavra que a especifica.",
-  "enunciado": "“A antiga estação de trens é hoje um importante centro cultural.” O adjetivo “importante” constitui o núcleo do predicativo do sujeito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Observe “é”. O que a estação é hoje? Um importante centro cultural. A palavra central desse predicativo, que identifica a estação, é “centro”. “Importante” apenas caracteriza esse centro.",
-  "pegadinha": "O adjetivo chama mais atenção que o substantivo que ele modifica.",
-  "conhecimento": "Um substantivo pode ser o núcleo da expressão que funciona como predicativo do sujeito.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-06",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicativo",
-  "subassunto": "Predicativo do sujeito com objeto expresso",
-  "dificuldade": 5,
-  "raciocinio": "Compare os núcleos do predicado antes e depois da retirada do adjetivo.",
-  "enunciado": "“Os bolsistas receberam, incrédulos, a notícia da prorrogação do prazo.” A supressão de “incrédulos” alteraria a classificação do predicado de verbo-nominal para verbal.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “receberam”. Quem estava incrédulo ao receber a notícia? Os bolsistas, sujeito da oração. A ação e esse estado do sujeito formam o predicado verbo-nominal. Sem “incrédulos”, resta a ação e o predicado passa a ser verbal.",
-  "pegadinha": "A frase continua completa sem o adjetivo, mas o tipo de predicado muda.",
-  "conhecimento": "O predicado verbo-nominal pode indicar uma ação sobre um objeto e um estado de quem age.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-07",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicativo",
-  "subassunto": "Mudança de predicação de virar",
-  "dificuldade": 5,
-  "raciocinio": "Compare o sentido de movimento com o de transformação.",
-  "enunciado": "“Na curva, o caminhão virou e a carga virou sucata.” Apenas na segunda oração a forma verbal “virou” liga o sujeito a um predicativo.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Examine “virou” em cada trecho. O que aconteceu com o caminhão? Ele tombou. E a carga se tornou o quê? “Sucata” indica o que ela passou a ser e funciona como predicativo do sujeito.",
-  "pegadinha": "O mesmo verbo descreve o acidente e a transformação da carga.",
-  "conhecimento": "Com sentido de tornar-se, virar funciona como verbo de ligação.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-08",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Predicado e predicativo",
-  "subassunto": "Predicativo do objeto e resultado da ação",
-  "dificuldade": 5,
-  "raciocinio": "Verifique a que termo se atribui o estado resultante.",
-  "enunciado": "“O calor que vinha do motor deixou insuportável o ambiente da cabine.” No predicado de “deixou”, o termo “insuportável” exerce a função de predicativo do sujeito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Isole “deixou”. Que ambiente o calor deixou insuportável? O ambiente da cabine. Esse ambiente é o objeto, aquilo que sofreu o efeito do calor. “Insuportável” indica o estado do ambiente e é predicativo do objeto.",
-  "pegadinha": "O calor também poderia ser descrito como insuportável em outra frase.",
-  "conhecimento": "O estado atribuído ao objeto como resultado de uma ação é predicativo desse objeto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-09",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Sujeito posposto com faltar",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o que falta e a quem faz falta.",
-  "enunciado": "“Aos mapas da primeira edição faltavam, segundo a equipe de campo, as indicações de altitude.” O segmento “as indicações de altitude” exerce a função de objeto direto de “faltavam”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Localize “faltavam” e deixe de lado o comentário da equipe. Que informações faltavam aos mapas? As indicações de altitude. São elas que faltavam, por isso formam o sujeito posposto, isto é, colocado depois do verbo.",
-  "pegadinha": "A presença de um termo com “aos” sugere que o verbo também tenha um objeto direto.",
-  "conhecimento": "O que falta exerce a função de sujeito de faltar nesse uso.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-10",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Objeto direto antes do sujeito",
-  "dificuldade": 5,
-  "raciocinio": "Reordene a frase começando por quem pratica a ação.",
-  "enunciado": "“Esse trecho da serra nem os condutores mais experientes percorrem sem receio.” O objeto direto de “percorrem” antecede tanto o verbo quanto o sujeito da oração.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Comece por “percorrem”. Quem percorre? Os condutores mais experientes. Eles percorrem o quê? “Esse trecho da serra” completa o verbo sem preposição e é o objeto direto que abre a frase.",
-  "pegadinha": "O primeiro grupo de palavras pode parecer o sujeito por ocupar a posição inicial.",
-  "conhecimento": "O objeto direto pode aparecer antes do conjunto formado pelo sujeito e pelo verbo.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-11",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Pronome o e destinatário expresso",
-  "dificuldade": 5,
-  "raciocinio": "Recupere o termo representado pelo pronome e localize o destinatário.",
-  "enunciado": "“O arquivo guardava um mapa inédito. Quando o pesquisador o mostrou aos visitantes, ninguém reconheceu o litoral.” O pronome “o” e “aos visitantes” são, respectivamente, objetos direto e indireto de “mostrou”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Procure “mostrou”. O pesquisador mostrou o quê? O mapa, retomado pelo objeto direto “o”. Mostrou a quem? “Aos visitantes” indica o destinatário e completa o verbo como objeto indireto.",
-  "pegadinha": "Há dois usos de “o” muito próximos antes de “mostrou”.",
-  "conhecimento": "Mostrar algo a alguém reúne um objeto direto e um indireto, mesmo com um deles representado por pronome.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-12",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Mesma pessoa em funções diferentes",
-  "dificuldade": 5,
-  "raciocinio": "Compare o papel da passageira em cada ação.",
-  "enunciado": "“Assim que a passageira entrou no posto, a atendente a reconheceu e lhe ofereceu água.” Os pronomes “a” e “lhe”, referentes à passageira, desempenham a mesma função sintática.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Compare “reconheceu” e “ofereceu”. Reconheceu quem? A passageira, representada pelo objeto direto “a”. Ofereceu água a quem? O destinatário é a passageira, agora representada pelo objeto indireto “lhe”.",
-  "pegadinha": "A identidade da pessoa retomada pode sugerir identidade de função.",
-  "conhecimento": "Uma mesma pessoa pode ser objeto direto de um verbo e indireto de outro.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-13",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Intransitivo com sujeito entre o verbo e a expressão de lugar",
-  "dificuldade": 5,
-  "raciocinio": "Separe o fenômeno observado do lugar em que ocorre.",
-  "enunciado": "“Mal cessou a chuva, brotaram pequenos cogumelos entre as tábuas da passarela.” Na segunda oração, “brotaram” é intransitivo e tem como sujeito “pequenos cogumelos”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Observe “brotaram”. O que brotou? Pequenos cogumelos, o sujeito. “Entre as tábuas da passarela” indica onde isso ocorreu. O verbo é intransitivo, pois tem sentido completo sem objeto.",
-  "pegadinha": "O nome logo após o verbo pode ser confundido com um complemento.",
-  "conhecimento": "Um verbo intransitivo pode vir antes do sujeito e ter ao lado uma indicação de lugar.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-14",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Objeto indireto deslocado e expressão de tempo",
-  "dificuldade": 5,
-  "raciocinio": "Relacione cada grupo iniciado por preposição ao sentido do verbo.",
-  "enunciado": "“De novas medições dependia, desde o início, a liberação da ponte.” A expressão “De novas medições” é objeto indireto de “dependia”, verbo empregado como transitivo direto e indireto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Encontre “dependia”. O que dependia de novas medições? A liberação da ponte é o sujeito. Dependia de quê? “De novas medições” é o único objeto, ligado por preposição, e o verbo é transitivo indireto.",
-  "pegadinha": "A posição final do sujeito sugere a presença de um segundo objeto.",
-  "conhecimento": "O verbo transitivo indireto tem objeto indireto e dispensa objeto direto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-15",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Pronome lo e objeto indireto nominal",
-  "dificuldade": 5,
-  "raciocinio": "Reconstrua o complemento de cada verbo com o nome do documento.",
-  "enunciado": "“Embora discordasse do parecer, a relatora decidiu anexá-lo ao processo.” O pronome “lo” exerce, em relação a “anexar”, a mesma função que “do parecer” exerce em relação a “discordasse”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Compare “discordasse” e “anexar”. Discordava de quê? “Do parecer” completa o verbo com preposição e é objeto indireto. Ia anexar o quê? “Lo” representa o parecer sem preposição e é objeto direto.",
-  "pegadinha": "O mesmo documento aparece nas duas ações sob formas diferentes.",
-  "conhecimento": "A função do pronome depende da relação com o verbo que ele completa.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-16",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Pronome la e objeto direto de outro verbo",
-  "dificuldade": 5,
-  "raciocinio": "Compare o que se pretende preservar com o que se digitaliza.",
-  "enunciado": "“Para preservá-la do desgaste, os técnicos digitalizaram a única cópia do filme.” O pronome “la” exerce, em relação a “preservar”, a função que “a única cópia do filme” exerce em relação a “digitalizaram”.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Localize “preservar” e “digitalizaram”. Preservar o quê? A cópia, representada por “la”. Os técnicos digitalizaram o quê? A mesma cópia completa os dois verbos sem preposição, como objeto direto.",
-  "pegadinha": "O pronome aparece antes da expressão que identifica o material.",
-  "conhecimento": "Um pronome e um grupo de palavras podem exercer a função de objeto direto de verbos distintos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-17",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Pronome no com verbo bitransitivo",
-  "dificuldade": 5,
-  "raciocinio": "Distinga o bem cedido de quem o recebeu.",
-  "enunciado": "“Os agricultores dispunham de um galpão e cederam-no aos desabrigados durante a enchente.” Em “cederam-no”, o pronome que retoma “um galpão” funciona como objeto indireto.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Examine “cederam”. Cederam o quê? O galpão, representado pelo objeto direto “no”. Cederam a quem? “Aos desabrigados” é o objeto indireto, que indica quem recebeu o galpão.",
-  "pegadinha": "O galpão aparece primeiro em um complemento iniciado por “de”.",
-  "conhecimento": "Em ceder algo a alguém, o pronome que representa a coisa cedida funciona como objeto direto.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-18",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Pronome na e sujeito posposto",
-  "dificuldade": 5,
-  "raciocinio": "Identifique quem executa a ação e o que ela atinge.",
-  "enunciado": "“A trilha desaparecia sob a vegetação. Conheciam-na bem os guias mais antigos da região.” Na segunda oração, o objeto direto de “conheciam” está expresso antes do sujeito.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "Parta de “conheciam”. Quem conhecia? Os guias mais antigos da região. Conheciam o quê? O pronome “na” representa a trilha e é o objeto direto, colocado antes dos guias.",
-  "pegadinha": "O nome depois de “bem” pode parecer o objeto de conhecer.",
-  "conhecimento": "O pronome “na” pode representar o objeto direto mesmo quando o sujeito vem no fim.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-pt-08-2-19",
-  "materia": "pt",
-  "aula": "pt-07",
-  "topico": "Objeto direto e indireto",
-  "subassunto": "Dois termos com de e verbos distintos",
-  "dificuldade": 5,
-  "raciocinio": "Identifique o que pertence ao grupo do objeto e o que completa diretamente outro verbo.",
-  "enunciado": "“O laboratório descartou os frascos de vidro, mas ainda precisa de recipientes de metal.” Os segmentos “de vidro” e “de recipientes de metal” são objetos indiretos dos respectivos verbos.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "Separe “descartou” de “precisa”. Descartou o quê? “Os frascos de vidro” é o objeto direto inteiro, e “de vidro” indica o material dos frascos. Precisa de quê? Só “de recipientes de metal” completa um verbo com preposição e é objeto indireto.",
-  "pegadinha": "A repetição de “de” oculta a diferença entre parte de um objeto e um objeto inteiro.",
-  "conhecimento": "Para ser objeto indireto, a expressão com preposição precisa completar o verbo.",
   "origem": "inedita"
  }
 ];

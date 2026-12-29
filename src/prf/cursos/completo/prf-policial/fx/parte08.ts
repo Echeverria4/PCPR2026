@@ -2163,6 +2163,86 @@ export const FX_08: QuestaoCurso[] = [
   "origem": "inedita"
  },
  {
+  "id": "mn-adm-01-3-01",
+  "materia": "adm-a",
+  "aula": "adm-a-03",
+  "topico": "Autarquias e fundações",
+  "subassunto": "Descentralização de competências de agência reguladora federal",
+  "dificuldade": 5,
+  "raciocinio": "Conferir o que a agência reguladora federal pode descentralizar a órgão estadual e quem julga os recursos.",
+  "enunciado": "Agência reguladora federal de transportes pode, por acordo de cooperação e atendidos os requisitos legais, descentralizar a órgão regulador estadual atividades fiscalizatórias, sancionatórias e arbitrais, vedada delegação normativa, permanecendo como instância recursal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "A Lei 13.848/2019 (art. 34, caput) permite que a agência reguladora federal descentralize, por acordo de cooperação, atividades de fiscalização, aplicação de sanções e arbitragem para órgãos reguladores estaduais, distritais ou municipais, desde que cumpridos os requisitos de estrutura e autonomia. Por força do § 1º, fica proibida a delegação de competências normativas, ou seja, o poder de editar regras gerais do setor continua com a agência federal. Além disso, pelo § 7º, a agência delegante continua atuando como instância superior e recursal para rever as decisões tomadas pelo órgão local.",
+  "pegadinha": "Parecer estranho que a agência federal delegue poder sancionatório e arbitral a órgão estadual e ainda permaneça como instância recursal.",
+  "conhecimento": "Agência reguladora federal pode descentralizar atividades fiscalizatórias, sancionatórias e arbitrais mediante acordo de cooperação, sem delegar poder normativo e mantendo-se como instância recursal (Lei 13.848/2019, art. 34).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-3-02",
+  "materia": "adm-a",
+  "aula": "adm-a-09",
+  "topico": "Controle judicial e remédios",
+  "subassunto": "Legitimidade de entidade de classe em mandado de segurança coletivo",
+  "dificuldade": 5,
+  "raciocinio": "Separar a dispensa de autorização dos associados do alcance da pretensão dentro da categoria.",
+  "enunciado": "Entidade de classe legalmente constituída prescinde de autorização expressa dos associados para impetrar mandado de segurança coletivo em defesa de seus membros, mas somente detém legitimidade quando a pretensão veiculada interessar à totalidade da respectiva categoria.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A entidade de classe atua como substituta processual e não precisa de autorização expressa dos associados para impetrar mandado de segurança coletivo, conforme a Súmula 629 do STF e o art. 21 da Lei 12.016/2009. O erro está na parte final, pois a legitimidade não exige que o pedido alcance todos os integrantes da classe. Segundo a Súmula 630 do STF e o mesmo art. 21, a entidade pode impetrar a ação mesmo quando a pretensão interessar a apenas uma parte da respectiva categoria.",
+  "pegadinha": "Trazer correta a regra menos intuitiva da dispensa de autorização e inverter no fim o alcance da legitimidade para exigir a totalidade da categoria.",
+  "conhecimento": "No mandado de segurança coletivo, a entidade de classe dispensa autorização dos associados e tem legitimidade mesmo se o pedido interessar apenas a parte da categoria (Lei 12.016/2009, art. 21; Súmulas 629 e 630 do STF).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-3-03",
+  "materia": "adm-a",
+  "aula": "adm-a-14",
+  "topico": "Seguridade social do servidor (Lei 8.112)",
+  "subassunto": "Habilitação posterior de dependente na pensão por morte",
+  "dificuldade": 5,
+  "raciocinio": "Verificar se a pensão espera outros dependentes e a partir de quando vale a habilitação tardia.",
+  "enunciado": "A concessão de pensão por morte de servidor federal não será protelada por falta de habilitação de outro possível dependente, e a habilitação posterior que inclua ou exclua dependente somente produz efeito a partir da publicação da portaria de concessão ao novo habilitado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "ordemFixa": true,
+  "explicacao": "Pelo art. 219, § 1º, da Lei 8.112/1990, a Administração não atrasa o pagamento da pensão por morte para aguardar que outros possíveis dependentes se habilitem. Se alguém se habilitar depois e isso incluir ou excluir beneficiário, a mudança não retroage à data do óbito. Os novos efeitos passam a valer somente a partir da data em que for publicada a portaria de concessão da pensão ao dependente habilitado.",
+  "pegadinha": "O termo “somente” e a ausência de efeito retroativo na habilitação posterior levam o candidato a desconfiar da afirmação correta.",
+  "conhecimento": "A pensão por morte não aguarda a habilitação de outros possíveis dependentes, e a habilitação posterior que inclua ou exclua beneficiário só gera efeito a partir da publicação da respectiva portaria de concessão (Lei 8.112/1990, art. 219, § 1º).",
+  "origem": "inedita"
+ },
+ {
+  "id": "mn-adm-01-3-04",
+  "materia": "adm-a",
+  "aula": "adm-a-15",
+  "topico": "Conflito de interesses e nepotismo",
+  "subassunto": "Intermediação de interesses privados perante órgãos públicos",
+  "dificuldade": 5,
+  "raciocinio": "Checar se a proibição de intermediar interesses privados vale só na esfera federal ou em qualquer Poder e ente.",
+  "enunciado": "Configura conflito de interesses no exercício do cargo a atuação, ainda que informal, de servidor do Poder Executivo federal como intermediário de interesses privados perante órgão público, vedação que se restringe, contudo, aos órgãos e entidades da própria esfera federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "ordemFixa": true,
+  "explicacao": "A Lei 12.813/2013 (art. 5º, IV, c/c art. 10) proíbe todo agente público do Poder Executivo federal de atuar, ainda que informalmente, como procurador, consultor, assessor ou intermediário de interesses privados perante a Administração. O erro está em limitar essa proibição à esfera federal. A lei estende a vedação aos órgãos e entidades da administração direta e indireta de qualquer dos Poderes e de todos os entes federativos.",
+  "pegadinha": "Confundir o âmbito de aplicação da lei (agentes do Executivo federal) com o alcance da proibição de intermediar interesses privados (todos os Poderes e entes).",
+  "conhecimento": "É conflito de interesses o agente do Executivo federal atuar, mesmo informalmente, como intermediário de interesses privados perante órgãos ou entidades de qualquer Poder ou ente federativo (Lei 12.813/2013, arts. 5º, IV, e 10).",
+  "origem": "inedita"
+ },
+ {
   "id": "mn-adm-03-1-01",
   "materia": "adm-a",
   "aula": "adm-a-11",
@@ -5920,86 +6000,6 @@ export const FX_08: QuestaoCurso[] = [
   "explicacao": "Para o STF, a pequena propriedade continua impenhorável mesmo formada por mais de um terreno. Basta que sejam contínuos e que a área total seja menor que quatro módulos fiscais.",
   "pegadinha": "A existência de vários terrenos sugere propriedade maior.",
   "conhecimento": "Vários terrenos contínuos com menos de 4 módulos fiscais: impenhorabilidade mantida.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-1-19",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Propriedade, herança e propriedade intelectual",
-  "subassunto": "direito autoral",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar dos herdeiros no inciso XXVII.",
-  "enunciado": "O direito exclusivo do autor de utilizar, publicar ou reproduzir sua obra extingue-se com a morte, momento em que a obra passa ao domínio público.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O direito autoral é transmissível aos herdeiros pelo tempo que a lei fixar. Enquanto vive, o autor tem controle total. Só depois do prazo legal a obra cai em domínio público.",
-  "pegadinha": "A morte parece encerrar direitos pessoais.",
-  "conhecimento": "Direito autoral transmissível aos herdeiros pelo tempo da lei (CF, art. 5º, XXVII).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-1-20",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Propriedade, herança e propriedade intelectual",
-  "subassunto": "propriedade industrial",
-  "dificuldade": 5,
-  "raciocinio": "Ver o prazo do privilégio.",
-  "enunciado": "A Constituição assegura aos autores de inventos industriais privilégio temporário para sua utilização e protege as marcas e os nomes de empresas, tendo em vista o interesse social e o desenvolvimento tecnológico e econômico do País.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O inventor tem privilégio temporário, e não permanente. As marcas e os nomes de empresas também são protegidos. A finalidade é o interesse social e o desenvolvimento do País.",
-  "pegadinha": "O privilégio temporário parece pouco para o inventor.",
-  "conhecimento": "Inventos: privilégio temporário; marcas e nomes de empresas: proteção (CF, art. 5º, XXIX).",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-1-21",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Propriedade, herança e propriedade intelectual",
-  "subassunto": "isenção por lei estadual",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar que o direito autoral é garantia constitucional.",
-  "enunciado": "É válida lei estadual que isenta do pagamento de direitos autorais a execução de músicas em eventos sem fins lucrativos promovidos por entidades beneficentes.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 1,
-  "ordemFixa": true,
-  "explicacao": "O STF julgou inconstitucional esse tipo de lei estadual. O direito autoral é protegido pela Constituição. A finalidade beneficente do evento não basta para afastar o pagamento.",
-  "pegadinha": "A finalidade beneficente parece justificar a isenção.",
-  "conhecimento": "Lei estadual não pode isentar de direitos autorais eventos sem fins lucrativos.",
-  "origem": "inedita"
- },
- {
-  "id": "mn-con-02-1-22",
-  "materia": "con",
-  "aula": "con-03",
-  "topico": "Propriedade, herança e propriedade intelectual",
-  "subassunto": "imagem e voz",
-  "dificuldade": 5,
-  "raciocinio": "Lembrar o texto do inciso XXVIII.",
-  "enunciado": "A Constituição assegura, nos termos da lei, a proteção às participações individuais em obras coletivas e à reprodução da imagem e da voz humanas, inclusive nas atividades desportivas.",
-  "alternativas": [
-   "Certo",
-   "Errado"
-  ],
-  "correta": 0,
-  "ordemFixa": true,
-  "explicacao": "O inciso XXVIII protege quem participa de obras coletivas. Protege também a imagem e a voz, até nas atividades esportivas. A forma dessa proteção fica para a lei.",
-  "pegadinha": "A menção ao esporte parece detalhe inventado.",
-  "conhecimento": "Imagem e voz protegidas, inclusive nas atividades desportivas (CF, art. 5º, XXVIII, a).",
   "origem": "inedita"
  }
 ];
