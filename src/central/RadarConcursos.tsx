@@ -5,6 +5,7 @@ import inssLogo from "../assets/inss-logo.png";
 import msBrasao from "../assets/ms-brasao.png";
 import paranaBrasao from "../assets/parana-brasao.png";
 import pcamBrasao from "../assets/pcam-brasao.png";
+import pcprBrasao from "../assets/pcpr-brasao.png";
 import pfBrasao from "../assets/pf-brasao.png";
 import ppfBrasao from "../assets/ppf-brasao.png";
 import prfBrasao from "../assets/prf-brasao.png";
@@ -30,7 +31,7 @@ import {
 
 /**
  * Brasão de cada instituição (Wikimedia Commons, domínio público ou CC0). Sem emblema próprio achado: a PPPR usa o
- * brasão do Paraná, a PPMS o de Mato Grosso do Sul e o TRT as Armas Nacionais (como a Justiça do Trabalho).
+ * brasão do Paraná, a PPMS o de Mato Grosso do Sul, a Polícia Científica o do Paraná e o TRT e o TRF as Armas Nacionais (como a Justiça da União).
  */
 const BRASAO: Record<string, string> = {
   pppr: paranaBrasao,
@@ -38,12 +39,15 @@ const BRASAO: Record<string, string> = {
   ppms: msBrasao,
   ppf: ppfBrasao,
   pf: pfBrasao,
+  pcpr: pcprBrasao,
   trtpr: armasNacionais,
+  trf4: armasNacionais,
   inss: inssLogo,
   bb: bbLogo,
   prfadm: prfBrasao,
   pfadm: pfBrasao,
   pcam: pcamBrasao,
+  pcipr: paranaBrasao,
   receita: receitaLogo,
 };
 

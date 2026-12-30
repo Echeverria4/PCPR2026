@@ -230,6 +230,52 @@
       "mudou": "2026-12-28"
     },
     {
+      "id": "pcpr",
+      "curto": "PCPR",
+      "nome": "Polícia Civil do Paraná · Investigador, Papiloscopista e Delegado",
+      "bloco": "alta",
+      "fase": "pedido",
+      "situacao": "O concurso de 2026 (FGV, cadastro de reserva) ainda está em andamento. Para 2027, o Conselho Superior da PCPR pediu 660 contratações, que ainda dependem do orçamento do Estado e da autorização do governador.",
+      "previsao": "Nomeações dos 660: último trimestre de 2027 (previsão da própria PCPR)",
+      "detalhes": [
+        "Pedido de 2027: 500 Agentes (o cargo de investigador), 80 Delegados e 80 Papiloscopistas",
+        "Delegado só no interior; Agente e Papiloscopista, 80% no interior",
+        "Resultado definitivo da objetiva de 2026: 27/11/2026; discursiva de Delegado: 20/12/2026",
+        "Ainda sem datas do teste físico e da investigação social"
+      ],
+      "prf": "Português, RLM, Informática, Constitucional, Administrativo, Penal, Processo Penal, DH e leis penais vêm da PRF 2. Fora dela: leis do Estado e as matérias próprias de cada cargo.",
+      "busca": "concurso PCPR Polícia Civil Paraná",
+      "marcas": [
+        "pcpr",
+        "pc pr",
+        "polícia civil do paraná",
+        "polícia civil paraná",
+        "polícia civil pr",
+        "polícia civil do pr"
+      ],
+      "noticias": [
+        {
+          "quando": "dez/2026",
+          "texto": "A FGV aplicou em 20/12/2026 a prova discursiva de Delegado do concurso de 2026. As próximas etapas ainda não têm data.",
+          "fonte": "FGV Conhecimento",
+          "url": "https://conhecimento.fgv.br/concursos/pcpr26"
+        },
+        {
+          "quando": "05/08/2026",
+          "texto": "As nomeações dos 660 pedidos devem sair no último trimestre de 2027. As vagas de Delegado são só para o interior; as de Agente e Papiloscopista, 80% no interior.",
+          "fonte": "Folha de Londrina",
+          "url": "https://www.folhadelondrina.com.br/geral/concurso-da-pcpr-oferta-660-vagas-com-nomeacao-em-2027-3316517e.html"
+        },
+        {
+          "quando": "04/08/2026",
+          "texto": "O Conselho Superior da PCPR pediu, por unanimidade, verba no orçamento de 2027 para 660 contratações: 500 Agentes, 80 Delegados e 80 Papiloscopistas.",
+          "fonte": "Focus Concursos",
+          "url": "https://noticias.focusconcursos.com.br/noticias/concurso-pcpr-conselho-pede-660-contratacoes-em-2027"
+        }
+      ],
+      "mudou": "2026-12-29"
+    },
+    {
       "id": "trtpr",
       "curto": "TRT-PR",
       "nome": "TRT do Paraná · Analista de TI",
@@ -261,6 +307,46 @@
           "url": "https://folha.qconcursos.com/n/concurso-trt-pr-2027-grupo-de-trabalho-formado"
         }
       ]
+    },
+    {
+      "id": "trf4",
+      "curto": "TRF-4",
+      "nome": "TRF da 4ª Região · Analista e Técnico",
+      "bloco": "futuro",
+      "fase": "excedentes",
+      "situacao": "O concurso de 2025 (FCC) foi homologado em 2026 e ainda vale, com cadastro de reserva. Em 21/12/2026 o Congresso aprovou 214 cargos novos para o TRF-4, que agora dependem da sanção. Os aprovados de 2025 podem ser chamados antes de um edital novo.",
+      "previsao": "Edital novo: o orçamento federal prevê concursos em 2027 e 2030, sem data",
+      "detalhes": [
+        "Cargos novos: 125 de Analista e 89 de Técnico",
+        "Último edital: 2025, FCC, inclusive Analista de TI (sistemas, governança, segurança e suporte)",
+        "Salário inicial: cerca de R$ 16 mil (Analista) e R$ 9,8 mil (Técnico)",
+        "Cargo de TI casa com Engenharia de Software"
+      ],
+      "prf": "Português, RLM, Constitucional e Administrativo vêm da PRF 2. A parte de cada cargo (TI para Analista de TI) fica para depois.",
+      "busca": "concurso TRF4",
+      "marcas": [
+        "trf4",
+        "trf 4",
+        "trf 4a",
+        "trf da 4a",
+        "trf da 4a região",
+        "tribunal regional federal da 4a região"
+      ],
+      "noticias": [
+        {
+          "quando": "23/12/2026",
+          "texto": "O Congresso aprovou a criação de 1.594 cargos nos tribunais regionais federais; o TRF-4 fica com 214 (125 de Analista e 89 de Técnico). Falta a sanção.",
+          "fonte": "Ache Concursos",
+          "url": "https://www.acheconcursos.com.br/noticias/congresso-aprova-e-trf-s-podem-abrir-1-5-mil-vagas-para-concursos-em-2027-95570"
+        },
+        {
+          "quando": "02/03/2026",
+          "texto": "Saiu a homologação do concurso de 2025 para Técnico e Analista, com cadastro de reserva.",
+          "fonte": "Ache Concursos",
+          "url": "https://www.acheconcursos.com.br/noticias/concurso-trf-4-tem-resultado-homologado-para-tecnicos-e-analistas-88347"
+        }
+      ],
+      "mudou": "2026-12-29"
     },
     {
       "id": "inss",
@@ -451,6 +537,44 @@
         }
       ],
       "mudou": "2026-12-28"
+    },
+    {
+      "id": "pcipr",
+      "curto": "PCP-PR",
+      "nome": "Polícia Científica do Paraná · Perito Oficial Criminal",
+      "bloco": "passivo",
+      "fase": "planejamento",
+      "situacao": "O concurso de 2024 (IBFC) vale até junho de 2027 e teve vagas ampliadas em 2026. Há notícia, ainda sem documento oficial conferido, de que a Segurança Pública planeja contratar a banca do próximo concurso em agosto de 2027.",
+      "previsao": "Concurso novo: depois de junho de 2027 (estimativa); cargos e vagas não definidos",
+      "detalhes": [
+        "Último edital: 2024, IBFC, Perito Oficial Criminal em 13 áreas",
+        "Exige curso superior na área escolhida; cada área tem vagas próprias",
+        "Prova: 80 questões de A a E (40 gerais e 40 da área) + discursiva",
+        "Salário: R$ 14.761,55 (20 h) ou R$ 21.087,93 (40 h)"
+      ],
+      "prf": "A parte geral da prova (40 das 80 questões) pode aproveitar matérias da PRF 2. A parte da área (as outras 40) é da formação de cada perito.",
+      "busca": "concurso Polícia Científica Paraná",
+      "marcas": [
+        "polícia científica do paraná",
+        "polícia científica paraná",
+        "polícia científica pr",
+        "polícia científica do pr"
+      ],
+      "noticias": [
+        {
+          "quando": "30/03/2026",
+          "texto": "Edital oficial ampliou as vagas de Perito Oficial Criminal do concurso de 2024; as convocações seguiram ao longo de 2026.",
+          "fonte": "Polícia Científica do Paraná",
+          "url": "https://www.policiacientifica.pr.gov.br/sites/policia-cientifica/arquivos_restritos/files/documento/2026-03/edital_97_ampliacao_vagas_100_2026_2.pdf"
+        },
+        {
+          "quando": "",
+          "texto": "O concurso de 2024 está homologado e vale até junho de 2027, com possível prorrogação.",
+          "fonte": "Nova Concursos",
+          "url": "https://www.novaconcursos.com.br/portal/concursos/concurso-policia-cientifica-do-parana/"
+        }
+      ],
+      "mudou": "2026-12-29"
     },
     {
       "id": "receita",
