@@ -64,6 +64,15 @@ export interface Noticia {
   url: string;
 }
 
+/** Cargo do concurso com o salário inicial (do último edital ou da tabela em vigor) e, se houver, as vagas. */
+export interface CargoRadar {
+  cargo: string;
+  salario: string;
+  vagas?: string;
+  /** Requisito e outros detalhes curtos (escolaridade, jornada, auxílios). */
+  obs?: string;
+}
+
 export interface ConcursoRadar {
   id: string;
   curto: string;
@@ -73,6 +82,10 @@ export interface ConcursoRadar {
   situacao: string;
   previsao: string;
   detalhes?: string[];
+  /** Cargos e salários, abertos pelo botão "Cargos e salários" do cartão (pedido de 29/12/26). */
+  cargos?: CargoRadar[];
+  /** De onde vêm os valores (ex.: "Valores do edital de 2024."). */
+  cargosNota?: string;
   /** O quanto o estudo pela PRF Policial 2 serve. */
   prf: string;
   /** Termo da busca de notícias novas (Google Notícias). */

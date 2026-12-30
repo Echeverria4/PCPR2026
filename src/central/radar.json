@@ -15,6 +15,15 @@
         "O próximo deve pedir nível superior (ainda não confirmado)",
         "Prova do último: 75 questões de A a E"
       ],
+      "cargos": [
+        {
+          "cargo": "Policial Penal",
+          "salario": "R$ 4.548,97",
+          "vagas": "997 previstas no orçamento de 2027",
+          "obs": "nível médio e CNH B no último edital · 40 h por semana · + R$ 634,74 de auxílio-alimentação"
+        }
+      ],
+      "cargosNota": "Valores do edital de 2024. O próximo pode pedir nível superior e vir com salário novo.",
       "prf": "Português, RLM, Informática, Constitucional, Administrativo, Penal, Processo Penal, Direitos Humanos, leis penais e ECA vêm da PRF 2. Fora dela: Lei de Execução Penal, Direito Penitenciário e Criminologia.",
       "busca": "concurso Polícia Penal Paraná",
       "marcas": [
@@ -59,6 +68,15 @@
         "Último edital: 2021, 1.500 vagas, nível superior",
         "Prova: 120 itens de certo ou errado + discursiva"
       ],
+      "cargos": [
+        {
+          "cargo": "Policial Rodoviário Federal",
+          "salario": "R$ 12.253,84",
+          "vagas": "269 pedidas · a MP 1.405 criou 1.000 cargos",
+          "obs": "nível superior e CNH B · no topo da carreira, cerca de R$ 23 mil"
+        }
+      ],
+      "cargosNota": "Subsídio inicial em vigor desde maio de 2026; o edital usa a tabela do ano em que sair.",
       "prf": "É o curso que você estuda: serve por inteiro.",
       "busca": "concurso PRF policial rodoviário federal",
       "marcas": [
@@ -111,6 +129,15 @@
         "Último concurso: 2016, 438 vagas",
         "Último edital pedia nível superior e CNH B"
       ],
+      "cargos": [
+        {
+          "cargo": "Policial Penal",
+          "salario": "cerca de R$ 5.315",
+          "vagas": "1.000 pedidas",
+          "obs": "nível superior e CNH B no último edital · no topo, cerca de R$ 12,6 mil"
+        }
+      ],
+      "cargosNota": "Valor informado pela imprensa; conferir quando sair o edital.",
       "prf": "Mesmo tronco da PPPR: Português, Constitucional, Administrativo, Penal, Processo Penal e leis penais vêm da PRF 2. Fora dela: Lei de Execução Penal e leis do Estado.",
       "busca": "concurso Polícia Penal MS",
       "marcas": [
@@ -150,6 +177,21 @@
         "Salário inicial em 2026: R$ 9.100",
         "Prova: 120 itens de certo ou errado"
       ],
+      "cargos": [
+        {
+          "cargo": "Policial Penal Federal",
+          "salario": "R$ 9.100",
+          "vagas": "400 cargos criados pela MP 1.405",
+          "obs": "nível superior"
+        },
+        {
+          "cargo": "Especialista em Assistência à Execução Penal",
+          "salario": "a confirmar",
+          "vagas": "100 cargos criados pela MP 1.405",
+          "obs": "nível superior"
+        }
+      ],
+      "cargosNota": "Policial: salário inicial em 2026. Especialista: valor ainda não conferido. O edital usa a tabela do ano em que sair.",
       "prf": "Mesma banca e mesmo tipo de prova da PRF: o treino da PRF 2 serve direto. Fora dela: Execução Penal.",
       "busca": "concurso Polícia Penal Federal Senappen",
       "marcas": [
@@ -190,6 +232,35 @@
         "Último edital: 2025, 630 vagas de agente + 1.000 excedentes autorizados",
         "508 excedentes previstos para 2027"
       ],
+      "cargos": [
+        {
+          "cargo": "Agente de Polícia Federal",
+          "salario": "R$ 14.710,10",
+          "vagas": "290 cargos criados pela MP 1.405",
+          "obs": "nível superior em qualquer área e CNH B"
+        },
+        {
+          "cargo": "Escrivão de Polícia Federal",
+          "salario": "R$ 14.710,10",
+          "obs": "nível superior em qualquer área e CNH B"
+        },
+        {
+          "cargo": "Papiloscopista Policial Federal",
+          "salario": "R$ 14.710,10",
+          "obs": "nível superior em qualquer área e CNH B"
+        },
+        {
+          "cargo": "Delegado de Polícia Federal",
+          "salario": "R$ 27.831,70",
+          "obs": "Direito + 3 anos de atividade jurídica ou policial"
+        },
+        {
+          "cargo": "Perito Criminal Federal",
+          "salario": "R$ 27.831,70",
+          "obs": "nível superior na área de cada vaga"
+        }
+      ],
+      "cargosNota": "Subsídios iniciais em vigor desde maio de 2026.",
       "prf": "Português, Informática, Constitucional, Administrativo, Penal e Processo Penal vêm da PRF 2. Fora dela: Contabilidade e Estatística.",
       "busca": "concurso Polícia Federal agente",
       "marcas": [
@@ -242,6 +313,19 @@
         "Técnico e Analista pedem nível superior",
         "Cargo de TI casa com Engenharia de Software"
       ],
+      "cargos": [
+        {
+          "cargo": "Analista Judiciário (Tecnologia da Informação)",
+          "salario": "cerca de R$ 16 mil",
+          "obs": "nível superior em TI"
+        },
+        {
+          "cargo": "Técnico Judiciário",
+          "salario": "cerca de R$ 9,8 mil",
+          "obs": "nível superior"
+        }
+      ],
+      "cargosNota": "Básico + gratificação (GAJ) da tabela de julho de 2026, sem os auxílios. Cargos e vagas do próximo concurso ainda não foram definidos.",
       "prf": "Português, RLM, Constitucional e Administrativo vêm da PRF 2. A parte de TI, que pesa mais, fica para depois.",
       "busca": "concurso TRT 9 Paraná",
       "marcas": [
@@ -276,6 +360,21 @@
         "Salário inicial: cerca de R$ 16 mil (Analista) e R$ 9,8 mil (Técnico)",
         "Cargo de TI casa com Engenharia de Software"
       ],
+      "cargos": [
+        {
+          "cargo": "Analista Judiciário (inclusive TI)",
+          "salario": "cerca de R$ 16 mil",
+          "vagas": "125 cargos novos",
+          "obs": "nível superior; TI pede faculdade da área"
+        },
+        {
+          "cargo": "Técnico Judiciário",
+          "salario": "cerca de R$ 9,8 mil",
+          "vagas": "89 cargos novos",
+          "obs": "nível superior"
+        }
+      ],
+      "cargosNota": "Básico + gratificação (GAJ) da tabela de julho de 2026, sem os auxílios. Os cargos novos ainda dependem da sanção.",
       "prf": "Português, RLM, Constitucional e Administrativo vêm da PRF 2. A parte de cada cargo (TI para Analista de TI) fica para depois.",
       "busca": "concurso TRF4",
       "marcas": [
@@ -314,6 +413,19 @@
         "Último de nível médio: Técnico Judiciário, 2025 (AOCP)",
         "Engenheiro: 7 vagas, banca em escolha, prova provável em 2027"
       ],
+      "cargos": [
+        {
+          "cargo": "Técnico Judiciário",
+          "salario": "R$ 7.082,99",
+          "obs": "nível médio · 35 h por semana · + R$ 2.500 de auxílio-alimentação"
+        },
+        {
+          "cargo": "Analista Judiciário (área de TI)",
+          "salario": "a confirmar",
+          "obs": "nível superior em TI · sem edital recente; tabelas na internet citam básico perto de R$ 8,5 mil"
+        }
+      ],
+      "cargosNota": "Técnico: edital de 2025. O tribunal ainda não anunciou concurso de TI.",
       "prf": "Português, Constitucional e Administrativo vêm da PRF 2. A parte de TI fica para depois.",
       "busca": "concurso TJPR",
       "marcas": [
@@ -355,6 +467,15 @@
         "Exige faculdade de TI (ou de Exatas com pós em TI)",
         "Prova: Português, RLM, leis do MP-PR e TI + discursiva e títulos"
       ],
+      "cargos": [
+        {
+          "cargo": "Analista (Tecnologia da Informação)",
+          "salario": "R$ 16.479,42",
+          "vagas": "17 no edital de 2024",
+          "obs": "faculdade de TI, ou de Exatas com pós em TI"
+        }
+      ],
+      "cargosNota": "Valor do edital de 2024.",
       "prf": "Português e RLM vêm da PRF 2. A parte de TI, que pesa mais, fica para depois.",
       "busca": "concurso MPPR",
       "marcas": [
@@ -394,6 +515,20 @@
         "Último edital: 2023, Consulplan, 10 vagas no total",
         "Analista com formação em Informática: 1 vaga + cadastro"
       ],
+      "cargos": [
+        {
+          "cargo": "Analista (Informática)",
+          "salario": "R$ 6.361,57",
+          "vagas": "1 + cadastro",
+          "obs": "nível superior em Informática"
+        },
+        {
+          "cargo": "Técnico",
+          "salario": "R$ 4.058,25",
+          "obs": "nível médio"
+        }
+      ],
+      "cargosNota": "Valores do edital de 2023, já com a lei estadual de novembro de 2023.",
       "prf": "Português vem da PRF 2. A parte de TI, que pesa mais, fica para depois.",
       "busca": "concurso Defensoria Pública Paraná",
       "marcas": [
@@ -433,6 +568,21 @@
         "Último edital: 2024, Cebraspe",
         "Informática: 1 vaga + cadastro; exige faculdade de TI"
       ],
+      "cargos": [
+        {
+          "cargo": "Auditor de Controle Externo (Informática)",
+          "salario": "R$ 22.460,20",
+          "vagas": "1 + cadastro",
+          "obs": "faculdade de TI"
+        },
+        {
+          "cargo": "Auditor de Controle Externo (outras áreas)",
+          "salario": "R$ 22.460,20",
+          "vagas": "9 + cadastro",
+          "obs": "Jurídica, Contábil, Engenharia, Administrativa e Econômica"
+        }
+      ],
+      "cargosNota": "Valores do edital de 2024 (vencimento + verba de representação).",
       "prf": "Português, Constitucional e Administrativo vêm da PRF 2. A parte de TI e de controle externo fica para depois.",
       "busca": "concurso TCE-PR",
       "marcas": [
@@ -441,6 +591,17 @@
         "tce do paraná",
         "tribunal de contas do paraná",
         "tribunal de contas do estado do paraná"
+      ],
+      "exige": [
+        "auditor de controle",
+        "concurso tce",
+        "concurso do tce",
+        "concurso do tribunal de contas",
+        "concurso publico do tce",
+        "concurso publico tce",
+        "informatica",
+        " ti ",
+        "tecnologia da informacao"
       ],
       "noticias": [
         {
@@ -460,6 +621,21 @@
       "fase": "pedido",
       "situacao": "O INSS reforçou o pedido de 10 mil vagas (8.501 de técnico e 1.499 de analista) e pede ao menos 2 mil se o total não passar.",
       "previsao": "Sinalizado para 2027; sem autorização",
+      "cargos": [
+        {
+          "cargo": "Técnico do Seguro Social",
+          "salario": "cerca de R$ 6 mil a R$ 6,4 mil",
+          "vagas": "8.501 pedidas",
+          "obs": "nível médio"
+        },
+        {
+          "cargo": "Analista do Seguro Social",
+          "salario": "cerca de R$ 9,2 mil a R$ 9,9 mil",
+          "vagas": "1.499 pedidas",
+          "obs": "nível superior"
+        }
+      ],
+      "cargosNota": "O valor muda com a gratificação de desempenho; conferir quando sair o edital.",
       "prf": "Português, RLM, Informática, Constitucional e Administrativo vêm da PRF 2. Fora dela: Direito Previdenciário.",
       "busca": "concurso INSS",
       "marcas": [
@@ -503,6 +679,19 @@
       "detalhes": [
         "Cargo esperado: Escriturário (nível médio)"
       ],
+      "cargos": [
+        {
+          "cargo": "Escriturário · Agente Comercial",
+          "salario": "R$ 4.314,69",
+          "obs": "nível médio · 30 h por semana"
+        },
+        {
+          "cargo": "Escriturário · Agente de Tecnologia",
+          "salario": "R$ 4.314,69",
+          "obs": "nível médio · 30 h por semana"
+        }
+      ],
+      "cargosNota": "Salário de janeiro de 2026 depois dos 90 primeiros dias (antes, R$ 4.189,05). Com alimentação e cesta, cerca de R$ 6,4 mil por mês.",
       "prf": "Português, Matemática e Informática ajudam. O resto é da área de banco: Conhecimentos Bancários, Vendas e Matemática Financeira.",
       "busca": "concurso Banco do Brasil",
       "marcas": [
@@ -538,6 +727,15 @@
       "fase": "pedido",
       "situacao": "A PRF pediu 264 vagas de agente administrativo, de nível médio. O órgão avalia participar do próximo Concurso Nacional Unificado ou realizar uma seleção própria.",
       "previsao": "2027, sem autorização",
+      "cargos": [
+        {
+          "cargo": "Agente Administrativo",
+          "salario": "cerca de R$ 5.562",
+          "vagas": "264 pedidas",
+          "obs": "nível médio · + R$ 1.000 de auxílio-alimentação"
+        }
+      ],
+      "cargosNota": "Valor citado no pedido de autorização, com a gratificação cheia.",
       "prf": "Português, RLM, Informática, Constitucional e Administrativo vêm da PRF 2.",
       "busca": "concurso PRF agente administrativo",
       "marcas": [
@@ -570,6 +768,14 @@
       "fase": "excedentes",
       "situacao": "O concurso de 2025 vale até out/2027. A PF pediu para chamar mais 341 excedentes e pretende pedir um concurso novo em 2027.",
       "previsao": "Edital novo só depois da validade atual (intenção, sem pedido aprovado)",
+      "cargos": [
+        {
+          "cargo": "Agente Administrativo",
+          "salario": "cerca de R$ 6.717",
+          "obs": "nível médio · básico + gratificação · + R$ 1.000 de auxílio-alimentação"
+        }
+      ],
+      "cargosNota": "Valores do concurso de 2025; o próximo edital usa a tabela do ano em que sair.",
       "prf": "Português, Informática, Constitucional e Administrativo vêm da PRF 2.",
       "busca": "concurso PF administrativo",
       "marcas": [
@@ -611,6 +817,33 @@
         "Último edital: 2021, 362 vagas, FGV",
         "Longe de casa: viagens caras em cada etapa"
       ],
+      "cargos": [
+        {
+          "cargo": "Delegado de Polícia",
+          "salario": "R$ 20.449,05",
+          "vagas": "62 em 2021",
+          "obs": "Direito"
+        },
+        {
+          "cargo": "Perito (Criminal, Legista e Odontolegista)",
+          "salario": "R$ 16.237,85",
+          "vagas": "38 em 2021",
+          "obs": "nível superior na área"
+        },
+        {
+          "cargo": "Escrivão de Polícia",
+          "salario": "R$ 11.281,26 a R$ 12.948,78",
+          "vagas": "62 em 2021",
+          "obs": "nível superior"
+        },
+        {
+          "cargo": "Investigador de Polícia",
+          "salario": "R$ 11.281,26 a R$ 12.948,78",
+          "vagas": "200 em 2021",
+          "obs": "nível superior"
+        }
+      ],
+      "cargosNota": "Valores do edital de 2021 (FGV); as fontes divergem para Escrivão e Investigador. O próximo terá tabela nova.",
       "prf": "Constitucional, Administrativo, Penal, Processo Penal e leis penais vêm da PRF 2. Fora dela: leis do Estado.",
       "busca": "concurso Polícia Civil Amazonas",
       "marcas": [
@@ -656,6 +889,14 @@
         "Prova: 80 questões de A a E (40 gerais e 40 da área) + discursiva",
         "Salário: R$ 14.761,55 (20 h) ou R$ 21.087,93 (40 h)"
       ],
+      "cargos": [
+        {
+          "cargo": "Perito Oficial Criminal",
+          "salario": "R$ 14.761,55 (20 h) ou R$ 21.087,93 (40 h)",
+          "obs": "nível superior na área escolhida · 13 áreas"
+        }
+      ],
+      "cargosNota": "Valores do edital de 2024.",
       "prf": "A parte geral da prova (40 das 80 questões) pode aproveitar matérias da PRF 2. A parte da área (as outras 40) é da formação de cada perito.",
       "busca": "concurso Polícia Científica Paraná",
       "marcas": [
@@ -688,6 +929,21 @@
       "fase": "edital",
       "situacao": "O edital saiu em 18/12/2026 (FGV): 146 vagas, 30 de auditor-fiscal e 116 de analista-tributário. Fica para depois da posse.",
       "previsao": "Inscrições de 21/12/2026 a 04/02/2027; prova em 21/03/2027",
+      "cargos": [
+        {
+          "cargo": "Auditor-Fiscal da Receita Federal",
+          "salario": "R$ 22.921,71",
+          "vagas": "30",
+          "obs": "nível superior em qualquer área"
+        },
+        {
+          "cargo": "Analista-Tributário",
+          "salario": "R$ 12.735,99",
+          "vagas": "116",
+          "obs": "nível superior em qualquer área"
+        }
+      ],
+      "cargosNota": "Edital de 18/12/2026 (FGV); fora o auxílio-alimentação.",
       "prf": "Pouco aproveitamento: a prova é da área fiscal (Tributário, Contabilidade e Auditoria).",
       "busca": "concurso Receita Federal",
       "marcas": [
@@ -729,6 +985,15 @@
         "+100 vagas pelo Edital 102/2026",
         "Salário inicial: R$ 16.953,96"
       ],
+      "cargos": [
+        {
+          "cargo": "Auditor Fiscal da Receita Estadual",
+          "salario": "R$ 16.953,96",
+          "vagas": "50 + 100 da ampliação",
+          "obs": "nível superior"
+        }
+      ],
+      "cargosNota": "Valor do edital de 2025.",
       "prf": "Pouco aproveitamento: a prova é da área fiscal (Tributário, Contabilidade e Auditoria).",
       "busca": "concurso Sefa PR auditor fiscal",
       "marcas": [

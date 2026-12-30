@@ -18,6 +18,7 @@ import {
   RADAR_CONFERIDO,
   linkNoticias,
   textoConferido,
+  type CargoRadar,
   type ConcursoRadar,
   type Noticia,
 } from "./radar";
@@ -190,6 +191,7 @@ function Cartao({ c, destaque, manchetes }: { c: ConcursoRadar; destaque: boolea
       </div>
       <p className="cq-previsao">{c.previsao}</p>
       <p className="rd-situacao">{c.situacao}</p>
+      {c.cargos && c.cargos.length > 0 && <Cargos lista={c.cargos} nota={c.cargosNota} />}
       {destaque ? (
         <>
           <Noticias lista={c.noticias} />
@@ -216,6 +218,36 @@ function Cartao({ c, destaque, manchetes }: { c: ConcursoRadar; destaque: boolea
         </a>
       </p>
     </section>
+  );
+}
+
+/** Botão que abre os cargos do concurso com o salário inicial, as vagas e o requisito de cada um. */
+function Cargos({ lista, nota }: { lista: CargoRadar[]; nota?: string }) {
+  return (
+    <details className="rd-cargos">
+      <summary>
+        <Emoji e="💼" /> Cargos e salários
+        <span className="rd-cargos-qtd">
+          {lista.length} {lista.length === 1 ? "cargo" : "cargos"}
+        </span>
+      </summary>
+      <ul className="rd-cargos-lista">
+        {lista.map((g) => (
+          <li key={g.cargo}>
+            <span className="rd-cargo-nome">{g.cargo}</span>
+            <span className="rd-cargo-sal">{g.salario}</span>
+            {(g.vagas || g.obs) && (
+              <span className="rd-cargo-obs">
+                {g.vagas && <strong>Vagas: {g.vagas}</strong>}
+                {g.vagas && g.obs && " · "}
+                {g.obs}
+              </span>
+            )}
+          </li>
+        ))}
+      </ul>
+      {nota && <p className="rd-cargos-nota">{nota}</p>}
+    </details>
   );
 }
 
