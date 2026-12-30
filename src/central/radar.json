@@ -303,6 +303,156 @@
       "mudou": "2026-12-29"
     },
     {
+      "id": "tjpr",
+      "curto": "TJ-PR",
+      "nome": "TJ do Paraná · cargos de TI",
+      "bloco": "futuro",
+      "fase": "excedentes",
+      "situacao": "Não há concurso de TI aberto nem anunciado. O tribunal faz concursos separados por cargo: o de Contador teve prova em 18/10/2026 e o de Engenheiro está escolhendo a banca.",
+      "previsao": "Concurso de TI: sem previsão",
+      "detalhes": [
+        "Último de nível médio: Técnico Judiciário, 2025 (AOCP)",
+        "Engenheiro: 7 vagas, banca em escolha, prova provável em 2027"
+      ],
+      "prf": "Português, Constitucional e Administrativo vêm da PRF 2. A parte de TI fica para depois.",
+      "busca": "concurso TJPR",
+      "marcas": [
+        "tjpr",
+        "tj pr",
+        "tj do paraná",
+        "tribunal de justiça do paraná",
+        "tribunal de justiça do pr"
+      ],
+      "exige": [
+        "servidor",
+        "analista",
+        "tecnico",
+        "tecnologia",
+        "informatica",
+        " ti "
+      ],
+      "noticias": [
+        {
+          "quando": "nov/2026",
+          "texto": "O tribunal retomou a escolha da banca do concurso de Engenheiro (7 vagas); a prova deve ficar para 2027.",
+          "fonte": "Folha Qconcursos",
+          "url": "https://folha.qconcursos.com/n/concurso-tj-pr-2026-retomada-escolha-da-banca-engenheiros"
+        }
+      ],
+      "mudou": "2026-12-29"
+    },
+    {
+      "id": "mppr",
+      "curto": "MP-PR",
+      "nome": "MP do Paraná · Analista de TI",
+      "bloco": "futuro",
+      "fase": "excedentes",
+      "situacao": "O concurso de servidores de 2024 ainda vale (2 anos depois do resultado, prorrogável) e segue chamando Analistas de TI. Não há concurso novo anunciado.",
+      "previsao": "Edital novo: sem previsão; depende do fim da validade do de 2024",
+      "detalhes": [
+        "Último edital: 2024, Analista de TI com 17 vagas (13 ampla, 3 afro, 1 PcD)",
+        "Salário inicial: R$ 16.479,42 (edital de 2024)",
+        "Exige faculdade de TI (ou de Exatas com pós em TI)",
+        "Prova: Português, RLM, leis do MP-PR e TI + discursiva e títulos"
+      ],
+      "prf": "Português e RLM vêm da PRF 2. A parte de TI, que pesa mais, fica para depois.",
+      "busca": "concurso MPPR",
+      "marcas": [
+        "mppr",
+        "mp pr",
+        "mp do paraná",
+        "ministério público do paraná",
+        "ministério público do pr"
+      ],
+      "exige": [
+        "servidor",
+        "analista",
+        "tecnico",
+        "tecnologia",
+        "informatica",
+        " ti "
+      ],
+      "noticias": [
+        {
+          "quando": "2026",
+          "texto": "A página oficial do concurso de 2024 segue publicando convocações e nomeações de Analistas de TI.",
+          "fonte": "Ministério Público do Paraná",
+          "url": "https://mppr.mp.br/Pagina/Concurso-Servidores-2024"
+        }
+      ],
+      "mudou": "2026-12-29"
+    },
+    {
+      "id": "dpepr",
+      "curto": "DPE-PR",
+      "nome": "Defensoria Pública do Paraná · Analista (Informática)",
+      "bloco": "futuro",
+      "fase": "excedentes",
+      "situacao": "O concurso de servidores de 2023 (Consulplan) teve a validade prorrogada em 21/09/2026 e segue nomeando aprovados. Teve só 1 vaga de Analista de Informática. Não há concurso novo anunciado.",
+      "previsao": "Edital novo: sem previsão",
+      "detalhes": [
+        "Último edital: 2023, Consulplan, 10 vagas no total",
+        "Analista com formação em Informática: 1 vaga + cadastro"
+      ],
+      "prf": "Português vem da PRF 2. A parte de TI, que pesa mais, fica para depois.",
+      "busca": "concurso Defensoria Pública Paraná",
+      "marcas": [
+        "dpe pr",
+        "dpepr",
+        "defensoria pública do paraná",
+        "defensoria pública do pr",
+        "defensoria do paraná"
+      ],
+      "exige": [
+        "servidor",
+        "analista",
+        "tecnico",
+        "tecnologia",
+        "informatica",
+        " ti "
+      ],
+      "noticias": [
+        {
+          "quando": "21/09/2026",
+          "texto": "Portaria da Defensoria prorrogou a validade do concurso de servidores de 2023.",
+          "fonte": "Defensoria Pública do Paraná",
+          "url": "https://www.defensoriapublica.pr.def.br/Pagina/III-Concurso-Servidores"
+        }
+      ],
+      "mudou": "2026-12-29"
+    },
+    {
+      "id": "tcepr",
+      "curto": "TCE-PR",
+      "nome": "TCE do Paraná · Auditor de Controle Externo (Informática)",
+      "bloco": "futuro",
+      "fase": "excedentes",
+      "situacao": "O concurso de 2024 (Cebraspe) foi homologado em dezembro de 2024 e vale 2 anos, prorrogável uma vez. Três auditores da área de Informática já tomaram posse. Não há concurso novo anunciado.",
+      "previsao": "Edital novo: sem previsão; depende da prorrogação do de 2024",
+      "detalhes": [
+        "Último edital: 2024, Cebraspe",
+        "Informática: 1 vaga + cadastro; exige faculdade de TI"
+      ],
+      "prf": "Português, Constitucional e Administrativo vêm da PRF 2. A parte de TI e de controle externo fica para depois.",
+      "busca": "concurso TCE-PR",
+      "marcas": [
+        "tce pr",
+        "tcepr",
+        "tce do paraná",
+        "tribunal de contas do paraná",
+        "tribunal de contas do estado do paraná"
+      ],
+      "noticias": [
+        {
+          "quando": "dez/2024",
+          "texto": "O tribunal homologou o resultado final do concurso de Auditor de Controle Externo de 2024.",
+          "fonte": "Direção Concursos",
+          "url": "https://www.direcaoconcursos.com.br/noticias/concurso-tce-pr-homologado"
+        }
+      ],
+      "mudou": "2026-12-29"
+    },
+    {
       "id": "inss",
       "curto": "INSS",
       "nome": "INSS",
@@ -562,6 +712,45 @@
           "texto": "Publicado o edital com 146 vagas e salário de até R$ 22,9 mil.",
           "fonte": "Focus Concursos",
           "url": "https://noticias.focusconcursos.com.br/noticias/receita-federal-publicado-edital-com-146-vagas-e-salarios-de-ate-rs-229-mil"
+        }
+      ],
+      "mudou": "2026-12-29"
+    },
+    {
+      "id": "sefazpr",
+      "curto": "SEFAZ-PR",
+      "nome": "Fazenda do Paraná · Auditor Fiscal da Receita Estadual",
+      "bloco": "depois",
+      "fase": "excedentes",
+      "situacao": "O concurso de 2025 (FGV) teve as vagas ampliadas em abril de 2026 e já nomeou bem mais que as 50 vagas iniciais. Deve valer até outubro de 2027; não há concurso novo previsto. Fica para depois da posse.",
+      "previsao": "Edital novo: só depois de outubro de 2027, se houver necessidade (estimativa)",
+      "detalhes": [
+        "Último edital: 2025, FGV, 50 vagas + cadastro",
+        "+100 vagas pelo Edital 102/2026",
+        "Salário inicial: R$ 16.953,96"
+      ],
+      "prf": "Pouco aproveitamento: a prova é da área fiscal (Tributário, Contabilidade e Auditoria).",
+      "busca": "concurso Sefa PR auditor fiscal",
+      "marcas": [
+        "sefaz pr",
+        "sefa pr",
+        "sefazpr",
+        "receita estadual do paraná",
+        "receita estadual do pr",
+        "auditor fiscal do paraná"
+      ],
+      "noticias": [
+        {
+          "quando": "abr/2026",
+          "texto": "Edital 102/2026 ampliou as vagas de Auditor Fiscal do concurso de 2025.",
+          "fonte": "FGV Conhecimento",
+          "url": "https://conhecimento.fgv.br/concursos/seappr25"
+        },
+        {
+          "quando": "15/01/2026",
+          "texto": "O Estado deu posse a 100 auditores fiscais aprovados no concurso de 2025.",
+          "fonte": "Diário do Sudoeste",
+          "url": "https://diariodosudoeste.com.br/parana-empossa-100-auditores-fiscais/"
         }
       ],
       "mudou": "2026-12-29"

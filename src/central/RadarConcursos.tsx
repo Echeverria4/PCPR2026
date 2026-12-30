@@ -30,7 +30,7 @@ import {
 
 /**
  * Brasão de cada instituição (Wikimedia Commons, domínio público ou CC0). Sem emblema próprio achado: a PPPR usa o
- * brasão do Paraná, a PPMS o de Mato Grosso do Sul, a Polícia Científica o do Paraná e o TRT e o TRF as Armas Nacionais (como a Justiça da União).
+ * brasão do Paraná, a PPMS o de Mato Grosso do Sul, a Polícia Científica e os órgãos do Paraná (TJ, MP, DPE, TCE e Fazenda) o do Paraná e o TRT e o TRF as Armas Nacionais (como a Justiça da União).
  */
 const BRASAO: Record<string, string> = {
   pppr: paranaBrasao,
@@ -47,6 +47,11 @@ const BRASAO: Record<string, string> = {
   pcam: pcamBrasao,
   pcipr: paranaBrasao,
   receita: receitaLogo,
+  tjpr: paranaBrasao,
+  mppr: paranaBrasao,
+  dpepr: paranaBrasao,
+  tcepr: paranaBrasao,
+  sefazpr: paranaBrasao,
 };
 
 /** Manchete vinda de /api/noticias: título, site, data (ISO) e link. */

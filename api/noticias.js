@@ -11,7 +11,7 @@
 
 export const config = { runtime: "edge", regions: ["gru1"] };
 
-const MAX_BUSCAS = 20;
+const MAX_BUSCAS = 30;
 const MAX_TAM = 80;
 const POR_BUSCA = 15;
 
