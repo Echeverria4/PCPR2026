@@ -230,52 +230,6 @@
       "mudou": "2026-12-28"
     },
     {
-      "id": "pcpr",
-      "curto": "PCPR",
-      "nome": "Polícia Civil do Paraná · Investigador, Papiloscopista e Delegado",
-      "bloco": "alta",
-      "fase": "pedido",
-      "situacao": "O concurso de 2026 (FGV, cadastro de reserva) ainda está em andamento. Para 2027, o Conselho Superior da PCPR pediu 660 contratações, que ainda dependem do orçamento do Estado e da autorização do governador.",
-      "previsao": "Nomeações dos 660: último trimestre de 2027 (previsão da própria PCPR)",
-      "detalhes": [
-        "Pedido de 2027: 500 Agentes (o cargo de investigador), 80 Delegados e 80 Papiloscopistas",
-        "Delegado só no interior; Agente e Papiloscopista, 80% no interior",
-        "Resultado definitivo da objetiva de 2026: 27/11/2026; discursiva de Delegado: 20/12/2026",
-        "Ainda sem datas do teste físico e da investigação social"
-      ],
-      "prf": "Português, RLM, Informática, Constitucional, Administrativo, Penal, Processo Penal, DH e leis penais vêm da PRF 2. Fora dela: leis do Estado e as matérias próprias de cada cargo.",
-      "busca": "concurso PCPR Polícia Civil Paraná",
-      "marcas": [
-        "pcpr",
-        "pc pr",
-        "polícia civil do paraná",
-        "polícia civil paraná",
-        "polícia civil pr",
-        "polícia civil do pr"
-      ],
-      "noticias": [
-        {
-          "quando": "dez/2026",
-          "texto": "A FGV aplicou em 20/12/2026 a prova discursiva de Delegado do concurso de 2026. As próximas etapas ainda não têm data.",
-          "fonte": "FGV Conhecimento",
-          "url": "https://conhecimento.fgv.br/concursos/pcpr26"
-        },
-        {
-          "quando": "05/08/2026",
-          "texto": "As nomeações dos 660 pedidos devem sair no último trimestre de 2027. As vagas de Delegado são só para o interior; as de Agente e Papiloscopista, 80% no interior.",
-          "fonte": "Folha de Londrina",
-          "url": "https://www.folhadelondrina.com.br/geral/concurso-da-pcpr-oferta-660-vagas-com-nomeacao-em-2027-3316517e.html"
-        },
-        {
-          "quando": "04/08/2026",
-          "texto": "O Conselho Superior da PCPR pediu, por unanimidade, verba no orçamento de 2027 para 660 contratações: 500 Agentes, 80 Delegados e 80 Papiloscopistas.",
-          "fonte": "Focus Concursos",
-          "url": "https://noticias.focusconcursos.com.br/noticias/concurso-pcpr-conselho-pede-660-contratacoes-em-2027"
-        }
-      ],
-      "mudou": "2026-12-29"
-    },
-    {
       "id": "trtpr",
       "curto": "TRT-PR",
       "nome": "TRT do Paraná · Analista de TI",

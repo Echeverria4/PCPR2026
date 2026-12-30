@@ -5,7 +5,6 @@ import inssLogo from "../assets/inss-logo.png";
 import msBrasao from "../assets/ms-brasao.png";
 import paranaBrasao from "../assets/parana-brasao.png";
 import pcamBrasao from "../assets/pcam-brasao.png";
-import pcprBrasao from "../assets/pcpr-brasao.png";
 import pfBrasao from "../assets/pf-brasao.png";
 import ppfBrasao from "../assets/ppf-brasao.png";
 import prfBrasao from "../assets/prf-brasao.png";
@@ -39,7 +38,6 @@ const BRASAO: Record<string, string> = {
   ppms: msBrasao,
   ppf: ppfBrasao,
   pf: pfBrasao,
-  pcpr: pcprBrasao,
   trtpr: armasNacionais,
   trf4: armasNacionais,
   inss: inssLogo,
