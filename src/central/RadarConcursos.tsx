@@ -14,11 +14,13 @@ import {
   BLOCOS,
   FASES,
   RADAR,
+  RADAR_OCULTOS,
   RADAR_ATUALIZADO,
   RADAR_CONFERIDO,
   linkNoticias,
   textoConferido,
   type CargoRadar,
+  type MateriaRadar,
   type ConcursoRadar,
   type Noticia,
 } from "./radar";
@@ -132,6 +134,12 @@ export default function RadarConcursos() {
           )}
           Última mudança: <b>{RADAR_ATUALIZADO}</b>
         </p>
+        {RADAR_OCULTOS.length > 0 && (
+          <p className="rd-ocultos">
+            <Emoji e="📅" /> Escondidos até sair concurso novo: {RADAR_OCULTOS.map((c) => c.curto).join(", ")}. O
+            sistema continua conferindo e o cartão volta sozinho.
+          </p>
+        )}
       </section>
 
       {BLOCOS.map((b) => {
@@ -192,6 +200,7 @@ function Cartao({ c, destaque, manchetes }: { c: ConcursoRadar; destaque: boolea
       <p className="cq-previsao">{c.previsao}</p>
       <p className="rd-situacao">{c.situacao}</p>
       {c.cargos && c.cargos.length > 0 && <Cargos lista={c.cargos} nota={c.cargosNota} />}
+      {c.materias && c.materias.length > 0 && <Materias grupos={c.materias} nota={c.materiasNota} />}
       {destaque ? (
         <>
           <Noticias lista={c.noticias} />
@@ -246,6 +255,44 @@ function Cargos({ lista, nota }: { lista: CargoRadar[]; nota?: string }) {
           </li>
         ))}
       </ul>
+      {nota && <p className="rd-cargos-nota">{nota}</p>}
+    </details>
+  );
+}
+
+/** Quantas matérias diferentes a prova objetiva tem (sem repetir as que aparecem em mais de um cargo). */
+function contarMaterias(grupos: MateriaRadar[]): number {
+  const nomes = new Set<string>();
+  for (const g of grupos) {
+    if (g.extra) continue;
+    for (const item of g.itens) nomes.add(item.replace(/\s*\([^)]*\)\s*$/, "").toLowerCase());
+  }
+  return nomes.size;
+}
+
+/** Botão que abre as matérias da prova do último edital, grupo por grupo. */
+function Materias({ grupos, nota }: { grupos: MateriaRadar[]; nota?: string }) {
+  const qtd = contarMaterias(grupos);
+  return (
+    <details className="rd-cargos rd-materias">
+      <summary>
+        <Emoji e="📚" /> Matérias da prova
+        <span className="rd-cargos-qtd">
+          {qtd} {qtd === 1 ? "matéria" : "matérias"}
+        </span>
+      </summary>
+      <div className="rd-materias-grupos">
+        {grupos.map((g) => (
+          <section key={g.grupo} className={g.extra ? "rd-materias-grupo rd-materias-extra" : "rd-materias-grupo"}>
+            <h4>{g.grupo}</h4>
+            <ul className="rd-materias-itens">
+              {g.itens.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
       {nota && <p className="rd-cargos-nota">{nota}</p>}
     </details>
   );

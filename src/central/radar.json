@@ -24,6 +24,29 @@
         }
       ],
       "cargosNota": "Valores do edital de 2024. O próximo pode pedir nível superior e vir com salário novo.",
+      "materias": [
+        {
+          "grupo": "Conhecimentos gerais · 25 questões",
+          "itens": [
+            "Língua Portuguesa (10)",
+            "Raciocínio Lógico-Matemático (10)",
+            "Informática (5)"
+          ]
+        },
+        {
+          "grupo": "Conhecimentos específicos · 50 questões",
+          "itens": [
+            "Direito Administrativo",
+            "Direito Constitucional",
+            "Direito Penal",
+            "Direito Processual Penal",
+            "Legislação especial (drogas, hediondos, tortura, Maria da Penha, ECA e outras)",
+            "Direito Penitenciário e Criminologia (inclui a LEP)",
+            "Direitos Humanos"
+          ]
+        }
+      ],
+      "materiasNota": "Do edital de 2024 (AOCP); o próximo pode mudar.",
       "prf": "Português, RLM, Informática, Constitucional, Administrativo, Penal, Processo Penal, Direitos Humanos, leis penais e ECA vêm da PRF 2. Fora dela: Lei de Execução Penal, Direito Penitenciário e Criminologia.",
       "busca": "concurso Polícia Penal Paraná",
       "marcas": [
@@ -77,6 +100,45 @@
         }
       ],
       "cargosNota": "Subsídio inicial em vigor desde maio de 2026; o edital usa a tabela do ano em que sair.",
+      "materias": [
+        {
+          "grupo": "Bloco I",
+          "itens": [
+            "Língua Portuguesa",
+            "Raciocínio Lógico-Matemático",
+            "Informática",
+            "Física",
+            "Ética e Cidadania",
+            "Geopolítica",
+            "Língua Estrangeira (Inglês ou Espanhol)"
+          ]
+        },
+        {
+          "grupo": "Bloco II",
+          "itens": [
+            "Legislação de Trânsito"
+          ]
+        },
+        {
+          "grupo": "Bloco III",
+          "itens": [
+            "Direito Administrativo",
+            "Direito Constitucional",
+            "Direito Penal",
+            "Direito Processual Penal",
+            "Legislação Especial",
+            "Direitos Humanos"
+          ]
+        },
+        {
+          "grupo": "Prova discursiva",
+          "itens": [
+            "Texto dissertativo"
+          ],
+          "extra": true
+        }
+      ],
+      "materiasNota": "Do edital de 2021 (Cebraspe), com itens de Certo ou Errado. Todas estão na PRF 2.",
       "prf": "É o curso que você estuda: serve por inteiro.",
       "busca": "concurso PRF policial rodoviário federal",
       "marcas": [
@@ -138,6 +200,17 @@
         }
       ],
       "cargosNota": "Valor informado pela imprensa; conferir quando sair o edital.",
+      "materias": [
+        {
+          "grupo": "Prova objetiva · 80 questões",
+          "itens": [
+            "Língua Portuguesa (20)",
+            "Conhecimentos de Legislação (30)",
+            "Atualidade Brasileira (30)"
+          ]
+        }
+      ],
+      "materiasNota": "Do edital de 2015 (Fapems), conferido no Diário Oficial. O próximo será para Policial Penal e deve mudar.",
       "prf": "Mesmo tronco da PPPR: Português, Constitucional, Administrativo, Penal, Processo Penal e leis penais vêm da PRF 2. Fora dela: Lei de Execução Penal e leis do Estado.",
       "busca": "concurso Polícia Penal MS",
       "marcas": [
@@ -192,6 +265,32 @@
         }
       ],
       "cargosNota": "Policial: salário inicial em 2026. Especialista: valor ainda não conferido. O edital usa a tabela do ano em que sair.",
+      "materias": [
+        {
+          "grupo": "Prova objetiva · 120 itens",
+          "itens": [
+            "Língua Portuguesa",
+            "Raciocínio Lógico",
+            "Informática",
+            "Ética no Serviço Público",
+            "Direito Constitucional",
+            "Direito Administrativo",
+            "Direito Penal",
+            "Direito Processual Penal",
+            "Legislação Penal Especial",
+            "Direitos Humanos",
+            "Execução Penal (LEP) e sistema penitenciário federal"
+          ]
+        },
+        {
+          "grupo": "Prova discursiva",
+          "itens": [
+            "Atualidades"
+          ],
+          "extra": true
+        }
+      ],
+      "materiasNota": "Do edital de 2020 (Cebraspe), cargo de Agente Federal de Execução Penal: 30 itens básicos, 50 específicos e 40 complementares.",
       "prf": "Mesma banca e mesmo tipo de prova da PRF: o treino da PRF 2 serve direto. Fora dela: Execução Penal.",
       "busca": "concurso Polícia Penal Federal Senappen",
       "marcas": [
@@ -261,6 +360,36 @@
         }
       ],
       "cargosNota": "Subsídios iniciais em vigor desde maio de 2026.",
+      "materias": [
+        {
+          "grupo": "Bloco I · Agente, Escrivão e Papiloscopista",
+          "itens": [
+            "Língua Portuguesa",
+            "Noções de Direito Administrativo",
+            "Noções de Direito Constitucional",
+            "Noções de Direito Penal e Processual Penal",
+            "Direitos Humanos",
+            "Legislação Especial",
+            "Estatística",
+            "Raciocínio Lógico"
+          ]
+        },
+        {
+          "grupo": "Bloco II",
+          "itens": [
+            "Informática"
+          ]
+        },
+        {
+          "grupo": "Bloco III · muda com o cargo",
+          "itens": [
+            "Contabilidade Geral (Agente e Escrivão)",
+            "Arquivologia (Escrivão)",
+            "Biologia, Física e Química (Papiloscopista)"
+          ]
+        }
+      ],
+      "materiasNota": "Do edital de 2025 (Cebraspe). Delegado e Perito têm lista própria.",
       "prf": "Português, Informática, Constitucional, Administrativo, Penal e Processo Penal vêm da PRF 2. Fora dela: Contabilidade e Estatística.",
       "busca": "concurso Polícia Federal agente",
       "marcas": [
@@ -326,6 +455,32 @@
         }
       ],
       "cargosNota": "Básico + gratificação (GAJ) da tabela de julho de 2026, sem os auxílios. Cargos e vagas do próximo concurso ainda não foram definidos.",
+      "materias": [
+        {
+          "grupo": "Conhecimentos gerais · todos os cargos",
+          "itens": [
+            "Língua Portuguesa",
+            "Matemática e Raciocínio Lógico"
+          ]
+        },
+        {
+          "grupo": "Técnico Judiciário · específicos",
+          "itens": [
+            "Noções de Direito do Trabalho",
+            "Noções de Direito Processual do Trabalho",
+            "Noções de Direito Constitucional",
+            "Noções de Direito Administrativo"
+          ]
+        },
+        {
+          "grupo": "Prova discursiva",
+          "itens": [
+            "Redação"
+          ],
+          "extra": true
+        }
+      ],
+      "materiasNota": "Do edital de 2022 (FCC), que não teve cargo de TI. O próximo ainda não tem cargos definidos.",
       "prf": "Português, RLM, Constitucional e Administrativo vêm da PRF 2. A parte de TI, que pesa mais, fica para depois.",
       "busca": "concurso TRT 9 Paraná",
       "marcas": [
@@ -375,6 +530,40 @@
         }
       ],
       "cargosNota": "Básico + gratificação (GAJ) da tabela de julho de 2026, sem os auxílios. Os cargos novos ainda dependem da sanção.",
+      "materias": [
+        {
+          "grupo": "Conhecimentos gerais · 20 (Analista) ou 24 (Técnico) questões",
+          "itens": [
+            "Língua Portuguesa",
+            "Direitos das Pessoas com Deficiência",
+            "Inteligência Artificial e Inovação",
+            "Sustentabilidade e Meio Ambiente",
+            "Raciocínio Lógico-Matemático (só Técnico)",
+            "Noções de Direito Administrativo (Analista e Técnico de área)"
+          ]
+        },
+        {
+          "grupo": "Específicos de TI · 30 (Analista) ou 26 (Técnico) questões",
+          "itens": [
+            "Engenharia de software e DevOps",
+            "Programação e arquitetura de sistemas",
+            "Redes, infraestrutura e nuvem",
+            "Segurança da informação",
+            "Governança e gestão de TI",
+            "Normas da plataforma do Judiciário (PDPJ-Br)",
+            "Inglês Técnico"
+          ]
+        },
+        {
+          "grupo": "Prova discursiva",
+          "extra": true,
+          "itens": [
+            "Estudo de caso (Analista e Técnico de área)",
+            "Redação (só Técnico Administrativo)"
+          ]
+        }
+      ],
+      "materiasNota": "Do edital de 2025 (FCC), conferido no edital oficial. Na TI, cada especialidade tem a sua lista.",
       "prf": "Português, RLM, Constitucional e Administrativo vêm da PRF 2. A parte de cada cargo (TI para Analista de TI) fica para depois.",
       "busca": "concurso TRF4",
       "marcas": [
@@ -385,6 +574,7 @@
         "trf da 4a região",
         "tribunal regional federal da 4a região"
       ],
+      "oculto": "O concurso de 2025 ainda vale e deve preencher os cargos novos; não há concurso novo anunciado.",
       "noticias": [
         {
           "quando": "23/12/2026",
@@ -426,6 +616,31 @@
         }
       ],
       "cargosNota": "Técnico: edital de 2025. O tribunal ainda não anunciou concurso de TI.",
+      "materias": [
+        {
+          "grupo": "Técnico Judiciário · 60 questões",
+          "itens": [
+            "Língua Portuguesa (8)",
+            "Matemática e Raciocínio Lógico (8)",
+            "Noções de Informática (8)",
+            "Legislação (6)",
+            "Noções de Direito Constitucional (5)",
+            "Noções de Direito Administrativo (5)",
+            "Noções de Direito Civil (5)",
+            "Noções de Direito Processual Civil (5)",
+            "Noções de Direito Penal (5)",
+            "Noções de Direito Processual Penal (5)"
+          ]
+        },
+        {
+          "grupo": "Prova discursiva",
+          "itens": [
+            "Redação"
+          ],
+          "extra": true
+        }
+      ],
+      "materiasNota": "Do edital de Técnico de 2025 (AOCP), conferido no edital oficial. Ainda não há concurso de TI.",
       "prf": "Português, Constitucional e Administrativo vêm da PRF 2. A parte de TI fica para depois.",
       "busca": "concurso TJPR",
       "marcas": [
@@ -443,6 +658,7 @@
         "informatica",
         " ti "
       ],
+      "oculto": "Não há concurso de TI previsto para 2027–2028.",
       "noticias": [
         {
           "quando": "nov/2026",
@@ -476,6 +692,39 @@
         }
       ],
       "cargosNota": "Valor do edital de 2024.",
+      "materias": [
+        {
+          "grupo": "Analista de TI · 80 questões",
+          "itens": [
+            "Língua Portuguesa (15)",
+            "Raciocínio Lógico (10)",
+            "Legislação aplicável ao MP (5)",
+            "Conhecimentos específicos (50)"
+          ]
+        },
+        {
+          "grupo": "Conhecimentos específicos",
+          "itens": [
+            "Desenvolvimento de software",
+            "Gestão de projetos e governança de TI",
+            "Análise de dados",
+            "Noções de estatística",
+            "Segurança da informação",
+            "Banco de dados",
+            "Redes de computadores",
+            "Segurança de redes"
+          ]
+        },
+        {
+          "grupo": "Outras etapas",
+          "itens": [
+            "Prova discursiva",
+            "Títulos"
+          ],
+          "extra": true
+        }
+      ],
+      "materiasNota": "Do edital de 2024.",
       "prf": "Português e RLM vêm da PRF 2. A parte de TI, que pesa mais, fica para depois.",
       "busca": "concurso MPPR",
       "marcas": [
@@ -493,6 +742,7 @@
         "informatica",
         " ti "
       ],
+      "oculto": "O concurso de 2024 ainda vale e segue chamando aprovados; não há concurso novo previsto para 2027–2028.",
       "noticias": [
         {
           "quando": "2026",
@@ -529,6 +779,53 @@
         }
       ],
       "cargosNota": "Valores do edital de 2023, já com a lei estadual de novembro de 2023.",
+      "materias": [
+        {
+          "grupo": "Analista · 50 questões",
+          "itens": [
+            "Língua Portuguesa (5)",
+            "Raciocínio Lógico (5)",
+            "Lei Orgânica e Estatuto dos Servidores da Defensoria (5)",
+            "Direito Administrativo e Constitucional (10)",
+            "Conhecimentos Gerais (5)",
+            "Conhecimentos específicos da área (20)"
+          ]
+        },
+        {
+          "grupo": "Analista de Informática · específicos (20)",
+          "itens": [
+            "Governança de TI (COBIT, ITIL, PMBOK)",
+            "Dados (BI, Big Data, aprendizado de máquina)",
+            "Engenharia de software e métodos ágeis",
+            "Programação, testes e DevOps",
+            "Bancos de dados",
+            "Segurança da informação",
+            "Redes, nuvem e contêineres",
+            "LAI e LGPD",
+            "Inglês Técnico"
+          ]
+        },
+        {
+          "grupo": "Técnico · 60 questões",
+          "itens": [
+            "Língua Portuguesa (15)",
+            "Raciocínio Lógico (10)",
+            "Lei Orgânica e Estatuto dos Servidores da Defensoria (10)",
+            "Direito Administrativo e Constitucional (15)",
+            "Conhecimentos Gerais (10)"
+          ]
+        },
+        {
+          "grupo": "Analista · outras etapas",
+          "extra": true,
+          "itens": [
+            "Dissertação",
+            "Questão com estudo de caso",
+            "Avaliação de títulos"
+          ]
+        }
+      ],
+      "materiasNota": "Do edital de 2023 (Consulplan), conferido no edital oficial. Técnico não tem discursiva.",
       "prf": "Português vem da PRF 2. A parte de TI, que pesa mais, fica para depois.",
       "busca": "concurso Defensoria Pública Paraná",
       "marcas": [
@@ -546,6 +843,7 @@
         "informatica",
         " ti "
       ],
+      "oculto": "O concurso de 2023 foi prorrogado e segue nomeando; não há concurso novo previsto para 2027–2028.",
       "noticias": [
         {
           "quando": "21/09/2026",
@@ -583,6 +881,39 @@
         }
       ],
       "cargosNota": "Valores do edital de 2024 (vencimento + verba de representação).",
+      "materias": [
+        {
+          "grupo": "Conhecimentos gerais",
+          "itens": [
+            "Língua Portuguesa",
+            "Direito Constitucional",
+            "Direito Administrativo",
+            "Controle Externo",
+            "Auditoria Governamental",
+            "Administração Financeira e Orçamentária",
+            "Administração Geral e Pública",
+            "Raciocínio Lógico"
+          ]
+        },
+        {
+          "grupo": "Informática · específicos",
+          "itens": [
+            "Engenharia de Software",
+            "Infraestrutura de TI",
+            "Contratações de TI",
+            "Segurança da Informação",
+            "Ciência de Dados"
+          ]
+        },
+        {
+          "grupo": "Prova discursiva",
+          "itens": [
+            "Questão da área"
+          ],
+          "extra": true
+        }
+      ],
+      "materiasNota": "Do edital de 2024 (Cebraspe).",
       "prf": "Português, Constitucional e Administrativo vêm da PRF 2. A parte de TI e de controle externo fica para depois.",
       "busca": "concurso TCE-PR",
       "marcas": [
@@ -603,6 +934,7 @@
         " ti ",
         "tecnologia da informacao"
       ],
+      "oculto": "O concurso de 2024 ainda vale e pode ser prorrogado; não há concurso novo previsto para 2027–2028.",
       "noticias": [
         {
           "quando": "dez/2024",
@@ -636,6 +968,32 @@
         }
       ],
       "cargosNota": "O valor muda com a gratificação de desempenho; conferir quando sair o edital.",
+      "materias": [
+        {
+          "grupo": "Técnico do Seguro Social · básicos · 50 itens",
+          "itens": [
+            "Ética no Serviço Público",
+            "Noções de Direito Constitucional",
+            "Noções de Direito Administrativo (com a Lei 8.112)",
+            "Língua Portuguesa",
+            "Raciocínio Lógico-Matemático",
+            "Noções de Informática"
+          ]
+        },
+        {
+          "grupo": "Técnico do Seguro Social · específicos · 70 itens",
+          "itens": [
+            "Seguridade Social",
+            "Legislação previdenciária e Regime Geral",
+            "Benefícios e serviços da Previdência",
+            "Custeio da Seguridade",
+            "Crimes contra a Previdência",
+            "Assistência social (LOAS e BPC)",
+            "Regimes próprios e reforma da Previdência"
+          ]
+        }
+      ],
+      "materiasNota": "Do edital de Técnico de 2022 (Cebraspe), conferido no edital oficial; o próximo pode mudar. Analista tem lista própria.",
       "prf": "Português, RLM, Informática, Constitucional e Administrativo vêm da PRF 2. Fora dela: Direito Previdenciário.",
       "busca": "concurso INSS",
       "marcas": [
@@ -692,6 +1050,42 @@
         }
       ],
       "cargosNota": "Salário de janeiro de 2026 depois dos 90 primeiros dias (antes, R$ 4.189,05). Com alimentação e cesta, cerca de R$ 6,4 mil por mês.",
+      "materias": [
+        {
+          "grupo": "Conhecimentos básicos · 25 questões",
+          "itens": [
+            "Língua Portuguesa (10)",
+            "Língua Inglesa (5)",
+            "Matemática (5)",
+            "Atualidades do Mercado Financeiro (5)"
+          ]
+        },
+        {
+          "grupo": "Agente Comercial · 45 questões",
+          "itens": [
+            "Matemática Financeira (5)",
+            "Conhecimentos Bancários (10)",
+            "Conhecimentos de Informática (15)",
+            "Vendas e Negociação (15)"
+          ]
+        },
+        {
+          "grupo": "Agente de Tecnologia · 45 questões",
+          "itens": [
+            "Probabilidade e Estatística (5)",
+            "Conhecimentos Bancários (5)",
+            "Tecnologia da Informação (35)"
+          ]
+        },
+        {
+          "grupo": "Outras etapas",
+          "extra": true,
+          "itens": [
+            "Redação (os dois cargos)"
+          ]
+        }
+      ],
+      "materiasNota": "Do edital de 2023 (Cesgranrio), conferido no edital oficial; o próximo pode mudar.",
       "prf": "Português, Matemática e Informática ajudam. O resto é da área de banco: Conhecimentos Bancários, Vendas e Matemática Financeira.",
       "busca": "concurso Banco do Brasil",
       "marcas": [
@@ -736,6 +1130,23 @@
         }
       ],
       "cargosNota": "Valor citado no pedido de autorização, com a gratificação cheia.",
+      "materias": [
+        {
+          "grupo": "Prova objetiva · 60 questões",
+          "itens": [
+            "Língua Portuguesa (12)",
+            "Ética e Conduta Pública (6)",
+            "Raciocínio Lógico (6)",
+            "Direito Constitucional (6)",
+            "Direito Administrativo (6)",
+            "Administração (6)",
+            "Arquivologia (6)",
+            "Informática (6)",
+            "Legislação da PRF (6)"
+          ]
+        }
+      ],
+      "materiasNota": "Do edital de 2014 (FUNCAB), conferido no edital oficial. Se a vaga entrar no CNU, a prova muda.",
       "prf": "Português, RLM, Informática, Constitucional e Administrativo vêm da PRF 2.",
       "busca": "concurso PRF agente administrativo",
       "marcas": [
@@ -776,6 +1187,36 @@
         }
       ],
       "cargosNota": "Valores do concurso de 2025; o próximo edital usa a tabela do ano em que sair.",
+      "materias": [
+        {
+          "grupo": "Conhecimentos básicos",
+          "itens": [
+            "Língua Portuguesa",
+            "Raciocínio Lógico",
+            "Ética no Serviço Público",
+            "Noções de Informática"
+          ]
+        },
+        {
+          "grupo": "Conhecimentos específicos",
+          "itens": [
+            "Noções de Direito Constitucional",
+            "Noções de Direito Administrativo",
+            "Noções de Governança Pública",
+            "Noções de Gestão de Pessoas",
+            "Noções de Gestão de Contratos e Recursos Materiais",
+            "Legislação aplicada à PF"
+          ]
+        },
+        {
+          "grupo": "Prova discursiva",
+          "itens": [
+            "Atualidades"
+          ],
+          "extra": true
+        }
+      ],
+      "materiasNota": "Do edital de 2025 (Cebraspe).",
       "prf": "Português, Informática, Constitucional e Administrativo vêm da PRF 2.",
       "busca": "concurso PF administrativo",
       "marcas": [
@@ -785,6 +1226,7 @@
       "exige": [
         "administrativ"
       ],
+      "oculto": "O concurso de 2025 ainda vale e chama excedentes; não há pedido de concurso novo.",
       "noticias": [
         {
           "quando": "04/12/2026",
@@ -844,6 +1286,41 @@
         }
       ],
       "cargosNota": "Valores do edital de 2021 (FGV); as fontes divergem para Escrivão e Investigador. O próximo terá tabela nova.",
+      "materias": [
+        {
+          "grupo": "Investigador e Escrivão · básicos",
+          "itens": [
+            "Língua Portuguesa",
+            "Raciocínio Lógico-Matemático",
+            "Geografia e História do Amazonas",
+            "Noções de Informática"
+          ]
+        },
+        {
+          "grupo": "Investigador e Escrivão · específicos",
+          "itens": [
+            "Noções de Administração",
+            "Noções de Direito Constitucional",
+            "Noções de Direito Administrativo",
+            "Noções de Direito Penal, Processual Penal e Legislação Extravagante",
+            "Noções de Contabilidade (Investigador)",
+            "Noções de Arquivologia (Escrivão)"
+          ]
+        },
+        {
+          "grupo": "Perito",
+          "itens": [
+            "Língua Portuguesa",
+            "Geografia e História do Amazonas",
+            "Informática",
+            "Conhecimentos da especialidade",
+            "Direito Penal, Processual Penal e Legislação Extravagante",
+            "Direito Constitucional",
+            "Medicina Legal"
+          ]
+        }
+      ],
+      "materiasNota": "Do edital 02/2021 (FGV). Delegado teve edital próprio.",
       "prf": "Constitucional, Administrativo, Penal, Processo Penal e leis penais vêm da PRF 2. Fora dela: leis do Estado.",
       "busca": "concurso Polícia Civil Amazonas",
       "marcas": [
@@ -897,6 +1374,33 @@
         }
       ],
       "cargosNota": "Valores do edital de 2024.",
+      "materias": [
+        {
+          "grupo": "Conhecimentos gerais · 40 questões",
+          "itens": [
+            "Língua Portuguesa",
+            "Direito Aplicado",
+            "Raciocínio Lógico e Científico",
+            "Informática",
+            "Legislação Especial",
+            "Noções de Criminalística e Medicina Legal"
+          ]
+        },
+        {
+          "grupo": "Conhecimentos específicos · 40 questões",
+          "itens": [
+            "Da área escolhida (13 áreas)"
+          ]
+        },
+        {
+          "grupo": "Prova discursiva",
+          "itens": [
+            "Questões da área"
+          ],
+          "extra": true
+        }
+      ],
+      "materiasNota": "Do edital de 2024 (IBFC).",
       "prf": "A parte geral da prova (40 das 80 questões) pode aproveitar matérias da PRF 2. A parte da área (as outras 40) é da formação de cada perito.",
       "busca": "concurso Polícia Científica Paraná",
       "marcas": [
@@ -944,6 +1448,55 @@
         }
       ],
       "cargosNota": "Edital de 18/12/2026 (FGV); fora o auxílio-alimentação.",
+      "materias": [
+        {
+          "grupo": "Auditor-Fiscal · básicos",
+          "itens": [
+            "Língua Portuguesa",
+            "Língua Inglesa",
+            "Raciocínio Lógico-Matemático e Estatística",
+            "Direito Constitucional",
+            "Direito Administrativo",
+            "Economia e Finanças Públicas",
+            "Administração Geral e Pública",
+            "Fluência em Dados"
+          ]
+        },
+        {
+          "grupo": "Auditor-Fiscal · específicos",
+          "itens": [
+            "Contabilidade Geral e Avançada",
+            "Auditoria",
+            "Direito Tributário",
+            "Direito Previdenciário",
+            "Legislação Tributária",
+            "Comércio Internacional",
+            "Legislação Aduaneira"
+          ]
+        },
+        {
+          "grupo": "Analista-Tributário · básicos",
+          "itens": [
+            "Língua Portuguesa",
+            "Língua Inglesa",
+            "Raciocínio Lógico-Matemático e Estatística",
+            "Direito Constitucional",
+            "Direito Administrativo",
+            "Administração Geral e Pública e Finanças Públicas",
+            "Fluência em Dados"
+          ]
+        },
+        {
+          "grupo": "Analista-Tributário · específicos",
+          "itens": [
+            "Contabilidade Geral",
+            "Direito Tributário e Previdenciário",
+            "Legislação Tributária",
+            "Legislação Aduaneira"
+          ]
+        }
+      ],
+      "materiasNota": "Do edital de 2026 (FGV).",
       "prf": "Pouco aproveitamento: a prova é da área fiscal (Tributário, Contabilidade e Auditoria).",
       "busca": "concurso Receita Federal",
       "marcas": [
@@ -994,6 +1547,43 @@
         }
       ],
       "cargosNota": "Valor do edital de 2025.",
+      "materias": [
+        {
+          "grupo": "Módulo I · básicos",
+          "itens": [
+            "Língua Portuguesa",
+            "Raciocínio Lógico-Matemático",
+            "Administração Pública",
+            "Análise de Dados: conceitos e aplicações"
+          ]
+        },
+        {
+          "grupo": "Módulo II · jurídicos",
+          "itens": [
+            "Direito Administrativo",
+            "Direito Civil, Empresarial, Penal e ECA",
+            "Direito Constitucional",
+            "Legislação Tributária",
+            "Direito Tributário"
+          ]
+        },
+        {
+          "grupo": "Módulo III · específicos",
+          "itens": [
+            "Economia e Finanças Públicas",
+            "Contabilidade Geral, Avançada, de Custos e Auditoria Fiscal",
+            "Prática em Análise de Dados"
+          ]
+        },
+        {
+          "grupo": "Prova discursiva",
+          "itens": [
+            "Direito Tributário e Legislação Tributária"
+          ],
+          "extra": true
+        }
+      ],
+      "materiasNota": "Do edital de 2025 (FGV).",
       "prf": "Pouco aproveitamento: a prova é da área fiscal (Tributário, Contabilidade e Auditoria).",
       "busca": "concurso Sefa PR auditor fiscal",
       "marcas": [
@@ -1004,6 +1594,7 @@
         "receita estadual do pr",
         "auditor fiscal do paraná"
       ],
+      "oculto": "O concurso de 2025 ainda vale e já nomeou além das vagas; não há concurso novo previsto para 2027–2028.",
       "noticias": [
         {
           "quando": "abr/2026",

@@ -2427,6 +2427,11 @@
   opacity: 0.85;
 }
 
+.rd-topo .rd-ocultos {
+  font-size: 0.88em;
+  color: var(--texto-fraco);
+}
+
 .rd-bloco > .cq-texto-fraco {
   margin: -4px 0 10px;
 }
@@ -2680,9 +2685,12 @@
   gap: 6px;
 }
 
+/* Flex com quebra: um salário longo desce para a linha de baixo em vez de espremer o nome do cargo. */
 .rd-cargos-lista li {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
   gap: 2px 10px;
   padding: 8px 10px;
   border-radius: 8px;
@@ -2691,12 +2699,17 @@
 }
 
 .rd-cargo-nome {
+  flex: 1 1 9em;
+  min-width: 0;
   font-weight: 700;
   color: var(--texto);
   overflow-wrap: anywhere;
 }
 
 .rd-cargo-sal {
+  flex: 0 1 auto;
+  max-width: 100%;
+  overflow-wrap: anywhere;
   font-weight: 700;
   color: var(--verde);
   text-align: right;
@@ -2704,7 +2717,7 @@
 }
 
 .rd-cargo-obs {
-  grid-column: 1 / -1;
+  flex-basis: 100%;
   color: var(--texto-fraco);
   overflow-wrap: anywhere;
 }
@@ -2720,13 +2733,58 @@
 }
 
 @media (max-width: 420px) {
-  .rd-cargos-lista li {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
   .rd-cargo-sal {
     text-align: left;
   }
+}
+
+/* Matérias da prova: mesmo botão de Cargos, com grupos (bloco, módulo ou cargo) e as matérias em etiquetas. */
+.rd-materias-grupos {
+  display: grid;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.rd-materias-grupo {
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--bg-elevado);
+}
+
+.cq-concurso .rd-materias-grupo h4 {
+  margin: 0 0 6px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ouro-forte);
+  overflow-wrap: anywhere;
+}
+
+.rd-materias-itens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rd-materias-itens li {
+  max-width: 100%;
+  padding: 3px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  color: var(--texto);
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.rd-materias-extra {
+  background: transparent;
+  border: 1px dashed rgba(255, 255, 255, 0.18);
+}
+
+.rd-materias-extra .rd-materias-itens li {
+  color: var(--texto-fraco);
 }
 
 /* ---------- Histórico de questões (28/12/26) ---------- */

@@ -73,6 +73,14 @@ export interface CargoRadar {
   obs?: string;
 }
 
+/** Grupo de matérias da prova (bloco, módulo ou cargo) do último edital. */
+export interface MateriaRadar {
+  grupo: string;
+  itens: string[];
+  /** Etapa fora da prova objetiva (discursiva, títulos): não entra na contagem. */
+  extra?: boolean;
+}
+
 export interface ConcursoRadar {
   id: string;
   curto: string;
@@ -86,6 +94,10 @@ export interface ConcursoRadar {
   cargos?: CargoRadar[];
   /** De onde vêm os valores (ex.: "Valores do edital de 2024."). */
   cargosNota?: string;
+  /** Matérias da prova, abertas pelo botão "Matérias da prova" do cartão (pedido de 29/12/26). */
+  materias?: MateriaRadar[];
+  /** De onde vem a lista (ex.: "Do edital de 2024 (Cebraspe)."). */
+  materiasNota?: string;
   /** O quanto o estudo pela PRF Policial 2 serve. */
   prf: string;
   /** Termo da busca de notícias novas (Google Notícias). */
@@ -96,6 +108,12 @@ export interface ConcursoRadar {
   exige?: string[];
   /** Data (aaaa-mm-dd) da última mudança feita pela revisão diária: o cartão mostra "Novo" por 7 dias. */
   mudou?: string;
+  /**
+   * Motivo de o cartão estar escondido (pedido de 29/12/26): concurso recente que só chama excedentes e sem concurso
+   * novo previsto para 2027–2028. A revisão diária continua pesquisando e apaga este campo quando a fase vira
+   * planejamento, pedido ou edital, e o cartão volta sozinho.
+   */
+  oculto?: string;
   noticias: Noticia[];
 }
 
@@ -117,7 +135,13 @@ export function textoConferido(iso: string | undefined, agora = new Date()): str
   return `em ${m[3]}/${m[2]} às ${hora}`;
 }
 
-export const RADAR = dados.concursos as ConcursoRadar[];
+const TODOS = dados.concursos as ConcursoRadar[];
+
+/** Concursos que aparecem na tela. */
+export const RADAR = TODOS.filter((c) => !c.oculto);
+
+/** Escondidos até surgir concurso novo (a revisão diária segue conferindo). */
+export const RADAR_OCULTOS = TODOS.filter((c) => c.oculto);
 
 /** Link da busca de notícias novas do concurso (abre fora do app). */
 export function linkNoticias(c: ConcursoRadar): string {
