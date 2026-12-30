@@ -1,6 +1,28 @@
 {
- "atualizado": "29/12/2026",
+ "atualizado": "30/12/2026",
  "mudancas": [
+  {
+   "id": "2026-12-28-especial-lei-15-602-2026",
+   "lei": "especial",
+   "nome_lei": "Estatuto da Pessoa com Deficiência",
+   "norma": "Lei 15.602/2026",
+   "data": "28/12/2026",
+   "vigencia": "Desde 29/12/2026",
+   "artigos": [
+    "art-18"
+   ],
+   "resumo": "O SUS passa a ser obrigado a distribuir o cordão de fita com desenhos de girassóis para identificar pessoas com deficiências ocultas. A oferta deve seguir as normas vigentes do Ministério da Saúde.",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15602.htm",
+   "termos": [
+    "cordão de girassóis",
+    "cordão de fita",
+    "desenhos de girassóis",
+    "deficiências ocultas",
+    "deficiência oculta"
+   ],
+   "numero_lei": "13.146",
+   "questoes": 0
+  },
   {
    "id": "2026-12-28-cpp-lei-15-605-2026",
    "lei": "cpp",
