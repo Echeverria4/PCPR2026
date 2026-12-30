@@ -1,6 +1,6 @@
 {
-  "atualizado": "29/12/2026",
-  "conferido": "2026-12-29T07:05",
+  "atualizado": "30/12/2026",
+  "conferido": "2026-12-30T07:06",
   "concursos": [
     {
       "id": "pppr",
@@ -185,7 +185,7 @@
       "nome": "Polícia Penal de Mato Grosso do Sul",
       "bloco": "alta",
       "fase": "pedido",
-      "situacao": "O governo pediu 1.000 vagas em julho de 2026. O pedido ainda não foi autorizado e não há banca.",
+      "situacao": "A Agepen confirmou que pediu autorização para o concurso. O governo ainda analisa o pedido. A agência não confirmou o número de vagas nem a data do edital.",
       "previsao": "Sem data; 2027 ainda não confirmado",
       "detalhes": [
         "Último concurso: 2016, 438 vagas",
@@ -224,6 +224,12 @@
       ],
       "noticias": [
         {
+          "quando": "27/10/2026",
+          "texto": "A Agepen confirmou que o pedido continua em análise pelo governo estadual. A agência não informou quantas vagas serão oferecidas.",
+          "fonte": "Magistrar",
+          "url": "https://www.magistrarcursos.com.br/blog/concurso-policia-penal-ms-pedido-de-autorizacao-segue-em-analise-pelo-governo-do-estado/"
+        },
+        {
           "quando": "06/07/2026",
           "texto": "O governo formalizou o pedido de concurso com 1.000 vagas de policial penal. Pedido não é autorização.",
           "fonte": "Direção Concursos",
@@ -235,7 +241,8 @@
           "fonte": "Folha Qconcursos",
           "url": "https://folha.qconcursos.com/n/concurso-policia-penal-ms-estudos-edital-2026"
         }
-      ]
+      ],
+      "mudou": "2026-12-30"
     },
     {
       "id": "ppf",
@@ -243,8 +250,8 @@
       "nome": "Polícia Penal Federal",
       "bloco": "alta",
       "fase": "pedido",
-      "situacao": "O pedido do concurso já está no Ministério da Gestão. A ministra projeta autorização e edital em 2027.",
-      "previsao": "Plano do órgão: autorização em jan/2027, edital até mai/2027, prova em ago/2027",
+      "situacao": "A Senappen incluiu a contratação da banca no planejamento de 2027. O pedido do concurso continua aguardando autorização do Ministério da Gestão.",
+      "previsao": "Contratação da banca prevista para 2027, sem data confirmada para o edital",
       "detalhes": [
         "Último concurso: 2020 (a validade acabou em mai/2026)",
         "Salário inicial em 2026: R$ 9.100",
@@ -300,6 +307,12 @@
       ],
       "noticias": [
         {
+          "quando": "29/12/2026",
+          "texto": "A Senappen incluiu a contratação da banca no plano anual de 2027. Ainda falta autorização do governo para realizar o concurso.",
+          "fonte": "Folha Qconcursos",
+          "url": "https://folha.qconcursos.com/n/concurso-penal-federal-2027-previsao-banca"
+        },
+        {
           "quando": "04/12/2026",
           "texto": "A MP 1.405 criou 400 cargos de policial penal federal e 100 de especialista em assistência à execução penal. O concurso ainda depende de autorização.",
           "fonte": "Planalto",
@@ -317,7 +330,7 @@
           "url": "https://folha.qconcursos.com/n/concurso-penal-federal-2026-pedido-novo-edital"
         }
       ],
-      "mudou": "2026-12-26"
+      "mudou": "2026-12-30"
     },
     {
       "id": "pf",
@@ -435,8 +448,8 @@
       "nome": "TRT do Paraná · Analista de TI",
       "bloco": "futuro",
       "fase": "planejamento",
-      "situacao": "Em 30/11/2026 o tribunal criou um grupo de trabalho, com 8 meses de prazo, para preparar o concurso de servidores.",
-      "previsao": "2027, sem data; cargos e banca ainda não definidos",
+      "situacao": "O tribunal já formou o grupo de trabalho do concurso de servidores e incluiu a contratação da banca no planejamento de 2027. Os cargos ainda não foram definidos.",
+      "previsao": "Contratação da banca prevista para novembro de 2027, sem data oficial para o edital",
       "detalhes": [
         "Último concurso: 2022, FCC",
         "Técnico e Analista pedem nível superior",
@@ -494,12 +507,19 @@
       ],
       "noticias": [
         {
+          "quando": "29/12/2026",
+          "texto": "O TRT-PR incluiu a contratação da banca do concurso de servidores no planejamento de 2027, com previsão para novembro. A organizadora ainda não foi escolhida.",
+          "fonte": "Folha Qconcursos",
+          "url": "https://folha.qconcursos.com/n/concurso-trt-pr-2027-planeja-contratacao-da-banca"
+        },
+        {
           "quando": "dez/2026",
           "texto": "O tribunal oficializou o grupo de trabalho do concurso de servidores de 2027, com prazo de 8 meses.",
           "fonte": "Folha Qconcursos",
           "url": "https://folha.qconcursos.com/n/concurso-trt-pr-2027-grupo-de-trabalho-formado"
         }
-      ]
+      ],
+      "mudou": "2026-12-30"
     },
     {
       "id": "trf4",
@@ -860,8 +880,8 @@
       "nome": "TCE do Paraná · Auditor de Controle Externo (Informática)",
       "bloco": "futuro",
       "fase": "excedentes",
-      "situacao": "O concurso de 2024 (Cebraspe) foi homologado em dezembro de 2024 e vale 2 anos, prorrogável uma vez. Três auditores da área de Informática já tomaram posse. Não há concurso novo anunciado.",
-      "previsao": "Edital novo: sem previsão; depende da prorrogação do de 2024",
+      "situacao": "O tribunal prorrogou a validade do concurso de 2024 até 10/12/2028. Três auditores de Informática já tomaram posse. Não há concurso novo anunciado.",
+      "previsao": "Edital novo sem previsão. O concurso atual vale até dezembro de 2028.",
       "detalhes": [
         "Último edital: 2024, Cebraspe",
         "Informática: 1 vaga + cadastro; exige faculdade de TI"
@@ -937,13 +957,19 @@
       "oculto": "O concurso de 2024 ainda vale e pode ser prorrogado; não há concurso novo previsto para 2027–2028.",
       "noticias": [
         {
+          "quando": "25/11/2026",
+          "texto": "A Portaria 818/2026 prorrogou até 10/12/2028 a validade do concurso de Auditor de Controle Externo de 2024.",
+          "fonte": "TCE-PR",
+          "url": "https://www.tce.pr.gov.br/data/files/B8/A0/18/2C/0A212A1059DE5F1A026B6394/DETCPR_3803.pdf#page=53"
+        },
+        {
           "quando": "dez/2024",
           "texto": "O tribunal homologou o resultado final do concurso de Auditor de Controle Externo de 2024.",
           "fonte": "Direção Concursos",
           "url": "https://www.direcaoconcursos.com.br/noticias/concurso-tce-pr-homologado"
         }
       ],
-      "mudou": "2026-12-29"
+      "mudou": "2026-12-30"
     },
     {
       "id": "inss",
@@ -1094,6 +1120,12 @@
       ],
       "noticias": [
         {
+          "quando": "29/12/2026",
+          "texto": "O balanço do terceiro trimestre mostrou nova redução no quadro de funcionários do BB. Os sindicatos seguem cobrando concurso para 2027. O banco ainda não anunciou a banca.",
+          "fonte": "Folha Qconcursos",
+          "url": "https://folha.qconcursos.com/n/concurso-banco-do-brasil"
+        },
+        {
           "quando": "28/08/2026",
           "texto": "Em negociação com os funcionários, o BB reconheceu a falta de profissionais em algumas localidades e informou que vai reorganizar a rede antes de avaliar um novo concurso.",
           "fonte": "Bancários Niterói",
@@ -1111,7 +1143,7 @@
           "url": "https://folha.qconcursos.com/n/concurso-banco-do-brasil-categoria-pressiona-por-edital-em-2027"
         }
       ],
-      "mudou": "2026-12-29"
+      "mudou": "2026-12-30"
     },
     {
       "id": "prfadm",
@@ -1411,6 +1443,30 @@
       ],
       "noticias": [
         {
+          "quando": "03/12/2026",
+          "texto": "A Polícia Científica concluiu o curso de formação de 215 profissionais, entre peritos criminais e técnicos de perícia.",
+          "fonte": "Secretaria da Segurança Pública do Paraná",
+          "url": "https://www.seguranca.pr.gov.br/Noticia/Policia-Cientifica-do-Parana-realiza-maior-formatura-de-sua-historia-215-novos"
+        },
+        {
+          "quando": "26/08/2026",
+          "texto": "O Estado publicou nova nomeação de aprovados para o cargo de Perito Oficial Criminal com jornada de 40 horas.",
+          "fonte": "Governo do Paraná",
+          "url": "https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibir&codAto=404026&dt=28.7.2026.13.0.6.538&indice=1&totalRegistros=1"
+        },
+        {
+          "quando": "10/08/2026",
+          "texto": "O governo nomeou mais um aprovado para o cargo de Perito Oficial Criminal de 40 horas, com lotação em Telêmaco Borba.",
+          "fonte": "Governo do Paraná",
+          "url": "https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&anoSelecionado=2026&anoSpan=2026&codAto=402291&indice=1&isPaginado=true&mesSelecionado=8&totalRegistros=104"
+        },
+        {
+          "quando": "23/07/2026",
+          "texto": "Uma decisão judicial levou à nomeação provisória de um aprovado para Perito Oficial Criminal de 40 horas.",
+          "fonte": "Governo do Paraná",
+          "url": "https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibir&codAto=400787&dt=29.6.2026.15.1.31.584&indice=1&totalRegistros=1"
+        },
+        {
           "quando": "30/03/2026",
           "texto": "Edital oficial ampliou as vagas de Perito Oficial Criminal do concurso de 2024; as convocações seguiram ao longo de 2026.",
           "fonte": "Polícia Científica do Paraná",
@@ -1423,7 +1479,7 @@
           "url": "https://www.novaconcursos.com.br/portal/concursos/concurso-policia-cientifica-do-parana/"
         }
       ],
-      "mudou": "2026-12-29"
+      "mudou": "2026-12-30"
     },
     {
       "id": "receita",
@@ -1531,7 +1587,7 @@
       "nome": "Fazenda do Paraná · Auditor Fiscal da Receita Estadual",
       "bloco": "depois",
       "fase": "excedentes",
-      "situacao": "O concurso de 2025 (FGV) teve as vagas ampliadas em abril de 2026 e já nomeou bem mais que as 50 vagas iniciais. Deve valer até outubro de 2027; não há concurso novo previsto. Fica para depois da posse.",
+      "situacao": "O concurso de 2025 teve vagas ampliadas em abril de 2026. Em junho, o Estado nomeou mais 99 auditores fiscais. Deve valer até outubro de 2027. Não há concurso novo previsto. Fica para depois da posse.",
       "previsao": "Edital novo: só depois de outubro de 2027, se houver necessidade (estimativa)",
       "detalhes": [
         "Último edital: 2025, FGV, 50 vagas + cadastro",
@@ -1597,6 +1653,12 @@
       "oculto": "O concurso de 2025 ainda vale e já nomeou além das vagas; não há concurso novo previsto para 2027–2028.",
       "noticias": [
         {
+          "quando": "26/06/2026",
+          "texto": "O governo do Paraná anunciou a nomeação de mais 99 aprovados no concurso de Auditor Fiscal da Receita Estadual de 2025.",
+          "fonte": "Agência Estadual de Notícias",
+          "url": "https://www.parana.pr.gov.br/aen/Noticia/Governo-do-Parana-nomeia-1668-aprovados-em-cinco-concursos-publicos"
+        },
+        {
           "quando": "abr/2026",
           "texto": "Edital 102/2026 ampliou as vagas de Auditor Fiscal do concurso de 2025.",
           "fonte": "FGV Conhecimento",
@@ -1609,7 +1671,7 @@
           "url": "https://diariodosudoeste.com.br/parana-empossa-100-auditores-fiscais/"
         }
       ],
-      "mudou": "2026-12-29"
+      "mudou": "2026-12-30"
     }
   ]
 }
