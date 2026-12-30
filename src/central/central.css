@@ -2855,3 +2855,247 @@
 .cx-hist .cx-treino-iniciar {
   justify-self: start;
 }
+
+/* Desempenho por conteúdo (29/12/26): acerto de cada conteúdo dentro das matérias */
+.cx-desemp {
+  display: grid;
+  gap: 12px;
+}
+
+.cx-desemp h3 {
+  margin: 4px 0 0;
+  font-size: 0.95rem;
+  color: var(--texto);
+}
+
+.cx-desemp-piores {
+  display: grid;
+  gap: 8px;
+}
+
+.cx-desemp-vazio,
+.cx-desemp-legenda {
+  margin: 0;
+  color: var(--texto-fraco);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.cx-desemp-legenda strong {
+  color: var(--texto);
+  font-weight: 600;
+}
+
+.cx-desemp-lista,
+.cx-desemp-materias {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.cx-desemp-item {
+  display: grid;
+  gap: 6px;
+  padding: 10px 12px;
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--borda-forte);
+  border-radius: var(--cx-raio);
+  background: var(--bg-elevado);
+}
+
+.cx-desemp-topo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: baseline;
+}
+
+.cx-desemp-nome {
+  display: grid;
+  gap: 2px;
+  font-size: 0.9rem;
+  color: var(--texto);
+  overflow-wrap: anywhere;
+}
+
+.cx-desemp-onde {
+  font-size: 0.75rem;
+  color: var(--texto-fraco);
+}
+
+.cx-desemp-pct {
+  font-size: 1rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--texto);
+}
+
+.cx-desemp-trilho {
+  display: block;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  overflow: hidden;
+}
+
+.cx-desemp-trilho span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--ouro);
+}
+
+.cx-desemp-base {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  font-size: 0.8rem;
+  color: var(--texto-fraco);
+}
+
+.cx-desemp-selo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--texto);
+  font-weight: 600;
+}
+
+.cx-desemp-selo > span {
+  width: 20px;
+  height: 20px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px solid var(--borda-forte);
+  color: var(--texto-fraco);
+  font-size: 0.75rem;
+}
+
+.cx-desemp-treinar {
+  margin-left: auto;
+  padding: 4px 12px;
+  font-size: 0.8rem;
+}
+
+.cx-desemp-fraco {
+  border-left-color: var(--vermelho);
+}
+
+.cx-desemp-fraco .cx-desemp-trilho span {
+  background: var(--vermelho);
+}
+
+.cx-desemp-fraco .cx-desemp-selo > span {
+  border-color: var(--vermelho);
+  color: var(--vermelho);
+}
+
+.cx-desemp-atencao {
+  border-left-color: var(--ouro-forte);
+}
+
+.cx-desemp-atencao .cx-desemp-trilho span {
+  background: var(--ouro-forte);
+}
+
+.cx-desemp-atencao .cx-desemp-selo > span {
+  border-color: var(--ouro-forte);
+  color: var(--ouro-forte);
+}
+
+.cx-desemp-bom {
+  border-left-color: var(--verde);
+}
+
+.cx-desemp-bom .cx-desemp-trilho span {
+  background: var(--verde);
+}
+
+.cx-desemp-bom .cx-desemp-selo > span {
+  border-color: var(--verde);
+  color: var(--verde);
+}
+
+.cx-desemp-poucas .cx-desemp-trilho span {
+  background: var(--borda-forte);
+}
+
+.cx-desemp-poucas .cx-desemp-selo {
+  color: var(--texto-fraco);
+  font-weight: 400;
+}
+
+.cx-desemp-materia {
+  border: 1px solid var(--borda);
+  border-radius: var(--cx-raio);
+  background: var(--bg-card);
+}
+
+.cx-desemp-materia summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px 10px;
+  align-items: baseline;
+  padding: 12px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.cx-desemp-materia summary::-webkit-details-marker {
+  display: none;
+}
+
+.cx-desemp-materia summary:focus-visible {
+  outline: 2px solid var(--ouro);
+  outline-offset: 2px;
+}
+
+.cx-desemp-mnome {
+  font-weight: 700;
+  color: var(--texto);
+}
+
+.cx-desemp-mnome::before {
+  content: "▸";
+  display: inline-block;
+  width: 1.1em;
+  color: var(--texto-fraco);
+  transition: transform 0.15s;
+}
+
+.cx-desemp-materia[open] .cx-desemp-mnome::before {
+  transform: rotate(90deg);
+}
+
+.cx-desemp-materia summary .cx-desemp-trilho {
+  grid-column: 1 / -1;
+}
+
+.cx-desemp-mconta {
+  grid-column: 1 / -1;
+  font-size: 0.8rem;
+  color: var(--texto-fraco);
+}
+
+.cx-desemp-mfracos {
+  color: var(--texto);
+}
+
+.cx-desemp-materia > .cx-desemp-lista {
+  padding: 0 10px 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cx-desemp-mnome::before {
+    transition: none;
+  }
+}
+
+.cx-desemp-nada .cx-desemp-selo {
+  color: var(--texto-fraco);
+  font-weight: 400;
+}

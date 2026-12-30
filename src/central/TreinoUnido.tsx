@@ -8,6 +8,7 @@ import type { Question, QuizMode, QuizSessionResult } from "../lib/types";
 import CanetaPrf from "../prf/caneta/CanetaPrf";
 import PainelConfianca, { ConfiancaDaRodada } from "./PainelConfianca";
 import HistoricoQuestoes from "./HistoricoQuestoes";
+import DesempenhoConteudos from "./DesempenhoConteudos";
 import { progressoDoCurso } from "../prf/cursos/completo/armazenamento";
 import { favoritasDoCurso } from "../prf/cursos/completo/favoritas";
 import { DADOS } from "../prf/cursos/completo/prf-policial/index";
@@ -178,7 +179,7 @@ const BLOCOS: BlocoProva[] = PROVA_2021.map((b) => ({ nome: b.bloco, total: b.it
 
 // ---------- Tela ----------
 
-type Modo = "materia" | "simulado" | "aleatorio" | "montar" | "historico" | "favoritas";
+type Modo = "materia" | "simulado" | "aleatorio" | "montar" | "desempenho" | "historico" | "favoritas";
 
 const MODOS: { id: Modo; rotulo: string; dica: string }[] = [
   { id: "materia", rotulo: "📘 Por matéria", dica: "Escolha a matéria, o conteúdo e quantas questões quer fazer." },
@@ -189,6 +190,11 @@ const MODOS: { id: Modo; rotulo: string; dica: string }[] = [
   },
   { id: "aleatorio", rotulo: "🎲 Aleatório", dica: "Questões sorteadas de todas as matérias, misturadas." },
   { id: "montar", rotulo: "🧩 Monte o seu", dica: "Você escolhe quantas questões quer de cada matéria." },
+  {
+    id: "desempenho",
+    rotulo: "📊 Desempenho",
+    dica: "Seu acerto em cada conteúdo de cada matéria, do pior para o melhor. Abra a matéria para ver os conteúdos e toque em Treinar no ponto fraco.",
+  },
   {
     id: "historico",
     rotulo: "🕘 Histórico",
@@ -445,6 +451,11 @@ export default function TreinoUnido() {
     setResultado(null);
     setRodada((r) => r + 1);
     paraOTopo();
+  }
+
+  /** Do painel Desempenho: até 20 do conteúdo, primeiro as nunca feitas, depois as erradas. */
+  function treinarConteudo(questoes: QuestaoCurso[]) {
+    iniciar(paraSessao(escolher(questoes, 20, ultimaSorteio)));
   }
 
   /** Do quadro de confiança: treina uma lista de questões (erros com certeza, acertos no chute). */
@@ -747,7 +758,9 @@ export default function TreinoUnido() {
           />
         )}
 
-        {modo !== "historico" && modo !== "favoritas" && (
+        {modo === "desempenho" && <DesempenhoConteudos materias={materias} ultima={ultima} onTreinar={treinarConteudo} />}
+
+        {modo !== "historico" && modo !== "favoritas" && modo !== "desempenho" && (
           <p className="cx-card-nota">
             {modo === "simulado"
               ? "Itens de Certo/Errado, na mesma quantidade por matéria da prova. Primeiro as que você nunca respondeu. Dá para sair e continuar depois."
