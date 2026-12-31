@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-30T22:55",
-  "conferido": "2026-12-30T22:55",
+  "atualizado": "2026-12-30T23:06",
+  "conferido": "2026-12-30T23:06",
   "concursos": [
     {
       "id": "pppr",
@@ -8,21 +8,21 @@
       "nome": "Polícia Penal do Paraná",
       "bloco": "agora",
       "fase": "planejamento",
-      "situacao": "O orçamento do Estado para 2027 (Lei nº 23.635/2026) foi sancionado em 17/12/2026. Ainda faltam a autorização do governo e a escolha da banca.",
+      "situacao": "O orçamento do Estado para 2027 foi sancionado em 17/12/2026. Ainda faltam a autorização do governo e a escolha da banca.",
       "previsao": "Sem data oficial para o edital",
       "detalhes": [
         "Último concurso: 2024, Instituto AOCP, nível médio",
         "O próximo exige curso superior em qualquer área (Lei Complementar nº 283/2025)",
-        "Prova do último: 75 questões de A a E"
+        "Prova do último: 75 questões com 5 alternativas"
       ],
       "cargos": [
         {
           "cargo": "Policial Penal",
-          "salario": "R$ 7.543,99",
+          "salario": "não conferido",
           "obs": "nível superior (LC nº 283/2025) e CNH B · 40 h por semana · + R$ 834,74 de auxílio-alimentação (Lei nº 22.208/2024)"
         }
       ],
-      "cargosNota": "Subsídio inicial em vigor desde 30/06/2026 (LC nº 293/2026), sem o auxílio-alimentação. O edital usa a tabela do ano em que sair.",
+      "cargosNota": "A LC nº 293/2026 fixa a entrada na classe XI; o valor do subsídio ainda não foi conferido no anexo da lei.",
       "materias": [
         {
           "grupo": "Conhecimentos gerais · 25 questões",
@@ -45,7 +45,7 @@
           ]
         }
       ],
-      "materiasNota": "Do edital de 2024 (AOCP); o próximo pode mudar.",
+      "materiasNota": "Do edital de 2024 (AOCP); o próximo edital ainda não saiu.",
       "prf": "Português, RLM, Informática, Constitucional, Administrativo, Penal, Processo Penal, Direitos Humanos, leis penais e ECA vêm da PRF 2. Fora dela: Lei de Execução Penal, Direito Penitenciário e Criminologia.",
       "busca": "concurso Polícia Penal Paraná",
       "marcas": [
@@ -74,7 +74,7 @@
       "bloco": "agora",
       "fase": "pedido",
       "situacao": "A MP 1.405 criou 1.000 cargos de policial rodoviário federal. O Ministério da Gestão citou 2027 como possibilidade de concurso, sem data para a autorização.",
-      "previsao": "Possibilidade de concurso em 2027, sem data oficial para autorização ou edital",
+      "previsao": "Sem data oficial para autorização ou edital",
       "detalhes": [
         "Último edital: 2021, 1.500 vagas, nível superior",
         "Prova: 120 itens de certo ou errado + discursiva"
@@ -87,7 +87,7 @@
           "obs": "nível superior e CNH B"
         }
       ],
-      "cargosNota": "Subsídio inicial em vigor desde maio de 2026; o edital usa a tabela do ano em que sair.",
+      "cargosNota": "Subsídio inicial em vigor desde maio de 2026.",
       "materias": [
         {
           "grupo": "Bloco I",
@@ -156,7 +156,7 @@
       "nome": "Polícia Penal de Mato Grosso do Sul",
       "bloco": "alta",
       "fase": "pedido",
-      "situacao": "O pedido de autorização para o concurso segue em análise pelo governo estadual, sem vagas nem data oficiais. A Lei nº 6.690/2026 extinguiu a Agepen e criou a Seapes para gerir o sistema penal e a Polícia Penal a partir de 01/01/2027.",
+      "situacao": "Em julho de 2026, a Agepen pediu autorização para 1.000 vagas de policial penal; o andamento do pedido não foi conferido. A Lei nº 6.690/2026 extingue a Agepen e cria a Seapes a partir de 01/01/2027.",
       "previsao": "Sem data oficial",
       "detalhes": [
         "Último concurso: 2016, 438 vagas",
@@ -165,12 +165,12 @@
       "cargos": [
         {
           "cargo": "Policial Penal",
-          "salario": "R$ 5.517,66",
+          "salario": "não conferido",
           "vagas": "1.000 pedidas",
-          "obs": "nível superior e CNH B no último edital · no topo, R$ 13.132,02"
+          "obs": "nível superior e CNH B no último edital"
         }
       ],
-      "cargosNota": "Valor da tabela oficial em vigor desde abril de 2026; conferir quando sair o edital.",
+      "cargosNota": "Salário de 2026 não conferido em tabela oficial.",
       "materias": [
         {
           "grupo": "Prova objetiva · 80 questões",
@@ -181,7 +181,7 @@
           ]
         }
       ],
-      "materiasNota": "Do edital de 2015 (Fapems), conferido no Diário Oficial. O próximo será para Policial Penal e deve mudar.",
+      "materiasNota": "Do edital de 2015 (Fapems), conferido no Diário Oficial. O próximo será para Policial Penal; o edital ainda não saiu.",
       "prf": "Mesmo tronco da PPPR: Português, Constitucional, Administrativo, Penal, Processo Penal e leis penais vêm da PRF 2. Fora dela: Lei de Execução Penal e leis do Estado.",
       "busca": "concurso Polícia Penal MS",
       "marcas": [
@@ -203,9 +203,9 @@
       "bloco": "alta",
       "fase": "pedido",
       "situacao": "A Senappen incluiu a contratação da banca no planejamento de 2027. O pedido do concurso continua aguardando autorização do Ministério da Gestão.",
-      "previsao": "Contratação da banca prevista para 2027, sem data confirmada para o edital",
+      "previsao": "Banca no planejamento de 2027; sem data oficial para o edital",
       "detalhes": [
-        "Último concurso: 2020 (a validade acabou em mai/2026)",
+        "Último concurso: 2020",
         "Salário inicial em 2026: R$ 9.100",
         "Prova: 120 itens de certo ou errado"
       ],
@@ -218,12 +218,12 @@
         },
         {
           "cargo": "Especialista Federal em Assistência à Execução Penal",
-          "salario": "R$ 8.308,60",
+          "salario": "não conferido",
           "vagas": "100 cargos criados pela MP 1.405",
           "obs": "nível superior e habilitação específica quando exigida"
         }
       ],
-      "cargosNota": "Salários iniciais de 2026: o do especialista soma o vencimento básico e a gratificação de desempenho. O edital usa a tabela do ano em que sair.",
+      "cargosNota": "Policial Penal Federal: salário inicial de 2026. Especialista: vencimento e gratificação vêm em tabelas separadas; o total não foi conferido.",
       "materias": [
         {
           "grupo": "Prova objetiva · 120 itens",
@@ -274,7 +274,7 @@
       "bloco": "alta",
       "fase": "excedentes",
       "situacao": "A PF está chamando mais aprovados do concurso de 2025. Não há autorização oficial para concurso novo.",
-      "previsao": "Novas convocações de excedentes no início de 2027, segundo o Ministério da Gestão. Novo edital sem data oficial.",
+      "previsao": "Sem data oficial para novas convocações nem para edital novo.",
       "detalhes": [
         "Edital de 2025 com 630 vagas de agente",
         "Mais 705 nomeações de agentes autorizadas",
@@ -383,12 +383,11 @@
       "nome": "TRT do Paraná · Analista de TI",
       "bloco": "futuro",
       "fase": "planejamento",
-      "situacao": "Não há documento oficial sobre o próximo concurso de servidores: cargos, vagas e banca não foram definidos.",
-      "previsao": "Contratação da banca prevista para novembro de 2027, sem data oficial para o edital",
+      "situacao": "O tribunal criou um grupo de trabalho (Ato da Presidência nº 128/2026) para os estudos e a minuta do edital do concurso de servidores de 2027. Cargos e vagas ainda não foram definidos.",
+      "previsao": "Plano de contratações do tribunal: banca até 01/11/2027. Sem data oficial para o edital.",
       "detalhes": [
         "Último concurso: 2022, FCC",
-        "Técnico e Analista pedem nível superior",
-        "Cargo de TI casa com Engenharia de Software"
+        "Técnico e Analista pedem nível superior"
       ],
       "cargos": [
         {
@@ -449,25 +448,24 @@
       "nome": "TRF da 4ª Região · Analista e Técnico",
       "bloco": "futuro",
       "fase": "excedentes",
-      "situacao": "O concurso de 2025 (FCC) foi homologado em 2026 e ainda vale, com cadastro de reserva. Em 21/12/2026 o Congresso aprovou 214 cargos novos para o TRF-4, que agora dependem da sanção. Os aprovados de 2025 podem ser chamados antes de um edital novo.",
+      "situacao": "O concurso de 2025 (FCC) foi homologado em 2026 e ainda vale, com cadastro de reserva. Em 21/12/2026 o Congresso aprovou 214 cargos novos para o TRF-4, que agora dependem da sanção.",
       "previsao": "Sem data oficial para edital novo",
       "detalhes": [
         "Cargos novos: 125 de Analista e 89 de Técnico",
         "Último edital: 2025, FCC, inclusive Analista de TI (sistemas, governança, segurança e suporte)",
-        "Salário inicial: R$ 16.040,88 (Analista) e R$ 9.776,71 (Técnico), tabela de julho de 2026",
-        "Cargo de TI casa com Engenharia de Software"
+        "Salário inicial: R$ 16.040,88 (Analista) e R$ 9.776,71 (Técnico), tabela de julho de 2026"
       ],
       "cargos": [
         {
           "cargo": "Analista Judiciário (inclusive TI)",
           "salario": "R$ 16.040,88",
-          "vagas": "125 cargos novos",
-          "obs": "nível superior; TI pede faculdade da área"
+          "vagas": "125 cargos aprovados, aguardando sanção",
+          "obs": "nível superior · TI: faculdade de TI, ou qualquer faculdade com pós em TI de 360 h ou mais"
         },
         {
           "cargo": "Técnico Judiciário",
           "salario": "R$ 9.776,71",
-          "vagas": "89 cargos novos",
+          "vagas": "89 cargos aprovados, aguardando sanção",
           "obs": "nível superior"
         }
       ],
@@ -543,7 +541,7 @@
       "previsao": "Concurso de TI: sem previsão",
       "detalhes": [
         "Último de nível médio: Técnico Judiciário, 2025 (AOCP)",
-        "Engenheiro: 7 vagas, banca em escolha, prova provável em 2027"
+        "Engenheiro: 7 vagas, banca em escolha; sem data de prova"
       ],
       "cargos": [
         {
@@ -552,12 +550,12 @@
           "obs": "nível médio · 35 h por semana · + R$ 2.500 de auxílio-alimentação"
         },
         {
-          "cargo": "Analista Judiciário (área de TI)",
-          "salario": "não conferido",
-          "obs": "nível superior em TI · sem edital recente; tabelas na internet citam básico perto de R$ 8,5 mil"
+          "cargo": "Analista de Sistemas",
+          "salario": "R$ 10.959,69",
+          "obs": "vencimento básico da tabela de 14/10/2025 · o último edital (2009) pedia faculdade de Informática"
         }
       ],
-      "cargosNota": "Técnico: edital de 2025. O tribunal ainda não anunciou concurso de TI.",
+      "cargosNota": "Técnico: edital de 2025. Analista de Sistemas: só o vencimento básico, sem as outras parcelas. O tribunal ainda não anunciou concurso de TI.",
       "materias": [
         {
           "grupo": "Técnico Judiciário · 60 questões",
@@ -610,20 +608,20 @@
       "nome": "MP do Paraná · Analista de TI",
       "bloco": "futuro",
       "fase": "excedentes",
-      "situacao": "O concurso de servidores de 2024 ainda vale (2 anos depois do resultado, prorrogável) e segue chamando Analistas de TI. Não há concurso novo anunciado.",
-      "previsao": "Edital novo: sem previsão; depende do fim da validade do de 2024",
+      "situacao": "O concurso de servidores de 2024 vale por 2 anos a partir da homologação, prorrogável. Não há concurso novo anunciado.",
+      "previsao": "Edital novo: sem previsão",
       "detalhes": [
         "Último edital: 2024, Analista de TI com 17 vagas (13 ampla, 3 afro, 1 PcD)",
         "Salário inicial: R$ 16.479,42 (edital de 2024)",
-        "Exige faculdade de TI (ou de Exatas com pós em TI)",
-        "Prova: Português, RLM, leis do MP-PR e TI + discursiva e títulos"
+        "Exige faculdade de TI, ou de Exatas com pós em TI de 360 h ou mais",
+        "Prova: Português, Raciocínio Lógico, leis do MP-PR e TI + discursiva e títulos"
       ],
       "cargos": [
         {
-          "cargo": "Analista (Tecnologia da Informação)",
+          "cargo": "Analista de Tecnologia da Informação",
           "salario": "R$ 16.479,42",
           "vagas": "17 no edital de 2024",
-          "obs": "faculdade de TI, ou de Exatas com pós em TI"
+          "obs": "faculdade de TI, ou de Exatas com pós em TI de 360 h ou mais"
         }
       ],
       "cargosNota": "Valor do edital de 2024.",
@@ -687,7 +685,7 @@
       "nome": "Defensoria Pública do Paraná · Analista (Informática)",
       "bloco": "futuro",
       "fase": "excedentes",
-      "situacao": "O concurso de servidores de 2023 (Consulplan) teve a validade prorrogada em 21/09/2026 e segue nomeando aprovados. Teve só 1 vaga de Analista de Informática. Não há concurso novo anunciado.",
+      "situacao": "O concurso de servidores de 2023 (Consulplan) teve a validade prorrogada em 21/09/2026. Teve só 1 vaga de Analista de Informática. Não há concurso novo anunciado.",
       "previsao": "Edital novo: sem previsão",
       "detalhes": [
         "Último edital: 2023, Consulplan, 10 vagas no total",
@@ -706,7 +704,7 @@
           "obs": "nível médio"
         }
       ],
-      "cargosNota": "Valores do edital de 2023, já com a lei estadual de novembro de 2023.",
+      "cargosNota": "Valores do edital de 2023, pela Lei Estadual nº 21.581, de 14/07/2023, em vigor desde 01/11/2023.",
       "materias": [
         {
           "grupo": "Analista · 50 questões",
@@ -880,20 +878,20 @@
       "bloco": "passivo",
       "fase": "pedido",
       "situacao": "O CNU 2 tem 600 vagas de analista do INSS (300 originais e 300 adicionais). Não há autorização oficial para concurso próprio do INSS.",
-      "previsao": "Possibilidade de concurso de nível superior em 2027. Sem data oficial para técnico.",
+      "previsao": "Sem autorização nem data oficial para concurso próprio.",
       "cargos": [
         {
           "cargo": "Técnico do Seguro Social",
-          "salario": "R$ 5.460,34",
+          "salario": "não conferido",
           "obs": "nível médio · 40 horas · 80 pontos de GDASS no ingresso"
         },
         {
           "cargo": "Analista do Seguro Social",
-          "salario": "R$ 8.430,31",
+          "salario": "não conferido",
           "obs": "nível superior na área exigida · 40 horas · 80 pontos de GDASS no ingresso"
         }
       ],
-      "cargosNota": "Básico + gratificações, com 80 pontos de desempenho no ingresso (tabela de abril de 2026), sem os auxílios. As vagas pedidas ainda não foram confirmadas em documento oficial.",
+      "cargosNota": "No ingresso, a gratificação de desempenho conta 80 pontos (Decreto nº 6.493/2008). Salário de 2026 não conferido em documento oficial.",
       "materias": [
         {
           "grupo": "Técnico do Seguro Social · básicos · 50 itens",
@@ -919,7 +917,7 @@
           ]
         }
       ],
-      "materiasNota": "Do edital de Técnico de 2022 (Cebraspe), conferido no edital oficial; o próximo pode mudar. Analista tem lista própria.",
+      "materiasNota": "Do edital de Técnico de 2022 (Cebraspe), conferido no edital oficial; o próximo edital ainda não saiu. Analista tem lista própria.",
       "prf": "Português, RLM, Informática, Constitucional e Administrativo vêm da PRF 2. Fora dela: Direito Previdenciário.",
       "busca": "concurso INSS",
       "marcas": [
@@ -970,7 +968,7 @@
           "obs": "nível médio · 30 h por semana"
         }
       ],
-      "cargosNota": "Tabela de janeiro de 2026, depois dos 90 primeiros dias (antes, R$ 4.189,05), sem alimentação e cesta.",
+      "cargosNota": "Depois dos 90 primeiros dias (antes, R$ 4.189,05), sem alimentação e cesta.",
       "materias": [
         {
           "grupo": "Conhecimentos básicos · 25 questões",
@@ -1006,7 +1004,7 @@
           ]
         }
       ],
-      "materiasNota": "Do edital de 2023 (Cesgranrio), conferido no edital oficial; o próximo pode mudar.",
+      "materiasNota": "Do edital de 2023 (Cesgranrio), conferido no edital oficial; o próximo edital ainda não saiu.",
       "prf": "Português, Matemática e Informática ajudam. O resto é da área de banco: Conhecimentos Bancários, Vendas e Matemática Financeira.",
       "busca": "concurso Banco do Brasil",
       "marcas": [
@@ -1029,16 +1027,16 @@
       "nome": "PRF · Agente Administrativo",
       "bloco": "passivo",
       "fase": "pedido",
-      "situacao": "A PRF pediu 264 vagas de agente administrativo, de nível médio. O órgão avalia participar do próximo Concurso Nacional Unificado ou realizar uma seleção própria.",
-      "previsao": "2027, sem autorização",
+      "situacao": "A PRF pediu 264 vagas de agente administrativo, de nível médio.",
+      "previsao": "Sem autorização nem data oficial",
       "cargos": [
         {
           "cargo": "Agente Administrativo",
-          "salario": "R$ 5.305,65",
+          "salario": "não conferido",
           "obs": "nível médio · auxílio-alimentação de R$ 1.192,00 à parte"
         }
       ],
-      "cargosNota": "Salário inicial com 80 pontos de gratificação, sem o auxílio-alimentação. As vagas pedidas ainda não foram confirmadas em documento oficial.",
+      "cargosNota": "Salário de 2026 não conferido. O pedido de vagas ainda não foi autorizado.",
       "materias": [
         {
           "grupo": "Prova objetiva · 60 questões",
@@ -1074,16 +1072,16 @@
       "nome": "Polícia Federal · Administrativo",
       "bloco": "passivo",
       "fase": "excedentes",
-      "situacao": "O concurso de 2025 vale até out/2027. A PF pediu para chamar mais 341 excedentes e pretende pedir um concurso novo em 2027.",
-      "previsao": "Edital novo só depois da validade atual (intenção, sem pedido aprovado)",
+      "situacao": "O concurso de 2025 vale até out/2027. A PF pediu para chamar mais 341 excedentes.",
+      "previsao": "Sem data oficial para edital novo",
       "cargos": [
         {
           "cargo": "Agente Administrativo",
           "salario": "não conferido",
-          "obs": "nível médio · básico + gratificação · + R$ 1.000 de auxílio-alimentação"
+          "obs": "nível médio · básico + gratificação · auxílio-alimentação de R$ 1.192,00"
         }
       ],
-      "cargosNota": "O próximo edital usa a tabela do ano em que sair.",
+      "cargosNota": "Salário de 2026 não conferido.",
       "materias": [
         {
           "grupo": "Conhecimentos básicos",
@@ -1140,11 +1138,10 @@
       "nome": "Polícia Civil do Amazonas",
       "bloco": "passivo",
       "fase": "planejamento",
-      "situacao": "O novo governo prepara mudanças nas leis do Estado para liberar concursos da segurança, incluindo a PC-AM. Ainda não há divisão de vagas, banca ou datas.",
+      "situacao": "Não há autorização, vagas, banca nem datas oficiais para concurso novo.",
       "previsao": "Sem data oficial",
       "detalhes": [
-        "Último edital: 2021, 362 vagas, FGV",
-        "Longe de casa: viagens caras em cada etapa"
+        "Último edital: 2021, 362 vagas, FGV"
       ],
       "cargos": [
         {
@@ -1156,23 +1153,23 @@
         {
           "cargo": "Perito (Criminal, Legista e Odontolegista)",
           "salario": "R$ 16.237,85",
-          "vagas": "38 em 2021",
+          "vagas": "27 criminal, 8 legista e 3 odontolegista em 2021",
           "obs": "nível superior na área"
         },
         {
           "cargo": "Escrivão de Polícia",
-          "salario": "R$ 11.281,26 a R$ 12.948,78",
+          "salario": "R$ 12.948,78",
           "vagas": "62 em 2021",
           "obs": "nível superior"
         },
         {
           "cargo": "Investigador de Polícia",
-          "salario": "R$ 11.281,26 a R$ 12.948,78",
+          "salario": "R$ 12.948,78",
           "vagas": "200 em 2021",
           "obs": "nível superior"
         }
       ],
-      "cargosNota": "Valores do edital de 2021 (FGV); as fontes divergem para Escrivão e Investigador. O próximo terá tabela nova.",
+      "cargosNota": "Valores dos editais de 2021 da FGV.",
       "materias": [
         {
           "grupo": "Investigador e Escrivão · básicos",
@@ -1232,7 +1229,7 @@
       "detalhes": [
         "Último edital: 2024, IBFC, Perito Oficial Criminal em 13 áreas",
         "Exige curso superior na área escolhida; cada área tem vagas próprias",
-        "Prova: 80 questões de A a E (40 gerais e 40 da área) + discursiva",
+        "Prova: 80 questões com 5 alternativas (40 gerais e 40 da área) + discursiva",
         "Salário: R$ 18.200,00 (20 h) ou R$ 26.000,00 (40 h)"
       ],
       "cargos": [
@@ -1312,8 +1309,8 @@
       "nome": "Receita Federal",
       "bloco": "depois",
       "fase": "edital",
-      "situacao": "O edital saiu em 18/12/2026 (FGV): 146 vagas, 30 de auditor-fiscal e 116 de analista-tributário. Fica para depois da posse.",
-      "previsao": "Isenção até 05/01/2027 às 16h. Inscrições até 04/02/2027 às 16h. Pagamento até 05/02/2027. Provas previstas para 21/03/2027.",
+      "situacao": "O edital saiu em 18/12/2026 (FGV): 146 vagas, 30 de auditor-fiscal e 116 de analista-tributário.",
+      "previsao": "Isenção até 05/01/2027 às 16h. Inscrições até 04/02/2027 às 16h. Pagamento até 05/02/2027. Provas em 21/03/2027, pelo edital.",
       "cargos": [
         {
           "cargo": "Auditor-Fiscal da Receita Federal",
@@ -1328,7 +1325,7 @@
           "obs": "nível superior em qualquer área"
         }
       ],
-      "cargosNota": "Edital de 18/12/2026 (FGV); fora o auxílio-alimentação.",
+      "cargosNota": "Edital de 18/12/2026 (FGV).",
       "materias": [
         {
           "grupo": "Auditor-Fiscal · básicos",
@@ -1406,10 +1403,11 @@
       "nome": "Fazenda do Paraná · Auditor Fiscal da Receita Estadual",
       "bloco": "depois",
       "fase": "excedentes",
-      "situacao": "O concurso de 2025 teve vagas ampliadas em abril de 2026. Em junho, o Estado nomeou mais 99 auditores fiscais. Não há concurso novo anunciado. Fica para depois da posse.",
+      "situacao": "O concurso de 2025 teve vagas ampliadas em 2025 e em abril de 2026. Em junho de 2026, o Estado nomeou mais auditores fiscais (Decreto nº 14.141/2026). Não há concurso novo anunciado.",
       "previsao": "Sem concurso novo anunciado",
       "detalhes": [
-        "Último edital: 2025, FGV, 50 vagas + cadastro",
+        "Último edital: 2025, FGV, 50 vagas iniciais",
+        "+50 vagas pelo Edital 217/2025",
         "+100 vagas pelo Edital 102/2026",
         "Salário inicial: R$ 16.953,96"
       ],
@@ -1417,7 +1415,7 @@
         {
           "cargo": "Auditor Fiscal da Receita Estadual",
           "salario": "R$ 16.953,96",
-          "vagas": "50 + 100 da ampliação",
+          "vagas": "50 iniciais + 50 em 2025 + 100 em 2026",
           "obs": "nível superior"
         }
       ],
