@@ -180,5 +180,18 @@ export const DADOS: DadosCursoCompleto = {
       curto: "as infrações",
       carregar: () => import("./infracoes/ModuloInfracoes"),
     },
+    ...(LINGUA === "espanhol"
+      ? [
+          {
+            id: "leituras-espanhol",
+            grupo: "espanhol",
+            emoji: "📖",
+            titulo: "Textos para ler em espanhol",
+            descricao: "12 textos curtos sobre trânsito e segurança, do fácil ao nível da prova, com tradução, palavras-chave e 5 itens de Certo ou Errado em cada.",
+            curto: "os textos",
+            carregar: () => import("./espanhol/leituras/ModuloLeituras"),
+          },
+        ]
+      : []),
   ],
 };

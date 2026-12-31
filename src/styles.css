@@ -13592,6 +13592,60 @@ button.prf-snt-cab:focus-visible { outline: 3px solid var(--poster-laranja); out
   .prf-inf-ligas-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
+/* ===== Textos para ler em espanhol (módulo do Espanhol, 30/12/26): usa as classes do módulo Infrações ===== */
+.prf-le .prf-inf-opcoes { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 520px; }
+.prf-le-passos { display: flex; flex-direction: column; gap: 6px; margin: 0; padding-left: 22px; font-size: 0.98rem; line-height: 1.5; color: var(--texto); }
+.prf-le-placar { font-size: 0.9rem !important; color: var(--texto-fraco) !important; font-variant-numeric: tabular-nums; }
+.prf-le-nivel { display: flex; flex-direction: column; gap: 8px; }
+.prf-le-nivel-titulo { display: flex; align-items: baseline; gap: 10px; margin: 0; font-family: var(--fonte-titulo); font-size: 1.15rem; color: var(--texto); }
+.prf-le-nivel-num { padding: 2px 9px; border-radius: 999px; background: var(--bg-elevado); border: 1px solid var(--borda-forte); font-family: var(--fonte-cond); font-size: 0.78rem; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ouro-forte); }
+.prf-le-nivel-texto { margin: 0; font-size: 0.9rem; color: var(--texto-fraco); }
+.prf-le-lista { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.prf-le-card { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; width: 100%; padding: 14px 16px; border: 1px solid var(--borda); border-left: 4px solid var(--borda-forte); border-radius: var(--aulas-raio, var(--raio)); background: var(--bg-card); color: var(--texto); font: inherit; text-align: left; cursor: pointer; }
+.prf-le-card:hover { border-color: var(--ouro); background: var(--bg-elevado); }
+.prf-le-card:active { transform: translateY(1px); }
+.prf-le-card-titulo { font-size: 1.05rem; font-weight: 700; line-height: 1.35; }
+.prf-le-card-pt { font-size: 0.9rem; line-height: 1.4; color: var(--texto-fraco); }
+.prf-le-card-meta { margin-top: 4px; font-size: 0.82rem; color: var(--texto-fraco); font-variant-numeric: tabular-nums; }
+.prf-le-feito { color: var(--verde); }
+.prf-le-rodape { margin: 0; font-size: 0.9rem; line-height: 1.5; color: var(--texto-fraco); }
+
+.prf-le-ferramentas { display: flex; flex-wrap: wrap; gap: 8px; }
+.prf-le-botao { min-height: 40px; padding: 7px 14px; border: 1px solid var(--borda-forte); border-radius: 999px; background: transparent; color: var(--texto); font: inherit; font-size: 0.9rem; cursor: pointer; }
+.prf-le-botao:hover { border-color: var(--ouro); }
+.prf-le-botao-forte { border-color: var(--ouro); background: var(--bg-elevado); font-weight: 700; }
+.prf-le-botao[aria-pressed="true"] { border-color: var(--ouro); background: var(--bg-elevado); box-shadow: inset 0 0 0 1px var(--ouro); font-weight: 700; }
+.prf-le-aviso { margin: 0; font-size: 0.85rem; color: var(--texto-fraco); }
+.prf-le-texto { display: flex; flex-direction: column; gap: 12px; }
+.prf-le-par { display: flex; flex-direction: column; gap: 8px; padding: 14px 16px; border: 1px solid var(--borda); border-radius: var(--aulas-raio, var(--raio)); background: var(--bg-card); }
+.prf-le-falando { border-color: var(--ouro); box-shadow: inset 0 0 0 1px var(--ouro); }
+.prf-le-es { margin: 0; font-size: 1.08rem; line-height: 1.7; color: var(--texto); }
+.prf-le-pt { margin: 0; padding: 10px 12px; border-left: 3px solid var(--aco, var(--borda-forte)); border-radius: var(--raio-peq); background: var(--bg); font-size: 0.95rem; line-height: 1.55; color: var(--texto-fraco); }
+.prf-le-par-botoes { display: flex; flex-wrap: wrap; gap: 8px; }
+.prf-le-mini { min-height: 36px; padding: 4px 12px; border: 1px solid var(--borda); border-radius: 999px; background: transparent; color: var(--texto-fraco); font: inherit; font-size: 0.85rem; cursor: pointer; }
+.prf-le-mini:hover { border-color: var(--ouro); color: var(--texto); }
+.prf-le-sub { margin: 0; font-size: 0.9rem; line-height: 1.5; color: var(--texto-fraco); }
+.prf-le-palavras { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.prf-le-palavras li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; padding: 8px 12px; border: 1px solid var(--borda); border-radius: var(--raio-peq); background: var(--bg); font-size: 0.95rem; line-height: 1.45; }
+.prf-le-palavras li.prf-le-falso { border-left: 3px solid var(--ouro); }
+.prf-le-pal-es { font-weight: 700; color: var(--texto); }
+.prf-le-pal-pt { color: var(--texto); }
+.prf-le-pal-nota { flex: 1 1 100%; font-size: 0.85rem; color: var(--texto-fraco); }
+.prf-le-fim { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.prf-le-ultima { font-size: 0.88rem; color: var(--texto-fraco); font-variant-numeric: tabular-nums; }
+
+.prf-le-ver-texto { padding: 6px 14px; border: 1px dashed var(--borda); border-radius: var(--raio-peq); font-size: 0.95rem; line-height: 1.6; color: var(--texto); }
+.prf-le-ver-texto summary { min-height: 36px; padding: 8px 0; font-family: var(--fonte-cond); font-size: 0.85rem; font-weight: 900; letter-spacing: 0.05em; text-transform: uppercase; color: var(--texto-fraco); cursor: pointer; }
+.prf-le-ver-texto p { margin: 6px 0 10px; }
+.prf-le-branco { align-self: flex-start; min-height: 36px; padding: 4px 12px; border: 1px dashed var(--borda-forte); border-radius: 999px; background: transparent; color: var(--texto-fraco); font: inherit; font-size: 0.88rem; cursor: pointer; }
+.prf-le-branco:hover { border-color: var(--ouro); color: var(--texto); }
+.prf-le-resultado .prf-le-nota { margin: 0; font-family: var(--fonte-titulo); font-size: 1.6rem; color: var(--texto); font-variant-numeric: tabular-nums; }
+
+@media (min-width: 900px) {
+  .prf-le-lista,
+  .prf-le-palavras { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 /* ===== Histórico das questões (aba Semana, 12/12/26): números, evolução, rosca, teia e barras por matéria ===== */
 .hq-topo { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px; }
 .hq-filtro { display: flex; flex-wrap: wrap; gap: 6px; }

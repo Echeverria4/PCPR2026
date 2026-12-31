@@ -8,8 +8,8 @@
       "nome": "Polícia Penal do Paraná",
       "bloco": "agora",
       "fase": "planejamento",
-      "situacao": "O orçamento do Estado para 2027 (Lei nº 23.635/2026) foi sancionado em 17/12/2026, com expectativa citada de 997 vagas. Ainda faltam a autorização do governo e a escolha da banca.",
-      "previsao": "Edital esperado para 2027, sem data oficial",
+      "situacao": "O orçamento do Estado para 2027 (Lei nº 23.635/2026) foi sancionado em 17/12/2026. Ainda faltam a autorização do governo e a escolha da banca.",
+      "previsao": "Sem data oficial para o edital",
       "detalhes": [
         "Último concurso: 2024, Instituto AOCP, nível médio",
         "O próximo exige curso superior em qualquer área (Lei Complementar nº 283/2025)",
@@ -19,7 +19,6 @@
         {
           "cargo": "Policial Penal",
           "salario": "R$ 7.543,99",
-          "vagas": "997 citadas para 2027 (número ainda não visto no texto da lei)",
           "obs": "nível superior (LC nº 283/2025) e CNH B · 40 h por semana · + R$ 834,74 de auxílio-alimentação (Lei nº 22.208/2024)"
         }
       ],
@@ -60,32 +59,8 @@
       ],
       "noticias": [
         {
-          "quando": "17/12/2026",
-          "texto": "O Estado sancionou a Lei nº 23.635/2026 (LOA 2027), consolidando o orçamento do próximo ano; o concurso ainda aguarda autorização e escolha da banca.",
-          "fonte": "Governo do Estado do Paraná",
-          "url": "https://www.parana.pr.gov.br"
-        },
-        {
-          "quando": "14/12/2026",
-          "texto": "A Assembleia aprovou o orçamento de 2027 com previsão de 997 vagas para a Polícia Penal. O edital ainda depende de decisão do governo.",
-          "fonte": "Focus Concursos",
-          "url": "https://noticias.focusconcursos.com.br/noticias/concurso-policia-penal-parana-pppr-orcamento-de-2027-preve-997-vagas"
-        },
-        {
-          "quando": "30/06/2026",
-          "texto": "A Lei Complementar nº 293/2026 reestruturou a Polícia Penal em 11 classes e fixou o subsídio inicial da Classe XI em R$ 7.543,99.",
-          "fonte": "Sistema Estadual de Legislação do Paraná",
-          "url": "https://www.legislacao.pr.gov.br"
-        },
-        {
-          "quando": "jun/2026",
-          "texto": "Novo edital ganha força nos bastidores; a expectativa é de exigir nível superior.",
-          "fonte": "Focus Concursos",
-          "url": "https://noticias.focusconcursos.com.br/noticias/concurso-policia-penal-pr-novo-edital-ganha-forca-nos-bastidores"
-        },
-        {
-          "quando": "jun/2026",
-          "texto": "Começou uma nova turma do curso de formação com 335 aprovados do concurso de 2024.",
+          "quando": "09/06/2026",
+          "texto": "A Polícia Penal do Paraná iniciou nova turma do curso de formação com 335 candidatos aprovados no concurso de 2024.",
           "fonte": "Agência Estadual de Notícias",
           "url": "https://www.parana.pr.gov.br/aen/Noticia/Policia-Penal-do-Parana-inicia-nova-turma-do-curso-de-formacao-com-335-candidatos"
         }
@@ -98,7 +73,7 @@
       "nome": "PRF Policial",
       "bloco": "agora",
       "fase": "pedido",
-      "situacao": "Há notícia, ainda sem documento oficial conferido, de que a PRF pediu 269 vagas de policial e dinheiro no orçamento de 2027 para contratar a banca. O Ministério da Gestão citou 2027 como possibilidade, sem data para a autorização.",
+      "situacao": "A MP 1.405 criou 1.000 cargos de policial rodoviário federal. O Ministério da Gestão citou 2027 como possibilidade de concurso, sem data para a autorização.",
       "previsao": "Possibilidade de concurso em 2027, sem data oficial para autorização ou edital",
       "detalhes": [
         "Último edital: 2021, 1.500 vagas, nível superior",
@@ -109,7 +84,7 @@
           "cargo": "Policial Rodoviário Federal",
           "salario": "R$ 12.253,84",
           "vagas": "269 pedidas · a MP 1.405 criou 1.000 cargos",
-          "obs": "nível superior e CNH B · no topo da carreira, cerca de R$ 23 mil"
+          "obs": "nível superior e CNH B"
         }
       ],
       "cargosNota": "Subsídio inicial em vigor desde maio de 2026; o edital usa a tabela do ano em que sair.",
@@ -161,12 +136,6 @@
       ],
       "noticias": [
         {
-          "quando": "23/12/2026",
-          "texto": "A PRF publicou um vídeo da nova Academia Nacional, ligando a estrutura ao ano de 2027.",
-          "fonte": "Direção Concursos",
-          "url": "https://www.direcaoconcursos.com.br/noticias/concurso-prf-video-nova-academia-anprf-2027"
-        },
-        {
           "quando": "04/12/2026",
           "texto": "A PRF divulgou planejamento para ampliar o efetivo de cerca de 13 mil para 26 mil policiais até 2030. A projeção depende de novas contratações.",
           "fonte": "Polícia Rodoviária Federal",
@@ -177,23 +146,6 @@
           "texto": "A MP 1.405 criou 1.000 cargos de policial rodoviário federal. O novo concurso ainda depende de autorização.",
           "fonte": "Planalto",
           "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm"
-        },
-        {
-          "quando": "25/11/2026",
-          "texto": "Ofício da PRF pede cerca de R$ 101 milhões em 2027 para a seleção e a banca. Ainda não é autorização para o concurso.",
-          "fonte": "Nova Concursos",
-          "url": "https://www.novaconcursos.com.br/portal/noticias/concurso-prf-novo-edital-orcamento-2027/"
-        },
-        {
-          "quando": "nov/2026",
-          "texto": "A ministra da Gestão prevê autorização e novo edital da PRF em 2027.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-prf-2027-esther-dweck-preve-autorizacao"
-        },
-        {
-          "texto": "Os pedidos da PRF somam 533 vagas: 269 de policial e 264 de agente administrativo.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-prf-2026-pedidos-de-autorizacao"
         }
       ],
       "mudou": "2026-12-30"
@@ -204,8 +156,8 @@
       "nome": "Polícia Penal de Mato Grosso do Sul",
       "bloco": "alta",
       "fase": "pedido",
-      "situacao": "O pedido de autorização para o concurso segue em análise pelo governo estadual, sem confirmação oficial de vagas ou data. A Lei nº 6.690/2026 extinguiu a Agepen e criou a Seapes para gerir o sistema penal e a Polícia Penal a partir de 01/01/2027.",
-      "previsao": "Sem data; 2027 ainda não confirmado",
+      "situacao": "O pedido de autorização para o concurso segue em análise pelo governo estadual, sem vagas nem data oficiais. A Lei nº 6.690/2026 extinguiu a Agepen e criou a Seapes para gerir o sistema penal e a Polícia Penal a partir de 01/01/2027.",
+      "previsao": "Sem data oficial",
       "detalhes": [
         "Último concurso: 2016, 438 vagas",
         "Último edital pedia nível superior e CNH B"
@@ -241,26 +193,7 @@
         "ppms",
         "pp ms"
       ],
-      "noticias": [
-        {
-          "quando": "18/12/2026",
-          "texto": "A Lei nº 6.690/2026 extinguiu a Agepen e criou a Seapes, que passa a gerir o sistema penal e a Polícia Penal a partir de 01/01/2027.",
-          "fonte": "Agepen-MS",
-          "url": "https://www.agepen.ms.gov.br"
-        },
-        {
-          "quando": "06/07/2026",
-          "texto": "O governo formalizou o pedido de concurso com 1.000 vagas de policial penal. Pedido não é autorização.",
-          "fonte": "Direção Concursos",
-          "url": "https://www.direcaoconcursos.com.br/noticias/concurso-policia-penal-ms-pedido-1000-vagas"
-        },
-        {
-          "quando": "28/05/2026",
-          "texto": "O governo começou os estudos para um novo edital.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-policia-penal-ms-estudos-edital-2026"
-        }
-      ],
+      "noticias": [],
       "mudou": "2026-12-30"
     },
     {
@@ -326,27 +259,10 @@
       ],
       "noticias": [
         {
-          "quando": "29/12/2026",
-          "texto": "A Senappen incluiu a contratação da banca no plano anual de 2027. Ainda falta autorização do governo para realizar o concurso.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-penal-federal-2027-previsao-banca"
-        },
-        {
           "quando": "04/12/2026",
           "texto": "A MP 1.405 criou 400 cargos de policial penal federal e 100 de especialista em assistência à execução penal. O concurso ainda depende de autorização.",
           "fonte": "Planalto",
           "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm"
-        },
-        {
-          "quando": "12/11/2026",
-          "texto": "A ministra da Gestão projeta autorização e edital da Polícia Penal Federal em 2027.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-penal-federal-2027-ministra-projeta-autorizacao"
-        },
-        {
-          "texto": "O pedido de novo edital foi enviado ao Ministério da Gestão; o plano prevê edital até maio de 2027.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-penal-federal-2026-pedido-novo-edital"
         }
       ],
       "mudou": "2026-12-30"
@@ -357,8 +273,8 @@
       "nome": "Polícia Federal · Agente",
       "bloco": "alta",
       "fase": "excedentes",
-      "situacao": "A PF está chamando mais aprovados do concurso de 2025. Há notícia, ainda sem documento oficial conferido, de que a direção espera um concurso novo em 2027; ainda não há pedido aprovado.",
-      "previsao": "Novas convocações de excedentes esperadas no início de 2027. Novo edital sem data oficial.",
+      "situacao": "A PF está chamando mais aprovados do concurso de 2025. Não há autorização oficial para concurso novo.",
+      "previsao": "Novas convocações de excedentes no início de 2027, segundo o Ministério da Gestão. Novo edital sem data oficial.",
       "detalhes": [
         "Edital de 2025 com 630 vagas de agente",
         "Mais 705 nomeações de agentes autorizadas",
@@ -435,12 +351,6 @@
       ],
       "noticias": [
         {
-          "quando": "28/12/2026",
-          "texto": "Documentos da academia da PF preveem um 4º curso de formação em março de 2027 para excedentes de 2025, incluindo agente. A PF pediu aval para chamar 447 aprovados (333 agentes), mas ainda falta resposta.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-pf-2026-novo-cfp-marco"
-        },
-        {
           "quando": "18/12/2026",
           "texto": "A PF concluiu o curso de formação de agentes e confirmou que todos os formandos já foram nomeados.",
           "fonte": "Polícia Federal",
@@ -460,14 +370,9 @@
         },
         {
           "quando": "ago/2026",
-          "texto": "508 excedentes do concurso de 2025 devem ser chamados em 2027. São convocações, não um edital novo.",
+          "texto": "O MGI autorizou a convocação de mais 508 excedentes do concurso da PF de 2025 para 2027. São chamadas do cadastro atual, não um edital novo.",
           "fonte": "Estado de Minas",
           "url": "https://www.em.com.br/emprego/2026/08/7475167-concurso-da-policia-federal-508-excedentes-serao-convocados-em-2027.html"
-        },
-        {
-          "texto": "O diretor-geral diz esperar um novo concurso em 2027.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-pf-2027-diretor-espera-novo-edital"
         }
       ],
       "mudou": "2026-12-30"
@@ -478,7 +383,7 @@
       "nome": "TRT do Paraná · Analista de TI",
       "bloco": "futuro",
       "fase": "planejamento",
-      "situacao": "Há notícia, ainda sem documento oficial conferido, de que o tribunal formou o grupo de trabalho do concurso de servidores e pôs a contratação da banca no planejamento de 2027. Os cargos ainda não foram definidos.",
+      "situacao": "Não há documento oficial sobre o próximo concurso de servidores: cargos, vagas e banca não foram definidos.",
       "previsao": "Contratação da banca prevista para novembro de 2027, sem data oficial para o edital",
       "detalhes": [
         "Último concurso: 2022, FCC",
@@ -535,20 +440,7 @@
         "trt da 9a",
         "9a região"
       ],
-      "noticias": [
-        {
-          "quando": "29/12/2026",
-          "texto": "O TRT-PR incluiu a contratação da banca do concurso de servidores no planejamento de 2027, com previsão para novembro. A organizadora ainda não foi escolhida.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-trt-pr-2027-planeja-contratacao-da-banca"
-        },
-        {
-          "quando": "dez/2026",
-          "texto": "O tribunal oficializou o grupo de trabalho do concurso de servidores de 2027, com prazo de 8 meses.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-trt-pr-2027-grupo-de-trabalho-formado"
-        }
-      ],
+      "noticias": [],
       "mudou": "2026-12-30"
     },
     {
@@ -558,23 +450,23 @@
       "bloco": "futuro",
       "fase": "excedentes",
       "situacao": "O concurso de 2025 (FCC) foi homologado em 2026 e ainda vale, com cadastro de reserva. Em 21/12/2026 o Congresso aprovou 214 cargos novos para o TRF-4, que agora dependem da sanção. Os aprovados de 2025 podem ser chamados antes de um edital novo.",
-      "previsao": "Edital novo: o orçamento federal prevê concursos em 2027 e 2030, sem data",
+      "previsao": "Sem data oficial para edital novo",
       "detalhes": [
         "Cargos novos: 125 de Analista e 89 de Técnico",
         "Último edital: 2025, FCC, inclusive Analista de TI (sistemas, governança, segurança e suporte)",
-        "Salário inicial: cerca de R$ 16 mil (Analista) e R$ 9,8 mil (Técnico)",
+        "Salário inicial: R$ 16.040,88 (Analista) e R$ 9.776,71 (Técnico), tabela de julho de 2026",
         "Cargo de TI casa com Engenharia de Software"
       ],
       "cargos": [
         {
           "cargo": "Analista Judiciário (inclusive TI)",
-          "salario": "cerca de R$ 16 mil",
+          "salario": "R$ 16.040,88",
           "vagas": "125 cargos novos",
           "obs": "nível superior; TI pede faculdade da área"
         },
         {
           "cargo": "Técnico Judiciário",
-          "salario": "cerca de R$ 9,8 mil",
+          "salario": "R$ 9.776,71",
           "vagas": "89 cargos novos",
           "obs": "nível superior"
         }
@@ -628,7 +520,7 @@
       "noticias": [
         {
           "quando": "23/12/2026",
-          "texto": "O Congresso aprovou a criação de 1.594 cargos nos tribunais regionais federais; o TRF-4 fica com 214 (125 de Analista e 89 de Técnico). Falta a sanção.",
+          "texto": "O Congresso aprovou a criação de 1.594 cargos efetivos nos TRFs (905 de Analista e 689 de Técnico). O projeto aguarda sanção presidencial.",
           "fonte": "Ache Concursos",
           "url": "https://www.acheconcursos.com.br/noticias/congresso-aprova-e-trf-s-podem-abrir-1-5-mil-vagas-para-concursos-em-2027-95570"
         },
@@ -639,7 +531,7 @@
           "url": "https://www.acheconcursos.com.br/noticias/concurso-trf-4-tem-resultado-homologado-para-tecnicos-e-analistas-88347"
         }
       ],
-      "mudou": "2026-12-29"
+      "mudou": "2026-12-30"
     },
     {
       "id": "tjpr",
@@ -661,7 +553,7 @@
         },
         {
           "cargo": "Analista Judiciário (área de TI)",
-          "salario": "a confirmar",
+          "salario": "não conferido",
           "obs": "nível superior em TI · sem edital recente; tabelas na internet citam básico perto de R$ 8,5 mil"
         }
       ],
@@ -709,14 +601,7 @@
         " ti "
       ],
       "oculto": "Não há concurso de TI previsto para 2027–2028.",
-      "noticias": [
-        {
-          "quando": "nov/2026",
-          "texto": "O tribunal retomou a escolha da banca do concurso de Engenheiro (7 vagas); a prova deve ficar para 2027.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-tj-pr-2026-retomada-escolha-da-banca-engenheiros"
-        }
-      ],
+      "noticias": [],
       "mudou": "2026-12-29"
     },
     {
@@ -793,14 +678,7 @@
         " ti "
       ],
       "oculto": "O concurso de 2024 ainda vale e segue chamando aprovados; não há concurso novo previsto para 2027–2028.",
-      "noticias": [
-        {
-          "quando": "2026",
-          "texto": "A página oficial do concurso de 2024 segue publicando convocações e nomeações de Analistas de TI.",
-          "fonte": "Ministério Público do Paraná",
-          "url": "https://mppr.mp.br/Pagina/Concurso-Servidores-2024"
-        }
-      ],
+      "noticias": [],
       "mudou": "2026-12-29"
     },
     {
@@ -991,12 +869,6 @@
           "texto": "A Portaria 818/2026 prorrogou até 10/12/2028 a validade do concurso de Auditor de Controle Externo de 2024.",
           "fonte": "TCE-PR",
           "url": "https://www.tce.pr.gov.br/data/files/B8/A0/18/2C/0A212A1059DE5F1A026B6394/DETCPR_3803.pdf#page=53"
-        },
-        {
-          "quando": "dez/2024",
-          "texto": "O tribunal homologou o resultado final do concurso de Auditor de Controle Externo de 2024.",
-          "fonte": "Direção Concursos",
-          "url": "https://www.direcaoconcursos.com.br/noticias/concurso-tce-pr-homologado"
         }
       ],
       "mudou": "2026-12-30"
@@ -1007,7 +879,7 @@
       "nome": "INSS",
       "bloco": "passivo",
       "fase": "pedido",
-      "situacao": "Há notícia, ainda sem documento oficial conferido, de que o INSS pediu 10 mil vagas (8.501 de técnico e 1.499 de analista). Confirmado: o CNU 2 tem 600 vagas de analista do INSS (300 originais e 300 adicionais).",
+      "situacao": "O CNU 2 tem 600 vagas de analista do INSS (300 originais e 300 adicionais). Não há autorização oficial para concurso próprio do INSS.",
       "previsao": "Possibilidade de concurso de nível superior em 2027. Sem data oficial para técnico.",
       "cargos": [
         {
@@ -1071,17 +943,6 @@
           "texto": "O governo autorizou a nomeação de mais 140 analistas aprovados no CNU 2. O pedido do novo concurso continua separado.",
           "fonte": "Portal do Servidor",
           "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/provisao-da-forca-de-trabalho/noticias/decreto-autoriza-nomeacao-adicional-de-950-pessoas-aprovadas-em-concursos-publicos-de-10-orgaos-e-entidades-federais"
-        },
-        {
-          "quando": "16/12/2026",
-          "texto": "O INSS reforçou o pedido de 10 mil vagas no orçamento de 2027.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-inss-reforco-pedido-10-mil-vagas"
-        },
-        {
-          "texto": "O pedido emergencial de 2 mil vagas para 2027 aguarda o Ministério da Gestão.",
-          "fonte": "Diário do Pará",
-          "url": "https://diariodopara.com.br/concursos-e-empregos/concurso-inss-pedido-de-2-mil-vagas-para-2027-entra-na-pauta-do-governo-federal-veja-detalhes/"
         }
       ],
       "mudou": "2026-12-30"
@@ -1092,10 +953,10 @@
       "nome": "Banco do Brasil",
       "bloco": "passivo",
       "fase": "planejamento",
-      "situacao": "O banco informou que não há previsão de novo concurso. Há notícia, ainda sem documento oficial conferido, de que ele pretende reorganizar a rede de atendimento antes de decidir. Ainda não há banca definida.",
+      "situacao": "O banco informou que não há previsão de novo concurso. Ainda não há banca definida.",
       "previsao": "Sem previsão oficial de publicação do edital.",
       "detalhes": [
-        "Cargo esperado: Escriturário (nível médio)"
+        "Último concurso: Escriturário (nível médio)"
       ],
       "cargos": [
         {
@@ -1109,7 +970,7 @@
           "obs": "nível médio · 30 h por semana"
         }
       ],
-      "cargosNota": "Salário de janeiro de 2026 depois dos 90 primeiros dias (antes, R$ 4.189,05). Com alimentação e cesta, cerca de R$ 6,4 mil por mês. O reajuste de setembro de 2026 ainda não foi conferido.",
+      "cargosNota": "Tabela de janeiro de 2026, depois dos 90 primeiros dias (antes, R$ 4.189,05), sem alimentação e cesta.",
       "materias": [
         {
           "grupo": "Conhecimentos básicos · 25 questões",
@@ -1154,27 +1015,10 @@
       ],
       "noticias": [
         {
-          "quando": "29/12/2026",
-          "texto": "O balanço do terceiro trimestre mostrou nova redução no quadro de funcionários do BB. Os sindicatos seguem cobrando concurso para 2027. O banco ainda não anunciou a banca.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-banco-do-brasil"
-        },
-        {
           "quando": "28/08/2026",
           "texto": "Em negociação com os funcionários, o BB reconheceu a falta de profissionais em algumas localidades e informou que vai reorganizar a rede antes de avaliar um novo concurso.",
           "fonte": "Bancários Niterói",
           "url": "https://bancariosnit.org.br/clausulas-financeiras-e-novo-concurso-sao-destaques-em-negociacao-com-banco-do-brasil/"
-        },
-        {
-          "quando": "ago/2026",
-          "texto": "O banco descartou edital em 2026; o novo concurso deve ficar para 2027.",
-          "fonte": "Nova Concursos",
-          "url": "https://www.novaconcursos.com.br/portal/noticias/concurso-banco-do-brasil-novo-edital-fica-para-2027/"
-        },
-        {
-          "texto": "Os funcionários pressionam por um edital em 2027.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-banco-do-brasil-categoria-pressiona-por-edital-em-2027"
         }
       ],
       "mudou": "2026-12-30"
@@ -1221,19 +1065,7 @@
       "exige": [
         "administrativ"
       ],
-      "noticias": [
-        {
-          "quando": "14/12/2026",
-          "texto": "A PRF informou que estuda incluir a carreira administrativa no próximo Concurso Nacional Unificado. A alternativa é fazer uma seleção própria. Ainda falta autorização.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-prf-2026-avalia-adesao-cnu-3"
-        },
-        {
-          "texto": "Os pedidos da PRF somam 533 vagas: 269 de policial e 264 de agente administrativo.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-prf-2026-pedidos-de-autorizacao"
-        }
-      ],
+      "noticias": [],
       "mudou": "2026-12-30"
     },
     {
@@ -1247,11 +1079,11 @@
       "cargos": [
         {
           "cargo": "Agente Administrativo",
-          "salario": "cerca de R$ 6.717",
+          "salario": "não conferido",
           "obs": "nível médio · básico + gratificação · + R$ 1.000 de auxílio-alimentação"
         }
       ],
-      "cargosNota": "Valores do concurso de 2025; o próximo edital usa a tabela do ano em que sair.",
+      "cargosNota": "O próximo edital usa a tabela do ano em que sair.",
       "materias": [
         {
           "grupo": "Conhecimentos básicos",
@@ -1298,16 +1130,6 @@
           "texto": "A MP 1.405 retirou 400 cargos vagos de agente administrativo do quadro da PF para transformá-los em outros cargos.",
           "fonte": "Planalto",
           "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm"
-        },
-        {
-          "texto": "A PF enviou o pedido para nomear mais 341 excedentes do concurso administrativo.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concurso-pf-administrativo-2026-pedido-excedentes"
-        },
-        {
-          "texto": "Um novo edital administrativo entrou nos planos da PF para 2027.",
-          "fonte": "Nova Concursos",
-          "url": "https://www.novaconcursos.com.br/portal/noticias/concurso-pf-administrativo-novo-edital-entra-no-radar/"
         }
       ],
       "mudou": "2026-12-26"
@@ -1319,7 +1141,7 @@
       "bloco": "passivo",
       "fase": "planejamento",
       "situacao": "O novo governo prepara mudanças nas leis do Estado para liberar concursos da segurança, incluindo a PC-AM. Ainda não há divisão de vagas, banca ou datas.",
-      "previsao": "2º semestre de 2027 ou 2028 (estimativa)",
+      "previsao": "Sem data oficial",
       "detalhes": [
         "Último edital: 2021, 362 vagas, FGV",
         "Longe de casa: viagens caras em cada etapa"
@@ -1396,31 +1218,7 @@
         "polícia civil do amazonas",
         "pc do amazonas"
       ],
-      "noticias": [
-        {
-          "quando": "22/12/2026",
-          "texto": "O futuro secretário de Segurança, Dan Câmara, disse que o novo governo prepara mudanças nas leis estaduais para liberar concursos da PC-AM e outras forças, ainda sem divisão de vagas ou datas.",
-          "fonte": "Folha Qconcursos",
-          "url": "https://folha.qconcursos.com/n/concursos-seguranca-am-2026-novos-editais"
-        },
-        {
-          "quando": "02/07/2026",
-          "texto": "A Lei Estadual nº 8.441/2026 concedeu reajuste de 4,14% aos cargos da Polícia Civil do Amazonas, com efeitos financeiros a partir de 01/11/2026.",
-          "fonte": "Assembleia Legislativa do Amazonas",
-          "url": "https://sapl.al.am.leg.br"
-        },
-        {
-          "quando": "out/2026",
-          "texto": "Os concursos da Polícia Civil e da PM entraram nos planos do novo governo do Estado.",
-          "fonte": "Focus Concursos",
-          "url": "https://noticias.focusconcursos.com.br/noticias/concursos-pc-e-pm-am-entram-nos-planos-do-novo-governo-do-amazonas"
-        },
-        {
-          "texto": "Edital da Polícia Civil previsto para 2027.",
-          "fonte": "Nova Concursos",
-          "url": "https://www.novaconcursos.com.br/portal/noticias/edital-concurso-pc-am-previsto/"
-        }
-      ],
+      "noticias": [],
       "mudou": "2026-12-30"
     },
     {
@@ -1429,8 +1227,8 @@
       "nome": "Polícia Científica do Paraná · Perito Oficial Criminal",
       "bloco": "passivo",
       "fase": "planejamento",
-      "situacao": "O concurso de 2024 (IBFC) vale até junho de 2027 e teve vagas ampliadas em 2026. Há notícia, ainda sem documento oficial conferido, de que a Segurança Pública planeja contratar a banca do próximo concurso em agosto de 2027.",
-      "previsao": "Concurso novo: depois de junho de 2027 (estimativa); cargos e vagas não definidos",
+      "situacao": "O concurso de 2024 (IBFC) vale até junho de 2027 e teve vagas ampliadas em 2026. Não há documento oficial sobre o próximo concurso.",
+      "previsao": "Sem data oficial para concurso novo; cargos e vagas não definidos",
       "detalhes": [
         "Último edital: 2024, IBFC, Perito Oficial Criminal em 13 áreas",
         "Exige curso superior na área escolhida; cada área tem vagas próprias",
@@ -1500,22 +1298,10 @@
           "url": "https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&anoSelecionado=2026&anoSpan=2026&codAto=402291&indice=1&isPaginado=true&mesSelecionado=8&totalRegistros=104"
         },
         {
-          "quando": "23/07/2026",
-          "texto": "Uma decisão judicial levou à nomeação provisória de um aprovado para Perito Oficial Criminal de 40 horas.",
-          "fonte": "Governo do Paraná",
-          "url": "https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibir&codAto=400787&dt=29.6.2026.15.1.31.584&indice=1&totalRegistros=1"
-        },
-        {
           "quando": "30/03/2026",
-          "texto": "Edital oficial ampliou as vagas de Perito Oficial Criminal do concurso de 2024; as convocações seguiram ao longo de 2026.",
+          "texto": "O Edital nº 97/2026 ampliou em 100 vagas o concurso de 2024 para Perito Oficial Criminal 40h.",
           "fonte": "Polícia Científica do Paraná",
           "url": "https://www.policiacientifica.pr.gov.br/sites/policia-cientifica/arquivos_restritos/files/documento/2026-03/edital_97_ampliacao_vagas_100_2026_2.pdf"
-        },
-        {
-          "quando": "",
-          "texto": "O concurso de 2024 está homologado e vale até junho de 2027, com possível prorrogação.",
-          "fonte": "Nova Concursos",
-          "url": "https://www.novaconcursos.com.br/portal/concursos/concurso-policia-cientifica-do-parana/"
         }
       ],
       "mudou": "2026-12-30"
@@ -1606,22 +1392,10 @@
           "url": "https://conhecimento.fgv.br/sites/default/files/concursos/receita_concurso_darf_orientacoes_2026-1.pdf"
         },
         {
-          "quando": "21/12/2026",
-          "texto": "Inscrições abertas até 4 de fevereiro de 2027.",
-          "fonte": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/economia/2026/12/21/amp/concurso-da-receita-federal-abre-inscricoes-nesta-segunda.html"
-        },
-        {
           "quando": "18/12/2026",
           "texto": "O prazo para pedir isenção da taxa termina às 16h de 5 de janeiro de 2027. A taxa é de R$ 230 para auditor e R$ 130 para analista.",
           "fonte": "Diário Oficial da União",
           "url": "https://www.in.gov.br/web/dou/-/edital-n-1-de-17-de-dezembro-de-2026-751082352"
-        },
-        {
-          "quando": "18/12/2026",
-          "texto": "Publicado o edital com 146 vagas e salário de até R$ 22,9 mil.",
-          "fonte": "Focus Concursos",
-          "url": "https://noticias.focusconcursos.com.br/noticias/receita-federal-publicado-edital-com-146-vagas-e-salarios-de-ate-rs-229-mil"
         }
       ],
       "mudou": "2026-12-30"
@@ -1632,8 +1406,8 @@
       "nome": "Fazenda do Paraná · Auditor Fiscal da Receita Estadual",
       "bloco": "depois",
       "fase": "excedentes",
-      "situacao": "O concurso de 2025 teve vagas ampliadas em abril de 2026. Em junho, o Estado nomeou mais 99 auditores fiscais. Deve valer até outubro de 2027. Não há concurso novo previsto. Fica para depois da posse.",
-      "previsao": "Edital novo: só depois de outubro de 2027, se houver necessidade (estimativa)",
+      "situacao": "O concurso de 2025 teve vagas ampliadas em abril de 2026. Em junho, o Estado nomeou mais 99 auditores fiscais. Não há concurso novo anunciado. Fica para depois da posse.",
+      "previsao": "Sem concurso novo anunciado",
       "detalhes": [
         "Último edital: 2025, FGV, 50 vagas + cadastro",
         "+100 vagas pelo Edital 102/2026",
@@ -1704,8 +1478,8 @@
           "url": "https://www.parana.pr.gov.br/aen/Noticia/Governo-do-Parana-nomeia-1668-aprovados-em-cinco-concursos-publicos"
         },
         {
-          "quando": "abr/2026",
-          "texto": "Edital 102/2026 ampliou as vagas de Auditor Fiscal do concurso de 2025.",
+          "quando": "07/04/2026",
+          "texto": "O Edital nº 102/2026 ampliou em 100 vagas o concurso de Auditor Fiscal da Receita Estadual de 2025.",
           "fonte": "FGV Conhecimento",
           "url": "https://conhecimento.fgv.br/concursos/seappr25"
         },

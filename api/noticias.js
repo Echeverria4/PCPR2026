@@ -23,9 +23,11 @@ const ASSUNTO =
 const RUIDO = /voce acertaria|questao caiu|caiu no concurso|como estudar|o que estudar|o que cai|apostila|simulado|dicas? (de|para)|plano de estudo/;
 
 /** Cursinhos ficam de fora (o app só usa essas casas como referência). */
-const BLOQUEADOS = ["estrategia", "gran cursos", "grancursos", "ceisc", "alfacon", "qbstudy", "literalidade", "magistrar"];
+const BLOQUEADOS = ["estrategia", "gran cursos", "grancursos", "ceisc", "alfacon", "qbstudy", "literalidade", "magistrar", "qconcursos", "focusconcursos", "focus concursos", "direcaoconcursos", "direcao concursos", "novaconcursos", "nova concursos"];
 /** Site de cursinho ("...cursos" no endereço), sem barrar portais de notícia ("...concursos"). */
 const CURSINHO_HOST = /(?<!con)cursos/;
+/** Manchete que só supõe ("deve", "pode", "previsão"...) não entra: regra "nada inventado" (30/12/26). */
+const SUPOSICAO = /\b(deve|devem|devera|deverao|pode|podem|podera|poderao|previs\w*|expectativa|estimativa|promete|em breve|cogita\w*|rumor\w*|aposta\w*)\b/;
 
 function normaliza(s) {
   return s
@@ -84,7 +86,7 @@ async function buscaUma(q) {
     const data = Date.parse(campo(bloco, "pubDate"));
     if (!titulo || !link.startsWith("https://") || !Number.isFinite(data)) continue;
     const chave = normaliza(titulo);
-    if (vistos.has(chave) || !ASSUNTO.test(chave) || RUIDO.test(chave) || bloqueado(site, siteUrl)) continue;
+    if (vistos.has(chave) || !ASSUNTO.test(chave) || RUIDO.test(chave) || SUPOSICAO.test(chave) || bloqueado(site, siteUrl)) continue;
     vistos.add(chave);
     itens.push({ t: titulo.slice(0, 220), s: site.slice(0, 60), d: new Date(data).toISOString(), u: link });
   }
