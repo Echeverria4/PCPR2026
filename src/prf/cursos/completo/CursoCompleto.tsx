@@ -10,6 +10,7 @@ import { useEstudo } from "../../aulas/estudo";
 import { abrirCaderno } from "../../caderno/painel";
 import CanetaPrf from "../../caneta/CanetaPrf";
 import { avisoSemDestino, type Destino } from "../cronograma/plano";
+import { CURSO_TRILHA, LIMITE_ERRADAS, gravarTrilha, lerTrilha } from "../cronograma/trilha";
 import LayoutCurso, { type AbaCurso } from "../LayoutCurso";
 import SubAbasCurso from "../SubAbasCurso";
 import { progressoDoCurso } from "./armazenamento";
@@ -31,7 +32,7 @@ import {
   ultimaResposta,
   type FiltrosCurso,
 } from "./sessoes";
-import type { DadosCursoCompleto, PropsLivro, PropsMapas, PropsRedacao, TentativaCurso } from "./tipos";
+import type { DadosCursoCompleto, PropsLivro, PropsMapas, PropsRedacao, QuestaoCurso, TentativaCurso } from "./tipos";
 import { abaDaEntrada, type EntradaCurso } from "../../../central/entrada";
 import { RotuloAula } from "./rotuloAula";
 
@@ -42,6 +43,7 @@ const COM_MAIS_TARDE: CursoId[] = ["prf-policial-2"];
 const SemanaCurso = lazy(() => import("../SemanaCurso"));
 const ResumosCurso = lazy(() => import("./ResumosCurso"));
 const CronogramaCurso = lazy(() => import("../cronograma/CronogramaCurso"));
+const TrilhaCurso = lazy(() => import("../cronograma/TrilhaCurso"));
 /** Cartões de lei seca (feitos dos resumos da PRF Policial): só no curso principal. */
 const CartoesLei = lazy(() => import("../../../central/CartoesLei"));
 const COM_CARTOES: CursoId[] = ["prf-policial-2"];
@@ -143,6 +145,8 @@ export default function CursoCompleto({
   );
   const [tentativas, setTentativas] = useState<TentativaCurso[]>(() => progresso.tentativas());
   const [erradas, setErradas] = useState<string[]>(() => progresso.erradas());
+  // PRF 2: o cronograma abre na trilha das videoaulas; o plano semanal livre fica a um botão.
+  const [trilhaLigada, setTrilhaLigada] = useState(() => curso === CURSO_TRILHA && lerTrilha().ligada);
   const [sessao, setSessao] = useState<SessaoAtiva | null>(null);
   const [resultado, setResultado] = useState<QuizSessionResult<string> | null>(null);
   const [repetidasNoResultado, setRepetidasNoResultado] = useState(0);
@@ -312,6 +316,25 @@ export default function CursoCompleto({
       setOrigem("semana");
   }
 
+  /** Questões da trilha (diárias, foco, matéria terminada): ao terminar, o quiz volta para o cronograma. */
+  function treinarDaTrilha(lista: QuestaoCurso[], quantidade: number): boolean {
+    const ok = abrirSessao("personalizado", sessaoDaLista(lista, quantidade, progresso.todasAsRespostas()));
+    if (ok) setOrigem("cronograma");
+    return ok;
+  }
+
+  /** Domingo da trilha: as erradas mais recentes (a fila guarda a mais nova primeiro), até o limite. */
+  function erradasDaTrilha(limite: number): boolean {
+    const ok = abrirSessao("revisao", sessaoRevisao(banco, progresso.erradas().slice(0, limite)));
+    if (ok) setOrigem("cronograma");
+    return ok;
+  }
+
+  function ligarTrilha(ligada: boolean) {
+    gravarTrilha({ ...lerTrilha(), ligada });
+    setTrilhaLigada(ligada);
+  }
+
   /** Botões das atividades do cronograma; false = não havia o que abrir. Ao terminar o quiz, volta para o cronograma. */
   function irDoCronograma(destino: Destino, grupo: string | null, aula?: { id: string }): boolean {
     const doCronograma = (ok: boolean) => {
@@ -392,7 +415,12 @@ export default function CursoCompleto({
     if (!entrada.ir) return;
     const grupo = entrada.grupo ?? null;
     // Ao terminar o quiz, volta para a aba em que o curso abriu (o treino, no "Refazer" da Central).
-    if (irDoCronograma(entrada.ir, grupo)) {
+    // Com a trilha ligada, o "Refazer" do domingo na Central segue o limite da trilha.
+    const ok =
+      entrada.ir === "erros" && !grupo && trilhaLigada && entrada.aba === "cronograma"
+        ? erradasDaTrilha(LIMITE_ERRADAS)
+        : irDoCronograma(entrada.ir, grupo);
+    if (ok) {
       if (view !== "quiz" && view !== "result") setOrigem(view);
     } else
       setAvisoEntrada(avisoSemDestino(entrada.ir, grupo ? (grupos.find((g) => g.id === grupo)?.nome ?? grupo) : null));
@@ -616,7 +644,25 @@ export default function CursoCompleto({
           />
         </Suspense>
       )}
-      {view === "cronograma" && (
+      {view === "cronograma" && trilhaLigada && (
+        <Suspense fallback={<div className="vazio">Carregando o cronograma…</div>}>
+          <TrilhaCurso
+            grupos={grupos}
+            gruposConteudo={gruposConteudo}
+            questoes={banco.questoes}
+            fixacao={conteudo?.fixacao}
+            daLista={(ids) => questoesDaLista(banco, ids)}
+            tentativas={tentativas}
+            erradas={erradas.length}
+            onIr={irDoCronograma}
+            onTreinar={treinarDaTrilha}
+            onErradas={erradasDaTrilha}
+            onNovas={() => setView("atribuicoes")}
+            onPlanoLivre={() => ligarTrilha(false)}
+          />
+        </Suspense>
+      )}
+      {view === "cronograma" && !trilhaLigada && (
         <Suspense fallback={<div className="vazio">Carregando o cronograma…</div>}>
           <CronogramaCurso
             curso={curso}
@@ -625,6 +671,7 @@ export default function CursoCompleto({
             onIr={irDoCronograma}
             onMaisTarde={COM_MAIS_TARDE.includes(curso) ? () => setView("maisTarde") : undefined}
             avisoInicial={avisoEntrada}
+            onTrilha={curso === CURSO_TRILHA ? () => ligarTrilha(true) : undefined}
           />
         </Suspense>
       )}

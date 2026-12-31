@@ -49,6 +49,8 @@ interface Props {
   avisoInicial?: string | null;
   /** Abre a aba "Mais tarde" (só no curso que tem). */
   onMaisTarde?: () => void;
+  /** Volta para a trilha das videoaulas (só no curso que tem). */
+  onTrilha?: () => void;
 }
 
 /** Minutos de estudo disponíveis no dia (meia-noite): a meta de seg a sex ou a de sáb e dom. */
@@ -74,7 +76,7 @@ const DESTINOS_COM_MATERIA: Destino[] = ["questoes", "erros", "mapas", "resumos"
  * A aba Cronograma: o plano da semana montado pelo estudante. O tempo de cada dia é a meta diária (lida ao vivo:
  * mudou a meta, mudam os minutos); a matéria que acaba segue em revisão e a da lista de espera entra no lugar.
  */
-export default function CronogramaCurso({ curso, grupos, destinos, onIr, avisoInicial = null, onMaisTarde }: Props) {
+export default function CronogramaCurso({ curso, grupos, destinos, onIr, avisoInicial = null, onMaisTarde, onTrilha }: Props) {
   const estudo = useEstudo();
   const meta = useMeta();
   const agora = useAgora(estudo.ativo !== null && estudo.ativo.desde !== null);
@@ -135,6 +137,11 @@ export default function CronogramaCurso({ curso, grupos, destinos, onIr, avisoIn
             setEditando(false);
           }}
         />
+        {onTrilha && !plano.montado && (
+          <button type="button" className="botao" onClick={onTrilha}>
+            <TextoEmoji texto="🎬 Voltar para a trilha das videoaulas" />
+          </button>
+        )}
       </div>
     );
 
@@ -162,6 +169,11 @@ export default function CronogramaCurso({ curso, grupos, destinos, onIr, avisoIn
           {!editando && (
             <button type="button" className="botao" onClick={() => setMontando(true)}>
               <Emoji e="🧩" /> Montar de novo
+            </button>
+          )}
+          {!editando && onTrilha && (
+            <button type="button" className="botao" onClick={onTrilha}>
+              <TextoEmoji texto="🎬 Trilha das videoaulas" />
             </button>
           )}
         </div>

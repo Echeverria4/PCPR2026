@@ -13,6 +13,17 @@ import {
   tituloDoDia,
   type Destino,
 } from "../prf/cursos/cronograma/plano";
+import {
+  CURSO_TRILHA,
+  estadoTrilha,
+  gravarTrilha,
+  lerTrilha,
+  montarBlocos,
+  tarefasDoDia,
+  type Tarefa,
+  type TipoTarefa,
+} from "../prf/cursos/cronograma/trilha";
+import { feitasNaSemana, lerProgresso as lerRedacao } from "../prf/cursos/completo/prf-policial/redacao/progresso";
 import type { AbrirCurso } from "./Central";
 import { INFO_CURSO, contarMaisTarde, duracao, lerVistos, maisDias, metaDoDia, somaPeriodo, type CursoEstudo, type Painel } from "./dados";
 import { Emoji, TextoEmoji } from "../icones/Emoji";
@@ -78,7 +89,195 @@ interface Props {
   onAbrir: AbrirCurso;
 }
 
-export default function HojeCronograma({ painel, onAbrir }: Props) {
+/** Na PRF 2 com a trilha ligada, o cartão mostra a trilha das videoaulas; senão, o plano semanal. */
+export default function HojeCronograma(props: Props) {
+  const principal = props.painel.principal?.id;
+  const trilha = useMemo(
+    () => (!principal || principal === CURSO_TRILHA) && lerTrilha().ligada,
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- relê a cada minuto
+    [principal, props.painel.agora],
+  );
+  return trilha ? <HojeTrilha {...props} /> : <HojePlano {...props} />;
+}
+
+const ICONE_TAREFA: Record<TipoTarefa, string> = { videos: "🎬", questoes: "🎯", redacao: "✍️", erros: "🔁", foco: "📍" };
+
+function HojeTrilha({ painel, onAbrir }: Props) {
+  const { agora } = painel;
+  const curso = CURSO_TRILHA as CursoCronograma;
+  const info = INFO_CURSO[curso];
+  const [versao, setVersao] = useState(0);
+  const [grupos, setGrupos] = useState<GrupoCurso[] | null>(null);
+  const [falhou, setFalhou] = useState(false);
+  useEffect(() => {
+    let vivo = true;
+    AULAS[curso]()
+      .then((m) => vivo && setGrupos(m.GRUPOS))
+      .catch(() => vivo && setFalhou(true));
+    return () => {
+      vivo = false;
+    };
+  }, [curso]);
+
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- relê a cada minuto e a cada marcação
+  const guardado = useMemo(() => lerTrilha(), [agora, versao]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const vistos = useMemo(() => new Set(lerVistos(info).vistos), [info, agora]);
+  const blocos = useMemo(() => (grupos ? montarBlocos(grupos) : null), [grupos]);
+  const est = useMemo(
+    () => (blocos ? estadoTrilha(blocos, vistos, new Set(guardado.lidas)) : null),
+    [blocos, vistos, guardado],
+  );
+  const redacaoFeita = useMemo(() => feitasNaSemana(lerRedacao(), new Date(agora)).length > 0, [agora]);
+  const verTudo = () => onAbrir(curso, { aba: "cronograma" });
+
+  const topo = (
+    <div className="cx-card-topo">
+      <h2 className="cx-card-titulo">
+        <Emoji e="📅" /> Hoje no cronograma
+      </h2>
+      <span className="cx-etiqueta">{info.curto}</span>
+    </div>
+  );
+  const meta = painel.principal ? (
+    <BarraMeta estudado={painel.hojePrincipalMs} meta={painel.metaMin * 60_000} rotulo={`Meta de hoje ${painel.principal.em}`} />
+  ) : null;
+
+  if (!blocos || !est) {
+    return (
+      <section className="cx-card cx-hoje" aria-label="Hoje no cronograma">
+        {topo}
+        {meta}
+        <p className="cx-vazio">{falhou ? "Não deu para carregar as aulas agora." : "Carregando a trilha…"}</p>
+        <div className="cx-hoje-pe">
+          <span />
+          <button type="button" className="cx-link" onClick={verTudo}>
+            Abrir a trilha →
+          </button>
+        </div>
+      </section>
+    );
+  }
+
+  const d = indiceDia(agora);
+  const k = chaveDia(agora);
+  const tarefas = tarefasDoDia(d, blocos, est, agora);
+  const feitosHoje = new Set(guardado.feitos[k] ?? []);
+  const feita = (t: Tarefa) => feitosHoje.has(t.id) || (t.id === "redacao" && redacaoFeita);
+  const quantas = tarefas.filter(feita).length;
+  const atual = est.atual >= 0 ? blocos[est.atual] : null;
+  const p = est.atual >= 0 ? est.progresso[est.atual] : null;
+  const parte = p && p.total > 0 ? Math.round((p.feitos / p.total) * 100) : 0;
+
+  function alternar(id: TipoTarefa) {
+    const t = lerTrilha();
+    const s = new Set(t.feitos[k] ?? []);
+    if (s.has(id)) s.delete(id);
+    else s.add(id);
+    gravarTrilha({ ...t, feitos: { ...t.feitos, [k]: [...s] } });
+    setVersao((v) => v + 1);
+  }
+
+  function botao(t: Tarefa): { texto: string; ouro?: boolean; ir: () => void } {
+    switch (t.id) {
+      case "videos":
+        if (atual?.def.novas) return { texto: "🚆 Abrir", ouro: true, ir: () => onAbrir(curso, { aba: "atribuicoes" }) };
+        return {
+          texto: "🎬 Abrir a aula",
+          ouro: true,
+          ir: () =>
+            onAbrir(curso, p?.proxima ? { aba: "aulas", grupo: p.proxima.grupo, aula: p.proxima.aula.id } : { aba: "aulas" }),
+        };
+      case "redacao":
+        return { texto: "✍️ Abrir a Redação", ouro: true, ir: () => onAbrir(curso, { aba: "redacao" }) };
+      case "erros":
+        return { texto: "🔁 Refazer", ouro: true, ir: () => onAbrir(curso, { aba: "cronograma", ir: "erros" }) };
+      default:
+        return { texto: "🎯 Abrir na trilha", ir: verTudo };
+    }
+  }
+
+  return (
+    <section className="cx-card cx-hoje" aria-label="Hoje no cronograma">
+      {topo}
+      <p className="cx-hoje-dia">
+        {NOME_DIA[d]} · <strong>Trilha das videoaulas</strong>
+      </p>
+      {meta}
+      {atual && p ? (
+        <div className="cx-hoje-aula">
+          <span className="cx-hoje-aula-rotulo">
+            Bloco da vez · {est.atual + 1} de {blocos.length}
+          </span>
+          <span className="cx-hoje-aula-nome">
+            <TextoEmoji texto={`${atual.icone} ${atual.def.nome}`} />
+          </span>
+          {!atual.def.novas && (
+            <>
+              <div
+                className="cx-kpi-barra"
+                role="progressbar"
+                aria-label={`Progresso em ${atual.def.nome}`}
+                aria-valuemin={0}
+                aria-valuemax={100}
+                aria-valuenow={parte}
+              >
+                <span style={{ width: `${parte}%` }} />
+              </div>
+              <span className="cx-hoje-aula-tam">
+                {p.feitos} de {p.total} {p.palavra} · {parte}%
+              </span>
+            </>
+          )}
+        </div>
+      ) : (
+        <p className="cx-hoje-nota">✓ Todas as videoaulas da trilha foram vistas.</p>
+      )}
+
+      <ul className="cx-hoje-lista">
+        {tarefas.map((t) => {
+          const ok = feita(t);
+          const b = botao(t);
+          return (
+            <li key={t.id} className={ok ? "cx-hoje-feito" : undefined}>
+              <label className="cx-hoje-check">
+                <input
+                  type="checkbox"
+                  checked={ok}
+                  disabled={t.id === "redacao" && redacaoFeita}
+                  onChange={() => alternar(t.id)}
+                />
+                <span className="cx-hoje-min">
+                  <TextoEmoji texto={ICONE_TAREFA[t.id]} />
+                </span>
+                <span className="cx-hoje-texto">
+                  {t.titulo}
+                  {t.id === "videos" && p?.proxima ? ` · ${nomeDaAula(p.proxima.aula)}` : ""}
+                </span>
+              </label>
+              {!ok && (
+                <button type="button" className={`botao cx-botao-peq${b.ouro ? " botao-ouro" : ""}`} onClick={b.ir}>
+                  <TextoEmoji texto={b.texto} />
+                </button>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+
+      <div className="cx-hoje-pe">
+        <span aria-live="polite">
+          {quantas === tarefas.length ? "✓ Tudo feito hoje. Bom trabalho!" : `${quantas} de ${tarefas.length} feitas`}
+        </span>
+        <button type="button" className="cx-link" onClick={verTudo}>
+          Abrir a trilha →
+        </button>
+      </div>
+    </section>
+  );
+}
+
+function HojePlano({ painel, onAbrir }: Props) {
   const { agora, hoje } = painel;
   const [versao, setVersao] = useState(0);
 

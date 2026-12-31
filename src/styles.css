@@ -12448,6 +12448,239 @@ button.prf-mapa-ramo-topo:hover { background: var(--poster-marinho-2); }
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* ---------- Trilha das videoaulas (PRF 2, 31/12/26) ---------- */
+.prf-trilha-agora {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px;
+  border: 1px solid var(--borda);
+  border-left: 4px solid var(--cor-materia, var(--ouro));
+  border-radius: var(--cronog-raio);
+  background: var(--bg-card);
+}
+.prf-trilha-agora .prf-cronog-olho {
+  margin: 0;
+}
+.prf-trilha-agora-nome {
+  margin: 0;
+  font-family: var(--fonte-titulo);
+  font-size: 1.4rem;
+  color: var(--texto);
+}
+.prf-trilha-medidor {
+  max-width: none;
+}
+.prf-trilha-medidor strong {
+  color: var(--texto);
+}
+.prf-trilha-ritmo,
+.prf-trilha-depois,
+.prf-trilha-extra {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--texto-fraco);
+}
+.prf-trilha-ritmo strong {
+  color: var(--texto);
+}
+.prf-trilha-extra {
+  padding-left: 58px;
+}
+.prf-trilha-tarefa-texto {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--texto-fraco);
+}
+.prf-trilha .prf-cronog-lista .prf-cronog-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-left: 58px;
+}
+.prf-trilha .prf-cronog-min {
+  min-width: 26px;
+  font-size: 1.1rem;
+}
+.prf-trilha-semana {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.prf-trilha-semana > li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 2px;
+  border: 1px solid var(--cronog-linha);
+  border-radius: 10px;
+  font-size: 0.72rem;
+  line-height: 1.3;
+  text-align: center;
+  color: var(--texto-fraco);
+}
+.prf-trilha-semana-dia {
+  font-weight: 800;
+  color: var(--texto);
+}
+.prf-trilha-semana > li.prf-trilha-semana-hoje {
+  border-color: var(--ouro);
+  background: rgba(242, 193, 78, 0.12);
+}
+.prf-trilha-focos,
+.prf-trilha-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.prf-trilha-focos > li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--cronog-linha);
+  border-left: 4px solid var(--vermelho);
+  border-radius: 10px;
+}
+.prf-trilha-focos > li.prf-trilha-atencao {
+  border-left-color: var(--ouro);
+}
+.prf-trilha-focos > li > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.prf-trilha-foco-materia {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--texto-fraco);
+}
+.prf-trilha-foco-nome {
+  font-weight: 700;
+  color: var(--texto);
+}
+.prf-trilha-foco-pct {
+  font-size: 0.85rem;
+  color: var(--texto-fraco);
+}
+.prf-trilha-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 12px;
+  border: 1px solid var(--cronog-linha);
+  border-radius: 10px;
+}
+.prf-trilha-item.prf-trilha-vez {
+  border-color: var(--cor-materia, var(--ouro));
+  background: rgba(242, 193, 78, 0.05);
+}
+.prf-trilha-item-topo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.prf-trilha-num {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--cor-materia, var(--ouro)) 25%, transparent);
+  font-family: var(--fonte-mono);
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--texto);
+}
+.prf-trilha-ok .prf-trilha-num {
+  background: var(--verde);
+  color: #0b1a10;
+}
+.prf-trilha-item-nome {
+  flex: 1;
+  min-width: 0;
+  font-weight: 700;
+  color: var(--texto);
+}
+.prf-trilha-estado {
+  flex: none;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--texto-fraco);
+}
+.prf-trilha-vez .prf-trilha-estado {
+  color: var(--ouro-forte);
+}
+.prf-trilha-ok .prf-trilha-estado {
+  color: var(--verde);
+}
+.prf-trilha-item-linha {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  font-size: 0.85rem;
+  color: var(--texto-fraco);
+}
+.prf-trilha-lida {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  color: var(--texto);
+  cursor: pointer;
+}
+.prf-trilha-continuar {
+  align-self: flex-start;
+  font-size: 0.88rem;
+}
+.prf-trilha-guias details {
+  border-top: 1px solid var(--cronog-linha);
+  padding: 8px 0 2px;
+}
+.prf-trilha-guias summary {
+  min-height: 36px;
+  font-weight: 700;
+  color: var(--texto);
+  cursor: pointer;
+}
+.prf-trilha-guias ol {
+  margin: 6px 0 4px;
+  padding-left: 22px;
+  line-height: 1.5;
+  color: var(--texto);
+}
+.prf-trilha-rodape {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+@media (max-width: 420px) {
+  .prf-trilha-extra,
+  .prf-trilha .prf-cronog-lista .prf-cronog-botoes {
+    padding-left: 0;
+  }
+  .prf-trilha-semana > li {
+    font-size: 0.66rem;
+  }
+}
 @media (min-width: 760px) {
   .prf-cronog-semana {
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
