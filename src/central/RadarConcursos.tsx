@@ -116,6 +116,7 @@ function mudouHaPouco(c: ConcursoRadar): boolean {
 export default function RadarConcursos() {
   const manchetes = useManchetes();
   const conferido = textoConferido(RADAR_CONFERIDO);
+  const mudanca = textoConferido(RADAR_ATUALIZADO) ?? RADAR_ATUALIZADO;
   return (
     <>
       <section className="cx-card rd-topo">
@@ -132,7 +133,7 @@ export default function RadarConcursos() {
               <Emoji e="✅" /> Última conferência: <b>{conferido}</b> ·{" "}
             </>
           )}
-          Última mudança: <b>{RADAR_ATUALIZADO}</b>
+          Última mudança: <b>{mudanca}</b>
         </p>
         {RADAR_OCULTOS.length > 0 && (
           <p className="rd-ocultos">
