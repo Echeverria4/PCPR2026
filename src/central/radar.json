@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-30T23:06",
-  "conferido": "2026-12-30T23:06",
+  "atualizado": "2026-12-31T07:05",
+  "conferido": "2026-12-31T07:05",
   "concursos": [
     {
       "id": "pppr",
@@ -518,6 +518,12 @@
       "noticias": [
         {
           "quando": "23/12/2026",
+          "texto": "O projeto de criação de cargos nos TRFs foi enviado à Presidência da República. O prazo para sanção ou veto termina em 14/01/2027.",
+          "fonte": "Senado Federal",
+          "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177203"
+        },
+        {
+          "quando": "23/12/2026",
           "texto": "O Congresso aprovou a criação de 1.594 cargos efetivos nos TRFs (905 de Analista e 689 de Técnico). O projeto aguarda sanção presidencial.",
           "fonte": "Ache Concursos",
           "url": "https://www.acheconcursos.com.br/noticias/congresso-aprova-e-trf-s-podem-abrir-1-5-mil-vagas-para-concursos-em-2027-95570"
@@ -529,7 +535,7 @@
           "url": "https://www.acheconcursos.com.br/noticias/concurso-trf-4-tem-resultado-homologado-para-tecnicos-e-analistas-88347"
         }
       ],
-      "mudou": "2026-12-30"
+      "mudou": "2026-12-31"
     },
     {
       "id": "tjpr",
@@ -925,6 +931,12 @@
       ],
       "noticias": [
         {
+          "quando": "30/12/2026",
+          "texto": "O INSS convocou aprovados do CNU 2 em Serviço Social e Fisioterapia para escolher onde trabalhar. As escolhas vão de 04/01 a 06/01/2027, até 23h59. Resultado até 11/01.",
+          "fonte": "Diário Oficial da União",
+          "url": "https://www.in.gov.br/web/dou/-/edital-pres%2Finss-n-6-de-28-de-dezembro-de-2026-753319343"
+        },
+        {
           "quando": "28/12/2026",
           "texto": "O Ministério da Gestão confirmou que o CNU 2 soma 600 vagas autorizadas de analista do INSS, sendo 300 originais e 300 adicionais. As cotas são calculadas sobre o total.",
           "fonte": "Ministério da Gestão",
@@ -943,7 +955,7 @@
           "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/provisao-da-forca-de-trabalho/noticias/decreto-autoriza-nomeacao-adicional-de-950-pessoas-aprovadas-em-concursos-publicos-de-10-orgaos-e-entidades-federais"
         }
       ],
-      "mudou": "2026-12-30"
+      "mudou": "2026-12-31"
     },
     {
       "id": "bb",
@@ -1215,8 +1227,15 @@
         "polícia civil do amazonas",
         "pc do amazonas"
       ],
-      "noticias": [],
-      "mudou": "2026-12-30"
+      "noticias": [
+        {
+          "quando": "02/03/2026",
+          "texto": "A Polícia Civil do Amazonas deu posse em 27/02 a 97 aprovados do concurso anterior, entre eles 16 delegados, 25 escrivães, 48 investigadores e 8 peritos.",
+          "fonte": "Casa Civil do Amazonas",
+          "url": "https://www.casacivil.am.gov.br/noventa-e-sete-novos-policiais-tomam-posse-na-policia-civil-e-reforcam-seguranca-no-amazonas/"
+        }
+      ],
+      "mudou": "2026-12-31"
     },
     {
       "id": "pcipr",
