@@ -1,6 +1,97 @@
 {
- "atualizado": "30/12/2026",
+ "atualizado": "31/12/2026",
  "mudancas": [
+  {
+   "id": "2026-12-29-ctb-lei-15-618-2026",
+   "lei": "ctb",
+   "nome_lei": "CTB",
+   "norma": "Lei 15.618/2026",
+   "data": "29/12/2026",
+   "vigencia": "Em vigor desde 30/12/2026",
+   "artigos": [
+    "art-67-f"
+   ],
+   "resumo": "O CTB passou a usar as especificações dos fabricantes, conforme homologadas pela autoridade competente, como referência para a segurança e a saúde dos motoristas profissionais quanto às características dos veículos. As demais normas de segurança e saúde no trabalho continuam valendo.",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15618.htm",
+   "termos": [
+    "motorista profissional",
+    "motoristas profissionais",
+    "especificações dos fabricantes",
+    "características construtivas",
+    "segurança e saúde"
+   ],
+   "livro_pendente": true,
+   "caps": {},
+   "questoes": 0
+  },
+  {
+   "id": "2026-12-29-especial-lei-15-619-2026",
+   "lei": "especial",
+   "nome_lei": "Estatuto da Criança e do Adolescente",
+   "norma": "Lei 15.619/2026",
+   "data": "29/12/2026",
+   "vigencia": "Em vigor desde 30/12/2026",
+   "artigos": [
+    "art-208"
+   ],
+   "resumo": "O desaparecimento de criança ou adolescente também deve ser comunicado às empresas de telefonia móvel. Elas devem enviar alerta imediato e gratuito aos usuários da região do desaparecimento.",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15619.htm",
+   "termos": [
+    "desaparecimento de criança",
+    "desaparecimento de adolescente",
+    "telefonia móvel",
+    "alerta imediato",
+    "Alerta Pri"
+   ],
+   "numero_lei": "8.069",
+   "questoes": 0
+  },
+  {
+   "id": "2026-12-29-especial-lei-15-619-2026",
+   "lei": "especial",
+   "nome_lei": "Estatuto da Pessoa Idosa",
+   "norma": "Lei 15.619/2026",
+   "data": "29/12/2026",
+   "vigencia": "Em vigor desde 30/12/2026",
+   "artigos": [
+    "art-46-a"
+   ],
+   "resumo": "A investigação do desaparecimento de pessoa idosa deve começar imediatamente após a notificação. Os órgãos competentes devem avisar portos, aeroportos, Polícia Rodoviária e empresas de transporte interestadual e internacional. As operadoras de celular devem enviar alerta imediato e gratuito aos usuários da região.",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15619.htm",
+   "termos": [
+    "desaparecimento de pessoa idosa",
+    "pessoa idosa desaparecida",
+    "investigação imediata",
+    "telefonia móvel",
+    "alerta imediato",
+    "Alerta Pri"
+   ],
+   "numero_lei": "10.741",
+   "questoes": 0
+  },
+  {
+   "id": "2026-12-29-especial-lei-15-619-2026",
+   "lei": "especial",
+   "nome_lei": "Estatuto da Pessoa com Deficiência",
+   "norma": "Lei 15.619/2026",
+   "data": "29/12/2026",
+   "vigencia": "Em vigor desde 30/12/2026",
+   "artigos": [
+    "art-10-a"
+   ],
+   "resumo": "A investigação do desaparecimento de pessoa com deficiência deve começar imediatamente após a notificação. Os órgãos competentes devem avisar portos, aeroportos, Polícia Rodoviária e empresas de transporte interestadual e internacional. As operadoras de celular devem enviar alerta imediato e gratuito aos usuários da região.",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15619.htm",
+   "termos": [
+    "pessoa com deficiência",
+    "investigação do desaparecimento",
+    "investigação imediata",
+    "telefonia móvel",
+    "alerta imediato",
+    "Alerta Pri"
+   ],
+   "numero_lei": "13.146",
+   "questoes": 0
+  },
   {
    "id": "2026-12-28-especial-lei-15-602-2026",
    "lei": "especial",
