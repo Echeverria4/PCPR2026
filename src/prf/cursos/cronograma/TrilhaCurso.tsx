@@ -191,16 +191,6 @@ export default function TrilhaCurso({
   const feita = (t: Tarefa) => feitosHoje.has(t.id) || (t.id === "redacao" && redacaoFeita);
   const quantasFeitas = tarefas.filter(feita).length;
 
-  const discursiva = useMemo(() => {
-    const g = grupos.find((x) => x.id === "discursiva");
-    if (!g) return null;
-    const aulas = g.aulas.filter((a) => a.blocos.length > 0);
-    const total = aulas.reduce((s, a) => s + a.blocos.length, 0);
-    const feitos = aulas.reduce((s, a) => s + a.blocos.filter((p) => vistos.has(p.id)).length, 0);
-    const proxima = aulas.find((a) => a.blocos.some((p) => !vistos.has(p.id)));
-    return total > 0 && feitos < total ? { total, feitos, proxima } : null;
-  }, [grupos, vistos]);
-
   function salvar(t: Guardado) {
     setGuardado(t);
     gravarTrilha(t);
@@ -413,18 +403,6 @@ export default function TrilhaCurso({
                   </span>
                 </label>
                 <div className="prf-cronog-botoes">{botoesDaTarefa(t)}</div>
-                {t.id === "redacao" && discursiva && (
-                  <p className="prf-trilha-extra">
-                    Antes de escrever, veja 1 aula de Discursiva: {discursiva.feitos} de {discursiva.total} vídeos vistos.{" "}
-                    <button
-                      type="button"
-                      className="prf-player-fim-link"
-                      onClick={() => ir("aula", "discursiva", discursiva.proxima)}
-                    >
-                      Abrir →
-                    </button>
-                  </p>
-                )}
                 {t.id === "foco" && focos[0] && (
                   <p className="prf-trilha-extra">
                     {focos[0].materia}: {focos[0].certas} certas e {focos[0].feitas - focos[0].certas} erradas, nota líquida{" "}
@@ -600,9 +578,9 @@ export default function TrilhaCurso({
             <TextoEmoji texto="✍️ Redação (sábado)" />
           </summary>
           <ol>
-            <li>Ainda há aula de Discursiva por ver? Assista a uma antes de escrever.</li>
+            <li>A base são as redações do app: na primeira vez, estude o Guia da redação (passo a passo).</li>
             <li>Abra a aba Redação e pegue o próximo tema.</li>
-            <li>Siga os 5 passos: planeje, escreva, compare com o modelo, repertório e conectivos, sua nota.</li>
+            <li>Siga os 5 passos: planeje, escreva, compare com a redação-modelo, repertório e conectivos, sua nota.</li>
             <li>Escreva à mão, com caneta preta, em até 30 linhas (mire em 25 a 30).</li>
             <li>Anote no caderno um erro seu para não repetir.</li>
           </ol>
@@ -639,7 +617,7 @@ export default function TrilhaCurso({
 
       <footer className="prf-trilha-rodape">
         <p className="prf-cronog-nota">
-          O Nivelamento fica fora da fila (é opcional). A Discursiva anda junto com a redação de sábado.
+          Nivelamento e aulas de Discursiva ficam fora da fila (opcionais). A base da redação de sábado é a aba Redação.
         </p>
         <button
           type="button"

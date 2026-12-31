@@ -47,7 +47,7 @@ const AULAS_TRANSITO = new Set([
 ]);
 const AULA_NOVAS = "especial-15";
 
-/** A ordem do estudante (31/12/26). */
+/** A ordem do estudante (31/12/26; Legislação Especial logo depois de Processual Penal, a pedido). */
 export const TRILHA_PRF2: DefBloco[] = [
   { id: "pt", nome: "Português", grupos: ["pt"], materias: ["pt"] },
   {
@@ -63,10 +63,6 @@ export const TRILHA_PRF2: DefBloco[] = [
   { id: "adm", nome: "Direito Administrativo", grupos: ["adm"], materias: ["adm-a", "adm-b", "carreira"] },
   { id: "penal", nome: "Direito Penal", grupos: ["penal-geral", "penal-especial"], materias: ["penal"] },
   { id: "proc", nome: "Direito Processual Penal", grupos: ["proc"], materias: ["proc"] },
-  { id: "dh", nome: "Direitos Humanos", grupos: ["dh"], materias: ["dh"] },
-  { id: "rlm", nome: "Raciocínio Lógico-Matemático", grupos: ["rlm"], materias: ["rlm"] },
-  { id: "fisica", nome: "Física", grupos: ["fisica"], materias: ["fisica"] },
-  { id: "espanhol", nome: "Espanhol", grupos: ["espanhol"], materias: ["espanhol"] },
   {
     id: "especial",
     nome: "Legislação Especial",
@@ -75,6 +71,10 @@ export const TRILHA_PRF2: DefBloco[] = [
     materias: ["especial", "eca"],
     foraConteudo: [AULA_NOVAS],
   },
+  { id: "dh", nome: "Direitos Humanos", grupos: ["dh"], materias: ["dh"] },
+  { id: "rlm", nome: "Raciocínio Lógico-Matemático", grupos: ["rlm"], materias: ["rlm"] },
+  { id: "fisica", nome: "Física", grupos: ["fisica"], materias: ["fisica"] },
+  { id: "espanhol", nome: "Espanhol", grupos: ["espanhol"], materias: ["espanhol"] },
   { id: "etica", nome: "Ética e Cidadania", grupos: ["etica"], materias: ["etica"] },
   { id: "geopolitica", nome: "Geopolítica", grupos: ["geopolitica"], materias: ["geopolitica"] },
   {
@@ -276,7 +276,7 @@ export function tarefasDoDia(d: number, blocos: Bloco[], est: EstadoTrilha, agor
           };
   if (d === 5)
     return [
-      { id: "redacao", titulo: "Redação da semana", texto: "Um tema, os 5 passos da aba Redação, à mão." },
+      { id: "redacao", titulo: "Redação da semana", texto: "Um tema, à mão, com base no guia e nas redações-modelo da aba Redação." },
       ...(videos ? [{ ...videos, texto: `Se sobrar tempo: ${videos.texto}` }] : []),
     ];
   if (d === 6)
