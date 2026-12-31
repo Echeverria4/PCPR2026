@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-31T07:05",
-  "conferido": "2026-12-31T07:05",
+  "atualizado": "2026-12-31T07:44",
+  "conferido": "2026-12-31T07:44",
   "concursos": [
     {
       "id": "pppr",
@@ -165,12 +165,12 @@
       "cargos": [
         {
           "cargo": "Policial Penal",
-          "salario": "não conferido",
+          "salario": "R$ 5.517,66",
           "vagas": "1.000 pedidas",
-          "obs": "nível superior e CNH B no último edital"
+          "obs": "nível superior e CNH B no último edital · no topo, R$ 13.132,02"
         }
       ],
-      "cargosNota": "Salário de 2026 não conferido em tabela oficial.",
+      "cargosNota": "Subsídio inicial em vigor desde 01/04/2026 (Lei nº 6.562/2026, tabela oficial da Agepen).",
       "materias": [
         {
           "grupo": "Prova objetiva · 80 questões",
@@ -218,12 +218,12 @@
         },
         {
           "cargo": "Especialista Federal em Assistência à Execução Penal",
-          "salario": "não conferido",
+          "salario": "R$ 8.308,60",
           "vagas": "100 cargos criados pela MP 1.405",
           "obs": "nível superior e habilitação específica quando exigida"
         }
       ],
-      "cargosNota": "Policial Penal Federal: salário inicial de 2026. Especialista: vencimento e gratificação vêm em tabelas separadas; o total não foi conferido.",
+      "cargosNota": "Salários iniciais de 2026. Especialista: vencimento básico + 80 pontos de gratificação de desempenho, em vigor desde 01/05/2026 (Lei nº 14.875/2024).",
       "materias": [
         {
           "grupo": "Prova objetiva · 120 itens",
@@ -888,16 +888,16 @@
       "cargos": [
         {
           "cargo": "Técnico do Seguro Social",
-          "salario": "não conferido",
+          "salario": "R$ 5.460,36",
           "obs": "nível médio · 40 horas · 80 pontos de GDASS no ingresso"
         },
         {
           "cargo": "Analista do Seguro Social",
-          "salario": "não conferido",
+          "salario": "R$ 8.430,31",
           "obs": "nível superior na área exigida · 40 horas · 80 pontos de GDASS no ingresso"
         }
       ],
-      "cargosNota": "No ingresso, a gratificação de desempenho conta 80 pontos (Decreto nº 6.493/2008). Salário de 2026 não conferido em documento oficial.",
+      "cargosNota": "Vencimento + GAE + 80 pontos de GDASS no ingresso, tabela em vigor desde 01/04/2026 (Lei nº 15.141/2025), sem os auxílios.",
       "materias": [
         {
           "grupo": "Técnico do Seguro Social · básicos · 50 itens",
@@ -1044,11 +1044,11 @@
       "cargos": [
         {
           "cargo": "Agente Administrativo",
-          "salario": "não conferido",
+          "salario": "R$ 5.305,65",
           "obs": "nível médio · auxílio-alimentação de R$ 1.192,00 à parte"
         }
       ],
-      "cargosNota": "Salário de 2026 não conferido. O pedido de vagas ainda não foi autorizado.",
+      "cargosNota": "Vencimento + 80 pontos de gratificação, tabela em vigor desde 01/04/2026 (Lei nº 15.141/2025), sem o auxílio-alimentação. O pedido de vagas ainda não foi autorizado.",
       "materias": [
         {
           "grupo": "Prova objetiva · 60 questões",
@@ -1089,11 +1089,11 @@
       "cargos": [
         {
           "cargo": "Agente Administrativo",
-          "salario": "não conferido",
-          "obs": "nível médio · básico + gratificação · auxílio-alimentação de R$ 1.192,00"
+          "salario": "R$ 5.305,65",
+          "obs": "nível médio · auxílio-alimentação de R$ 1.192,00 à parte"
         }
       ],
-      "cargosNota": "Salário de 2026 não conferido.",
+      "cargosNota": "Vencimento + 80 pontos de gratificação, tabela em vigor desde 01/04/2026 (Lei nº 15.141/2025), sem o auxílio-alimentação.",
       "materias": [
         {
           "grupo": "Conhecimentos básicos",
