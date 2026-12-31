@@ -23,7 +23,9 @@ const ASSUNTO =
 const RUIDO = /voce acertaria|questao caiu|caiu no concurso|como estudar|o que estudar|o que cai|apostila|simulado|dicas? (de|para)|plano de estudo/;
 
 /** Cursinhos ficam de fora (o app só usa essas casas como referência). */
-const BLOQUEADOS = ["estrategia", "gran cursos", "grancursos", "ceisc", "alfacon", "qbstudy", "literalidade"];
+const BLOQUEADOS = ["estrategia", "gran cursos", "grancursos", "ceisc", "alfacon", "qbstudy", "literalidade", "magistrar"];
+/** Site de cursinho ("...cursos" no endereço), sem barrar portais de notícia ("...concursos"). */
+const CURSINHO_HOST = /(?<!con)cursos/;
 
 function normaliza(s) {
   return s
@@ -54,7 +56,7 @@ function campo(xml, tag) {
 
 function bloqueado(site, url) {
   const n = normaliza(`${site} ${url}`);
-  return BLOQUEADOS.some((b) => n.includes(b));
+  return BLOQUEADOS.some((b) => n.includes(b)) || CURSINHO_HOST.test(String(url).toLowerCase());
 }
 
 async function buscaUma(q) {
