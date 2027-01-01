@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-31T07:44",
-  "conferido": "2026-12-31T07:44",
+  "atualizado": "2027-01-01T07:47",
+  "conferido": "2027-01-01T07:47",
   "concursos": [
     {
       "id": "pppr",
@@ -1150,7 +1150,7 @@
       "nome": "Polícia Civil do Amazonas",
       "bloco": "passivo",
       "fase": "planejamento",
-      "situacao": "Não há autorização, vagas, banca nem datas oficiais para concurso novo.",
+      "situacao": "O concurso de 2021 teve novas nomeações em 2026 e convocações por decisão judicial para etapas em 2027. Sem autorização oficial confirmada para concurso novo.",
       "previsao": "Sem data oficial",
       "detalhes": [
         "Último edital: 2021, 362 vagas, FGV"
@@ -1229,13 +1229,37 @@
       ],
       "noticias": [
         {
+          "quando": "22/12/2026",
+          "texto": "A Polícia Civil convocou candidatos a delegado que participam por decisão judicial para exames médicos e toxicológicos em 21/02/2027.",
+          "fonte": "FGV Conhecimento",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/convocacao_exame_medico-pcam_delegado-2027.pdf"
+        },
+        {
+          "quando": "03/12/2026",
+          "texto": "A Polícia Civil convocou candidatos por decisão judicial para o teste físico em 25 e 26/01/2027, em Manaus.",
+          "fonte": "FGV Conhecimento",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/pcam_cumprimento_convocacao-taf.pdf"
+        },
+        {
+          "quando": "05/10/2026",
+          "texto": "A Polícia Civil convocou delegados, escrivães e investigadores nomeados em setembro para apresentar documentos e exames médicos para a posse.",
+          "fonte": "FGV Conhecimento",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria-ndeg-1325-2026-gdg.pc-publicacao.pdf"
+        },
+        {
+          "quando": "15/07/2026",
+          "texto": "A Polícia Civil convocou novos nomeados para apresentar documentos e exames médicos para a posse. A chamada inclui delegados, escrivães, investigadores e peritos.",
+          "fonte": "FGV Conhecimento",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/portaria_convocacao_candidatos_remanescente_14-07-2026.pdf"
+        },
+        {
           "quando": "02/03/2026",
           "texto": "A Polícia Civil do Amazonas deu posse em 27/02 a 97 aprovados do concurso anterior, entre eles 16 delegados, 25 escrivães, 48 investigadores e 8 peritos.",
           "fonte": "Casa Civil do Amazonas",
           "url": "https://www.casacivil.am.gov.br/noventa-e-sete-novos-policiais-tomam-posse-na-policia-civil-e-reforcam-seguranca-no-amazonas/"
         }
       ],
-      "mudou": "2026-12-31"
+      "mudou": "2027-01-01"
     },
     {
       "id": "pcipr",
@@ -1422,7 +1446,7 @@
       "nome": "Fazenda do Paraná · Auditor Fiscal da Receita Estadual",
       "bloco": "depois",
       "fase": "excedentes",
-      "situacao": "O concurso de 2025 teve vagas ampliadas em 2025 e em abril de 2026. Em junho de 2026, o Estado nomeou mais auditores fiscais (Decreto nº 14.141/2026). Não há concurso novo anunciado.",
+      "situacao": "O concurso de 2025 teve vagas ampliadas. Em setembro de 2026, o Estado cancelou nomeações de candidatos que não tomaram posse. Em outubro, convocou mais aprovados para avaliação médica. Sem concurso novo anunciado.",
       "previsao": "Sem concurso novo anunciado",
       "detalhes": [
         "Último edital: 2025, FGV, 50 vagas iniciais",
@@ -1489,6 +1513,30 @@
       "oculto": "O concurso de 2025 ainda vale e já nomeou além das vagas; não há concurso novo previsto para 2027–2028.",
       "noticias": [
         {
+          "quando": "04/12/2026",
+          "texto": "O Estado informou que o resultado do recurso da avaliação médica está disponível para consulta individual pelo número do protocolo.",
+          "fonte": "FGV Conhecimento",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-291-26-resultado-pos-recurso-ed-247-e-251-26-av-medica-auditor-fiscal-ed-013-25-assinado.pdf"
+        },
+        {
+          "quando": "01/12/2026",
+          "texto": "O Estado divulgou o resultado da avaliação médica dos candidatos a auditor fiscal convocados em outubro.",
+          "fonte": "FGV Conhecimento",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-283-26-resultado-ed-247-e-251-26-av-medica-37-auditor-fiscal-ed-013-25-assinado.pdf"
+        },
+        {
+          "quando": "16/10/2026",
+          "texto": "Após desistências, o Estado convocou outros aprovados para a avaliação médica do concurso de auditor fiscal.",
+          "fonte": "FGV Conhecimento",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-251-26-desistencia-edital-247-26-e-convocacao-av-medica-8-candidatos-auditor-fiscal-ed-013-25-assinado.pdf"
+        },
+        {
+          "quando": "13/10/2026",
+          "texto": "O Estado convocou mais aprovados no concurso de auditor fiscal de 2025 para avaliação médica.",
+          "fonte": "FGV Conhecimento",
+          "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-247-26-convocacao-av-medica-37-auditor-fiscal-ed-013-25-assinado.pdf"
+        },
+        {
           "quando": "26/06/2026",
           "texto": "O governo do Paraná anunciou a nomeação de mais 99 aprovados no concurso de Auditor Fiscal da Receita Estadual de 2025.",
           "fonte": "Agência Estadual de Notícias",
@@ -1499,15 +1547,9 @@
           "texto": "O Edital nº 102/2026 ampliou em 100 vagas o concurso de Auditor Fiscal da Receita Estadual de 2025.",
           "fonte": "FGV Conhecimento",
           "url": "https://conhecimento.fgv.br/concursos/seappr25"
-        },
-        {
-          "quando": "15/01/2026",
-          "texto": "O Estado deu posse a 100 auditores fiscais aprovados no concurso de 2025.",
-          "fonte": "Diário do Sudoeste",
-          "url": "https://diariodosudoeste.com.br/parana-empossa-100-auditores-fiscais/"
         }
       ],
-      "mudou": "2026-12-30"
+      "mudou": "2027-01-01"
     }
   ]
 }
