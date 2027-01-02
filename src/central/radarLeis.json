@@ -1,5 +1,5 @@
 {
- "atualizado": "31/12/2026",
+ "atualizado": "02/01/2027",
  "mudancas": [
   {
    "id": "2026-12-29-ctb-lei-15-618-2026",
@@ -326,7 +326,50 @@
    ],
    "numero_lei": "11.343",
    "questoes": 0
+  },
+  {
+   "id": "2023-12-20-cf-ec-132-2023",
+   "lei": "cf",
+   "nome_lei": "Constituição Federal",
+   "norma": "Emenda Constitucional 132/2023",
+   "data": "20/12/2023",
+   "vigencia": "Desde 01/01/2027",
+   "artigos": [
+    "art-37",
+    "art-146",
+    "art-153",
+    "art-156-a",
+    "art-195",
+    "art-225",
+    "art-239"
+   ],
+   "resumo": "O teto remuneratório federal passa a valer para todas as carreiras das administrações tributárias. Lei complementar definirá regras gerais para essas carreiras. O IOF deixa de alcançar seguros. Mudam as regras tributárias das pequenas empresas, do IBS e da CBS. Mantém-se a tributação favorecida dos biocombustíveis e do hidrogênio de baixa emissão de carbono. Parte da CBS passa a financiar o seguro-desemprego e o abono salarial.",
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm",
+   "termos": [
+    "administrações tributárias",
+    "teto remuneratório",
+    "microempresas",
+    "operações de seguro",
+    "biocombustíveis",
+    "hidrogênio",
+    "seguro-desemprego",
+    "abono salarial"
+   ],
+   "caps": {
+    "art-37": "tiii-cvii",
+    "art-146": "tvi-ci",
+    "art-153": "tvi-ci",
+    "art-156-a": "tvi-ci",
+    "art-195": "tviii-cii",
+    "art-225": "tviii-cvi",
+    "art-239": "tix"
+   },
+   "questoes": 1
   }
  ],
- "questoes": {}
+ "questoes": {
+  "ce-pol-adm-b-07-08-1": [
+   "2023-12-20-cf-ec-132-2023"
+  ]
+ }
 }
