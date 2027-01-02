@@ -1,6 +1,6 @@
 {
-  "atualizado": "2027-01-01T07:47",
-  "conferido": "2027-01-01T07:47",
+  "atualizado": "2027-01-02T07:06",
+  "conferido": "2027-01-02T07:06",
   "concursos": [
     {
       "id": "pppr",
@@ -136,6 +136,12 @@
       ],
       "noticias": [
         {
+          "quando": "14/12/2026",
+          "texto": "A PRF informou que estuda participar do próximo Concurso Nacional Unificado ou realizar concurso próprio para a carreira policial.",
+          "fonte": "Tem Concurso",
+          "url": "https://temconcurso.com/previstos/concurso-prf-agente-administrativo"
+        },
+        {
           "quando": "04/12/2026",
           "texto": "A PRF divulgou planejamento para ampliar o efetivo de cerca de 13 mil para 26 mil policiais até 2030. A projeção depende de novas contratações.",
           "fonte": "Polícia Rodoviária Federal",
@@ -148,7 +154,7 @@
           "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm"
         }
       ],
-      "mudou": "2026-12-30"
+      "mudou": "2027-01-02"
     },
     {
       "id": "ppms",
@@ -1039,7 +1045,7 @@
       "nome": "PRF · Agente Administrativo",
       "bloco": "passivo",
       "fase": "pedido",
-      "situacao": "A PRF pediu 264 vagas de agente administrativo, de nível médio.",
+      "situacao": "A PRF pediu vagas de agente administrativo e estuda participar do próximo Concurso Nacional Unificado ou realizar concurso próprio. O pedido aguarda autorização.",
       "previsao": "Sem autorização nem data oficial",
       "cargos": [
         {
@@ -1075,8 +1081,15 @@
       "exige": [
         "administrativ"
       ],
-      "noticias": [],
-      "mudou": "2026-12-30"
+      "noticias": [
+        {
+          "quando": "14/12/2026",
+          "texto": "A PRF informou que avalia incluir os cargos administrativos no próximo Concurso Nacional Unificado. Também estuda realizar seleção própria.",
+          "fonte": "Tem Concurso",
+          "url": "https://temconcurso.com/previstos/concurso-prf-agente-administrativo"
+        }
+      ],
+      "mudou": "2027-01-02"
     },
     {
       "id": "pfadm",
